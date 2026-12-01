@@ -1,0 +1,19 @@
+{"video_id": "UyAefXWYYO8", "labels": [
+{"cid": "Ugyp5i1i0lFdRkAb-jl4AaABAg", "label": "understood", "why": "Articulates why serial feedback motivates new authors"},
+{"cid": "UgyC1Oo_n8hj83BjOnt4AaABAg", "label": "irrelevant", "why": "Describes own prior tool workflow"},
+{"cid": "Ugz6MytNBZYsQ06zONJ4AaABAg", "label": "irrelevant", "why": "Book recommendation"},
+{"cid": "Ugz2qQyDqAaDe9ouRdl4AaABAg", "label": "irrelevant", "why": "Featured author's own platform experience"},
+{"cid": "Ugyzkxn2vSo2k-xok0F4AaABAg", "label": "irrelevant", "why": "Describes own shared-universe practice"},
+{"cid": "UgzW_I0Br5UMKpLE7AN4AaABAg", "label": "generic", "why": "Praise for detail and editing"},
+{"cid": "UgxhzMaei6b5zqkztY54AaABAg", "label": "applied", "why": "Revisiting unfinished story after video"},
+{"cid": "UgwzDej87Ptwvb4EGZ54AaABAg", "label": "irrelevant", "why": "Praises platform tools, not lesson"},
+{"cid": "Ugx2n99ykl1nEoyz_yh4AaABAg", "label": "generic", "why": "Vague enthusiasm"},
+{"cid": "Ugwr9jzaRCEbVsjTVOh4AaABAg", "label": "irrelevant", "why": "Trivia about Jin Yong"},
+{"cid": "UgwbiKWhdGeX2PQvWDl4AaABAg", "label": "irrelevant", "why": "About seeing the creator"},
+{"cid": "UgyKX1vG16ORsvwxh7x4AaABAg", "label": "generic", "why": "Vague intent, nothing specific"},
+{"cid": "UgxftSCdePQvijtuITd4AaABAg", "label": "generic", "why": "Very good"},
+{"cid": "Ugx4PojL1lePbElnsbt4AaABAg", "label": "generic", "why": "Awesome"},
+{"cid": "Ugz5uq7X7adsZNrAdnF4AaABAg", "label": "irrelevant", "why": "Platform AI scraping question"},
+{"cid": "UgySYb1_OWhLyA2uhn14AaABAg", "label": "confused", "why": "Skeptical caveat about the claim"},
+{"cid": "Ugw80JhiclNxRvo9XUl4AaABAg", "label": "confused", "why": "Unsure of serial chapter length"}
+]}

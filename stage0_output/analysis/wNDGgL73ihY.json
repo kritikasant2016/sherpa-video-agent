@@ -1,0 +1,41 @@
+{
+ "video_id": "wNDGgL73ihY",
+ "duration_s": 354.22,
+ "word_count": 835,
+ "wpm_overall": 141.4,
+ "wpm_speech_span": 141.4,
+ "scene_threshold": 0.3,
+ "scene_count": 2,
+ "scene_len_mean_s": 177.11,
+ "scene_len_median_s": 177.11,
+ "cuts_per_minute": 0.2,
+ "scene_starts_s": [
+  0.0,
+  141.36
+ ],
+ "audio": {
+  "_note": "heuristic: levels in dBFS from 50 ms RMS; speech mask from Whisper word timestamps",
+  "speech_level_db": -17.630216598510742,
+  "gap_level_db": -26.848600387573242,
+  "music_bed_likely": true,
+  "bed_below_speech_db": 9.2183837890625,
+  "intro_before_first_word_s": 0.0,
+  "intro_level_db": null,
+  "sfx_like_transients": 10,
+  "transients_on_cuts": 0,
+  "transient_times": [
+   63.6,
+   65.0,
+   67.0,
+   69.15,
+   73.15,
+   87.1,
+   133.8,
+   155.45,
+   240.4,
+   333.65
+  ]
+ },
+ "frames_saved": 43,
+ "cache_dir": "C:\\Users\\Kritika\\AppData\\Local\\sherpa-video-agent\\cache\\wNDGgL73ihY"
+}

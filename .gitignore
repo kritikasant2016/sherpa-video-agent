@@ -1,0 +1,16 @@
+# media never goes in the repo (decision D7)
+cache/
+frames/
+*.mp4
+*.webm
+*.mkv
+*.m4a
+*.wav
+*.mp3
+*.opus
+*.jpg
+*.png
+# raw third-party comment text stays local (decision D12); labels are committed
+stage0_output/comments/
+__pycache__/
+.venv/

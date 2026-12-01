@@ -1,0 +1,17 @@
+{
+  "_method": "Web search (2026-12-02) for each of the top 10 by comment evidence: exact title + channel + 'reddit'. Counted only independent pages that recommend or assign the video for learning. Mirrors, auto-generated summary/SEO pages and the creator's own pages are excluded. No Reddit threads recommending any of the 10 were found.",
+  "LgUCyWhJf6s": {"count": 2, "links": [
+    "https://pressbooks.openedmb.ca/collegefoundations/chapter/what-is-emotional-intelligence/",
+    "https://www.play.mdx.ac.uk/media/What+is+Emotional+Intelligence/1_ls6z31yj"],
+    "note": "assigned in a college-foundations open textbook; hosted on a university media platform"},
+  "YgA1sa6IJHw": {"count": 1, "links": ["https://www.writingbeginner.com/?p=30377"],
+    "note": "writing-advice guide links it as a resource on outlining"},
+  "5PCwca1a3uw": {"count": 0, "links": []},
+  "bxuYDT-BWaI": {"count": 0, "links": [], "note": "only auto-generated summary pages found"},
+  "xt2PcwKHbxc": {"count": 0, "links": []},
+  "o3x9TGdNdd0": {"count": 0, "links": []},
+  "RzuvZDSmIco": {"count": 0, "links": []},
+  "8liW9ZKyxLM": {"count": 0, "links": []},
+  "VUcCfHndmds": {"count": 0, "links": [], "note": "an r/Screenwriting thread links an animation-vs-live-action video, but the creator can't be confirmed; not counted"},
+  "UyAefXWYYO8": {"count": 0, "links": []}
+}

@@ -1,0 +1,6 @@
+requests>=2.31
+beautifulsoup4>=4.12
+jsonschema>=4.20
+numpy>=1.26
+openai-whisper>=20250625   # Stage 0 Step D only (also needs FFmpeg on PATH)
+# external tools on PATH: yt-dlp, ffmpeg, ffprobe

@@ -1,0 +1,766 @@
+{
+ "article_slug": "how-to-apply-for-a-gold-contract",
+ "title": "How to apply for a Gold contract",
+ "article_type": "how-to",
+ "revision": 0,
+ "scenes": [
+  {
+   "scene": 1,
+   "name": "Fifty thousand words",
+   "purpose": "hook",
+   "vo": [
+    {
+     "line": "Fifty thousand words.",
+     "sources": [
+      "S002"
+     ]
+    },
+    {
+     "line": "That's a lot of late nights, a lot of cliffhangers, and probably a lot of coffee.",
+     "sources": [
+      "S003"
+     ]
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "50,000 words",
+     "sources": [
+      "S002"
+     ]
+    }
+   ],
+   "visual_notes": "Kinetic text: a word counter spins up fast and lands on 50,000. Flat illustration of a desk at night: moon in the window, a stack of empty coffee cups growing, cliffhanger-style page flips.",
+   "bgm": "Light, playful pulse starting at low energy, building slightly toward the end of the scene.",
+   "sfx": [
+    "Rapid counter ticking that stops with a soft ding on 50,000",
+    "Coffee cup clink as each cup lands on the stack"
+   ]
+  },
+  {
+   "scene": 2,
+   "name": "Can I apply?",
+   "purpose": "context",
+   "vo": [
+    {
+     "line": "Once your story reaches that milestone, you're ready to apply for a Gold contract.",
+     "sources": [
+      "S004"
+     ]
+    },
+    {
+     "line": "You can apply if your story is approved and still ongoing on Pocket FM.",
+     "sources": [
+      "S029",
+      "S030"
+     ]
+    },
+    {
+     "line": "Completed stories can't apply.",
+     "sources": [
+      "S030"
+     ]
+    },
+    {
+     "line": "It also needs at least 50,000 words, and it can't be signed with another platform.",
+     "sources": [
+      "S031",
+      "S032"
+     ]
+    },
+    {
+     "line": "Each story gets three application attempts, so it pays to get the first one right.",
+     "sources": [
+      "S034"
+     ]
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Approved and ongoing on Pocket FM",
+     "sources": [
+      "S030"
+     ]
+    },
+    {
+     "text": "At least 50,000 words",
+     "sources": [
+      "S031"
+     ]
+    },
+    {
+     "text": "Not signed with another platform",
+     "sources": [
+      "S032"
+     ]
+    },
+    {
+     "text": "3 attempts per story",
+     "sources": [
+      "S034"
+     ]
+    }
+   ],
+   "visual_notes": "Simple checklist diagram; each criterion ticks in as it is spoken. A 'Completed' story card greys out with a small cross. End on three token icons labelled attempts, the first one glowing.",
+   "bgm": "Steady, upbeat explainer groove at medium energy.",
+   "sfx": [
+    "Soft tick on each checklist item",
+    "Muted buzz on 'Completed stories can't apply'",
+    "Three light chimes as the attempt tokens appear"
+   ]
+  },
+  {
+   "scene": 3,
+   "name": "What editors look for",
+   "purpose": "point",
+   "vo": [
+    {
+     "line": "Here's what editors look for in Gold today. These standards may change over time, and stories over 100,000 words are guaranteed a contract.",
+     "sources": [
+      "S035",
+      "S036",
+      "S037"
+     ]
+    },
+    {
+     "line": "Listeners who keep coming back. Your story needs to pass internal retention benchmarks.",
+     "sources": [
+      "S040",
+      "S041"
+     ]
+    },
+    {
+     "line": "A strong premise in a genre Pocket FM listeners enjoy.",
+     "sources": [
+      "S042"
+     ]
+    },
+    {
+     "line": "A consistent posting cadence.",
+     "sources": [
+      "S043"
+     ]
+    },
+    {
+     "line": "Episodes that generally run eight to twelve minutes.",
+     "sources": [
+      "S044"
+     ]
+    },
+    {
+     "line": "A story that's yours to sign, and a clean author track record.",
+     "sources": [
+      "S045",
+      "S047"
+     ]
+    },
+    {
+     "line": "The form is where you make the case, in your own words.",
+     "sources": [
+      "S049"
+     ]
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Listeners who keep coming back",
+     "sources": [
+      "S040"
+     ]
+    },
+    {
+     "text": "Strong premise, popular genre",
+     "sources": [
+      "S042"
+     ]
+    },
+    {
+     "text": "Consistent posting cadence",
+     "sources": [
+      "S043"
+     ]
+    },
+    {
+     "text": "Episodes generally 8 to 12 min",
+     "sources": [
+      "S044"
+     ]
+    },
+    {
+     "text": "Yours to sign",
+     "sources": [
+      "S045"
+     ]
+    },
+    {
+     "text": "Clean author track record",
+     "sources": [
+      "S047"
+     ]
+    }
+   ],
+   "visual_notes": "Icon grid that fills one tile at a time: a returning-listener loop arrow, a lightbulb over a genre tag, a calendar with evenly spaced dots, a timer reading 8 to 12, a signature pen, a clean shield. Final beat: the grid slides aside to reveal a blank application form with a pencil.",
+   "bgm": "Same groove, slightly brighter as tiles fill.",
+   "sfx": [
+    "Soft pop as each icon tile appears",
+    "Pencil scribble on the final line"
+   ]
+  },
+  {
+   "scene": 4,
+   "name": "Write it yourself, like a trailer",
+   "purpose": "point",
+   "vo": [
+    {
+     "line": "At the top of the form, you'll see a reminder: complete this application yourself.",
+     "sources": [
+      "S059"
+     ]
+    },
+    {
+     "line": "Avoid AI-generated content. Editors want to hear you, not a tool.",
+     "sources": [
+      "S060",
+      "S061"
+     ]
+    },
+    {
+     "line": "Think of your application as a trailer.",
+     "sources": [
+      "S063"
+     ]
+    },
+    {
+     "line": "In one minute, a busy editor should know why listeners will love your story.",
+     "sources": [
+      "S064"
+     ]
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Complete this application yourself",
+     "sources": [
+      "S059"
+     ]
+    },
+    {
+     "text": "Your application = a trailer",
+     "sources": [
+      "S063"
+     ]
+    },
+    {
+     "text": "1 minute",
+     "sources": [
+      "S064"
+     ]
+    }
+   ],
+   "visual_notes": "UI mock-up of the reminder banner at the top of a form. A robot icon fades out while a hand-writing icon fades in. Then a flat film-strip 'trailer' frame plays over the form, with a one-minute timer sweeping around while an editor figure (generic icon, no likeness) nods.",
+   "bgm": "Drop to a lighter, more focused bed under the reminder; lift back up on 'trailer'.",
+   "sfx": [
+    "Gentle notification blip when the reminder banner appears",
+    "Projector whirr on 'trailer'",
+    "Stopwatch tick under the one-minute line"
+   ]
+  },
+  {
+   "scene": 5,
+   "name": "Steps 1 and 2: Open the form, check the top",
+   "purpose": "point",
+   "vo": [
+    {
+     "line": "Step one. Open your story in Sherpa.",
+     "sources": [
+      "S095",
+      "S096"
+     ]
+    },
+    {
+     "line": "When it's eligible, the contract card shows Apply for contract. Select it to open the application.",
+     "sources": [
+      "S097",
+      "S098"
+     ]
+    },
+    {
+     "line": "Step two. Check the top of the form.",
+     "sources": [
+      "S100"
+     ]
+    },
+    {
+     "line": "The badge next to the title tells you which of your three attempts this is.",
+     "sources": [
+      "S102"
+     ]
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Step 1: Apply for contract",
+     "sources": [
+      "S095",
+      "S097"
+     ]
+    },
+    {
+     "text": "Step 2: Check the top of the form",
+     "sources": [
+      "S100"
+     ]
+    },
+    {
+     "text": "1/3 APPLICATION ATTEMPT",
+     "sources": [
+      "S102"
+     ]
+    }
+   ],
+   "visual_notes": "Phone UI mock-up: a story page in Sherpa with a contract card; a finger tap highlights the Apply for contract button. Transition to the form header, with the attempt badge circled.",
+   "bgm": "Step-by-step rhythm, crisp and even.",
+   "sfx": [
+    "UI tap on the button",
+    "Page swipe transition",
+    "Soft highlight swoosh around the badge"
+   ]
+  },
+  {
+   "scene": 6,
+   "name": "Step 3: Fill in every field, part one",
+   "purpose": "example",
+   "vo": [
+    {
+     "line": "Step three. Fill in every field. All seven are required.",
+     "sources": [
+      "S104",
+      "S105"
+     ]
+    },
+    {
+     "line": "Start with an email you check often.",
+     "sources": [
+      "S109",
+      "S110"
+     ]
+    },
+    {
+     "line": "In the story outline, give your hook and where the story goes.",
+     "sources": [
+      "S113",
+      "S114"
+     ]
+    },
+    {
+     "line": "Who wants what, what stands in the way, and what's at stake?",
+     "sources": [
+      "S115"
+     ]
+    },
+    {
+     "line": "Make your genre clear early.",
+     "sources": [
+      "S116"
+     ]
+    },
+    {
+     "line": "For main character, say who your lead is, what they want, and why listeners will follow them episode after episode.",
+     "sources": [
+      "S118",
+      "S119"
+     ]
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "7 required fields",
+     "sources": [
+      "S105"
+     ]
+    },
+    {
+     "text": "Email",
+     "sources": [
+      "S109"
+     ]
+    },
+    {
+     "text": "Story outline: who wants what? what's in the way? what's at stake?",
+     "sources": [
+      "S113",
+      "S115"
+     ]
+    },
+    {
+     "text": "Genre clear, early",
+     "sources": [
+      "S116"
+     ]
+    },
+    {
+     "text": "Main character",
+     "sources": [
+      "S118"
+     ]
+    }
+   ],
+   "visual_notes": "Form mock-up with seven fields marked by asterisks; a progress rail on the side shows fields 1 to 3 of 7 lighting up. For the outline, three small icons pop in: a target, a wall, a ticking bomb. For main character, a simple silhouette icon with a heart-shaped listener badge.",
+   "bgm": "Steady momentum, medium energy.",
+   "sfx": [
+    "Keyboard typing under each field",
+    "Light pop for each outline icon"
+   ]
+  },
+  {
+   "scene": 7,
+   "name": "Step 3: Fill in every field, part two",
+   "purpose": "example",
+   "vo": [
+    {
+     "line": "Book's wow factor asks: what makes someone tap next episode?",
+     "sources": [
+      "S121",
+      "S122"
+     ]
+    },
+    {
+     "line": "Name the hook, twist, or promise that runs through your story.",
+     "sources": [
+      "S123"
+     ]
+    },
+    {
+     "line": "This is your case for why listeners keep coming back.",
+     "sources": [
+      "S124"
+     ]
+    },
+    {
+     "line": "For release frequency, choose a pace you can keep for months, not your best week.",
+     "sources": [
+      "S126",
+      "S128"
+     ]
+    },
+    {
+     "line": "Pick how long you expect your story to run.",
+     "sources": [
+      "S129",
+      "S130"
+     ]
+    },
+    {
+     "line": "And when asked if you've posted it on other platforms, answer honestly.",
+     "sources": [
+      "S131",
+      "S133"
+     ]
+    },
+    {
+     "line": "Short, specific answers work best.",
+     "sources": [
+      "S135"
+     ]
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Book's wow factor: hook, twist or promise",
+     "sources": [
+      "S121",
+      "S123"
+     ]
+    },
+    {
+     "text": "A pace you can keep for months",
+     "sources": [
+      "S128"
+     ]
+    },
+    {
+     "text": "Estimated length",
+     "sources": [
+      "S129"
+     ]
+    },
+    {
+     "text": "Other platforms? Answer honestly",
+     "sources": [
+      "S131",
+      "S133"
+     ]
+    },
+    {
+     "text": "Short. Specific.",
+     "sources": [
+      "S135"
+     ]
+    }
+   ],
+   "visual_notes": "Continue the form mock-up; progress rail lights fields 4 to 7. A 'next episode' button pulses for wow factor. For release frequency, a calendar shows a steady weekly rhythm while a single overloaded week fades out. Dropdown mock-ups for frequency and length. A Yes / No toggle for other platforms. End on all seven fields ticked.",
+   "bgm": "Builds slightly as the form completes.",
+   "sfx": [
+    "Button tap on 'next episode'",
+    "Dropdown click for each selection",
+    "Toggle switch click",
+    "Completion chime when all seven fields tick"
+   ]
+  },
+  {
+   "scene": 8,
+   "name": "Steps 4 and 5: Check, submit, confirm",
+   "purpose": "point",
+   "vo": [
+    {
+     "line": "Step four. Read your answers once more and check they match the story you've published.",
+     "sources": [
+      "S137",
+      "S138"
+     ]
+    },
+    {
+     "line": "When everything looks right, select Submit.",
+     "sources": [
+      "S140"
+     ]
+    },
+    {
+     "line": "Step five. Check that you see Application submitted.",
+     "sources": [
+      "S142",
+      "S143"
+     ]
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Step 4: Check, then Submit",
+     "sources": [
+      "S137"
+     ]
+    },
+    {
+     "text": "Step 5: Application submitted",
+     "sources": [
+      "S142",
+      "S143"
+     ]
+    }
+   ],
+   "visual_notes": "A magnifying glass sweeps down the completed form, comparing it with a story card beside it. Finger taps Submit. Confirmation screen mock-up reading Application submitted.",
+   "bgm": "Brief hold of tension under the review, then resolve on Submit.",
+   "sfx": [
+    "Soft scanning sweep",
+    "Satisfying button press on Submit",
+    "Success chime on confirmation"
+   ]
+  },
+  {
+   "scene": 9,
+   "name": "While you wait",
+   "purpose": "point",
+   "vo": [
+    {
+     "line": "Reviews can take up to 15 days.",
+     "sources": [
+      "S147"
+     ]
+    },
+    {
+     "line": "Keep publishing. Writers who publish steadily, before and after they apply, get more weight.",
+     "sources": [
+      "S149",
+      "S150"
+     ]
+    },
+    {
+     "line": "You can't send another application for the same story until you get a reply.",
+     "sources": [
+      "S151",
+      "S152"
+     ]
+    },
+    {
+     "line": "Yes or no, your editor tells you why.",
+     "sources": [
+      "S153",
+      "S154"
+     ]
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Up to 15 days",
+     "sources": [
+      "S147"
+     ]
+    },
+    {
+     "text": "Keep publishing",
+     "sources": [
+      "S149"
+     ]
+    },
+    {
+     "text": "One application at a time",
+     "sources": [
+      "S151"
+     ]
+    },
+    {
+     "text": "Every decision comes with a note",
+     "sources": [
+      "S153"
+     ]
+    }
+   ],
+   "visual_notes": "Calendar icon with days ticking past while new episode cards keep stacking up beside the story. A second application envelope bounces off a locked slot. Ends on an envelope with a note icon arriving.",
+   "bgm": "Calm, patient waiting bed at lower energy.",
+   "sfx": [
+    "Soft page-turn for each day",
+    "Light thunk as the second envelope bounces off",
+    "Mail arrival ping"
+   ]
+  },
+  {
+   "scene": 10,
+   "name": "Yes, or not yet",
+   "purpose": "point",
+   "vo": [
+    {
+     "line": "If it's a yes, select Sign contract to review and sign it.",
+     "sources": [
+      "S155",
+      "S157"
+     ]
+    },
+    {
+     "line": "If it's not a yes yet, select Review feedback to read your editor's note.",
+     "sources": [
+      "S158",
+      "S160"
+     ]
+    },
+    {
+     "line": "Most writers hear back in just seven days.",
+     "sources": [
+      "S160",
+      "S164"
+     ]
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Yes: Sign contract",
+     "sources": [
+      "S157"
+     ]
+    },
+    {
+     "text": "Not yet: Review feedback, then Reapply",
+     "sources": [
+      "S160"
+     ]
+    }
+   ],
+   "visual_notes": "Split screen. Left: story card with a gold glow and a Sign contract button. Right: Note from the editor card opens; pencil edits; a Reapply button lights up, with the attempt tokens from scene 2 showing one used.",
+   "bgm": "Warm lift on the yes side; steady, encouraging on the not-yet side.",
+   "sfx": [
+    "Celebratory sparkle on the yes side",
+    "Paper unfold for the editor's note",
+    "Button tap on Reapply"
+   ]
+  },
+  {
+   "scene": 11,
+   "name": "Recap",
+   "purpose": "recap",
+   "vo": [
+    {
+     "line": "So remember. Reaching 50,000 words means you can apply.",
+     "sources": [
+      "S166"
+     ]
+    },
+    {
+     "line": "It doesn't guarantee a contract.",
+     "sources": [
+      "S167"
+     ]
+    },
+    {
+     "line": "A great application is what gets you there.",
+     "sources": [
+      "S168"
+     ]
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "50,000 words = you can apply",
+     "sources": [
+      "S166"
+     ]
+    },
+    {
+     "text": "Not a guarantee",
+     "sources": [
+      "S167"
+     ]
+    },
+    {
+     "text": "A great application gets you there",
+     "sources": [
+      "S168"
+     ]
+    }
+   ],
+   "visual_notes": "Kinetic text, one line per beat, over a soft gold gradient. The 50,000 counter from the hook returns and morphs into a completed application form.",
+   "bgm": "Music swells gently toward resolution.",
+   "sfx": [
+    "Soft whoosh between each text beat"
+   ]
+  },
+  {
+   "scene": 12,
+   "name": "Try it now",
+   "purpose": "cta",
+   "vo": [
+    {
+     "line": "Is your story at 50,000 words? Open it in Sherpa.",
+     "sources": [
+      "S169",
+      "S170"
+     ]
+    },
+    {
+     "line": "When it's eligible, the contract card on your story shows Apply for contract.",
+     "sources": [
+      "S171"
+     ]
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Open your story in Sherpa",
+     "sources": [
+      "S170"
+     ]
+    },
+    {
+     "text": "Apply for contract",
+     "sources": [
+      "S171"
+     ]
+    }
+   ],
+   "visual_notes": "Phone UI mock-up of the story page with the contract card; the Apply for contract button pulses. Hold for an end card.",
+   "bgm": "Upbeat closing sting, resolving to silence.",
+   "sfx": [
+    "Gentle button pulse tone",
+    "Final logo-style chime on the end card"
+   ]
+  }
+ ]
+}

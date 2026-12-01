@@ -1,0 +1,17 @@
+{"video_id": "8liW9ZKyxLM", "labels": [
+{"cid": "UgzZ_LZXhhoXufUDwHN4AaABAg", "label": "generic", "why": "Praise, binge-watching"},
+{"cid": "UgxdE1F1U3L0UwjgUcZ4AaABAg", "label": "generic", "why": "Short praise"},
+{"cid": "UgxMyY9vp3JC4n9NhgR4AaABAg", "label": "irrelevant", "why": "Empty comment"},
+{"cid": "UgzeOf-USzHzB_XlM_N4AaABAg", "label": "irrelevant", "why": "About creator's appearance"},
+{"cid": "Ugx1sSOX5wGAdmD5zM94AaABAg", "label": "generic", "why": "Praise, asks for more"},
+{"cid": "UgywoN1la_qTcbej_L94AaABAg", "label": "understood", "why": "Correctly restates planning and kinetic text points"},
+{"cid": "UgwzRt8BgyxaTcqNiMN4AaABAg", "label": "generic", "why": "Thanks"},
+{"cid": "UgyeL0gPb3AWIExXmX54AaABAg", "label": "generic", "why": "Praise"},
+{"cid": "UgxPEJ6ScBny6HQkcN54AaABAg", "label": "generic", "why": "Praise"},
+{"cid": "UgyHtmGDOH_LLVluecF4AaABAg", "label": "generic", "why": "Praise"},
+{"cid": "UgxgEHjHm4OZLmZqcIp4AaABAg", "label": "understood", "why": "Accurately lists the five techniques"},
+{"cid": "UgzJxtgXN4e8W6zzjwR4AaABAg", "label": "generic", "why": "One-word praise"},
+{"cid": "Ugxn2xe80k_yXSnXWmt4AaABAg", "label": "generic", "why": "Praise, asks for related video"},
+{"cid": "Ugxv7u6dSvrnSlKMZE14AaABAg", "label": "generic", "why": "Thanks"},
+{"cid": "Ugx-QEUERMk68Uii65d4AaABAg", "label": "irrelevant", "why": "Unrelated format question"}
+]}

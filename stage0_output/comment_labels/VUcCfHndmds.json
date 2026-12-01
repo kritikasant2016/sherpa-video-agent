@@ -1,0 +1,20 @@
+{"video_id": "VUcCfHndmds", "labels": [
+{"cid": "UgwnnrAFb7ZaSE0UJcd4AaABAg", "label": "irrelevant", "why": "About the thumbnail, not the content"},
+{"cid": "UgzIomJ_pwsHcimCARh4AaABAg", "label": "generic", "why": "Channel praise, no learning signal"},
+{"cid": "UgzofFCodYl0OADd3ll4AaABAg", "label": "irrelevant", "why": "Personal career aspiration, off-topic"},
+{"cid": "UgyFtymdvpdd9-PL-BR4AaABAg", "label": "understood", "why": "Restates key difference: production process, not fundamentals"},
+{"cid": "UgySUXCJ2Lzi5yZqged4AaABAg", "label": "irrelevant", "why": "Personal stop-motion anecdote, no reference to lesson"},
+{"cid": "Ugx6FgnwHYZwzUW-Fjh4AaABAg", "label": "applied", "why": "Used video for a screenwriting assignment"},
+{"cid": "UgywB2OpCtTBuf4Ivdp4AaABAg", "label": "generic", "why": "Happy to find channel, no learning"},
+{"cid": "UgzZFb3KNmWKLa-Ga054AaABAg", "label": "irrelevant", "why": "About the thumbnail"},
+{"cid": "Ugy7Qj2ZUmn096Zisqp4AaABAg", "label": "generic", "why": "Subscribed, general praise"},
+{"cid": "UgxXMDQJFOmFOVlEQlN4AaABAg", "label": "irrelevant", "why": "About working with the creator"},
+{"cid": "UgwjWjJ9jc4I-S4258d4AaABAg", "label": "generic", "why": "Channel praise only"},
+{"cid": "UgzErvgxhkZVWK93-w14AaABAg", "label": "generic", "why": "Generic praise"},
+{"cid": "UgyuzoaeBMVBRO34fu94AaABAg", "label": "irrelevant", "why": "Off-topic question about script theft"},
+{"cid": "Ugz6qCb3S6onV-sl3uZ4AaABAg", "label": "irrelevant", "why": "Unrelated question about Lightyear"},
+{"cid": "Ugw5kfgxRN7uSIY-Exx4AaABAg", "label": "irrelevant", "why": "Request for a different video topic"},
+{"cid": "UgwKTI0Zi-ACevMN-Kt4AaABAg", "label": "irrelevant", "why": "Personal medium preference, off-topic"},
+{"cid": "Ugx3_cNZYLVPWogeJMB4AaABAg", "label": "confused", "why": "Unclear whether storyboard is needed for script"},
+{"cid": "UgxXcRdZvn5AK_JlZ394AaABAg", "label": "irrelevant", "why": "Asks creator about meeting another writer"}
+]}

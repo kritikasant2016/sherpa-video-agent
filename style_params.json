@@ -1,0 +1,19 @@
+{
+  "_note": "Measured in Stage 0 Step H from the 4 approved references (stage0_output/metrics.json); reasoning in style_guide.md and decisions D26-D28. Used by scripts/stage1/timing.py and validate.py.",
+  "provisional": false,
+  "wpm": 150,
+  "line_gap_s": 0.25,
+  "scene_pad_s": 0.5,
+  "target_words": [450, 600],
+  "target_seconds": [180, 240],
+  "per_type": {
+    "concept":    {"scenes": [7, 11],  "hook_max_s": 16, "promise_by_s": 20, "shot_len_s": [3, 5]},
+    "how-to":     {"scenes": [8, 12],  "hook_max_s": 15, "promise_by_s": 20, "shot_len_s": [4, 6]},
+    "list":       {"scenes": [10, 16], "hook_max_s": 12, "promise_by_s": 18, "shot_len_s": [3, 4.5]},
+    "case-study": {"scenes": [8, 12],  "hook_max_s": 12, "promise_by_s": 25, "shot_len_s": [2.5, 4]}
+  },
+  "audio": {
+    "bed_below_voice_db": {"concept": 20, "how-to": 15, "list": 15, "case-study": 15},
+    "sfx_per_min": {"concept": [0.5, 1.5], "how-to": [2, 3.5], "list": [2.5, 3.5], "case-study": [2, 3]}
+  }
+}

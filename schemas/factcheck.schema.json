@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "factcheck",
+  "type": "object",
+  "required": ["article_slug", "target", "items"],
+  "properties": {
+    "article_slug": {"type": "string"},
+    "target": {"enum": ["screenplay", "storyboard"]},
+    "pass": {"type": "integer", "minimum": 1},
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["ref", "text", "verdict", "evidence", "cited_ids_ok", "note"],
+        "properties": {
+          "ref": {"type": "string", "pattern": "^s[0-9]+\\.(vo|txt)[0-9]+$", "description": "e.g. s3.vo2 = scene 3, VO line 2; s3.txt1 = scene 3, on-screen text 1"},
+          "text": {"type": "string"},
+          "verdict": {"enum": ["SUPPORTED", "FAITHFUL_PARAPHRASE", "UNSUPPORTED", "UNSURE", "NO_CLAIM"]},
+          "evidence": {"type": "array", "items": {"type": "string", "pattern": "^S[0-9]{3}$"}},
+          "cited_ids_ok": {"type": "boolean", "description": "do the writer's cited ids actually support the line?"},
+          "note": {"type": "string"}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "_method": "Step H. Annotated by hand from the cached Whisper word timestamps of each reference's first 30 s, with reference to the contact sheets. 'opener' = the attention grab. 'promise' = the moment the viewer is told what they will get (the first value statement). Only timings and the device used are recorded; no transcript text is copied into the repo.",
+  "LgUCyWhJf6s": {"type": "concept", "opener_device": "states the concept as a one-sentence definition from frame 1, over an illustrated mascot", "promise_s": 15.5, "first_scene_s": 15.5},
+  "5PCwca1a3uw": {"type": "how-to", "opener_device": "voices the viewer's frustrations as quick blunt statements, then flips them with a question", "promise_s": 17.0, "first_scene_s": 14.6},
+  "hZRQ2GzWdXw": {"type": "list", "opener_device": "comic cold-open skit (about 25 s) before the topic is named", "promise_s": null, "promise_note": "after the 30 s window; the skit runs past 25 s", "first_scene_s": 0.2},
+  "GRifLK2DXKQ": {"type": "case-study", "opener_device": "poses the central question, then rattles off the structure terms on screen, then names the single work it will dissect", "promise_s": 25.0, "first_scene_s": 4.3}
+}

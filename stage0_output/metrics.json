@@ -1,0 +1,105 @@
+{
+ "_note": "Audio figures are heuristics (decision D13). Shots = FFmpeg scene cuts at threshold 0.3.",
+ "references": [
+  {
+   "id": "LgUCyWhJf6s",
+   "name": "School of Life: What is Emotional Intelligence?",
+   "article_type": "concept",
+   "delivery": "narrated",
+   "duration_s": 328.91,
+   "words": 757,
+   "wpm": 141.6,
+   "shots": 53,
+   "shot_len_mean_s": 6.21,
+   "shot_len_median_s": 3.42,
+   "cuts_per_min": 9.5,
+   "hook_promise_s": 15.5,
+   "hook_opener": "states the concept as a one-sentence definition from frame 1, over an illustrated mascot",
+   "music_bed": false,
+   "bed_below_voice_db": 31.5,
+   "sfx_per_min": 1.1,
+   "sfx_on_cut_share": 0.17
+  },
+  {
+   "id": "5PCwca1a3uw",
+   "name": "rachel writes: How to Write a Short Story",
+   "article_type": "how-to",
+   "delivery": "presenter",
+   "duration_s": 424.37,
+   "words": 1392,
+   "wpm": 204.1,
+   "shots": 42,
+   "shot_len_mean_s": 10.1,
+   "shot_len_median_s": 6.41,
+   "cuts_per_min": 5.8,
+   "hook_promise_s": 17.0,
+   "hook_opener": "voices the viewer's frustrations as quick blunt statements, then flips them with a question",
+   "music_bed": true,
+   "bed_below_voice_db": 12.7,
+   "sfx_per_min": 3.0,
+   "sfx_on_cut_share": 0.62
+  },
+  {
+   "id": "hZRQ2GzWdXw",
+   "name": "Joe Webb: Character Arc guide",
+   "article_type": "list",
+   "delivery": "presenter",
+   "duration_s": 385.03,
+   "words": 1032,
+   "wpm": 165.9,
+   "shots": 72,
+   "shot_len_mean_s": 5.35,
+   "shot_len_median_s": 3.4,
+   "cuts_per_min": 11.1,
+   "hook_promise_s": null,
+   "hook_opener": "comic cold-open skit (about 25 s) before the topic is named",
+   "music_bed": true,
+   "bed_below_voice_db": 9.1,
+   "sfx_per_min": 3.3,
+   "sfx_on_cut_share": 0.38
+  },
+  {
+   "id": "GRifLK2DXKQ",
+   "name": "Write for Animation: Paperman in 3 Acts",
+   "article_type": "case-study",
+   "delivery": "presenter",
+   "duration_s": 334.72,
+   "words": 837,
+   "wpm": 155.0,
+   "shots": 95,
+   "shot_len_mean_s": 3.52,
+   "shot_len_median_s": 2.4,
+   "cuts_per_min": 16.9,
+   "hook_promise_s": 25.0,
+   "hook_opener": "poses the central question, then rattles off the structure terms on screen, then names the single work it will dissect",
+   "music_bed": true,
+   "bed_below_voice_db": 12.1,
+   "sfx_per_min": 2.7,
+   "sfx_on_cut_share": 0.0
+  }
+ ],
+ "summary": {
+  "wpm_narrated": [
+   141.6
+  ],
+  "wpm_presenter_range": [
+   155.0,
+   204.1
+  ],
+  "shot_len_median_range_s": [
+   2.4,
+   6.41
+  ],
+  "cuts_per_min_median": 10.3,
+  "hook_promise_s_range": [
+   15.5,
+   25.0
+  ],
+  "music_bed_share": "3/4",
+  "bed_below_voice_db_range": [
+   9.1,
+   12.7
+  ],
+  "sfx_per_min_median": 2.85
+ }
+}

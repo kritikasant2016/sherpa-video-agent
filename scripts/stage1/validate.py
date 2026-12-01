@@ -1,0 +1,292 @@
+"""Stage 1: deterministic checks on every agent output. Exit code 1 if any ERROR.
+
+Usage:
+  python scripts/stage1/validate.py extraction  runs/<slug>
+  python scripts/stage1/validate.py screenplay  runs/<slug>
+  python scripts/stage1/validate.py factcheck   runs/<slug> [--target screenplay|storyboard]
+  python scripts/stage1/validate.py storyboard  runs/<slug>
+  python scripts/stage1/validate.py all         runs/<slug>     (whatever files exist)
+
+What is checked (and why) is listed in each function. LLM judgement is never trusted for anything a
+script can check: quotes must be verbatim, ids must exist, words and seconds are counted, timelines must join up.
+"""
+import argparse
+import json
+import re
+import sys
+from pathlib import Path
+
+import jsonschema
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from timing import compute, count_words, load_params  # noqa: E402
+
+
+class Report:
+    def __init__(self, name):
+        self.name, self.errors, self.warnings = name, [], []
+
+    def err(self, m):
+        self.errors.append(m)
+
+    def warn(self, m):
+        self.warnings.append(m)
+
+    def show(self):
+        status = "FAIL" if self.errors else "OK"
+        print(f"[{status}] {self.name}: {len(self.errors)} error(s), {len(self.warnings)} warning(s)")
+        for e in self.errors:
+            print(f"   ERROR  {e}")
+        for w in self.warnings:
+            print(f"   warn   {w}")
+        return not self.errors
+
+
+def norm(s):
+    s = s.replace("’", "'").replace("‘", "'").replace("“", '"').replace("”", '"').replace("—", "-").replace("–", "-")
+    return re.sub(r"\s+", " ", s).strip().lower()
+
+
+def load(d, name):
+    p = d / name
+    return json.loads(p.read_text(encoding="utf-8-sig")) if p.exists() else None
+
+
+def schema_check(rep, obj, schema_name):
+    schema = json.loads((ROOT / "schemas" / schema_name).read_text(encoding="utf-8-sig"))
+    for e in sorted(jsonschema.Draft202012Validator(schema).iter_errors(obj), key=lambda e: list(e.path)):
+        rep.err(f"schema {'/'.join(map(str, e.path)) or '(root)'}: {e.message[:160]}")
+
+
+def check_extraction(d):
+    """Every quote must appear verbatim in the sentence it cites (brief: 'linking each to the exact sentence')."""
+    rep = Report("extraction")
+    art, ex = load(d, "article.json"), load(d, "extraction.json")
+    if ex is None:
+        rep.err("extraction.json missing")
+        return rep
+    schema_check(rep, ex, "extraction.schema.json")
+    sents = {s["id"]: s for s in art["sentences"]}
+    items = [("core_idea", ex.get("core_idea", {}))] + [(k["id"], k) for k in ex.get("key_points", [])] + \
+            [(e["id"], e) for e in ex.get("examples", [])]
+    for label, it in items:
+        for src in it.get("sources", []):
+            s = sents.get(src.get("id"))
+            if s is None:
+                rep.err(f"{label}: cites unknown id {src.get('id')}")
+            elif norm(src.get("quote", "")) not in norm(s["text"]):
+                rep.err(f"{label}: quote not verbatim in {src['id']}: {src.get('quote', '')[:70]!r}")
+            elif s["kind"] == "heading":
+                rep.warn(f"{label}: cites a heading ({src['id']}) - prefer body sentences")
+    kp_ids = {k["id"] for k in ex.get("key_points", [])}
+    for e in ex.get("examples", []):
+        for k in e.get("supports", []):
+            if k not in kp_ids:
+                rep.err(f"{e['id']}: supports unknown key point {k}")
+    return rep
+
+
+def check_screenplay(d):
+    """Schema, real source ids, 450-600 spoken words, 180-240 s at the measured WPM, hook timing."""
+    rep = Report("screenplay")
+    art, sp = load(d, "article.json"), load(d, "screenplay.json")
+    if sp is None:
+        rep.err("screenplay.json missing")
+        return rep
+    schema_check(rep, sp, "screenplay.schema.json")
+    if rep.errors:
+        return rep
+    p = load_params()
+    if p.get("provisional"):
+        rep.warn("style_params.json is PROVISIONAL (Stage 0 not finished) - timing is approximate")
+    ids = {s["id"] for s in art["sentences"]}
+    for i, sc in enumerate(sp["scenes"], 1):
+        if sc["scene"] != i:
+            rep.err(f"scene numbering: expected {i}, got {sc['scene']}")
+        for j, v in enumerate(sc["vo"], 1):
+            bad = [x for x in v["sources"] if x not in ids]
+            if bad:
+                rep.err(f"s{i}.vo{j}: unknown source ids {bad}")
+            if not v["sources"] and not v.get("bridge"):
+                rep.err(f"s{i}.vo{j}: no sources and not marked bridge: {v['line'][:60]!r}")
+        for j, t in enumerate(sc["on_screen_text"], 1):
+            bad = [x for x in t["sources"] if x not in ids]
+            if bad:
+                rep.err(f"s{i}.txt{j}: unknown source ids {bad}")
+    tm = compute(sp, p)
+    lo, hi = p["target_words"]
+    if not lo <= tm["total_words"] <= hi:
+        rep.err(f"spoken words {tm['total_words']} outside {lo}-{hi}")
+    slo, shi = p["target_seconds"]
+    if not slo <= tm["total_s"] <= shi:
+        rep.err(f"estimated runtime {tm['total_s']} s outside {slo}-{shi} s (at {p['wpm']} wpm)")
+    if sp["scenes"][0]["purpose"] != "hook":
+        rep.err("scene 1 must be the hook")
+    pt = p["per_type"].get(sp["article_type"], {})
+    if pt:
+        if tm["scenes"][0]["end_s"] > pt["hook_max_s"]:
+            rep.warn(f"hook runs {tm['scenes'][0]['end_s']} s; style guide max for {sp['article_type']} is {pt['hook_max_s']} s")
+        a, b = pt["scenes"]
+        if not a <= len(sp["scenes"]) <= b:
+            rep.warn(f"{len(sp['scenes'])} scenes; style guide range for {sp['article_type']} is {a}-{b}")
+        promise = [t for sc, t in zip(sp["scenes"], tm["scenes"]) if sc["purpose"] == "promise"]
+        if not promise:
+            rep.warn("no scene with purpose 'promise' - the style guide asks the viewer to be told what they'll get")
+        elif "promise_by_s" in pt and promise[0]["end_s"] > pt["promise_by_s"]:
+            rep.warn(f"promise lands at {promise[0]['end_s']} s; style guide wants it by {pt['promise_by_s']} s")
+    bridges = sum(1 for sc in sp["scenes"] for v in sc["vo"] if v.get("bridge"))
+    print(f"   info   {tm['total_words']} words, {tm['total_s']} s, {len(sp['scenes'])} scenes, {bridges} bridge lines")
+    return rep
+
+
+def expected_refs(d, target):
+    if target == "screenplay":
+        sp = load(d, "screenplay.json")
+        refs = {}
+        for sc in sp["scenes"]:
+            for j, v in enumerate(sc["vo"], 1):
+                refs[f"s{sc['scene']}.vo{j}"] = v["line"]
+            for j, t in enumerate(sc["on_screen_text"], 1):
+                refs[f"s{sc['scene']}.txt{j}"] = t["text"]
+        return refs
+    sb = load(d, "storyboard.json")
+    refs = {}
+    for sc in sb["scenes"]:
+        k = 0
+        for sh in sc["shots"]:
+            for t in sh["on_screen_text"]:
+                k += 1
+                refs[f"s{sc['scene']}.txt{k}"] = t["text"]
+    return refs
+
+
+def check_factcheck(d, target="screenplay"):
+    """Every VO line and on-screen text has exactly one verdict; evidence ids are real; text matches."""
+    fname = "factcheck.json" if target == "screenplay" else "factcheck_storyboard.json"
+    rep = Report(f"factcheck ({target})")
+    fc, art = load(d, fname), load(d, "article.json")
+    if fc is None:
+        rep.err(f"{fname} missing")
+        return rep
+    schema_check(rep, fc, "factcheck.schema.json")
+    if rep.errors:
+        return rep
+    ids = {s["id"] for s in art["sentences"]}
+    want = expected_refs(d, target)
+    got = {}
+    for it in fc["items"]:
+        if it["ref"] in got:
+            rep.err(f"duplicate verdict for {it['ref']}")
+        got[it["ref"]] = it
+        bad = [x for x in it["evidence"] if x not in ids]
+        if bad:
+            rep.err(f"{it['ref']}: unknown evidence ids {bad}")
+        if it["verdict"] in ("SUPPORTED", "FAITHFUL_PARAPHRASE") and not it["evidence"]:
+            rep.err(f"{it['ref']}: {it['verdict']} without evidence ids")
+    for r in want:
+        if r not in got:
+            rep.err(f"no verdict for {r}: {want[r][:60]!r}")
+        elif norm(got[r]["text"]) != norm(want[r]):
+            rep.err(f"{r}: checked text differs from the {target} text")
+    for r in got:
+        if r not in want:
+            rep.err(f"verdict for nonexistent line {r}")
+    counts = {}
+    for it in fc["items"]:
+        counts[it["verdict"]] = counts.get(it["verdict"], 0) + 1
+    flagged = [it for it in fc["items"] if it["verdict"] in ("UNSUPPORTED", "UNSURE") or not it["cited_ids_ok"]]
+    print(f"   info   verdicts {counts}; {len(flagged)} flagged for human review")
+    return rep
+
+
+def check_storyboard(d):
+    """Timeline joins up, totals in range, shots cover each scene, VO is the screenplay's VO unchanged,
+    every cue sits inside its scene. 'Someone should be able to make the video without guessing.'"""
+    rep = Report("storyboard")
+    sb, sp = load(d, "storyboard.json"), load(d, "screenplay.json")
+    if sb is None:
+        rep.err("storyboard.json missing")
+        return rep
+    schema_check(rep, sb, "storyboard.schema.json")
+    if rep.errors:
+        return rep
+    p = load_params()
+    tol = 0.05
+    if len(sb["scenes"]) != len(sp["scenes"]):
+        rep.err(f"{len(sb['scenes'])} storyboard scenes vs {len(sp['scenes'])} screenplay scenes")
+    prev_end = 0.0
+    for sc in sb["scenes"]:
+        n = sc["scene"]
+        if abs(sc["start_s"] - prev_end) > tol:
+            rep.err(f"scene {n} starts at {sc['start_s']} but previous ended at {prev_end}")
+        if sc["end_s"] <= sc["start_s"]:
+            rep.err(f"scene {n} has non-positive length")
+        prev_end = sc["end_s"]
+        t = sc["start_s"]
+        for k, sh in enumerate(sc["shots"], 1):
+            if abs(sh["start_s"] - t) > tol:
+                rep.err(f"scene {n} shot {k} starts {sh['start_s']}, expected {round(t, 2)} (gap/overlap)")
+            t = sh["end_s"]
+            for ot in sh["on_screen_text"]:
+                if ot["in_s"] < sh["start_s"] - tol or ot["out_s"] > sh["end_s"] + tol or ot["out_s"] <= ot["in_s"]:
+                    rep.err(f"scene {n} shot {k}: on-screen text timing outside shot: {ot['text'][:40]!r}")
+            for fld in ("visual", "layout", "motion"):
+                if len(sh[fld].strip()) < 8:
+                    rep.err(f"scene {n} shot {k}: '{fld}' too thin to build from")
+        if abs(t - sc["end_s"]) > tol:
+            rep.err(f"scene {n}: shots end at {round(t, 2)} but scene ends at {sc['end_s']}")
+        for v in sc["vo"]:
+            if v["start_s"] < sc["start_s"] - tol or v["end_s"] > sc["end_s"] + tol:
+                rep.err(f"scene {n}: VO outside scene: {v['line'][:40]!r}")
+        for cue in sc["bgm"] + sc["sfx"]:
+            if not sc["start_s"] - tol <= cue["at_s"] <= sc["end_s"] + tol:
+                rep.err(f"scene {n}: cue at {cue['at_s']} outside scene")
+        if not sc["bgm"]:
+            rep.err(f"scene {n}: no BGM cue (use 'continue' if unchanged)")
+    if abs(prev_end - sb["total_s"]) > tol:
+        rep.err(f"total_s {sb['total_s']} != last scene end {prev_end}")
+    slo, shi = p["target_seconds"]
+    if not slo <= sb["total_s"] <= shi:
+        rep.err(f"total {sb['total_s']} s outside {slo}-{shi} s")
+    sp_lines = [norm(v["line"]) for sc in sp["scenes"] for v in sc["vo"]]
+    sb_lines = [norm(v["line"]) for sc in sb["scenes"] for v in sc["vo"]]
+    if sp_lines != sb_lines:
+        for i, (a, b) in enumerate(zip(sp_lines, sb_lines)):
+            if a != b:
+                rep.err(f"VO line {i + 1} differs from screenplay: {b[:50]!r} vs {a[:50]!r}")
+                break
+        if len(sp_lines) != len(sb_lines):
+            rep.err(f"storyboard has {len(sb_lines)} VO lines, screenplay has {len(sp_lines)}")
+    return rep
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("what", choices=["extraction", "screenplay", "factcheck", "storyboard", "all"])
+    ap.add_argument("run_dir")
+    ap.add_argument("--target", default="screenplay", choices=["screenplay", "storyboard"])
+    a = ap.parse_args()
+    d = Path(a.run_dir)
+    reps = []
+    if a.what in ("extraction", "all") and (d / "extraction.json").exists():
+        reps.append(check_extraction(d))
+    if a.what in ("screenplay", "all") and (d / "screenplay.json").exists():
+        reps.append(check_screenplay(d))
+    if a.what == "factcheck":
+        reps.append(check_factcheck(d, a.target))
+    if a.what == "all":
+        if (d / "factcheck.json").exists():
+            reps.append(check_factcheck(d, "screenplay"))
+        if (d / "factcheck_storyboard.json").exists():
+            reps.append(check_factcheck(d, "storyboard"))
+    if a.what in ("storyboard", "all") and (d / "storyboard.json").exists():
+        reps.append(check_storyboard(d))
+    if not reps:
+        sys.exit("nothing to validate")
+    ok = all([r.show() for r in reps])
+    sys.exit(0 if ok else 1)
+
+
+if __name__ == "__main__":
+    main()

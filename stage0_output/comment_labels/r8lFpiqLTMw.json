@@ -1,0 +1,20 @@
+{"video_id": "r8lFpiqLTMw", "labels": [
+{"cid": "UgykdRUwfBJq2rG9kfZ4AaABAg", "label": "irrelevant", "why": "Personal worries, no reference to lesson"},
+{"cid": "UgwtLfkU6VqQrUqdsUl4AaABAg", "label": "generic", "why": "Helpful guide, no specific learning"},
+{"cid": "UgyJBiZhSqchq0rVTS54AaABAg", "label": "confused", "why": "Audio panning hinders delivery"},
+{"cid": "UgyZvoB36LqpXSSqqbt4AaABAg", "label": "confused", "why": "Unclear if multi-site uploading allowed"},
+{"cid": "UgzCE0ZV9F0g2zBGsmd4AaABAg", "label": "confused", "why": "Can't register on Royal Road"},
+{"cid": "UgzUyLrO7Pfr5t7zfdN4AaABAg", "label": "confused", "why": "Still asks which platform is best"},
+{"cid": "UgymzGx62ydc1fx5pJh4AaABAg", "label": "applied", "why": "Signed up on Tapas"},
+{"cid": "UgyQEzJm5jctKGCenkl4AaABAg", "label": "confused", "why": "Asks which platform is best"},
+{"cid": "UgweHa4GyDdbTduEa2x4AaABAg", "label": "irrelevant", "why": "Novel versus comic career question"},
+{"cid": "Ugy3J3AjUJTFY299wXR4AaABAg", "label": "irrelevant", "why": "Question about a specific title's adaptation"},
+{"cid": "Ugz_X0laaLWiE5cTPiZ4AaABAg", "label": "confused", "why": "Unclear if can publish on all platforms"},
+{"cid": "Ugxeek5Plzdz3PQ2p4Z4AaABAg", "label": "confused", "why": "Unclear about simultaneous publishing"},
+{"cid": "UgzKEy0gYYRcMmx7iLZ4AaABAg", "label": "confused", "why": "Can't hear audio properly"},
+{"cid": "Ugw38R4J8zuInn7EpqV4AaABAg", "label": "confused", "why": "Webnovel not covered"},
+{"cid": "Ugxyhq5OfTvsi1zZ4Dp4AaABAg", "label": "irrelevant", "why": "Self-deprecating remark"},
+{"cid": "Ugz4tflR-eet4-Nv6x54AaABAg", "label": "confused", "why": "Wattpad not covered"},
+{"cid": "UgxkgwQyS62augR8evp4AaABAg", "label": "confused", "why": "Webnovel not covered"},
+{"cid": "UgxsVzIrwF43pGuvNxh4AaABAg", "label": "irrelevant", "why": "Fragment without content"}
+]}

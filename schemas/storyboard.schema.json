@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "storyboard",
+  "type": "object",
+  "required": ["article_slug", "title", "format", "total_s", "global", "scenes"],
+  "properties": {
+    "article_slug": {"type": "string"},
+    "title": {"type": "string"},
+    "format": {"type": "object", "required": ["aspect", "resolution", "fps"],
+      "properties": {"aspect": {"type": "string"}, "resolution": {"type": "string"}, "fps": {"type": "integer"}}},
+    "total_s": {"type": "number"},
+    "global": {
+      "type": "object", "required": ["palette", "fonts", "voice", "bgm_track"],
+      "properties": {
+        "palette": {"type": "array", "items": {"type": "string"}},
+        "fonts": {"type": "string"},
+        "voice": {"type": "string"},
+        "bgm_track": {"type": "string"}
+      }
+    },
+    "scenes": {
+      "type": "array", "minItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["scene", "name", "start_s", "end_s", "transition_in", "shots", "vo", "bgm", "sfx"],
+        "properties": {
+          "scene": {"type": "integer"},
+          "name": {"type": "string"},
+          "start_s": {"type": "number"},
+          "end_s": {"type": "number"},
+          "transition_in": {"type": "object", "required": ["type", "duration_s"],
+            "properties": {"type": {"type": "string"}, "duration_s": {"type": "number"}, "note": {"type": "string"}}},
+          "shots": {
+            "type": "array", "minItems": 1,
+            "items": {
+              "type": "object", "required": ["start_s", "end_s", "visual", "layout", "motion", "on_screen_text"],
+              "properties": {
+                "start_s": {"type": "number"},
+                "end_s": {"type": "number"},
+                "visual": {"type": "string"},
+                "layout": {"type": "string"},
+                "motion": {"type": "string"},
+                "on_screen_text": {"type": "array", "items": {"type": "object", "required": ["text", "in_s", "out_s", "style"],
+                  "properties": {"text": {"type": "string"}, "in_s": {"type": "number"}, "out_s": {"type": "number"}, "style": {"type": "string"}}}}
+              }
+            }
+          },
+          "vo": {"type": "array", "items": {"type": "object", "required": ["line", "start_s", "end_s"],
+            "properties": {"line": {"type": "string"}, "start_s": {"type": "number"}, "end_s": {"type": "number"}}}},
+          "bgm": {"type": "array", "items": {"type": "object", "required": ["at_s", "action", "level_db", "note"],
+            "properties": {"at_s": {"type": "number"}, "action": {"enum": ["start", "continue", "duck", "swell", "change", "stop", "hit"]},
+              "level_db": {"type": "number"}, "note": {"type": "string"}}}},
+          "sfx": {"type": "array", "items": {"type": "object", "required": ["at_s", "sound", "level_db"],
+            "properties": {"at_s": {"type": "number"}, "sound": {"type": "string"}, "level_db": {"type": "number"}, "note": {"type": "string"}}}}
+        }
+      }
+    }
+  }
+}
