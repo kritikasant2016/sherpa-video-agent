@@ -1,0 +1,295 @@
+{
+  "article_slug": "cliffhangers",
+  "title": "Cliffhangers: 10 ways to end an episode",
+  "article_type": "list",
+  "revision": 0,
+  "scenes": [
+    {
+      "scene": 1,
+      "name": "Hook: Hazel's proposal",
+      "purpose": "hook",
+      "vo": [
+        {"line": "In Signed & Bound, a jilted bride walks up to the groom's uncle.", "sources": ["S010", "S013", "S058", "S025"]},
+        {"line": "\"Sir, would you like to get married?\"", "sources": ["S024", "S025"]},
+        {"line": "The episode ends there.", "sources": ["S026"]}
+      ],
+      "on_screen_text": [
+        {"text": "\"Sir, would you like to get married?\"", "sources": ["S024"]},
+        {"text": "SIGNED & BOUND · EPISODE 1 · ROMANCE", "sources": ["S025"]}
+      ],
+      "visual_notes": "Flat cut-out illustration on paper texture: a generic bride in a wedding dress crosses an empty hall toward a tall figure in a suit, hand held out. Hard cut to a script-page quote card of her line with the show name in small caps. On 'The episode ends there' the card snaps to black and a play button for the next episode pulses once.",
+      "bgm": "Bed starts low and warm, curious, 15 dB under voice; drops out completely under the quoted line, then returns.",
+      "sfx": ["Single low hit as the quote card cuts to black on 'The episode ends there.'"]
+    },
+    {
+      "scene": 2,
+      "name": "Promise: ten endings",
+      "purpose": "promise",
+      "vo": [
+        {"line": "Danger is only one option.", "sources": ["S005"]},
+        {"line": "Here are ten endings from our biggest hits.", "sources": ["S073", "S074"]}
+      ],
+      "on_screen_text": [
+        {"text": "Danger is only one option", "sources": ["S005"]},
+        {"text": "10 endings from our biggest hits", "sources": ["S073"]}
+      ],
+      "visual_notes": "Kinetic text: a 'danger' warning icon card shrinks into one tile of a 5 by 2 grid as nine more numbered cards flip in around it, each showing a number and a small icon. Grid holds for the line.",
+      "bgm": "Bed lifts slightly in energy, steady pulse that will carry the list.",
+      "sfx": []
+    },
+    {
+      "scene": 3,
+      "name": "What a cliffhanger is, and why the stop matters on Pocket FM",
+      "purpose": "context",
+      "vo": [
+        {"line": "A cliffhanger puts a question in the listener's head and stops before the answer.", "sources": ["S034"]},
+        {"line": "On Pocket FM, a listener gets silence, then decides whether to tap.", "sources": ["S036", "S038", "S040"]}
+      ],
+      "on_screen_text": [
+        {"text": "Question in. Stop before the answer.", "sources": ["S034"]},
+        {"text": "Silence. Then: tap or not?", "sources": ["S038", "S040"]}
+      ],
+      "visual_notes": "Simple diagram: a flat listener figure with headphones; a question mark drops into their head, then a line of dialogue is cut by scissors before an answer bubble appears. Cut to a phone UI mock-up with a silent waveform and a single 'next episode' button, a finger hovering over it.",
+      "bgm": "Bed dips under voice; brief 1 s near-silence after 'silence' to mirror the idea, then resumes.",
+      "sfx": []
+    },
+    {
+      "scene": 4,
+      "name": "1/10 The sudden twist",
+      "purpose": "point",
+      "vo": [
+        {"line": "One. The sudden twist.", "sources": ["S074", "S117"]},
+        {"line": "A new fact turns everything the listener believed upside down.", "sources": ["S118"]},
+        {"line": "In My Dragon Princess, Jacob hears, \"From now on, you are not only a student of the university but also the dragon king's son-in-law.\"", "sources": ["S119", "S121", "S128", "S130"]}
+      ],
+      "on_screen_text": [
+        {"text": "1 · The sudden twist", "sources": ["S117"]},
+        {"text": "A new fact flips everything", "sources": ["S118"]},
+        {"text": "\"From now on, you are not only a student of the university but also the dragon king's son-in-law.\" MY DRAGON PRINCESS · EP 9 · FANTASY", "sources": ["S128", "S130"]}
+      ],
+      "visual_notes": "Item card template: dark textured background, big number, item name, tiny icon of an arrow flipping a box upside down. Progress indicator '1/10' in the corner. Then quote card set like a script page with the show name in small caps.",
+      "bgm": "Steady bed; ducked fully under the quoted line.",
+      "sfx": ["Paper-slide whoosh on the item card entrance (same sound for every item card)."]
+    },
+    {
+      "scene": 5,
+      "name": "2/10 The unanswered question",
+      "purpose": "point",
+      "vo": [
+        {"line": "Two. The unanswered question.", "sources": ["S074", "S139"]},
+        {"line": "Someone asks a question that matters, and the episode ends before the answer.", "sources": ["S140"]},
+        {"line": "That's Hazel's proposal. The listener is waiting for one word from Landon.", "sources": ["S141", "S143"]}
+      ],
+      "on_screen_text": [
+        {"text": "2 · The unanswered question", "sources": ["S139"]},
+        {"text": "Waiting for one word", "sources": ["S143"]}
+      ],
+      "visual_notes": "Same item card template, icon of a speech bubble with a question mark and an empty reply bubble. Progress '2/10'. Callback to the hook illustration: the bride's outstretched hand, the uncle's speech bubble left empty with a blinking cursor.",
+      "bgm": "Steady bed.",
+      "sfx": ["Paper-slide whoosh on the item card entrance."]
+    },
+    {
+      "scene": 6,
+      "name": "3/10 Half a secret",
+      "purpose": "point",
+      "vo": [
+        {"line": "Three. Half a secret.", "sources": ["S074", "S144"]},
+        {"line": "The listener hears part of an answer, just enough to know it's big.", "sources": ["S145"]},
+        {"line": "In My Vampire System, Quinn passes out hearing only this: \"Congratulations you have been granted the Va....\"", "sources": ["S146", "S151", "S152", "S153", "S154"]}
+      ],
+      "on_screen_text": [
+        {"text": "3 · Half a secret", "sources": ["S144"]},
+        {"text": "<Congratulations you have been granted the Va....> MY VAMPIRE SYSTEM · EP 1 · FANTASY", "sources": ["S152", "S154"]}
+      ],
+      "visual_notes": "Item card with an icon of a page torn in half. Progress '3/10'. Quote card styled as a glowing system message that types out and cuts off mid-word, the rest of the line fading to black.",
+      "bgm": "Steady bed; ducked fully under the quoted message.",
+      "sfx": ["Paper-slide whoosh on the item card entrance."]
+    },
+    {
+      "scene": 7,
+      "name": "4/10 Life or death",
+      "purpose": "point",
+      "vo": [
+        {"line": "Four. Life or death.", "sources": ["S074", "S159"]},
+        {"line": "The ending leaves someone in real danger, and the danger can be as small as one sentence.", "sources": ["S160", "S161"]},
+        {"line": "In The Duke's Masked Bride, the servant Rowan says, \"I remember these very words when I killed his first wife's father.\"", "sources": ["S163", "S176", "S178"]}
+      ],
+      "on_screen_text": [
+        {"text": "4 · Life or death", "sources": ["S159"]},
+        {"text": "Danger in one sentence", "sources": ["S161"]},
+        {"text": "\"I remember these very words when I killed his first wife's father.\" THE DUKE'S MASKED BRIDE · EP 26 · ROMANCE", "sources": ["S176", "S178"]}
+      ],
+      "visual_notes": "Item card with an icon of a heartbeat line. Progress '4/10'. Quote card over a flat silhouette of a carriage interior, two generic figures facing each other.",
+      "bgm": "Steady bed, slightly darker tone; ducked fully under the quoted line.",
+      "sfx": ["Paper-slide whoosh on the item card entrance."]
+    },
+    {
+      "scene": 8,
+      "name": "5/10 The emotional ending",
+      "purpose": "point",
+      "vo": [
+        {"line": "Five. The emotional ending.", "sources": ["S074", "S182"]},
+        {"line": "The episode stops on a feeling at its peak.", "sources": ["S183"]},
+        {"line": "Weakest Beast Tamer's first episode ends: \"He wouldn't give these brats the pleasure of seeing him cry.\"", "sources": ["S200", "S201", "S205"]},
+        {"line": "Nothing is unresolved in the plot. That last line puts you on his side.", "sources": ["S202", "S205"]}
+      ],
+      "on_screen_text": [
+        {"text": "5 · The emotional ending", "sources": ["S182"]},
+        {"text": "A feeling at its peak", "sources": ["S183"]},
+        {"text": "He wouldn't give these brats the pleasure of seeing him cry. WEAKEST BEAST TAMER · EP 1 · FANTASY", "sources": ["S200", "S201"]}
+      ],
+      "visual_notes": "Item card with an icon of a rising feeling meter at its top mark. Progress '5/10'. Quote card over a flat illustration of a small boy walking down temple steps, head high, a tiny gray cloud floating by his hand.",
+      "bgm": "Bed softens for this item; ducked fully under the quoted line.",
+      "sfx": ["Paper-slide whoosh on the item card entrance."]
+    },
+    {
+      "scene": 9,
+      "name": "6/10 The teased reveal",
+      "purpose": "point",
+      "vo": [
+        {"line": "Six. The teased reveal.", "sources": ["S074", "S206"]},
+        {"line": "The episode hints at something coming and holds it back.", "sources": ["S207"]},
+        {"line": "In The Eclipse Princess, the narrator tells you Neveah is riding into her own death.", "sources": ["S208", "S214", "S215"]},
+        {"line": "The hook is dread. You know something terrible is coming, and she doesn't.", "sources": ["S216", "S217"]}
+      ],
+      "on_screen_text": [
+        {"text": "6 · The teased reveal", "sources": ["S206"]},
+        {"text": "The hook is dread", "sources": ["S216"]},
+        {"text": "THE ECLIPSE PRINCESS · EP 1 · ROMANTASY", "sources": ["S214"]}
+      ],
+      "visual_notes": "Item card with an icon of a curtain held half closed. Progress '6/10'. Split layout: a flat figure riding toward a road that fades into shadow; the viewer side of the frame sees the shadow, the figure does not.",
+      "bgm": "Steady bed with a low sustained note under 'dread'.",
+      "sfx": ["Paper-slide whoosh on the item card entrance."]
+    },
+    {
+      "scene": 10,
+      "name": "7/10 One problem solved, a new one opens",
+      "purpose": "point",
+      "vo": [
+        {"line": "Seven. One problem solved, a new one opens.", "sources": ["S074", "S224"]},
+        {"line": "In The Royal Accident, Amelia is offered eighteen years of financial support.", "sources": ["S226", "S228"]},
+        {"line": "The catch: if the father ever wants to be present, she and the child must live in his home.", "sources": ["S227", "S230", "S238"]}
+      ],
+      "on_screen_text": [
+        {"text": "7 · One problem solved, a new one opens", "sources": ["S224"]},
+        {"text": "THE ROYAL ACCIDENT · EP 2 · ROMANCE", "sources": ["S239"]}
+      ],
+      "visual_notes": "Item card with an icon of one box ticked and a larger box opening beside it. Progress '7/10'. Diagram: a contract slides across a table; a checkmark appears over 'support', then a second clause unfolds and a house icon stamps onto it.",
+      "bgm": "Steady bed.",
+      "sfx": ["Paper-slide whoosh on the item card entrance."]
+    },
+    {
+      "scene": 11,
+      "name": "8/10 The dilemma",
+      "purpose": "point",
+      "vo": [
+        {"line": "Eight. The dilemma.", "sources": ["S074", "S243"]},
+        {"line": "The lead faces two bad options, and the episode ends before they choose.", "sources": ["S244"]},
+        {"line": "In Insta Empire, if Lily says no, her company falls. If she says yes, she takes on a deal that has already humiliated her family.", "sources": ["S245", "S256", "S257"]},
+        {"line": "\"What choice did Lily have?\"", "sources": ["S254", "S255"]}
+      ],
+      "on_screen_text": [
+        {"text": "8 · The dilemma", "sources": ["S243"]},
+        {"text": "Both choices cost her", "sources": ["S258"]},
+        {"text": "What choice did Lily have? INSTA EMPIRE · EP 8 · DRAMA", "sources": ["S254", "S255"]}
+      ],
+      "visual_notes": "Item card with an icon of a fork in a path, both branches marked with an X. Progress '8/10'. Two boxes and an arrow diagram: 'No' leads to a falling building icon, 'Yes' leads to a deal folder; a figure stands at the fork as the quote card lands.",
+      "bgm": "Steady bed; ducked fully under the quoted line.",
+      "sfx": ["Paper-slide whoosh on the item card entrance."]
+    },
+    {
+      "scene": 12,
+      "name": "9/10 The refusal",
+      "purpose": "point",
+      "vo": [
+        {"line": "Nine. The refusal.", "sources": ["S074", "S261"]},
+        {"line": "The lead flatly refuses the very thing the show promises.", "sources": ["S262"]},
+        {"line": "In The Alpha's Bride, the Elders want Damon married.", "sources": ["S263", "S270"]},
+        {"line": "\"Watch me,\" Damon spat.", "sources": ["S269", "S270"]},
+        {"line": "The show is called The Alpha's Bride, and its hero just refused to take one.", "sources": ["S273"]}
+      ],
+      "on_screen_text": [
+        {"text": "9 · The refusal", "sources": ["S261"]},
+        {"text": "\"Watch me,\" Damon spat. THE ALPHA'S BRIDE · EP 1 · ROMANTASY", "sources": ["S269", "S270"]}
+      ],
+      "visual_notes": "Item card with an icon of a hand raised in a stop gesture. Progress '9/10'. Quote card, then the show-name title card with the word 'Bride' getting a red strike-through as the last line lands.",
+      "bgm": "Steady bed; ducked fully under the quoted line.",
+      "sfx": ["Paper-slide whoosh on the item card entrance."]
+    },
+    {
+      "scene": 13,
+      "name": "10/10 The hidden card",
+      "purpose": "point",
+      "vo": [
+        {"line": "Ten. The hidden card.", "sources": ["S074", "S279"]},
+        {"line": "The lead everyone looks down on secretly holds real power, and the episode ends the moment they decide to use it.", "sources": ["S280", "S281"]},
+        {"line": "In Insta Empire, Kevin's in-laws treat him as a broke failure. He calls his grandfather and offers his money.", "sources": ["S283", "S287", "S289", "S291", "S296"]},
+        {"line": "Nobody in Kevin's life knows. You do.", "sources": ["S297", "S298"]}
+      ],
+      "on_screen_text": [
+        {"text": "10 · The hidden card", "sources": ["S279"]},
+        {"text": "You're in on the secret", "sources": ["S299"]},
+        {"text": "INSTA EMPIRE · EP 3 · DRAMA", "sources": ["S296"]}
+      ],
+      "visual_notes": "Item card with an icon of a playing card held face down. Progress '10/10'. Flat illustration: a man at a family dinner table, other figures turned away from him; he steps aside with a phone. The face-down card flips toward the camera only, while the figures at the table stay turned away.",
+      "bgm": "Steady bed with a small lift on 'You do.'",
+      "sfx": ["Paper-slide whoosh on the item card entrance."]
+    },
+    {
+      "scene": 14,
+      "name": "Rotate your endings",
+      "purpose": "point",
+      "vo": [
+        {"line": "Rotate your endings.", "sources": ["S009", "S321"]},
+        {"line": "Ten life-or-death endings in a row, and listeners stop believing anyone is in danger.", "sources": ["S320"]},
+        {"line": "And never close the story for the night.", "sources": ["S009", "S308"]}
+      ],
+      "on_screen_text": [
+        {"text": "Rotate your endings", "sources": ["S009", "S321"]},
+        {"text": "Don't close the night", "sources": ["S308", "S309"]}
+      ],
+      "visual_notes": "The ten item icons form a wheel that turns one notch at a time. Then a row of ten identical heartbeat icons fades to gray. Last shot: a flat illustration of a character climbing into bed with a red cross stamped over it.",
+      "bgm": "Steady bed, no change.",
+      "sfx": []
+    },
+    {
+      "scene": 15,
+      "name": "Recap: all ten endings",
+      "purpose": "recap",
+      "vo": [
+        {"line": "Twist. Question. Half a secret. Life or death. Emotional ending. Teased reveal. Problem solved, new one opens. Dilemma. Refusal. Hidden card.", "sources": ["S074"]}
+      ],
+      "on_screen_text": [
+        {"text": "The sudden twist", "sources": ["S074"]},
+        {"text": "The unanswered question", "sources": ["S074"]},
+        {"text": "Half a secret", "sources": ["S074"]},
+        {"text": "Life or death", "sources": ["S074"]},
+        {"text": "The emotional ending", "sources": ["S074"]},
+        {"text": "The teased reveal", "sources": ["S074"]},
+        {"text": "One problem solved, a new one opens", "sources": ["S074"]},
+        {"text": "The dilemma", "sources": ["S074"]},
+        {"text": "The refusal", "sources": ["S074"]},
+        {"text": "The hidden card", "sources": ["S074"]}
+      ],
+      "visual_notes": "Recap grid: the ten item cards return to the 5 by 2 grid from the promise, each card highlighting in the accent color as its name is spoken.",
+      "bgm": "Bed changes once here: a brighter variation of the same theme that runs to the end.",
+      "sfx": ["One soft paper slide as the full grid assembles."]
+    },
+    {
+      "scene": 16,
+      "name": "Call to action: try it on your next episode",
+      "purpose": "cta",
+      "vo": [
+        {"line": "Try it on your next episode.", "sources": ["S326"]},
+        {"line": "Find the question, find the line where the answer lands, and cut just before it.", "sources": ["S327"]}
+      ],
+      "on_screen_text": [
+        {"text": "Try it on your next episode", "sources": ["S326"]},
+        {"text": "Find the question. Cut before the answer.", "sources": ["S327"]}
+      ],
+      "visual_notes": "Flat illustration of a writer at a laptop; a script page scrolls, a highlighter marks one line, and scissors snip just above the next line. Final full-screen text card, then fade to black.",
+      "bgm": "Bright bed resolves on a final chord and fades with the picture.",
+      "sfx": []
+    }
+  ]
+}

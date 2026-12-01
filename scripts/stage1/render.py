@@ -26,7 +26,10 @@ def esc(s):
 
 
 def flags(fc):
-    return [it for it in fc["items"] if it["verdict"] in ("UNSUPPORTED", "UNSURE") or not it["cited_ids_ok"]]
+    # Storyboard on-screen text carries no writer citations, so cited_ids_ok is not applicable there (D29).
+    cite_check = fc.get("target", "screenplay") == "screenplay"
+    return [it for it in fc["items"]
+            if it["verdict"] in ("UNSUPPORTED", "UNSURE") or (cite_check and not it["cited_ids_ok"])]
 
 
 def render_screenplay(d, art, sp, fc):
@@ -75,7 +78,8 @@ def render_factcheck(d, art, fc, title):
     if not fl:
         out += ["None. Every line is supported by the article or carries no factual claim.", ""]
     for it in fl:
-        out += [f"- **{it['ref']}** · {it['verdict']}{'' if it['cited_ids_ok'] else ' · writer cited wrong ids'}  ",
+        bad_cite = fc.get("target", "screenplay") == "screenplay" and not it["cited_ids_ok"]
+        out += [f"- **{it['ref']}** · {it['verdict']}{' · writer cited wrong ids' if bad_cite else ''}  ",
                 f"  “{esc(it['text'])}”  ", f"  {esc(it['note'])}", ""]
     out += ["## All lines", "", "| Ref | Line | Verdict | Evidence | Note |", "|---|---|---|---|---|"]
     for it in fc["items"]:

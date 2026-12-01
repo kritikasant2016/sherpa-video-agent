@@ -1,0 +1,296 @@
+{
+  "article_slug": "my-vampire-system",
+  "article_type": "case-study",
+  "type_reason": "The article is in the 'learn-from-the-hits' module and analyses one specific show, My Vampire System (Episodes 1 to 200), drawing seven numbered writing decisions from its scenes. The numbered sections are lessons drawn from that single show, not parallel items of a general list or steps of a process.",
+  "core_idea": {
+    "text": "Give your lead a power whose cost grows with it: every gain should create a new problem, so the story never runs out of road.",
+    "sources": [
+      {"id": "S010", "quote": "give your lead a power whose cost grows with it"},
+      {"id": "S006", "quote": "Every reward Quinn gets creates his next problem, so the story never runs out of road."},
+      {"id": "S275", "quote": "The engine is a gain that costs something."}
+    ]
+  },
+  "key_points": [
+    {
+      "id": "K1",
+      "text": "Start the lead at the bottom, then pay out a small, personal reward right away so the listener feels the power work before being asked to wait. Let the power change what the lead wants, so he acts instead of waiting.",
+      "sources": [
+        {"id": "S061", "quote": "A small, personal reward right away buys the patience the big rewards need."},
+        {"id": "S062", "quote": "The listener has felt the power work before the story asks them to wait for anything."},
+        {"id": "S032", "quote": "from victim to someone who goes looking for trouble"},
+        {"id": "S288", "quote": "A lucky lead who lets the power do the work stops being interesting."}
+      ]
+    },
+    {
+      "id": "K2",
+      "text": "Make every reward send a bill: the gift and the price arrive together, so each upgrade is good news and bad news at once. If a new skill only solves problems, the story gets easier and listeners drift.",
+      "sources": [
+        {"id": "S089", "quote": "The gift and the price come together, so every upgrade is good news and bad news at once."},
+        {"id": "S092", "quote": "each step up makes his life harder in a new way"},
+        {"id": "S278", "quote": "If a new skill only solves problems, the story gets easier and listeners drift."},
+        {"id": "S279", "quote": "Every upgrade needs a price, a new enemy, or a new person watching."}
+      ]
+    },
+    {
+      "id": "K3",
+      "text": "Turn the power's rules into a puzzle revealed one clue at a time, so the listener works it out alongside the lead. Show system messages when they change a decision, and keep the rules once set, because a broken rule tells listeners the puzzle doesn't matter.",
+      "sources": [
+        {"id": "S007", "quote": "the writer hands you one clue at a time"},
+        {"id": "S114", "quote": "A rule that's only partly revealed turns the listener into a player."},
+        {"id": "S284", "quote": "Show the system's message when it changes a decision."},
+        {"id": "S291", "quote": "a broken rule tells them the puzzle doesn't matter"}
+      ]
+    },
+    {
+      "id": "K4",
+      "text": "Keep the lead's public label (level 1) unchanged while his real strength climbs, so the listener is in on a secret; one label yields three kinds of scene: the insult, the watcher who suspects, and the alibi.",
+      "sources": [
+        {"id": "S120", "quote": "The writer never lets it change, even as Quinn's real strength climbs."},
+        {"id": "S144", "quote": "three kinds of scene out of one label: the insult, the watcher who suspects, and the alibi"},
+        {"id": "S146", "quote": "you know what they don't, and you wait for the moment they find out"}
+      ]
+    },
+    {
+      "id": "K5",
+      "text": "Let a side character react the wrong way, on purpose, to flip a scene: the person who should be the biggest threat to the secret becomes the first to share it, giving a dark story somewhere to breathe.",
+      "sources": [
+        {"id": "S162", "quote": "The person who should be the biggest threat to Quinn's secret becomes the first one to share it."},
+        {"id": "S164", "quote": "A dark story needs somewhere to breathe, and a side character who reacts the wrong way, on purpose, gives it one."}
+      ]
+    },
+    {
+      "id": "K6",
+      "text": "When you give the lead a way around the cost, make the shortcut create a debt of its own; this is how the middle of a long series (Episodes 30 to 100, where many system stories sag) stays tense.",
+      "sources": [
+        {"id": "S166", "quote": "Episodes 30 to 100 are where a lot of system stories sag."},
+        {"id": "S168", "quote": "charging him for it in a different currency"},
+        {"id": "S220", "quote": "make the shortcut create a debt of its own"},
+        {"id": "S221", "quote": "nothing Quinn gains is ever really free"}
+      ]
+    },
+    {
+      "id": "K7",
+      "text": "Show the listener the betrayal setup early so friendly scenes play twice, then let the price of the power spread to the people the lead loves, which makes every choice heavier.",
+      "sources": [
+        {"id": "S225", "quote": "The writer showed you the setup fourteen episodes earlier."},
+        {"id": "S231", "quote": "every friendly scene between Quinn and Peter plays twice: once as friendship, and once as a countdown"},
+        {"id": "S260", "quote": "Once the cost of the power lands on the people your lead loves, every choice gets heavier."}
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "E1",
+      "text": "Episode 1 sets Quinn at the bottom with specific details: a TV used only as background noise shows his loneliness, he has tried 112 ways to open his parents' book, and it finally opens on a drop of blood.",
+      "supports": ["K1"],
+      "sources": [
+        {"id": "S049", "quote": "Quinn would merely use it as a background noise source"},
+        {"id": "S050", "quote": "One hundred and twelve times"},
+        {"id": "S054", "quote": "The TV tells you how lonely he is without anyone saying the word."},
+        {"id": "S055", "quote": "And the book opens on blood."}
+      ]
+    },
+    {
+      "id": "E2",
+      "text": "Episode 2's tiny payout: Quinn's vision only turns hazy when he puts his glasses on. No superpowers yet; the thing everyone mocked him for is simply gone.",
+      "supports": ["K1"],
+      "sources": [
+        {"id": "S058", "quote": "noticed that his vision only turned hazy when he put the glasses on"},
+        {"id": "S060", "quote": "The thing everyone mocked him for is simply gone."}
+      ]
+    },
+    {
+      "id": "E3",
+      "text": "Episode 10: the system offers a quest (First fight: Defeat your opponent, Reward: 50 Exp) and Quinn grins at a bully; a fight used to be something to survive, now it pays 50 points. Peter thinks he has gone mad.",
+      "supports": ["K1"],
+      "sources": [
+        {"id": "S021", "quote": "[Reward: 50 Exp]"},
+        {"id": "S024", "quote": "Quinn was elated to have found a fast way to level up"},
+        {"id": "S027", "quote": "now a fight makes him happy"},
+        {"id": "S029", "quote": "It has changed what he wants."},
+        {"id": "S031", "quote": "Now it pays 50 points."}
+      ]
+    },
+    {
+      "id": "E4",
+      "text": "The first costs are slipped in early: in Episode 3 avoiding direct sunlight returns his stats to normal, and in Episode 6 he scores low outdoors and thinks he would have doubled his scores at night.",
+      "supports": ["K2"],
+      "sources": [
+        {"id": "S066", "quote": "avoiding direct sunlight meant his stats would instantly return to normal"},
+        {"id": "S067", "quote": "If only he could have taken these tests at night, he would have most likely doubled his scores."}
+      ]
+    },
+    {
+      "id": "E5",
+      "text": "Episode 17: Quinn becomes a Halfling with a new attack skill, and straight after comes the hunger message: -1 HP every hour until he has consumed human blood. By Episode 19 he bites Layla.",
+      "supports": ["K2"],
+      "sources": [
+        {"id": "S069", "quote": "He's now a Halfling, with a new attack skill."},
+        {"id": "S073", "quote": "Your HP will decrease by -1 HP every hour until you have consumed human blood!"},
+        {"id": "S084", "quote": "as he bit into her neck"},
+        {"id": "S088", "quote": "The hunger arrived in the same breath."}
+      ]
+    },
+    {
+      "id": "E6",
+      "text": "Episode 9: closing the vampire book earns 10 Exp, the first clue that reading about vampires counts as learning about the system.",
+      "supports": ["K3"],
+      "sources": [
+        {"id": "S100", "quote": "[10 Exp received]"},
+        {"id": "S102", "quote": "Reading about vampires counts as learning about the system."}
+      ]
+    },
+    {
+      "id": "E7",
+      "text": "Blood types: by Episode 26 A gave strength, B agility, AB stamina; O is the gap. The writer leaves it open for nine episodes, sets it up at the end of Episode 35 and pays it in Episode 36 (one free stat point, a full blood bank).",
+      "supports": ["K3"],
+      "sources": [
+        {"id": "S106", "quote": "A type had given him strength, B gave him Agility and AB stamina."},
+        {"id": "S110", "quote": "The writer leaves that question open for nine episodes."},
+        {"id": "S112", "quote": "one free stat point, a full blood bank"},
+        {"id": "S115", "quote": "O is the gap in the pattern that everyone wants filled"},
+        {"id": "S285", "quote": "Quinn's blood types matter because he has to choose who to drink from."}
+      ]
+    },
+    {
+      "id": "E8",
+      "text": "The level 1 label on Quinn's wristwatch: a humiliation in Episode 6, a mystery in Episode 30 when blind teacher Leo checks his file, and a shield by Episode 38 and 41 when he is doubted as a suspect in the attacks on Fei and Brandon.",
+      "supports": ["K4"],
+      "sources": [
+        {"id": "S118", "quote": "your overall current power level is that of a level 1 ability user"},
+        {"id": "S122", "quote": "By Episode 30 it's a mystery."},
+        {"id": "S130", "quote": "just what are you hiding Quinn?"},
+        {"id": "S140", "quote": "the one thing that would make them doubt that, was the fact that he was only a level 1 student"},
+        {"id": "S143", "quote": "The same number that once shamed him now protects him."}
+      ]
+    },
+    {
+      "id": "E9",
+      "text": "Episode 22: instead of turning Quinn in, Layla asks him to make her a vampire; the narrator jokes that she is crazy, and she later brings garlic and sun cream to test vampire stories. In three episodes horror turns to comedy and a secret to a partnership.",
+      "supports": ["K5"],
+      "sources": [
+        {"id": "S153", "quote": "I want you to make me a Vampire."},
+        {"id": "S160", "quote": "simply put this girl was crazy"},
+        {"id": "S161", "quote": "In three episodes, a horror scene has turned into a comedy, and a secret has turned into a partnership."},
+        {"id": "S163", "quote": "Layla turns up with garlic and sun cream"}
+      ]
+    },
+    {
+      "id": "E10",
+      "text": "The virtual reality game (found in Episode 50): in Episode 53 his system works there but the hunger doesn't, and he earns Exp for winning; Episode 54 says it solves getting stronger without consuming blood. It looks like a free lunch.",
+      "supports": ["K6"],
+      "sources": [
+        {"id": "S169", "quote": "In Episode 50 Quinn discovers a virtual reality game the military uses for training."},
+        {"id": "S179", "quote": "it solved his current problem of getting stronger without the need of consuming blood"},
+        {"id": "S180", "quote": "It looks like a free lunch."}
+      ]
+    },
+    {
+      "id": "E11",
+      "text": "The shortcut's debt: Quinn grinds against level 1 players; Nate watches and sees him bullying the weak; by the end of Episode 62 a victim posts a video asking if he's a hacker; forty episodes later the man who helped build the game is still waiting for him.",
+      "supports": ["K6"],
+      "sources": [
+        {"id": "S183", "quote": "He sets the game to match him against level 1 players"},
+        {"id": "S192", "quote": "The boy who opened the show being bullied now looks, from the outside, like a bully."},
+        {"id": "S196", "quote": "one of his victims has posted a video online"},
+        {"id": "S198", "quote": "the man who helped build the game is still waiting for him to log in"},
+        {"id": "S281", "quote": "it brings him a crowd of suspicious players"}
+      ]
+    },
+    {
+      "id": "E12",
+      "text": "The bill arrives in full: in Episode 63 Peter pushes Quinn into a red portal; alone on a hostile planet, the Episode 17 hunger message returns in Episode 75 with no Layla; his health hits zero, he transforms into a beast and kills a man, and in Episode 86 asks if he's really not human anymore.",
+      "supports": ["K6", "K7"],
+      "sources": [
+        {"id": "S200", "quote": "pushes him into a red portal, the most dangerous kind"},
+        {"id": "S207", "quote": "It's the same hunger message from Episode 17, and this time there's no Layla."},
+        {"id": "S209", "quote": "Transformation will now begin."},
+        {"id": "S212", "quote": "I'm really not human anymore, am I?"},
+        {"id": "S219", "quote": "the old price came back worse than before"}
+      ]
+    },
+    {
+      "id": "E13",
+      "text": "The knife shown early: in Episode 49 Earl's gang corners Peter, breaks his fingers, has them healed and breaks them again for an hour until his mind gives in, fourteen episodes before the push.",
+      "supports": ["K7"],
+      "sources": [
+        {"id": "S228", "quote": "Earl, breaks Peter's fingers, a healer fixes them, and Earl breaks them again"},
+        {"id": "S230", "quote": "Peter's mind had given in."},
+        {"id": "S225", "quote": "fourteen episodes earlier"}
+      ]
+    },
+    {
+      "id": "E14",
+      "text": "Layla's line to Peter in Episode 83, 'You always have a choice', is paid off fifty episodes later when Peter steps in front of a Dalki's blow aimed at Quinn in Episode 134 and asks for forgiveness; Quinn's first thought in Episode 135 is about the wasted blood.",
+      "supports": ["K7"],
+      "sources": [
+        {"id": "S233", "quote": "You always have a choice."},
+        {"id": "S234", "quote": "The writer pays that line off fifty episodes later."},
+        {"id": "S235", "quote": "Peter, the weakest of the group, steps in front of the blow"},
+        {"id": "S243", "quote": "That's how far the power has taken him."}
+      ]
+    },
+    {
+      "id": "E15",
+      "text": "The price spreads: Quinn saves Peter through a blood ritual, Peter wakes as a ghoul who needs human flesh, and in Episode 154 the system says the cure is to eat more human flesh, 'the engine of the whole show, in one line'.",
+      "supports": ["K7"],
+      "sources": [
+        {"id": "S248", "quote": "Peter wakes up a ghoul, and a ghoul needs human flesh."},
+        {"id": "S256", "quote": "The solution to Peter no longer requiring to eat human flesh was to eat more human flesh."},
+        {"id": "S258", "quote": "That last sentence is the engine of the whole show, in one line."},
+        {"id": "S262", "quote": "Peter's hunger is his responsibility now."}
+      ]
+    },
+    {
+      "id": "E16",
+      "text": "Borrow the engine, not the vampires: a gain that costs something works with dragons, beasts, money, memories, or fame.",
+      "supports": ["K2"],
+      "sources": [
+        {"id": "S274", "quote": "Copying the vampires."},
+        {"id": "S276", "quote": "It works with dragons, beasts, money, memories, or fame."}
+      ]
+    },
+    {
+      "id": "E17",
+      "text": "A rule to keep once set: the hourly health loss when Quinn goes hungry.",
+      "supports": ["K3"],
+      "sources": [
+        {"id": "S290", "quote": "like the hourly health loss when Quinn goes hungry, keep it"}
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "note": "Performance figures are approximate and time-sensitive ('our biggest show', tens of millions of dollars, well over a billion plays, about 2,200 episodes, hundreds of thousands still listening at Episode 100). Use as written, without rounding up.",
+      "ids": ["S003", "S039", "S040", "S041"]
+    },
+    {
+      "note": "Retention claims (about half return for Episode 2, below the middle of the biggest shows; at least 97 of every 100 listeners kept per episode from about Episode 15; no big cliffs in the first 100 episodes) are platform data that may change. The article explicitly says the curve cannot show which decision did the work, so the script must not credit any single technique with the retention.",
+      "ids": ["S265", "S269", "S270", "S271", "S272"]
+    },
+    {
+      "note": "The show 'turns paid' around Episode 30, roughly five hours in. This is a monetisation detail that may change.",
+      "ids": ["S270"]
+    },
+    {
+      "note": "The analysis covers Episodes 1 to 200 only, and contains spoilers (the article warns about them). Later events of the roughly 2,200-episode show are not covered.",
+      "ids": ["S002", "S003"]
+    },
+    {
+      "note": "Peter 'would never betray Vorden or Quinn again' implies an earlier betrayal and a character (Vorden) that the article never explains.",
+      "ids": ["S227"]
+    },
+    {
+      "note": "Quoted show text is inconsistent in formatting: the hunger message reads '-1 HP' in Episode 17 but '-1HP' in Episode 75, and S172 has '1 – HP'. Keep these quotes as written and do not tidy them into paraphrase.",
+      "ids": ["S073", "S172", "S205"]
+    },
+    {
+      "note": "Episode gaps are approximate: 'fifty episodes later' runs from Episode 83 to Episode 134 (51), and 'Forty episodes later' after Episode 62 is not tied to a specific episode.",
+      "ids": ["S198", "S234"]
+    },
+    {
+      "note": "The article calls two different things the whole show in miniature: the Episode 10 grin scene ('the whole show in a single scene') and the Episode 154 ghoul-cure line ('the engine of the whole show'). The writer should not merge these two claims.",
+      "ids": ["S032", "S258"]
+    }
+  ]
+}

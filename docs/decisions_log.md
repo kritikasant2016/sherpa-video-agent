@@ -150,5 +150,18 @@ Each entry gives the decision, the alternatives considered, and the reason. Newe
 - The only critical comments on one gate-passing video were about loud music. For concept videos the bed is 20 dB under, or absent, following R1, which has near-silent gaps.
 - SFX go on card entrances and marker moves, not on every cut. The per-type densities (1–3.5 per minute) are the measured ones.
 
+## 2026-12-02: Running the samples
+
+### D29. Sample-run findings and fixes
+- **Validator catches:**
+  - My Vampire System: a quote with a missing comma. It went back to the extractor once and was fixed.
+  - My Vampire System: two lines with citations that didn't back them. One was "Every shortcut creates a debt", which turned the article's instruction into a universal rule. They went back to the writer, and a fresh pass-2 checker came back clean. Pass 1 is kept as `factcheck_pass1.json`.
+- **UNSURE lines are left for a human, not auto-rewritten:**
+  - Cliffhangers s10.vo3 drops "for eighteen years".
+  - How listeners find s8.txt2 has a card that could be misread after "Biggest drop".
+  - The pipeline rewrites only UNSUPPORTED lines or broken citations. Judgement calls stay visible.
+- **Design gap found by the storyboard checker:** on-screen text in the storyboard has no `sources`, so `cited_ids_ok` was meaningless there and came back `false` on 72 lines. It's now "not applicable" in storyboard mode, in `validate.py`, `render.py` and the checker prompt. The checker's own evidence IDs are still recorded.
+- **Close call accepted:** the Outline s1.txt3 caption drops "should", but the VO beside it keeps it.
+
 ### D14. Contact sheets for visual review
 - FFmpeg tiles one frame per scene into 5×4 contact sheets, so I can review a whole video in 2–4 images instead of 60+ single frames.

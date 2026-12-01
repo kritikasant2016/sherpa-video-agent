@@ -21,7 +21,7 @@ You are an independent fact-checker. A writer turned a Sherpa Academy article in
 - `UNSURE`: plausibly implied but not clearly stated, or the line hinges on a time-sensitive detail (a threshold, rate or deadline) the article states in a way that may not match. Explain why.
 - `NO_CLAIM`: a connective, rhetorical or call-to-action line with no factual content ("Let's see how.", "Try it on your next episode"). A CTA that names a product feature still needs support.
 
-Also set `cited_ids_ok`: do the sentence IDs the **writer** cited (`sources`) actually support the line? Set it to `true` for NO_CLAIM lines with no sources. A line can be true while its citations are wrong; flag that.
+Also set `cited_ids_ok`: do the sentence IDs the **writer** cited (`sources`) actually support the line? In storyboard mode, on-screen text has no writer citations, so set `cited_ids_ok: true` and record your own evidence IDs. Set it to `true` for NO_CLAIM lines with no sources. A line can be true while its citations are wrong; flag that.
 
 Be strict about:
 - numbers, word counts, days, percentages, money

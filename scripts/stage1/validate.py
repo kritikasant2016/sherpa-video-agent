@@ -195,7 +195,9 @@ def check_factcheck(d, target="screenplay"):
     counts = {}
     for it in fc["items"]:
         counts[it["verdict"]] = counts.get(it["verdict"], 0) + 1
-    flagged = [it for it in fc["items"] if it["verdict"] in ("UNSUPPORTED", "UNSURE") or not it["cited_ids_ok"]]
+    # storyboard on-screen text has no writer citations, so cited_ids_ok only counts in screenplay mode (D29)
+    flagged = [it for it in fc["items"] if it["verdict"] in ("UNSUPPORTED", "UNSURE")
+               or (target == "screenplay" and not it["cited_ids_ok"])]
     print(f"   info   verdicts {counts}; {len(flagged)} flagged for human review")
     return rep
 

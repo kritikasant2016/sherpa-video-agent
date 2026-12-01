@@ -1,0 +1,625 @@
+{
+ "url": "https://sherpa.pocketfm.com/academy/grow-your-audience/how-listeners-find-your-story",
+ "slug": "how-listeners-find-your-story",
+ "module": "grow-your-audience",
+ "title": "How does Pocket FM decide who hears my story?",
+ "subtitle": "How Pocket FM decides who hears your series, and what you can do about it",
+ "fetched_at": "2026-12-01T20:38:15+00:00",
+ "word_count_excluding_excerpts": 1185,
+ "excerpt_word_count": 0,
+ "sentence_count": 102,
+ "sentences": [
+  {
+   "id": "S001",
+   "section": "(title)",
+   "kind": "subtitle",
+   "text": "How Pocket FM decides who hears your series, and what you can do about it"
+  },
+  {
+   "id": "S002",
+   "section": "In short",
+   "kind": "heading",
+   "text": "In short"
+  },
+  {
+   "id": "S003",
+   "section": "In short",
+   "kind": "item",
+   "text": "When you publish, our system works out what your series is, picks the listeners most likely to enjoy it, and shows it to a small group first."
+  },
+  {
+   "id": "S004",
+   "section": "In short",
+   "kind": "item",
+   "text": "Once at least 30 to 40 people have started listening, it watches what they do."
+  },
+  {
+   "id": "S005",
+   "section": "In short",
+   "kind": "item",
+   "text": "If they keep going, it shows your series to more people like them: 100, then 300, then 1,000, and on."
+  },
+  {
+   "id": "S006",
+   "section": "In short",
+   "kind": "item",
+   "text": "Your title, cover, description, and genre decide who is in that first small group."
+  },
+  {
+   "id": "S007",
+   "section": "In short",
+   "kind": "item",
+   "text": "Your first episodes decide whether there's a second group."
+  },
+  {
+   "id": "S008",
+   "section": "In short",
+   "kind": "item",
+   "text": "Publishing regularly keeps the system interested, because visibility also depends on new episodes arriving."
+  },
+  {
+   "id": "S009",
+   "section": "In short",
+   "kind": "item",
+   "text": "By 50,000 words, the system has enough of your story and enough listeners to start finding your audience."
+  },
+  {
+   "id": "S010",
+   "section": "In short",
+   "kind": "item",
+   "text": "It's also when you can apply for a Gold contract."
+  },
+  {
+   "id": "S011",
+   "section": "(intro)",
+   "kind": "para",
+   "text": "Say you publish Episode 1 tonight."
+  },
+  {
+   "id": "S012",
+   "section": "(intro)",
+   "kind": "para",
+   "text": "By tomorrow, a few dozen people have pressed play on it."
+  },
+  {
+   "id": "S013",
+   "section": "(intro)",
+   "kind": "para",
+   "text": "You'll never meet them, but between them they're about to make the most important decision your series will face this month: whether anyone else gets to hear it."
+  },
+  {
+   "id": "S014",
+   "section": "(intro)",
+   "kind": "para",
+   "text": "That's how discovery works on Pocket FM."
+  },
+  {
+   "id": "S015",
+   "section": "(intro)",
+   "kind": "para",
+   "text": "Your series doesn't go out to everyone at once."
+  },
+  {
+   "id": "S016",
+   "section": "(intro)",
+   "kind": "para",
+   "text": "It goes to a small group, and that group's listening decides who hears it next."
+  },
+  {
+   "id": "S017",
+   "section": "(intro)",
+   "kind": "para",
+   "text": "Once you understand that, every choice you make about your opening, your genre, and your cover starts to look different."
+  },
+  {
+   "id": "S018",
+   "section": "How our system finds listeners for your series",
+   "kind": "heading",
+   "text": "How our system finds listeners for your series"
+  },
+  {
+   "id": "S019",
+   "section": "How our system finds listeners for your series",
+   "kind": "para",
+   "text": "Our recommendation system works in steps, and it repeats them as your series grows."
+  },
+  {
+   "id": "S020",
+   "section": "How our system finds listeners for your series",
+   "kind": "item",
+   "text": "It works out what your series is."
+  },
+  {
+   "id": "S021",
+   "section": "How our system finds listeners for your series",
+   "kind": "item",
+   "text": "It reads what you've given it: your title, description, genre, and the story itself."
+  },
+  {
+   "id": "S022",
+   "section": "How our system finds listeners for your series",
+   "kind": "item",
+   "text": "It decides the genre and the listeners."
+  },
+  {
+   "id": "S023",
+   "section": "How our system finds listeners for your series",
+   "kind": "item",
+   "text": "It picks the kind of listener most likely to enjoy your story."
+  },
+  {
+   "id": "S024",
+   "section": "How our system finds listeners for your series",
+   "kind": "item",
+   "text": "It recommends your series to some of those listeners."
+  },
+  {
+   "id": "S025",
+   "section": "How our system finds listeners for your series",
+   "kind": "item",
+   "text": "A small group first."
+  },
+  {
+   "id": "S026",
+   "section": "How our system finds listeners for your series",
+   "kind": "item",
+   "text": "It waits for at least 30 to 40 people to start listening."
+  },
+  {
+   "id": "S027",
+   "section": "How our system finds listeners for your series",
+   "kind": "item",
+   "text": "Until then, it doesn't have enough to judge."
+  },
+  {
+   "id": "S028",
+   "section": "How our system finds listeners for your series",
+   "kind": "item",
+   "text": "It watches what they do."
+  },
+  {
+   "id": "S029",
+   "section": "How our system finds listeners for your series",
+   "kind": "item",
+   "text": "Who presses play on the next episode, and who stops."
+  },
+  {
+   "id": "S030",
+   "section": "How our system finds listeners for your series",
+   "kind": "item",
+   "text": "If they keep going, it widens the circle."
+  },
+  {
+   "id": "S031",
+   "section": "How our system finds listeners for your series",
+   "kind": "item",
+   "text": "It shows your series to more people like them."
+  },
+  {
+   "id": "S032",
+   "section": "How our system finds listeners for your series",
+   "kind": "item",
+   "text": "30 to 40 becomes 100, then 300, then 1,000, and so on."
+  },
+  {
+   "id": "S033",
+   "section": "How our system finds listeners for your series",
+   "kind": "para",
+   "text": "Then it starts again with the bigger group."
+  },
+  {
+   "id": "S034",
+   "section": "How our system finds listeners for your series",
+   "kind": "para",
+   "text": "Each circle of listeners earns you the next one."
+  },
+  {
+   "id": "S035",
+   "section": "How our system finds listeners for your series",
+   "kind": "para",
+   "text": "Nothing in that loop asks how long you've been writing, or how many followers you have elsewhere."
+  },
+  {
+   "id": "S036",
+   "section": "How our system finds listeners for your series",
+   "kind": "para",
+   "text": "It asks one thing at each step: did the people who heard it want more?"
+  },
+  {
+   "id": "S037",
+   "section": "Who your first 30 to 40 are",
+   "kind": "heading",
+   "text": "Who your first 30 to 40 are"
+  },
+  {
+   "id": "S038",
+   "section": "Who your first 30 to 40 are",
+   "kind": "para",
+   "text": "The system can only show your series to the right people if you tell it, clearly, what your series is."
+  },
+  {
+   "id": "S039",
+   "section": "Who your first 30 to 40 are",
+   "kind": "para",
+   "text": "That's the job of four things you write before anyone listens."
+  },
+  {
+   "id": "S040",
+   "section": "Who your first 30 to 40 are",
+   "kind": "item",
+   "text": "Your genre."
+  },
+  {
+   "id": "S041",
+   "section": "Who your first 30 to 40 are",
+   "kind": "item",
+   "text": "It's the shelf your series sits on, and one of the clearest hints the system gets about who to show it to."
+  },
+  {
+   "id": "S042",
+   "section": "Who your first 30 to 40 are",
+   "kind": "item",
+   "text": "Choose the genre your first episodes deliver."
+  },
+  {
+   "id": "S043",
+   "section": "Who your first 30 to 40 are",
+   "kind": "item",
+   "text": "A romance with a magic twist in Episode 40 is a romance until Episode 40."
+  },
+  {
+   "id": "S044",
+   "section": "Who your first 30 to 40 are",
+   "kind": "item",
+   "text": "Your title."
+  },
+  {
+   "id": "S045",
+   "section": "Who your first 30 to 40 are",
+   "kind": "item",
+   "text": "A title that signals its genre, the way \"System\", \"Alpha\", or \"Billionaire\" does, helps both the system and the listener know what they're getting."
+  },
+  {
+   "id": "S046",
+   "section": "Who your first 30 to 40 are",
+   "kind": "item",
+   "text": "Your description."
+  },
+  {
+   "id": "S047",
+   "section": "Who your first 30 to 40 are",
+   "kind": "item",
+   "text": "Your first cover is built from it, and it's the first story a listener reads about your series."
+  },
+  {
+   "id": "S048",
+   "section": "Who your first 30 to 40 are",
+   "kind": "item",
+   "text": "Say who it's about, what they want, and what stands in the way."
+  },
+  {
+   "id": "S049",
+   "section": "Who your first 30 to 40 are",
+   "kind": "item",
+   "text": "Your cover."
+  },
+  {
+   "id": "S050",
+   "section": "Who your first 30 to 40 are",
+   "kind": "item",
+   "text": "Listeners see it as a small square on a phone screen."
+  },
+  {
+   "id": "S051",
+   "section": "Who your first 30 to 40 are",
+   "kind": "item",
+   "text": "It has to tell them the genre at a glance."
+  },
+  {
+   "id": "S052",
+   "section": "Who your first 30 to 40 are",
+   "kind": "para",
+   "text": "Did you catch the trap?"
+  },
+  {
+   "id": "S053",
+   "section": "Who your first 30 to 40 are",
+   "kind": "para",
+   "text": "Picking a bigger genre to reach more people does reach more people, but they're the wrong people."
+  },
+  {
+   "id": "S054",
+   "section": "Who your first 30 to 40 are",
+   "kind": "para",
+   "text": "A fantasy fan who presses play on a contract-marriage romance stops after one episode."
+  },
+  {
+   "id": "S055",
+   "section": "Who your first 30 to 40 are",
+   "kind": "para",
+   "text": "To the system, that looks like your story didn't hold listeners, when really it reached people who were never going to like it."
+  },
+  {
+   "id": "S056",
+   "section": "Who your first 30 to 40 are",
+   "kind": "para",
+   "text": "The wrong first group can stop a good series before the right listeners ever see it."
+  },
+  {
+   "id": "S057",
+   "section": "Why your first episodes carry so much weight",
+   "kind": "heading",
+   "text": "Why your first episodes carry so much weight"
+  },
+  {
+   "id": "S058",
+   "section": "Why your first episodes carry so much weight",
+   "kind": "para",
+   "text": "After the first group starts listening, the system's main question is whether they continue."
+  },
+  {
+   "id": "S059",
+   "section": "Why your first episodes carry so much weight",
+   "kind": "para",
+   "text": "The first place they can stop is between Episode 1 and Episode 2, and in every one of our biggest shows, that's where the biggest drop is."
+  },
+  {
+   "id": "S060",
+   "section": "Why your first episodes carry so much weight",
+   "kind": "para",
+   "text": "Even among our shows that have earned more than a million dollars, somewhere between about 45 and 80 of every 100 Episode 1 listeners press play on Episode 2."
+  },
+  {
+   "id": "S061",
+   "section": "Why your first episodes carry so much weight",
+   "kind": "para",
+   "text": "That gap, from 45 to 80, is the difference between a circle that widens fast and one that widens slowly."
+  },
+  {
+   "id": "S062",
+   "section": "Why your first episodes carry so much weight",
+   "kind": "para",
+   "text": "Later in a series, the drops are much smaller: past Episode 10, most episodes keep at least 97 of every 100 listeners."
+  },
+  {
+   "id": "S063",
+   "section": "Why your first episodes carry so much weight",
+   "kind": "para",
+   "text": "So the early episodes are where your series earns its next audience."
+  },
+  {
+   "id": "S064",
+   "section": "Why your first episodes carry so much weight",
+   "kind": "para",
+   "text": "What that means for you:"
+  },
+  {
+   "id": "S065",
+   "section": "Why your first episodes carry so much weight",
+   "kind": "item",
+   "text": "End Episode 1 on something a listener has to resolve."
+  },
+  {
+   "id": "S066",
+   "section": "Why your first episodes carry so much weight",
+   "kind": "item",
+   "text": "A question, a threat, a choice, a reveal."
+  },
+  {
+   "id": "S067",
+   "section": "Why your first episodes carry so much weight",
+   "kind": "item",
+   "text": "The next circle depends on how many people press play on Episode 2."
+  },
+  {
+   "id": "S068",
+   "section": "Why your first episodes carry so much weight",
+   "kind": "item",
+   "text": "Get to your story's promise fast."
+  },
+  {
+   "id": "S069",
+   "section": "Why your first episodes carry so much weight",
+   "kind": "item",
+   "text": "If your series is about revenge, the betrayal belongs in the opening episodes, not Episode 15."
+  },
+  {
+   "id": "S070",
+   "section": "Why your first episodes carry so much weight",
+   "kind": "item",
+   "text": "Keep the first ten episodes tight."
+  },
+  {
+   "id": "S071",
+   "section": "Why your first episodes carry so much weight",
+   "kind": "item",
+   "text": "That's when the system is deciding how far to widen the circle."
+  },
+  {
+   "id": "S072",
+   "section": "Why publishing regularly matters",
+   "kind": "heading",
+   "text": "Why publishing regularly matters"
+  },
+  {
+   "id": "S073",
+   "section": "Why publishing regularly matters",
+   "kind": "para",
+   "text": "Your series goes live as soon as you publish the first chapter."
+  },
+  {
+   "id": "S074",
+   "section": "Why publishing regularly matters",
+   "kind": "para",
+   "text": "After that, two things keep it in front of listeners:"
+  },
+  {
+   "id": "S075",
+   "section": "Why publishing regularly matters",
+   "kind": "item",
+   "text": "How it performs."
+  },
+  {
+   "id": "S076",
+   "section": "Why publishing regularly matters",
+   "kind": "item",
+   "text": "The listening behavior above."
+  },
+  {
+   "id": "S077",
+   "section": "Why publishing regularly matters",
+   "kind": "item",
+   "text": "New episodes arriving."
+  },
+  {
+   "id": "S078",
+   "section": "Why publishing regularly matters",
+   "kind": "item",
+   "text": "Visibility depends on you continuing to publish."
+  },
+  {
+   "id": "S079",
+   "section": "Why publishing regularly matters",
+   "kind": "item",
+   "text": "A series that stops updating gives the system, and its listeners, nothing new to come back for."
+  },
+  {
+   "id": "S080",
+   "section": "Why publishing regularly matters",
+   "kind": "para",
+   "text": "Publishing steadily, in a long-form story that keeps people listening, improves your chances of being discovered."
+  },
+  {
+   "id": "S081",
+   "section": "Why publishing regularly matters",
+   "kind": "para",
+   "text": "Nothing guarantees that a series is featured, and a feature isn't something you can request."
+  },
+  {
+   "id": "S082",
+   "section": "The milestones along the way",
+   "kind": "heading",
+   "text": "The milestones along the way"
+  },
+  {
+   "id": "S083",
+   "section": "The milestones along the way",
+   "kind": "item",
+   "text": "Your first chapter: your series goes live."
+  },
+  {
+   "id": "S084",
+   "section": "The milestones along the way",
+   "kind": "item",
+   "text": "25,000 words: we review the series against our content guidelines."
+  },
+  {
+   "id": "S085",
+   "section": "The milestones along the way",
+   "kind": "item",
+   "text": "It stays visible only if it passes."
+  },
+  {
+   "id": "S086",
+   "section": "The milestones along the way",
+   "kind": "item",
+   "text": "50,000 words: by now, the system has seen enough of your story, and enough early listeners, to start finding your audience properly."
+  },
+  {
+   "id": "S087",
+   "section": "The milestones along the way",
+   "kind": "item",
+   "text": "It's also when you can apply for a Gold contract."
+  },
+  {
+   "id": "S088",
+   "section": "The milestones along the way",
+   "kind": "item",
+   "text": "Don't judge your series by its numbers before this point."
+  },
+  {
+   "id": "S089",
+   "section": "Things that work against you",
+   "kind": "heading",
+   "text": "Things that work against you"
+  },
+  {
+   "id": "S090",
+   "section": "Things that work against you",
+   "kind": "item",
+   "text": "Changing your title again and again."
+  },
+  {
+   "id": "S091",
+   "section": "Things that work against you",
+   "kind": "item",
+   "text": "Each change can make your series harder to find."
+  },
+  {
+   "id": "S092",
+   "section": "Things that work against you",
+   "kind": "item",
+   "text": "Pick a title you can live with."
+  },
+  {
+   "id": "S093",
+   "section": "Things that work against you",
+   "kind": "item",
+   "text": "Picking the genre with the biggest audience instead of the right one."
+  },
+  {
+   "id": "S094",
+   "section": "Things that work against you",
+   "kind": "item",
+   "text": "You'll reach listeners who leave, and the system reads that as your story failing."
+  },
+  {
+   "id": "S095",
+   "section": "Things that work against you",
+   "kind": "item",
+   "text": "Slow openings."
+  },
+  {
+   "id": "S096",
+   "section": "Things that work against you",
+   "kind": "item",
+   "text": "If nothing happens until Episode 5, many in the first group will never get there."
+  },
+  {
+   "id": "S097",
+   "section": "Things that work against you",
+   "kind": "item",
+   "text": "Long gaps between episodes."
+  },
+  {
+   "id": "S098",
+   "section": "Things that work against you",
+   "kind": "item",
+   "text": "The listeners you've already won have nothing to come back to."
+  },
+  {
+   "id": "S099",
+   "section": "Things that work against you",
+   "kind": "item",
+   "text": "Asking for a feature."
+  },
+  {
+   "id": "S100",
+   "section": "Things that work against you",
+   "kind": "item",
+   "text": "Discovery is driven by how listeners behave."
+  },
+  {
+   "id": "S101",
+   "section": "Things that work against you",
+   "kind": "item",
+   "text": "The best way to be shown to more people is to give the people who've found you a reason to keep going."
+  },
+  {
+   "id": "S102",
+   "section": "Things that work against you",
+   "kind": "para",
+   "text": "Before you publish your next series, read your title, cover, and description as a stranger would, and ask whether they promise the same story your first episode delivers."
+  }
+ ]
+}

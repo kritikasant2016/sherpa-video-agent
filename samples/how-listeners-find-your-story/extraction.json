@@ -1,0 +1,208 @@
+{
+  "article_slug": "how-listeners-find-your-story",
+  "article_type": "concept",
+  "type_reason": "The article answers a 'how does it work' question: it explains Pocket FM's recommendation loop, in which a small first group's listening decides who hears the series next. The numbered steps it gives are the system's steps, not a process the writer follows. The writer advice (genre, first episodes, publishing cadence) follows from that explanation rather than forming a list or how-to spine.",
+  "core_idea": {
+    "text": "Your series is not shown to everyone at once. It goes to a small group first, and whether those listeners keep going decides whether the system shows it to a bigger circle. Each circle earns you the next one.",
+    "sources": [
+      {"id": "S016", "quote": "It goes to a small group"},
+      {"id": "S034", "quote": "Each circle of listeners earns you the next one."},
+      {"id": "S036", "quote": "did the people who heard it want more?"}
+    ]
+  },
+  "key_points": [
+    {
+      "id": "K1",
+      "text": "The recommendation system works in repeating steps. It works out what the series is and picks likely listeners. It shows the series to a small group and waits for at least 30 to 40 people to start listening. Then it watches who continues, and if they keep going it widens the circle. The loop does not ask how long you have been writing or how many followers you have elsewhere.",
+      "sources": [
+        {"id": "S019", "quote": "works in steps, and it repeats them as your series grows"},
+        {"id": "S026", "quote": "It waits for at least 30 to 40 people to start listening."},
+        {"id": "S030", "quote": "If they keep going, it widens the circle."},
+        {"id": "S035", "quote": "Nothing in that loop asks how long"}
+      ]
+    },
+    {
+      "id": "K2",
+      "text": "Your genre, title, description and cover decide who is in the first small group, so they must tell the system clearly what your series is. Choose the genre your first episodes deliver, and make the cover show the genre at a glance.",
+      "sources": [
+        {"id": "S006", "quote": "Your title, cover, description, and genre decide who is in that first small group."},
+        {"id": "S038", "quote": "if you tell it, clearly, what your series is"},
+        {"id": "S042", "quote": "Choose the genre your first episodes deliver."},
+        {"id": "S051", "quote": "It has to tell them the genre at a glance."}
+      ]
+    },
+    {
+      "id": "K3",
+      "text": "Choosing a bigger genre to reach more people is a trap. It reaches the wrong people, who stop listening, and the system reads that as your story failing to hold listeners. The wrong first group can stop a good series before the right listeners ever see it.",
+      "sources": [
+        {"id": "S053", "quote": "Picking a bigger genre to reach more people does reach more people"},
+        {"id": "S055", "quote": "when really it reached people who were never going to like it"},
+        {"id": "S056", "quote": "The wrong first group can stop a good series before the right listeners ever see it."},
+        {"id": "S094", "quote": "the system reads that as your story failing"}
+      ]
+    },
+    {
+      "id": "K4",
+      "text": "Your first episodes carry the most weight. In every one of Pocket FM's biggest shows, the biggest drop is between Episode 1 and Episode 2, and the early episodes are where a series earns its next audience. End Episode 1 on something the listener has to resolve, reach your story's promise fast, and keep the first ten episodes tight.",
+      "sources": [
+        {"id": "S059", "quote": "in every one of our biggest shows, that"},
+        {"id": "S063", "quote": "the early episodes are where your series earns its next audience"},
+        {"id": "S065", "quote": "End Episode 1 on something a listener has to resolve."},
+        {"id": "S068", "quote": "promise fast"},
+        {"id": "S070", "quote": "Keep the first ten episodes tight."}
+      ]
+    },
+    {
+      "id": "K5",
+      "text": "Visibility depends on two things: how the series performs with listeners, and new episodes continuing to arrive. Publishing steadily improves your chances of being discovered. Long gaps leave listeners with nothing to come back to. Nothing guarantees a feature, and you cannot request one.",
+      "sources": [
+        {"id": "S078", "quote": "Visibility depends on you continuing to publish."},
+        {"id": "S080", "quote": "improves your chances of being discovered"},
+        {"id": "S098", "quote": "have nothing to come back to"},
+        {"id": "S081", "quote": "Nothing guarantees that a series is featured"}
+      ]
+    },
+    {
+      "id": "K6",
+      "text": "Milestones: the series goes live with the first chapter. At 25,000 words it is reviewed against the content guidelines and stays visible only if it passes. At 50,000 words the system has seen enough to start finding your audience properly, and you can apply for a Gold contract. Do not judge your series by its numbers before that point.",
+      "sources": [
+        {"id": "S083", "quote": "your series goes live"},
+        {"id": "S084", "quote": "we review the series against our content guidelines"},
+        {"id": "S085", "quote": "It stays visible only if it passes."},
+        {"id": "S086", "quote": "start finding your audience properly"},
+        {"id": "S087", "quote": "when you can apply for a Gold contract"},
+        {"id": "S088", "quote": "judge your series by its numbers before this point"}
+      ]
+    },
+    {
+      "id": "K7",
+      "text": "Things that work against you: changing your title again and again, picking the biggest genre instead of the right one, slow openings, long gaps between episodes, and asking for a feature. Discovery is driven by how listeners behave, so the best way to be shown to more people is to give the people who found you a reason to keep going. Before publishing, read your title, cover and description as a stranger would, and check they promise the story your first episode delivers.",
+      "sources": [
+        {"id": "S091", "quote": "Each change can make your series harder to find."},
+        {"id": "S100", "quote": "Discovery is driven by how listeners behave."},
+        {"id": "S101", "quote": "The best way to be shown to more people"},
+        {"id": "S102", "quote": "ask whether they promise the same story your first episode delivers"}
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "E1",
+      "text": "Scenario: you publish Episode 1 tonight, and by tomorrow a few dozen people have pressed play. Their listening decides whether anyone else gets to hear it.",
+      "supports": ["K1"],
+      "sources": [
+        {"id": "S011", "quote": "Say you publish Episode 1 tonight."},
+        {"id": "S012", "quote": "a few dozen people have pressed play on it"}
+      ]
+    },
+    {
+      "id": "E2",
+      "text": "The widening circle: 30 to 40 becomes 100, then 300, then 1,000, and so on.",
+      "supports": ["K1"],
+      "sources": [
+        {"id": "S032", "quote": "30 to 40 becomes 100, then 300, then 1,000, and so on."}
+      ]
+    },
+    {
+      "id": "E3",
+      "text": "A romance with a magic twist in Episode 40 is a romance until Episode 40.",
+      "supports": ["K2"],
+      "sources": [
+        {"id": "S043", "quote": "A romance with a magic twist in Episode 40 is a romance until Episode 40."}
+      ]
+    },
+    {
+      "id": "E4",
+      "text": "Titles that signal their genre, as \"System\", \"Alpha\" or \"Billionaire\" do, help both the system and the listener know what they're getting.",
+      "supports": ["K2"],
+      "sources": [
+        {"id": "S045", "quote": "A title that signals its genre, the way"},
+        {"id": "S045", "quote": "Billionaire"}
+      ]
+    },
+    {
+      "id": "E5",
+      "text": "Description formula: say who it's about, what they want, and what stands in the way.",
+      "supports": ["K2"],
+      "sources": [
+        {"id": "S048", "quote": "what they want, and what stands in the way"}
+      ]
+    },
+    {
+      "id": "E6",
+      "text": "A fantasy fan who presses play on a contract-marriage romance stops after one episode. To the system, it looks as if the story didn't hold listeners.",
+      "supports": ["K3"],
+      "sources": [
+        {"id": "S054", "quote": "A fantasy fan who presses play on a contract-marriage romance stops after one episode."},
+        {"id": "S055", "quote": "when really it reached people who were never going to like it"}
+      ]
+    },
+    {
+      "id": "E7",
+      "text": "Even among shows that have earned more than a million dollars, somewhere between about 45 and 80 of every 100 Episode 1 listeners press play on Episode 2. That gap is the difference between a circle that widens fast and one that widens slowly.",
+      "supports": ["K4"],
+      "sources": [
+        {"id": "S060", "quote": "somewhere between about 45 and 80 of every 100 Episode 1 listeners press play on Episode 2"},
+        {"id": "S061", "quote": "the difference between a circle that widens fast and one that widens slowly"}
+      ]
+    },
+    {
+      "id": "E8",
+      "text": "Later drops are much smaller: past Episode 10, most episodes keep at least 97 of every 100 listeners.",
+      "supports": ["K4"],
+      "sources": [
+        {"id": "S062", "quote": "past Episode 10, most episodes keep at least 97 of every 100 listeners"}
+      ]
+    },
+    {
+      "id": "E9",
+      "text": "Ways to end Episode 1: a question, a threat, a choice, a reveal.",
+      "supports": ["K4"],
+      "sources": [
+        {"id": "S066", "quote": "A question, a threat, a choice, a reveal."}
+      ]
+    },
+    {
+      "id": "E10",
+      "text": "If your series is about revenge, the betrayal belongs in the opening episodes, not Episode 15.",
+      "supports": ["K4"],
+      "sources": [
+        {"id": "S069", "quote": "the betrayal belongs in the opening episodes, not Episode 15"}
+      ]
+    },
+    {
+      "id": "E11",
+      "text": "Slow opening: if nothing happens until Episode 5, many in the first group will never get there.",
+      "supports": ["K4", "K7"],
+      "sources": [
+        {"id": "S096", "quote": "If nothing happens until Episode 5, many in the first group will never get there."}
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "note": "The 30 to 40 first-group threshold and the 100 / 300 / 1,000 sequence describe current system behaviour and may change. The sequence also looks illustrative ('and on', 'and so on'), not like fixed tiers.",
+      "ids": ["S004", "S005", "S026", "S032"]
+    },
+    {
+      "note": "Word-count milestones (25,000-word content review, 50,000 words for audience-finding and Gold contract eligibility) are policy thresholds that may change. Gold contract eligibility depends on the product's application flow.",
+      "ids": ["S009", "S010", "S084", "S086", "S087"]
+    },
+    {
+      "note": "The retention figures (about 45-80 of 100 from Episode 1 to Episode 2 among million-dollar shows; at least 97 of 100 past Episode 10) are a data snapshot. They are hedged: 'about' and 'most episodes'. Keep the hedges.",
+      "ids": ["S060", "S062"]
+    },
+    {
+      "note": "The claim that your first cover is built from your description depends on product behaviour, and could change.",
+      "ids": ["S047"]
+    },
+    {
+      "note": "Terminology mixes 'chapter' and 'episode'. The series goes live with the first chapter, while the discovery discussion talks about episodes. The article does not say whether they are the same unit.",
+      "ids": ["S073", "S083"]
+    },
+    {
+      "note": "Hedged claims should not be strengthened. Title changes 'can' make a series harder to find, and steady publishing 'improves your chances'; neither is a guarantee.",
+      "ids": ["S080", "S081", "S091"]
+    }
+  ]
+}

@@ -1,0 +1,1765 @@
+{
+ "url": "https://sherpa.pocketfm.com/academy/learn-from-the-hits/my-vampire-system",
+ "slug": "my-vampire-system",
+ "module": "learn-from-the-hits",
+ "title": "My Vampire System: a power that always sends the bill",
+ "subtitle": "How to build a power that creates a new problem every time it solves one",
+ "fetched_at": "2026-12-01T20:38:17+00:00",
+ "word_count_excluding_excerpts": 2780,
+ "excerpt_word_count": 798,
+ "sentence_count": 292,
+ "sentences": [
+  {
+   "id": "S001",
+   "section": "(title)",
+   "kind": "subtitle",
+   "text": "How to build a power that creates a new problem every time it solves one"
+  },
+  {
+   "id": "S002",
+   "section": "(intro)",
+   "kind": "para",
+   "text": "Spoilers ahead for My Vampire System."
+  },
+  {
+   "id": "S003",
+   "section": "(intro)",
+   "kind": "para",
+   "text": "This covers Episodes 1 to 200 of about 2,200."
+  },
+  {
+   "id": "S004",
+   "section": "In short",
+   "kind": "heading",
+   "text": "In short"
+  },
+  {
+   "id": "S005",
+   "section": "In short",
+   "kind": "item",
+   "text": "My Vampire System is the story of a bullied boy whose new power keeps sending him the bill."
+  },
+  {
+   "id": "S006",
+   "section": "In short",
+   "kind": "item",
+   "text": "Every reward Quinn gets creates his next problem, so the story never runs out of road."
+  },
+  {
+   "id": "S007",
+   "section": "In short",
+   "kind": "item",
+   "text": "The system's rules are a puzzle, and the writer hands you one clue at a time."
+  },
+  {
+   "id": "S008",
+   "section": "In short",
+   "kind": "item",
+   "text": "The world keeps calling Quinn level 1, which turns every fight into a secret you share."
+  },
+  {
+   "id": "S009",
+   "section": "In short",
+   "kind": "item",
+   "text": "When the writer gives Quinn a way around the price, the price finds another way in."
+  },
+  {
+   "id": "S010",
+   "section": "In short",
+   "kind": "item",
+   "text": "Borrow the engine, not the vampires: give your lead a power whose cost grows with it."
+  },
+  {
+   "id": "S011",
+   "section": "(intro)",
+   "kind": "para",
+   "text": "Quinn is the boy everyone picks on."
+  },
+  {
+   "id": "S012",
+   "section": "(intro)",
+   "kind": "para",
+   "text": "On his first day at a military academy, the official test stamps him level 1, the lowest grade there is."
+  },
+  {
+   "id": "S013",
+   "section": "(intro)",
+   "kind": "para",
+   "text": "A day later, the strange system that lives in his head gives him points for reading a library book about vampires."
+  },
+  {
+   "id": "S014",
+   "section": "(intro)",
+   "kind": "para",
+   "text": "Then, in a school hallway, he finds a bully pinning his roommate Peter against the wall."
+  },
+  {
+   "id": "S015",
+   "section": "(intro)",
+   "kind": "para",
+   "text": "Quinn bumps into the bully on purpose, and the bully turns on him."
+  },
+  {
+   "id": "S016",
+   "section": "(intro)",
+   "kind": "excerpt",
+   "text": "Quinn then noticed that the student had both of his hands held behind his back as if he was preparing something and a notification popped up before him."
+  },
+  {
+   "id": "S017",
+   "section": "(intro)",
+   "kind": "excerpt",
+   "text": "[An enemy ability user has been detected]"
+  },
+  {
+   "id": "S018",
+   "section": "(intro)",
+   "kind": "excerpt",
+   "text": "[Initiating battle mode]"
+  },
+  {
+   "id": "S019",
+   "section": "(intro)",
+   "kind": "excerpt",
+   "text": "[You have received a new quest]"
+  },
+  {
+   "id": "S020",
+   "section": "(intro)",
+   "kind": "excerpt",
+   "text": "[First fight: Defeat your opponent]"
+  },
+  {
+   "id": "S021",
+   "section": "(intro)",
+   "kind": "excerpt",
+   "text": "[Reward: 50 Exp]"
+  },
+  {
+   "id": "S022",
+   "section": "(intro)",
+   "kind": "excerpt",
+   "text": "To Peter, it looked as if Quinn had gone mad."
+  },
+  {
+   "id": "S023",
+   "section": "(intro)",
+   "kind": "excerpt",
+   "text": "Not only did he agree to a fight, but Quinn also had a giant grin on his face as he held up his hand in what looked like a badly copied battle stance."
+  },
+  {
+   "id": "S024",
+   "section": "(intro)",
+   "kind": "excerpt",
+   "text": "How was Peter supposed to know that Quinn was elated to have found a fast way to level up?"
+  },
+  {
+   "id": "S025",
+   "section": "(intro)",
+   "kind": "para",
+   "text": "Episode 10"
+  },
+  {
+   "id": "S026",
+   "section": "(intro)",
+   "kind": "para",
+   "text": "Look at the grin."
+  },
+  {
+   "id": "S027",
+   "section": "(intro)",
+   "kind": "para",
+   "text": "Quinn has spent his whole life being beaten up, and now a fight makes him happy."
+  },
+  {
+   "id": "S028",
+   "section": "(intro)",
+   "kind": "para",
+   "text": "The system hasn't only made him stronger."
+  },
+  {
+   "id": "S029",
+   "section": "(intro)",
+   "kind": "para",
+   "text": "It has changed what he wants."
+  },
+  {
+   "id": "S030",
+   "section": "(intro)",
+   "kind": "para",
+   "text": "A fight used to be something to survive."
+  },
+  {
+   "id": "S031",
+   "section": "(intro)",
+   "kind": "para",
+   "text": "Now it pays 50 points."
+  },
+  {
+   "id": "S032",
+   "section": "(intro)",
+   "kind": "para",
+   "text": "That one shift, from victim to someone who goes looking for trouble, is the whole show in a single scene."
+  },
+  {
+   "id": "S033",
+   "section": "(intro)",
+   "kind": "para",
+   "text": "And did you notice who's watching?"
+  },
+  {
+   "id": "S034",
+   "section": "(intro)",
+   "kind": "para",
+   "text": "Peter, the friend Quinn just saved, thinks he's lost his mind."
+  },
+  {
+   "id": "S035",
+   "section": "(intro)",
+   "kind": "para",
+   "text": "Hold on to Peter."
+  },
+  {
+   "id": "S036",
+   "section": "(intro)",
+   "kind": "para",
+   "text": "He matters more than he seems to."
+  },
+  {
+   "id": "S037",
+   "section": "The show in one line",
+   "kind": "heading",
+   "text": "The show in one line"
+  },
+  {
+   "id": "S038",
+   "section": "The show in one line",
+   "kind": "para",
+   "text": "A bullied orphan opens the book his parents left him, and it gives him a game-like system that makes him stronger, one quest at a time, while slowly turning him into a vampire."
+  },
+  {
+   "id": "S039",
+   "section": "The show in one line",
+   "kind": "para",
+   "text": "It's our biggest show."
+  },
+  {
+   "id": "S040",
+   "section": "The show in one line",
+   "kind": "para",
+   "text": "It has earned tens of millions of dollars, has been played well over a billion times, and runs to about 2,200 episodes."
+  },
+  {
+   "id": "S041",
+   "section": "The show in one line",
+   "kind": "para",
+   "text": "Hundreds of thousands of people are still listening at Episode 100."
+  },
+  {
+   "id": "S042",
+   "section": "The show in one line",
+   "kind": "para",
+   "text": "Here are the decisions that carry it."
+  },
+  {
+   "id": "S043",
+   "section": "1. Start at the bottom, then pay something small",
+   "kind": "heading",
+   "text": "1. Start at the bottom, then pay something small"
+  },
+  {
+   "id": "S044",
+   "section": "1. Start at the bottom, then pay something small",
+   "kind": "para",
+   "text": "The very first line of Episode 1 tells you where Quinn stands:"
+  },
+  {
+   "id": "S045",
+   "section": "1. Start at the bottom, then pay something small",
+   "kind": "excerpt",
+   "text": "\"Try not to die by tripping over yourself, Quinn!\""
+  },
+  {
+   "id": "S046",
+   "section": "1. Start at the bottom, then pay something small",
+   "kind": "excerpt",
+   "text": "A boy shouted down the hallway, laughing uncontrollably right after."
+  },
+  {
+   "id": "S047",
+   "section": "1. Start at the bottom, then pay something small",
+   "kind": "para",
+   "text": "Then the writer gets specific."
+  },
+  {
+   "id": "S048",
+   "section": "1. Start at the bottom, then pay something small",
+   "kind": "para",
+   "text": "Quinn lives alone in a government flat."
+  },
+  {
+   "id": "S049",
+   "section": "1. Start at the bottom, then pay something small",
+   "kind": "para",
+   "text": "\"A TV was mounted on the wall, but Quinn would merely use it as a background noise source and didn't watch anything.\""
+  },
+  {
+   "id": "S050",
+   "section": "1. Start at the bottom, then pay something small",
+   "kind": "para",
+   "text": "He owns one thing from his parents, a book that won't open: \"One hundred and twelve times - This was the number of different ways that Quinn had tried to open the book.\""
+  },
+  {
+   "id": "S051",
+   "section": "1. Start at the bottom, then pay something small",
+   "kind": "para",
+   "text": "When his glasses break and he cuts his thumb, \"a drop of blood from his thumb landed on top of the book.\""
+  },
+  {
+   "id": "S052",
+   "section": "1. Start at the bottom, then pay something small",
+   "kind": "para",
+   "text": "The book finally opens."
+  },
+  {
+   "id": "S053",
+   "section": "1. Start at the bottom, then pay something small",
+   "kind": "para",
+   "text": "Two details do a lot of work here."
+  },
+  {
+   "id": "S054",
+   "section": "1. Start at the bottom, then pay something small",
+   "kind": "para",
+   "text": "The TV tells you how lonely he is without anyone saying the word."
+  },
+  {
+   "id": "S055",
+   "section": "1. Start at the bottom, then pay something small",
+   "kind": "para",
+   "text": "And the book opens on blood."
+  },
+  {
+   "id": "S056",
+   "section": "1. Start at the bottom, then pay something small",
+   "kind": "para",
+   "text": "The title has already told you what kind of power runs on blood, and the first episode quietly agrees."
+  },
+  {
+   "id": "S057",
+   "section": "1. Start at the bottom, then pay something small",
+   "kind": "para",
+   "text": "Episode 2 pays out at once, and the payment is tiny."
+  },
+  {
+   "id": "S058",
+   "section": "1. Start at the bottom, then pay something small",
+   "kind": "para",
+   "text": "Quinn wakes up, puts on his broken glasses, and \"noticed that his vision only turned hazy when he put the glasses on.\""
+  },
+  {
+   "id": "S059",
+   "section": "1. Start at the bottom, then pay something small",
+   "kind": "para",
+   "text": "No superpowers yet."
+  },
+  {
+   "id": "S060",
+   "section": "1. Start at the bottom, then pay something small",
+   "kind": "para",
+   "text": "The thing everyone mocked him for is simply gone."
+  },
+  {
+   "id": "S061",
+   "section": "1. Start at the bottom, then pay something small",
+   "kind": "para",
+   "text": "A small, personal reward right away buys the patience the big rewards need."
+  },
+  {
+   "id": "S062",
+   "section": "1. Start at the bottom, then pay something small",
+   "kind": "para",
+   "text": "The listener has felt the power work before the story asks them to wait for anything."
+  },
+  {
+   "id": "S063",
+   "section": "2. Make every reward send a bill",
+   "kind": "heading",
+   "text": "2. Make every reward send a bill"
+  },
+  {
+   "id": "S064",
+   "section": "2. Make every reward send a bill",
+   "kind": "para",
+   "text": "The system gives freely in the first episodes: better eyesight, quests, stats."
+  },
+  {
+   "id": "S065",
+   "section": "2. Make every reward send a bill",
+   "kind": "para",
+   "text": "The writer slips in the first cost early."
+  },
+  {
+   "id": "S066",
+   "section": "2. Make every reward send a bill",
+   "kind": "para",
+   "text": "In Episode 3, Quinn learns that \"avoiding direct sunlight meant his stats would instantly return to normal.\""
+  },
+  {
+   "id": "S067",
+   "section": "2. Make every reward send a bill",
+   "kind": "para",
+   "text": "In Episode 6, the academy tests him outdoors, and while his scores come in low he thinks: \"If only he could have taken these tests at night, he would have most likely doubled his scores.\""
+  },
+  {
+   "id": "S068",
+   "section": "2. Make every reward send a bill",
+   "kind": "para",
+   "text": "Then, in Episode 17, the system upgrades him."
+  },
+  {
+   "id": "S069",
+   "section": "2. Make every reward send a bill",
+   "kind": "para",
+   "text": "He's now a Halfling, with a new attack skill."
+  },
+  {
+   "id": "S070",
+   "section": "2. Make every reward send a bill",
+   "kind": "para",
+   "text": "And straight after the reward comes the bill:"
+  },
+  {
+   "id": "S071",
+   "section": "2. Make every reward send a bill",
+   "kind": "excerpt",
+   "text": "[Your hunger grows]"
+  },
+  {
+   "id": "S072",
+   "section": "2. Make every reward send a bill",
+   "kind": "excerpt",
+   "text": "[You can no longer suppress your need for blood]"
+  },
+  {
+   "id": "S073",
+   "section": "2. Make every reward send a bill",
+   "kind": "excerpt",
+   "text": "[Your HP will decrease by -1 HP every hour until you have consumed human blood!]"
+  },
+  {
+   "id": "S074",
+   "section": "2. Make every reward send a bill",
+   "kind": "para",
+   "text": "Episode 17"
+  },
+  {
+   "id": "S075",
+   "section": "2. Make every reward send a bill",
+   "kind": "para",
+   "text": "Episode 18 opens on Quinn alone: \"Have I become a vampire?\" he mumbled to himself."
+  },
+  {
+   "id": "S076",
+   "section": "2. Make every reward send a bill",
+   "kind": "para",
+   "text": "Then the narrator lists every clue the listener has already been collecting: \"The book about vampires granting him Exp, growing weaker when hit by sunlight, the constant hunger, the clear night vision, and the way the blood of his first victim had been enticing him to consume it.\""
+  },
+  {
+   "id": "S077",
+   "section": "2. Make every reward send a bill",
+   "kind": "para",
+   "text": "The countdown runs for two episodes."
+  },
+  {
+   "id": "S078",
+   "section": "2. Make every reward send a bill",
+   "kind": "para",
+   "text": "Quinn hunts for any way out."
+  },
+  {
+   "id": "S079",
+   "section": "2. Make every reward send a bill",
+   "kind": "para",
+   "text": "Then Layla, a classmate, finds him pale on the library floor and touches his forehead."
+  },
+  {
+   "id": "S080",
+   "section": "2. Make every reward send a bill",
+   "kind": "excerpt",
+   "text": "Quinn hadn't heard a single word she had said."
+  },
+  {
+   "id": "S081",
+   "section": "2. Make every reward send a bill",
+   "kind": "excerpt",
+   "text": "Her neck had been too mesmerizing."
+  },
+  {
+   "id": "S082",
+   "section": "2. Make every reward send a bill",
+   "kind": "excerpt",
+   "text": "The urge was uncontrollable."
+  },
+  {
+   "id": "S083",
+   "section": "2. Make every reward send a bill",
+   "kind": "excerpt",
+   "text": "Sighing, he pulled Layla by the arm, bringing her close to him."
+  },
+  {
+   "id": "S084",
+   "section": "2. Make every reward send a bill",
+   "kind": "excerpt",
+   "text": "A weak sorry escaped his lips… as he bit into her neck."
+  },
+  {
+   "id": "S085",
+   "section": "2. Make every reward send a bill",
+   "kind": "para",
+   "text": "Episode 19"
+  },
+  {
+   "id": "S086",
+   "section": "2. Make every reward send a bill",
+   "kind": "para",
+   "text": "Notice the order."
+  },
+  {
+   "id": "S087",
+   "section": "2. Make every reward send a bill",
+   "kind": "para",
+   "text": "The system gave him a skill and a stat boost first."
+  },
+  {
+   "id": "S088",
+   "section": "2. Make every reward send a bill",
+   "kind": "para",
+   "text": "The hunger arrived in the same breath."
+  },
+  {
+   "id": "S089",
+   "section": "2. Make every reward send a bill",
+   "kind": "para",
+   "text": "The gift and the price come together, so every upgrade is good news and bad news at once."
+  },
+  {
+   "id": "S090",
+   "section": "2. Make every reward send a bill",
+   "kind": "para",
+   "text": "That's what keeps a power story from going flat."
+  },
+  {
+   "id": "S091",
+   "section": "2. Make every reward send a bill",
+   "kind": "para",
+   "text": "If each new skill only solved problems, Quinn would get stronger and the show would get easier."
+  },
+  {
+   "id": "S092",
+   "section": "2. Make every reward send a bill",
+   "kind": "para",
+   "text": "Here, each step up makes his life harder in a new way, and the listener wants to know what the next level will cost."
+  },
+  {
+   "id": "S093",
+   "section": "3. Turn the rules into a puzzle",
+   "kind": "heading",
+   "text": "3. Turn the rules into a puzzle"
+  },
+  {
+   "id": "S094",
+   "section": "3. Turn the rules into a puzzle",
+   "kind": "para",
+   "text": "The system never hands Quinn a manual."
+  },
+  {
+   "id": "S095",
+   "section": "3. Turn the rules into a puzzle",
+   "kind": "para",
+   "text": "He has to work out how it pays, and the writer lets you work it out with him."
+  },
+  {
+   "id": "S096",
+   "section": "3. Turn the rules into a puzzle",
+   "kind": "para",
+   "text": "The first clue comes in Episode 9."
+  },
+  {
+   "id": "S097",
+   "section": "3. Turn the rules into a puzzle",
+   "kind": "para",
+   "text": "Quinn closes the vampire book, bored, because most of it didn't seem to apply to him."
+  },
+  {
+   "id": "S098",
+   "section": "3. Turn the rules into a puzzle",
+   "kind": "excerpt",
+   "text": "As soon as Quinn closed the book though, he heard a familiar sound and the pop up appeared at the corner of his eyes again."
+  },
+  {
+   "id": "S099",
+   "section": "3. Turn the rules into a puzzle",
+   "kind": "excerpt",
+   "text": "[You have gained more knowledge about the system]"
+  },
+  {
+   "id": "S100",
+   "section": "3. Turn the rules into a puzzle",
+   "kind": "excerpt",
+   "text": "[10 Exp received]"
+  },
+  {
+   "id": "S101",
+   "section": "3. Turn the rules into a puzzle",
+   "kind": "para",
+   "text": "Episode 9"
+  },
+  {
+   "id": "S102",
+   "section": "3. Turn the rules into a puzzle",
+   "kind": "para",
+   "text": "Reading about vampires counts as learning about the system."
+  },
+  {
+   "id": "S103",
+   "section": "3. Turn the rules into a puzzle",
+   "kind": "para",
+   "text": "Then, after the bite, a second rule appears."
+  },
+  {
+   "id": "S104",
+   "section": "3. Turn the rules into a puzzle",
+   "kind": "para",
+   "text": "By Episode 26 Quinn has drunk from three people, and he spots a pattern."
+  },
+  {
+   "id": "S105",
+   "section": "3. Turn the rules into a puzzle",
+   "kind": "excerpt",
+   "text": "Assuming being positive or negative blood type didn't matter so far."
+  },
+  {
+   "id": "S106",
+   "section": "3. Turn the rules into a puzzle",
+   "kind": "excerpt",
+   "text": "A type had given him strength, B gave him Agility and AB stamina."
+  },
+  {
+   "id": "S107",
+   "section": "3. Turn the rules into a puzzle",
+   "kind": "excerpt",
+   "text": "That left one blood group that Quinn hadn't drunk from yet which was O."
+  },
+  {
+   "id": "S108",
+   "section": "3. Turn the rules into a puzzle",
+   "kind": "excerpt",
+   "text": "Quinn couldn't help but wonder what would happen if he drank the O type."
+  },
+  {
+   "id": "S109",
+   "section": "3. Turn the rules into a puzzle",
+   "kind": "para",
+   "text": "Episode 26"
+  },
+  {
+   "id": "S110",
+   "section": "3. Turn the rules into a puzzle",
+   "kind": "para",
+   "text": "The writer leaves that question open for nine episodes."
+  },
+  {
+   "id": "S111",
+   "section": "3. Turn the rules into a puzzle",
+   "kind": "para",
+   "text": "Episode 35 ends with Quinn standing over a defeated fighter whose blood type has just popped up as O: \"Finally, Quinn was going to find out what blood type O had for him.\""
+  },
+  {
+   "id": "S112",
+   "section": "3. Turn the rules into a puzzle",
+   "kind": "para",
+   "text": "Episode 36 pays it: one free stat point, a full blood bank, and \"Quinn had a few guesses at what the O type would do but this was better than he had imagined.\""
+  },
+  {
+   "id": "S113",
+   "section": "3. Turn the rules into a puzzle",
+   "kind": "para",
+   "text": "The listener was guessing too."
+  },
+  {
+   "id": "S114",
+   "section": "3. Turn the rules into a puzzle",
+   "kind": "para",
+   "text": "A rule that's only partly revealed turns the listener into a player."
+  },
+  {
+   "id": "S115",
+   "section": "3. Turn the rules into a puzzle",
+   "kind": "para",
+   "text": "Every blood type is a clue, and O is the gap in the pattern that everyone wants filled."
+  },
+  {
+   "id": "S116",
+   "section": "3. Turn the rules into a puzzle",
+   "kind": "para",
+   "text": "It also makes the darkest act in the show, drinking from people, into something the listener half wants Quinn to do, just to find out."
+  },
+  {
+   "id": "S117",
+   "section": "4. Keep the label while the strength climbs",
+   "kind": "heading",
+   "text": "4. Keep the label while the strength climbs"
+  },
+  {
+   "id": "S118",
+   "section": "4. Keep the label while the strength climbs",
+   "kind": "para",
+   "text": "Back in Episode 6, the test gave Quinn his number: \"Quinn Talen, your overall current power level is that of a level 1 ability user,\" Jane informed him."
+  },
+  {
+   "id": "S119",
+   "section": "4. Keep the label while the strength climbs",
+   "kind": "para",
+   "text": "That number is on his wristwatch, where everyone can see it."
+  },
+  {
+   "id": "S120",
+   "section": "4. Keep the label while the strength climbs",
+   "kind": "para",
+   "text": "The writer never lets it change, even as Quinn's real strength climbs."
+  },
+  {
+   "id": "S121",
+   "section": "4. Keep the label while the strength climbs",
+   "kind": "para",
+   "text": "At first the label is a humiliation."
+  },
+  {
+   "id": "S122",
+   "section": "4. Keep the label while the strength climbs",
+   "kind": "para",
+   "text": "By Episode 30 it's a mystery."
+  },
+  {
+   "id": "S123",
+   "section": "4. Keep the label while the strength climbs",
+   "kind": "para",
+   "text": "Leo, a blind teacher who can sense people's auras, watches Quinn fight and checks his file."
+  },
+  {
+   "id": "S124",
+   "section": "4. Keep the label while the strength climbs",
+   "kind": "excerpt",
+   "text": "\"Pull up the file on Quinn Talen for me.\""
+  },
+  {
+   "id": "S125",
+   "section": "4. Keep the label while the strength climbs",
+   "kind": "excerpt",
+   "text": "\"File found.\""
+  },
+  {
+   "id": "S126",
+   "section": "4. Keep the label while the strength climbs",
+   "kind": "excerpt",
+   "text": "Leo's watch replied."
+  },
+  {
+   "id": "S127",
+   "section": "4. Keep the label while the strength climbs",
+   "kind": "excerpt",
+   "text": "\"Ability?\""
+  },
+  {
+   "id": "S128",
+   "section": "4. Keep the label while the strength climbs",
+   "kind": "excerpt",
+   "text": "\"No ability, power level 1.\""
+  },
+  {
+   "id": "S129",
+   "section": "4. Keep the label while the strength climbs",
+   "kind": "excerpt",
+   "text": "The watch said again."
+  },
+  {
+   "id": "S130",
+   "section": "4. Keep the label while the strength climbs",
+   "kind": "excerpt",
+   "text": "\"Hmm, just what are you hiding Quinn?\""
+  },
+  {
+   "id": "S131",
+   "section": "4. Keep the label while the strength climbs",
+   "kind": "para",
+   "text": "Episode 30"
+  },
+  {
+   "id": "S132",
+   "section": "4. Keep the label while the strength climbs",
+   "kind": "para",
+   "text": "And by Episode 38 it's a shield."
+  },
+  {
+   "id": "S133",
+   "section": "4. Keep the label while the strength climbs",
+   "kind": "para",
+   "text": "Two students, Fei and Brandon, ganged up on Quinn in combat class."
+  },
+  {
+   "id": "S134",
+   "section": "4. Keep the label while the strength climbs",
+   "kind": "para",
+   "text": "That night, wearing a mask, Quinn ambushed Fei on the school roof and drank from him and from his friend Loop."
+  },
+  {
+   "id": "S135",
+   "section": "4. Keep the label while the strength climbs",
+   "kind": "para",
+   "text": "Then Brandon turned up dead, and Quinn had nothing to do with it."
+  },
+  {
+   "id": "S136",
+   "section": "4. Keep the label while the strength climbs",
+   "kind": "para",
+   "text": "He's the obvious suspect, if anyone believed he could fight."
+  },
+  {
+   "id": "S137",
+   "section": "4. Keep the label while the strength climbs",
+   "kind": "para",
+   "text": "Loop, who has worked out who the masked attacker was, begs Quinn to leave him alone: \"I don't know why you're hiding behind that fake power level of yours but please, I just don't want to get involved and I'll stay out of your way.\""
+  },
+  {
+   "id": "S138",
+   "section": "4. Keep the label while the strength climbs",
+   "kind": "para",
+   "text": "Then the narrator spells out why Quinn is safe:"
+  },
+  {
+   "id": "S139",
+   "section": "4. Keep the label while the strength climbs",
+   "kind": "excerpt",
+   "text": "If the other students were to learn about the attacks on Fei and Brandon, they would naturally assume it might have been Quinn wanting payback."
+  },
+  {
+   "id": "S140",
+   "section": "4. Keep the label while the strength climbs",
+   "kind": "excerpt",
+   "text": "However, the one thing that would make them doubt that, was the fact that he was only a level 1 student."
+  },
+  {
+   "id": "S141",
+   "section": "4. Keep the label while the strength climbs",
+   "kind": "para",
+   "text": "Episode 38"
+  },
+  {
+   "id": "S142",
+   "section": "4. Keep the label while the strength climbs",
+   "kind": "para",
+   "text": "In Episode 41, the academy's officers question him anyway, and say it themselves: \"Although its hard to believe someone with no ability like you could do something like this, there is always a way.\""
+  },
+  {
+   "id": "S143",
+   "section": "4. Keep the label while the strength climbs",
+   "kind": "para",
+   "text": "The same number that once shamed him now protects him."
+  },
+  {
+   "id": "S144",
+   "section": "4. Keep the label while the strength climbs",
+   "kind": "para",
+   "text": "The writer gets three kinds of scene out of one label: the insult, the watcher who suspects, and the alibi."
+  },
+  {
+   "id": "S145",
+   "section": "4. Keep the label while the strength climbs",
+   "kind": "para",
+   "text": "And in every one of them, you're in on the secret."
+  },
+  {
+   "id": "S146",
+   "section": "4. Keep the label while the strength climbs",
+   "kind": "para",
+   "text": "Each time someone looks at Quinn's watch and sees a 1, you know what they don't, and you wait for the moment they find out."
+  },
+  {
+   "id": "S147",
+   "section": "5. Let a side character flip the scene",
+   "kind": "heading",
+   "text": "5. Let a side character flip the scene"
+  },
+  {
+   "id": "S148",
+   "section": "5. Let a side character flip the scene",
+   "kind": "para",
+   "text": "Biting Layla should be a disaster."
+  },
+  {
+   "id": "S149",
+   "section": "5. Let a side character flip the scene",
+   "kind": "para",
+   "text": "She's a classmate, she's awake, and she knows."
+  },
+  {
+   "id": "S150",
+   "section": "5. Let a side character flip the scene",
+   "kind": "para",
+   "text": "Quinn spends the next episodes waiting for her to turn him in."
+  },
+  {
+   "id": "S151",
+   "section": "5. Let a side character flip the scene",
+   "kind": "para",
+   "text": "In Episode 22 she finally makes her demand."
+  },
+  {
+   "id": "S152",
+   "section": "5. Let a side character flip the scene",
+   "kind": "excerpt",
+   "text": "\"I want you to hear me out."
+  },
+  {
+   "id": "S153",
+   "section": "5. Let a side character flip the scene",
+   "kind": "excerpt",
+   "text": "I want you to make me a Vampire.\""
+  },
+  {
+   "id": "S154",
+   "section": "5. Let a side character flip the scene",
+   "kind": "excerpt",
+   "text": "Quinn was so shocked by the words that had come out of Layla's mouth that he nearly fell out of his seat."
+  },
+  {
+   "id": "S155",
+   "section": "5. Let a side character flip the scene",
+   "kind": "excerpt",
+   "text": "\"What, do you realise what you are saying right now?\""
+  },
+  {
+   "id": "S156",
+   "section": "5. Let a side character flip the scene",
+   "kind": "excerpt",
+   "text": "\"Please,\" Layla said as if she was begging him."
+  },
+  {
+   "id": "S157",
+   "section": "5. Let a side character flip the scene",
+   "kind": "excerpt",
+   "text": "\"It's a childhood dream of mine, this type of thing only happens in books or fairy tales and now I have the chance for it to happen right now.\""
+  },
+  {
+   "id": "S158",
+   "section": "5. Let a side character flip the scene",
+   "kind": "excerpt",
+   "text": "She said with her eyes lit up."
+  },
+  {
+   "id": "S159",
+   "section": "5. Let a side character flip the scene",
+   "kind": "para",
+   "text": "Episode 22"
+  },
+  {
+   "id": "S160",
+   "section": "5. Let a side character flip the scene",
+   "kind": "para",
+   "text": "The narrator's next line is a joke: \"Now Quinn realised why Layla didn't tell anyone, simply put this girl was crazy.\""
+  },
+  {
+   "id": "S161",
+   "section": "5. Let a side character flip the scene",
+   "kind": "para",
+   "text": "In three episodes, a horror scene has turned into a comedy, and a secret has turned into a partnership."
+  },
+  {
+   "id": "S162",
+   "section": "5. Let a side character flip the scene",
+   "kind": "para",
+   "text": "The person who should be the biggest threat to Quinn's secret becomes the first one to share it."
+  },
+  {
+   "id": "S163",
+   "section": "5. Let a side character flip the scene",
+   "kind": "para",
+   "text": "Later, Layla turns up with garlic and sun cream so they can test which vampire stories are true."
+  },
+  {
+   "id": "S164",
+   "section": "5. Let a side character flip the scene",
+   "kind": "para",
+   "text": "A dark story needs somewhere to breathe, and a side character who reacts the wrong way, on purpose, gives it one."
+  },
+  {
+   "id": "S165",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "heading",
+   "text": "6. Give him a way around the price, then send the bill somewhere else"
+  },
+  {
+   "id": "S166",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "Episodes 30 to 100 are where a lot of system stories sag."
+  },
+  {
+   "id": "S167",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "The hero has his power and his rules, and the writer has to find new trouble."
+  },
+  {
+   "id": "S168",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "My Vampire System finds it by giving Quinn exactly what he needs, and then charging him for it in a different currency."
+  },
+  {
+   "id": "S169",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "In Episode 50 Quinn discovers a virtual reality game the military uses for training."
+  },
+  {
+   "id": "S170",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "In Episode 53 he learns two things inside it."
+  },
+  {
+   "id": "S171",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "His system still works."
+  },
+  {
+   "id": "S172",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "And the hunger doesn't: \"Only unlike the outside world where his HP would have gone down by 1 – HP."
+  },
+  {
+   "id": "S173",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "Everything had still remained the same.\""
+  },
+  {
+   "id": "S174",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "Then he wins a match."
+  },
+  {
+   "id": "S175",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "excerpt",
+   "text": "It was unexpected but Quinn had received Exp for defeating an opponent in the game."
+  },
+  {
+   "id": "S176",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "excerpt",
+   "text": "Suddenly a large grin appeared on his face."
+  },
+  {
+   "id": "S177",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "Episode 53"
+  },
+  {
+   "id": "S178",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "There's the grin again, the same one from Episode 10."
+  },
+  {
+   "id": "S179",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "Episode 54 says out loud what it means: \"But now that Quinn was able to level up, it solved his current problem of getting stronger without the need of consuming blood.\""
+  },
+  {
+   "id": "S180",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "It looks like a free lunch."
+  },
+  {
+   "id": "S181",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "He can grow without hurting anyone."
+  },
+  {
+   "id": "S182",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "So Quinn grinds."
+  },
+  {
+   "id": "S183",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "He sets the game to match him against level 1 players and beats them one after another."
+  },
+  {
+   "id": "S184",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "And watch who's looking."
+  },
+  {
+   "id": "S185",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "Nate, a strong student from another academy, spectates."
+  },
+  {
+   "id": "S186",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "excerpt",
+   "text": "And all that he witnessed was Quinn defeating weak level ones in a matter of minutes."
+  },
+  {
+   "id": "S187",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "excerpt",
+   "text": "But it was strange, for someone as strong as him just what on earth was he doing?"
+  },
+  {
+   "id": "S188",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "excerpt",
+   "text": "When Nate thought of him, he never imagined Quinn to be the type of person to bully the weak."
+  },
+  {
+   "id": "S189",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "excerpt",
+   "text": "\"Let the grinding begin,\" Quinn said as he took down his next opponent."
+  },
+  {
+   "id": "S190",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "Episode 61"
+  },
+  {
+   "id": "S191",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "Did you catch it?"
+  },
+  {
+   "id": "S192",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "The boy who opened the show being bullied now looks, from the outside, like a bully."
+  },
+  {
+   "id": "S193",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "The writer doesn't say it's wrong."
+  },
+  {
+   "id": "S194",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "Quinn is only levelling up."
+  },
+  {
+   "id": "S195",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "But the listener feels the turn."
+  },
+  {
+   "id": "S196",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "By the end of Episode 62, one of his victims has posted a video online: \"What ability is this?"
+  },
+  {
+   "id": "S197",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "Is he a hacker?\""
+  },
+  {
+   "id": "S198",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "Forty episodes later, the man who helped build the game is still waiting for him to log in."
+  },
+  {
+   "id": "S199",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "Then the bill arrives in full."
+  },
+  {
+   "id": "S200",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "In Episode 63, Peter, Quinn's roommate, the boy he saved in Episode 10, pushes him into a red portal, the most dangerous kind."
+  },
+  {
+   "id": "S201",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "Quinn lands alone on a hostile planet, with no game, no Layla, and nobody to drink from."
+  },
+  {
+   "id": "S202",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "In Episode 75 he levels up again and gets no health back."
+  },
+  {
+   "id": "S203",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "excerpt",
+   "text": "It made him realise that although his system was like a game, it wasn't."
+  },
+  {
+   "id": "S204",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "excerpt",
+   "text": "This was real life and the next message made him realise that even more."
+  },
+  {
+   "id": "S205",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "excerpt",
+   "text": "<Your hunger grows> <You can no longer suppress your need for blood> <Your HP will decrease by -1HP every hour until you have consumed Human blood>"
+  },
+  {
+   "id": "S206",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "Episode 75"
+  },
+  {
+   "id": "S207",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "It's the same hunger message from Episode 17, and this time there's no Layla."
+  },
+  {
+   "id": "S208",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "Episode 77 ends with Quinn on the floor of an empty arena, talking to his dead parents: \"So this is how my life ends huh.\""
+  },
+  {
+   "id": "S209",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "His health hits zero, and the system answers: \"Transformation will now begin.\""
+  },
+  {
+   "id": "S210",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "He turns into a beast and kills a man."
+  },
+  {
+   "id": "S211",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "When he comes back to himself in Episode 86, he looks at the body and says one line."
+  },
+  {
+   "id": "S212",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "excerpt",
+   "text": "\"I'm really not human anymore, am I?\""
+  },
+  {
+   "id": "S213",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "excerpt",
+   "text": "Quinn wanted to get stronger to protect himself and others from the abuse of those above but now he had just killed a man, but for some reason, he didn't feel sad about it."
+  },
+  {
+   "id": "S214",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "excerpt",
+   "text": "In fact, it felt like it was just something he needed to do to survive."
+  },
+  {
+   "id": "S215",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "Episode 86"
+  },
+  {
+   "id": "S216",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "Look at the shape of this stretch."
+  },
+  {
+   "id": "S217",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "The game solved the hunger."
+  },
+  {
+   "id": "S218",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "The grinding it allowed drew attention."
+  },
+  {
+   "id": "S219",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "And the friendship the show built from Episode 10 put him in the one place where the old price came back worse than before."
+  },
+  {
+   "id": "S220",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "When you give your lead a way around the cost, make the shortcut create a debt of its own."
+  },
+  {
+   "id": "S221",
+   "section": "6. Give him a way around the price, then send the bill somewhere else",
+   "kind": "para",
+   "text": "The middle of a long series stays tense because nothing Quinn gains is ever really free."
+  },
+  {
+   "id": "S222",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "heading",
+   "text": "7. Show the listener the knife early, then let the price spread"
+  },
+  {
+   "id": "S223",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "para",
+   "text": "Peter's push in Episode 63 is a shock to Quinn."
+  },
+  {
+   "id": "S224",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "para",
+   "text": "It isn't a shock to you."
+  },
+  {
+   "id": "S225",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "para",
+   "text": "The writer showed you the setup fourteen episodes earlier."
+  },
+  {
+   "id": "S226",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "para",
+   "text": "In Episode 49, a gang of first-years corner Peter in an alley with \"another job\" for him."
+  },
+  {
+   "id": "S227",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "para",
+   "text": "He shakes his head, because \"he would never betray Vorden or Quinn again.\""
+  },
+  {
+   "id": "S228",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "para",
+   "text": "Their leader, Earl, breaks Peter's fingers, a healer fixes them, and Earl breaks them again."
+  },
+  {
+   "id": "S229",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "para",
+   "text": "\"Eventually, after an hour had passed of breaking, hurting and re healing Peter."
+  },
+  {
+   "id": "S230",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "para",
+   "text": "Peter's mind had given in.\""
+  },
+  {
+   "id": "S231",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "para",
+   "text": "From then on, every friendly scene between Quinn and Peter plays twice: once as friendship, and once as a countdown."
+  },
+  {
+   "id": "S232",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "para",
+   "text": "After the push, in Episode 83, Layla corners Peter, and he breaks down: \"I didn't want to do it, I didn't have a choice.\""
+  },
+  {
+   "id": "S233",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "para",
+   "text": "She walks away with one line: \"You always have a choice.\""
+  },
+  {
+   "id": "S234",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "para",
+   "text": "The writer pays that line off fifty episodes later."
+  },
+  {
+   "id": "S235",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "para",
+   "text": "In Episode 134, a monster called a Dalki lunges at Quinn's back during a fight, and Peter, the weakest of the group, steps in front of the blow."
+  },
+  {
+   "id": "S236",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "excerpt",
+   "text": "Bright red blood could be seen dripping onto the ground with a fist through his body."
+  },
+  {
+   "id": "S237",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "excerpt",
+   "text": "But it wasn't Quinn's body that was penetrated."
+  },
+  {
+   "id": "S238",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "excerpt",
+   "text": "The person who had been hit was Peter."
+  },
+  {
+   "id": "S239",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "excerpt",
+   "text": "\"Quinn…\""
+  },
+  {
+   "id": "S240",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "excerpt",
+   "text": "Peter said weakly, coughing out blood that filled his mouth."
+  },
+  {
+   "id": "S241",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "excerpt",
+   "text": "\"Please…Forgive... me.\""
+  },
+  {
+   "id": "S242",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "para",
+   "text": "Episode 134"
+  },
+  {
+   "id": "S243",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "para",
+   "text": "And look at Quinn's very first thought in Episode 135, before he even shouts Peter's name: \"'Look at all that wasted blood.'\" That's how far the power has taken him."
+  },
+  {
+   "id": "S244",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "para",
+   "text": "The system offers a way to save Peter: a blood ritual that would make him one of Quinn's kind."
+  },
+  {
+   "id": "S245",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "para",
+   "text": "Quinn hesitates, because Peter betrayed him, then decides: \"Surely becoming a vampire was better than dying, right?\""
+  },
+  {
+   "id": "S246",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "para",
+   "text": "Peter lives."
+  },
+  {
+   "id": "S247",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "para",
+   "text": "And the price spreads."
+  },
+  {
+   "id": "S248",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "para",
+   "text": "Peter wakes up a ghoul, and a ghoul needs human flesh."
+  },
+  {
+   "id": "S249",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "para",
+   "text": "In Episode 154, Quinn asks the system how to cure him."
+  },
+  {
+   "id": "S250",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "excerpt",
+   "text": "\"Of course there is, but you're not going to like the answer I'm about to give you.\""
+  },
+  {
+   "id": "S251",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "excerpt",
+   "text": "The system said."
+  },
+  {
+   "id": "S252",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "excerpt",
+   "text": "\"Just like yourself when you consume blood, you grow stronger, the same goes for Peter when he eats human flesh."
+  },
+  {
+   "id": "S253",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "excerpt",
+   "text": "Although for him there is a limit."
+  },
+  {
+   "id": "S254",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "excerpt",
+   "text": "Eventually, he will grow so strong that he will be able to evolve and will no longer require human flesh.\""
+  },
+  {
+   "id": "S255",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "excerpt",
+   "text": "As the system said, Quinn didn't like this answer at all."
+  },
+  {
+   "id": "S256",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "excerpt",
+   "text": "The solution to Peter no longer requiring to eat human flesh was to eat more human flesh."
+  },
+  {
+   "id": "S257",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "para",
+   "text": "Episode 154"
+  },
+  {
+   "id": "S258",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "para",
+   "text": "That last sentence is the engine of the whole show, in one line."
+  },
+  {
+   "id": "S259",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "para",
+   "text": "Quinn used his power to save a friend, and now the friend carries a bill of his own."
+  },
+  {
+   "id": "S260",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "para",
+   "text": "Once the cost of the power lands on the people your lead loves, every choice gets heavier."
+  },
+  {
+   "id": "S261",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "para",
+   "text": "Quinn can't fix this by getting stronger alone."
+  },
+  {
+   "id": "S262",
+   "section": "7. Show the listener the knife early, then let the price spread",
+   "kind": "para",
+   "text": "Peter's hunger is his responsibility now."
+  },
+  {
+   "id": "S263",
+   "section": "Reading the curve honestly",
+   "kind": "heading",
+   "text": "Reading the curve honestly"
+  },
+  {
+   "id": "S264",
+   "section": "Reading the curve honestly",
+   "kind": "para",
+   "text": "My Vampire System didn't win on its second episode."
+  },
+  {
+   "id": "S265",
+   "section": "Reading the curve honestly",
+   "kind": "para",
+   "text": "About half of the people who start it come back for Episode 2, which is below the middle of our biggest shows."
+  },
+  {
+   "id": "S266",
+   "section": "Reading the curve honestly",
+   "kind": "para",
+   "text": "Writers often assume a hit must hook everyone at once."
+  },
+  {
+   "id": "S267",
+   "section": "Reading the curve honestly",
+   "kind": "para",
+   "text": "This one didn't."
+  },
+  {
+   "id": "S268",
+   "section": "Reading the curve honestly",
+   "kind": "para",
+   "text": "What it does is keep the people it hooks."
+  },
+  {
+   "id": "S269",
+   "section": "Reading the curve honestly",
+   "kind": "para",
+   "text": "From about Episode 15 onward, almost every episode keeps at least 97 of every 100 listeners."
+  },
+  {
+   "id": "S270",
+   "section": "Reading the curve honestly",
+   "kind": "para",
+   "text": "There are no big cliffs in the first 100 episodes, not even around Episode 30, roughly five hours in, where the show turns paid."
+  },
+  {
+   "id": "S271",
+   "section": "Reading the curve honestly",
+   "kind": "para",
+   "text": "The curve can't tell us which decision did the work, and nobody can prove that."
+  },
+  {
+   "id": "S272",
+   "section": "Reading the curve honestly",
+   "kind": "para",
+   "text": "What we can see is a show that keeps giving people a reason to press play, episode after episode, at a scale no other show in our data matches."
+  },
+  {
+   "id": "S273",
+   "section": "Mistakes to avoid when you borrow this",
+   "kind": "heading",
+   "text": "Mistakes to avoid when you borrow this"
+  },
+  {
+   "id": "S274",
+   "section": "Mistakes to avoid when you borrow this",
+   "kind": "item",
+   "text": "Copying the vampires."
+  },
+  {
+   "id": "S275",
+   "section": "Mistakes to avoid when you borrow this",
+   "kind": "item",
+   "text": "The engine is a gain that costs something."
+  },
+  {
+   "id": "S276",
+   "section": "Mistakes to avoid when you borrow this",
+   "kind": "item",
+   "text": "It works with dragons, beasts, money, memories, or fame."
+  },
+  {
+   "id": "S277",
+   "section": "Mistakes to avoid when you borrow this",
+   "kind": "item",
+   "text": "Free power."
+  },
+  {
+   "id": "S278",
+   "section": "Mistakes to avoid when you borrow this",
+   "kind": "item",
+   "text": "If a new skill only solves problems, the story gets easier and listeners drift."
+  },
+  {
+   "id": "S279",
+   "section": "Mistakes to avoid when you borrow this",
+   "kind": "item",
+   "text": "Every upgrade needs a price, a new enemy, or a new person watching."
+  },
+  {
+   "id": "S280",
+   "section": "Mistakes to avoid when you borrow this",
+   "kind": "item",
+   "text": "Shortcuts with no debt."
+  },
+  {
+   "id": "S281",
+   "section": "Mistakes to avoid when you borrow this",
+   "kind": "item",
+   "text": "Quinn's game lets him skip the hunger, and it brings him a crowd of suspicious players."
+  },
+  {
+   "id": "S282",
+   "section": "Mistakes to avoid when you borrow this",
+   "kind": "item",
+   "text": "If your lead finds a way around the cost, make the way around cost something too."
+  },
+  {
+   "id": "S283",
+   "section": "Mistakes to avoid when you borrow this",
+   "kind": "item",
+   "text": "Stat screens as filler."
+  },
+  {
+   "id": "S284",
+   "section": "Mistakes to avoid when you borrow this",
+   "kind": "item",
+   "text": "Show the system's message when it changes a decision."
+  },
+  {
+   "id": "S285",
+   "section": "Mistakes to avoid when you borrow this",
+   "kind": "item",
+   "text": "Quinn's blood types matter because he has to choose who to drink from."
+  },
+  {
+   "id": "S286",
+   "section": "Mistakes to avoid when you borrow this",
+   "kind": "item",
+   "text": "A lead who waits."
+  },
+  {
+   "id": "S287",
+   "section": "Mistakes to avoid when you borrow this",
+   "kind": "item",
+   "text": "Quinn picks fights, hunts for points, and grinds."
+  },
+  {
+   "id": "S288",
+   "section": "Mistakes to avoid when you borrow this",
+   "kind": "item",
+   "text": "A lucky lead who lets the power do the work stops being interesting."
+  },
+  {
+   "id": "S289",
+   "section": "Mistakes to avoid when you borrow this",
+   "kind": "item",
+   "text": "Rules you break later."
+  },
+  {
+   "id": "S290",
+   "section": "Mistakes to avoid when you borrow this",
+   "kind": "item",
+   "text": "Once you set a rule, like the hourly health loss when Quinn goes hungry, keep it."
+  },
+  {
+   "id": "S291",
+   "section": "Mistakes to avoid when you borrow this",
+   "kind": "item",
+   "text": "Listeners are solving your puzzle, and a broken rule tells them the puzzle doesn't matter."
+  },
+  {
+   "id": "S292",
+   "section": "Mistakes to avoid when you borrow this",
+   "kind": "para",
+   "text": "Give your lead a power this week, then write down what it will cost them, and who else will end up paying."
+  }
+ ]
+}
