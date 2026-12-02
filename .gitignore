@@ -10,6 +10,8 @@ frames/
 *.opus
 *.jpg
 *.png
+# ad-hoc /article-to-video runs stay local; published examples live in samples/ (decision D33)
+runs/
 # raw third-party comment text stays local (decision D12); labels are committed
 stage0_output/comments/
 __pycache__/

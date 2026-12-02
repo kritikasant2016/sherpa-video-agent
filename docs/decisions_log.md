@@ -183,5 +183,9 @@ Each entry gives the decision, the alternatives considered, and the reason. Newe
 ### D32. How re-checks are recorded
 - Targeted re-checks write `factcheck_recheck.json`, and `scripts/stage1/merge_recheck.py` merges them into the full fact-check by ref. The previous version is kept as `factcheck_pass1.json`, and `validate.py` still requires exactly one verdict per current line.
 
+### D33. `runs/` is not committed (your decision)
+- `/article-to-video` writes to `runs/<slug>/` by default. Those are ad-hoc or test runs, such as the *Villains and rivals* run found in the folder, so `runs/` is now gitignored and stays local.
+- Published examples go to `samples/` (`--out samples`).
+
 ### D14. Contact sheets for visual review
 - FFmpeg tiles one frame per scene into 5×4 contact sheets, so I can review a whole video in 2–4 images instead of 60+ single frames.
