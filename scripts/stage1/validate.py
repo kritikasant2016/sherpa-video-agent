@@ -199,7 +199,8 @@ def check_screenplay(d):
             bad = [x for x in b.get(fld, []) if x not in ids]
             if bad:
                 rep.err(f"brief.{fld}: unknown ids {bad}")
-        if not any(kinds.get(x) in ("cta", "closing") for x in b.get("action_sources", [])):
+        has_closing = any(k in ("cta", "closing") for k in kinds.values())
+        if has_closing and not any(kinds.get(x) in ("cta", "closing") for x in b.get("action_sources", [])):
             rep.warn("brief.action does not cite the article's cta/closing sentences")
         if "sherpa" in json.dumps(sp["scenes"]).lower() and not any(kinds.get(x) == "cta" for x in b.get("action_sources", []))                 and not any("sherpa" in s["text"].lower() for s in art["sentences"]):
             rep.err("script mentions Sherpa but the article never does - an invented call to action")

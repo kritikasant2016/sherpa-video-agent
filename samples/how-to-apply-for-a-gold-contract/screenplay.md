@@ -2,9 +2,9 @@
 
 **Source article:** [How do I apply for a Gold contract?](https://sherpa.pocketfm.com/academy/earn/how-to-apply-for-a-gold-contract)  
 **Module:** earn · **Article type:** how-to  
-**Spoken words:** 527 · **Estimated runtime:** 3:45.3 at 150 wpm · **Scenes:** 12
+**Spoken words:** 535 · **Estimated runtime:** 3:46.5 at 150 wpm · **Scenes:** 12
 
-**Fact-check:** 89 lines checked, 0 flagged for human review (see [factcheck.md](factcheck.md)).
+**Fact-check:** 85 lines checked, 0 flagged for human review (see [factcheck.md](factcheck.md)).
 
 ## Scene 1 · Fifty thousand words  `0:00.0–0:12.2`
 
@@ -21,126 +21,138 @@
 > Now you're ready to apply for a Gold contract.  
 > <sub>[S004] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-**On-screen text:** “50,000 words” · “Ready for Gold”
+**On-screen text:** “50,000 words” · “Ready to apply for Gold”
 
-**Visual notes:** Fade in on dark textured background. Kinetic text '50,000 words' slams in, then a word counter ticks up beneath it. Flat cut-out writer character at a desk under a lamp: a moon crosses the window, cliffhanger cards stack up beside the laptop, coffee mugs multiply on the desk. On the turn, the counter hits 50,000 and a gold card slides in reading 'Ready for Gold'.
+**Visual notes:** Fade in on dark textured background. Kinetic text '50,000 words' slams in; a word counter ticks up beneath it. Flat cut-out writer character at a desk under a lamp: a moon crosses the window, cliffhanger cards stack up beside the laptop, coffee mugs multiply. On the turn, the counter hits 50,000 and a gold card slides in reading 'Ready to apply for Gold'.
 
-**BGM:** Fade in a warm, lightly rhythmic lo-fi bed, 15 dB under voice, low energy for the late-night beat, lifting slightly on 'ready to apply'.
+**BGM:** Fade in a warm, lightly rhythmic lo-fi bed, 15 dB under voice; low late-night energy, lifting slightly on 'ready to apply'.
 
 **SFX:** Soft paper slide as '50,000 words' lands; Single low hit on 'Now you're ready', as the gold card appears
 
 ---
 
-## Scene 2 · Five steps, and what comes after  `0:12.2–0:18.3`
+## Scene 2 · Make it count  `0:12.2–0:22.1`
 
 *Purpose:* promise
 
 **VO**
 
-> Here's how to apply in five steps, and what happens after you select Submit.  
-> <sub>[S005, S095, S142] · ✔ FAITHFUL_PARAPHRASE</sub>
+> Here's the application, screen by screen, and what happens after Submit.  
+> <sub>[S005] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-**On-screen text:** “5 steps to apply” · “Then: what happens next”
+> Editors read it alongside the story you've published, so make it count.  
+> <sub>[S009] · ✔ SUPPORTED</sub>
 
-**Visual notes:** Five numbered step cards flash on in quick succession across a paper-textured screen, then stack into a neat column with a small 'Submit' button icon and an arrow pointing to a sixth, blank card labelled 'What happens next'. Must be finished by 20 s.
+**On-screen text:** “The application, screen by screen” · “Read alongside your published story”
 
-**BGM:** Bed continues, energy steps up a notch.
+**Visual notes:** A simplified phone mock-up shows a blank form screen sliding in, with a small 'Submit' button at the bottom and a question-mark card beyond it. Then a two-box diagram: the form on the left, the writer's published story card on the right, with a generic editor character looking from one to the other. No step list or step cards here.
 
-**SFX:** One quick cascading whoosh as the five step cards flash on
+**BGM:** Bed continues; energy steps up a notch.
+
+**SFX:** —
 
 ---
 
-## Scene 3 · Can you apply?  `0:18.3–0:38.5`
+## Scene 3 · The path: Gold, then Platinum  `0:22.1–0:50.5`
+
+*Purpose:* context
+
+**VO**
+
+> First, the bigger path.  
+> <sub>[bridge] · ✔ NO_CLAIM</sub>
+
+> Stage one: Apply for Gold.  
+> <sub>[S015, S016] · ✔ FAITHFUL_PARAPHRASE</sub>
+
+> Publish fifty thousand words, and editors will review your audio series and reply within fifteen days.  
+> <sub>[S017] · ✔ SUPPORTED</sub>
+
+> Stage two: Sign a Gold contract. Apply up to three times and get editorial feedback. Once approved, Gold benefits kick in.  
+> <sub>[S018, S019, S020, S021] · ✔ SUPPORTED</sub>
+
+> Stage three: Get invited to Platinum. Keep publishing. Series with the strongest listener retention get invited to the upgraded Platinum contract.  
+> <sub>[S022, S023, S024, S025] · ✔ FAITHFUL_PARAPHRASE</sub>
+
+**On-screen text:** “The path, from Sherpa's Earnings page” · “1 Apply for Gold” · “2 Sign a Gold contract” · “3 Get invited to Platinum”
+
+**Visual notes:** A simple three-stop path diagram draws on left to right, each stop appearing only as it is named. Stop 1: a word counter at 50,000 and a small calendar marked '15 days'. Stop 2: three attempt tokens and a note icon, then a gold badge lights up. Stop 3: episode cards keep stacking while a returning-listener loop arrow grows, and an upgraded platinum card slides in. A moving marker travels along the path with each stage.
+
+**BGM:** Steady bed, 15 dB under voice.
+
+**SFX:** Click as the marker moves to each stage
+
+---
+
+## Scene 4 · Can you apply, and what editors look for  `0:50.5–1:25.8`
 
 *Purpose:* context
 
 **VO**
 
 > You can apply if your story is approved and still ongoing on Pocket FM. Completed stories can't apply.  
-> <sub>[S029, S030] · ✔ SUPPORTED</sub>
+> <sub>[S028, S029, S030] · ✔ SUPPORTED</sub>
 
-> It needs at least fifty thousand words, and it can't be signed with another platform.  
-> <sub>[S031, S032] · ✔ SUPPORTED</sub>
+> It needs at least fifty thousand words, and can't be signed elsewhere.  
+> <sub>[S031, S032] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> Each story gets three application attempts, so it pays to get the first one right.  
-> <sub>[S034] · ✔ SUPPORTED</sub>
+> Each story gets three attempts, so get the first one right.  
+> <sub>[S034] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-**On-screen text:** “Approved and still ongoing” · “At least 50,000 words” · “Not signed with another platform” · “3 attempts per story”
+> Today, editors look for listeners who keep coming back, and a strong premise in a genre Pocket FM listeners enjoy.  
+> <sub>[S035, S036, S040, S042] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-**Visual notes:** Simple checklist diagram drawn on: three boxes tick one by one as each condition is named. A small 'Completed' story card fades out with a soft cross when that line is read. Then three gold tokens appear in a row, the first one highlighted.
-
-**BGM:** Steady bed, 15 dB under voice.
-
-**SFX:** —
-
----
-
-## Scene 4 · What editors look for  `0:38.5–1:07.6`
-
-*Purpose:* context
-
-**VO**
-
-> Here's what editors look for in Gold today. It may change over time.  
-> <sub>[S036, S037] · ✔ FAITHFUL_PARAPHRASE</sub>
-
-> Listeners who keep coming back, and a strong premise in a genre Pocket FM listeners enjoy.  
-> <sub>[S040, S042] · ✔ SUPPORTED</sub>
-
-> A consistent posting cadence, and episodes that generally run eight to twelve minutes.  
+> Consistent posting, and episodes that generally run eight to twelve minutes.  
 > <sub>[S043, S044] · ✔ SUPPORTED</sub>
 
 > A story that's yours to sign, and a clean author track record.  
 > <sub>[S045, S047] · ✔ SUPPORTED</sub>
 
-> Your published story shows some of these. The form makes the case for the rest.  
-> <sub>[S048, S049] · ✔ FAITHFUL_PARAPHRASE</sub>
+**On-screen text:** “Approved and still ongoing” · “At least 50,000 words” · “Not signed with another platform” · “3 attempts per story” · “Editors' standards today, may change” · “Listeners who keep coming back” · “A strong premise in a genre Pocket FM listeners enjoy” · “Episodes generally 8 to 12 minutes”
 
-**On-screen text:** “Gold standards today, may change” · “Listeners who keep coming back” · “A strong premise, a genre listeners enjoy” · “Consistent posting cadence” · “Episodes generally 8 to 12 minutes” · “Yours to sign” · “Clean author track record”
-
-**Visual notes:** A clipboard illustration fills with icon rows as each standard is read: a returning-listener loop arrow, a genre tag, a calendar with even ticks, a clock reading 8 to 12, a pen over a signature line, a clean folder. Small 'today' stamp in the corner. On the last line, the rows split into two boxes with an arrow: 'Your published story' on the left, 'The form' on the right.
+**Visual notes:** Checklist diagram: three boxes tick one by one as each condition is named; a 'Completed' story card fades out with a soft cross. Three attempt tokens appear in a row, the first highlighted. Cut to a clipboard with a small 'today' stamp, filling with icon rows as each standard is read: a returning-listener loop arrow, a genre tag, a calendar with even ticks, a clock reading 8 to 12, a pen over a signature line, a clean folder.
 
 **BGM:** Steady bed, no change.
 
-**SFX:** —
+**SFX:** Soft paper slide as the clipboard enters
 
 ---
 
-## Scene 5 · Before you start: think trailer  `1:07.6–1:23.4`
+## Scene 5 · Before you start: think trailer  `1:25.8–1:46.8`
 
 *Purpose:* context
 
 **VO**
 
-> Write the application yourself, and avoid AI-generated content. Editors want to hear you, not a tool.  
-> <sub>[S059, S060, S061] · ✔ SUPPORTED</sub>
+> Before you start, gather your outline, your lead, and what makes your story stand out.  
+> <sub>[S050, S052, S054, S055, S056] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> Think of your application as a trailer.  
-> <sub>[S063] · ✔ SUPPORTED</sub>
+> Write it yourself, and avoid AI-generated content. Editors want to hear you, not a tool.  
+> <sub>[S059, S060, S061] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> In one minute, a busy editor should know why listeners will love your story.  
-> <sub>[S064] · ✔ SUPPORTED</sub>
+> Think of it as a trailer. In one minute, a busy editor should know why listeners will love your story.  
+> <sub>[S063, S064] · ✔ SUPPORTED</sub>
 
 **On-screen text:** “Complete this application yourself” · “Your application is a trailer” · “One minute to show why”
 
-**Visual notes:** The writer character types by hand; a small robot icon slides in and is gently pushed off-screen. Cut to a flat illustrated film-strip trailer frame containing the story card, with a one-minute timer ring sweeping round beside a generic editor character who smiles as the ring completes.
+**Visual notes:** The writer character lays three cards on the desk: outline, main character, stand-out idea. They type by hand; a small robot icon slides in and is gently pushed off-screen. Cut to a flat film-strip trailer frame holding the story card, with a one-minute timer ring sweeping round beside a generic editor character who smiles as the ring completes.
 
-**BGM:** Bed holds; brief swell to about 6 dB under in the pause before 'Think of your application as a trailer'.
+**BGM:** Bed holds; brief swell to about 6 dB under in the pause before 'Think of it as a trailer'.
 
 **SFX:** Soft whoosh as the 'trailer' text card enters
 
 ---
 
-## Scene 6 · Step 1: Select Apply for contract  `1:23.4–1:33.3`
+## Scene 6 · Step 1: Select Apply for contract  `1:46.8–1:56.8`
 
 *Purpose:* point
 
 **VO**
 
-> Step one. Open your story in Sherpa.  
+> Step one: select Apply for contract. Open your story in Sherpa.  
 > <sub>[S095, S096] · ✔ SUPPORTED</sub>
 
-> When it's eligible, the contract card shows Apply for contract. Select it to open the application.  
+> When it's eligible, the contract card shows Apply for contract. Select it.  
 > <sub>[S097, S098] · ✔ SUPPORTED</sub>
 
 **On-screen text:** “1. Select Apply for contract”
@@ -153,17 +165,14 @@
 
 ---
 
-## Scene 7 · Step 2: Check the top of the form  `1:33.3–1:43.3`
+## Scene 7 · Step 2: Check the top of the form  `1:56.8–2:06.5`
 
 *Purpose:* point
 
 **VO**
 
-> Step two. Check the top of the form.  
-> <sub>[S100] · ✔ SUPPORTED</sub>
-
-> A badge next to the title tells you which of your three attempts this is.  
-> <sub>[S102] · ✔ SUPPORTED</sub>
+> Step two: check the top of the form. The badge next to the title tells you which of your three attempts this is.  
+> <sub>[S100, S102] · ✔ SUPPORTED</sub>
 
 **On-screen text:** “2. Check the top of the form” · “1/3 APPLICATION ATTEMPT”
 
@@ -175,163 +184,130 @@
 
 ---
 
-## Scene 8 · Step 3: Fill in every field  `1:43.3–2:34.1`
+## Scene 8 · Step 3: Fill in every field  `2:06.5–2:43.4`
 
 *Purpose:* point
 
 **VO**
 
-> Step three. Fill in every field. All seven are required.  
-> <sub>[S104, S105] · ✔ SUPPORTED</sub>
+> Step three: fill in every field. All seven are required. Email: one you check often.  
+> <sub>[S104, S105, S109, S110] · ✔ SUPPORTED</sub>
 
-> Email. Use one you check often.  
-> <sub>[S109, S110] · ✔ FAITHFUL_PARAPHRASE</sub>
+> Story outline: your hook and where it goes. Who wants what, and what's at stake? Make your genre clear early.  
+> <sub>[S113, S114, S115, S116] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> Story outline. Your hook, and where the story goes.  
-> <sub>[S113, S114] · ✔ SUPPORTED</sub>
+> Main character: who your lead is, and why listeners will follow them.  
+> <sub>[S118, S119] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> Who wants what, what stands in the way, and what's at stake? Make your genre clear early.  
-> <sub>[S115, S116] · ✔ SUPPORTED</sub>
+> Book's wow factor: what makes someone tap next episode? Name the hook, twist, or promise.  
+> <sub>[S121, S122, S123] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> Main character. Who your lead is, what they want, and why listeners will follow them episode after episode.  
-> <sub>[S118, S119] · ✔ SUPPORTED</sub>
+> Release Frequency: a pace you can keep for months, not your best week.  
+> <sub>[S126, S128] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> Book's wow factor. What makes someone tap next episode? Name the hook, twist, or promise.  
-> <sub>[S121, S122, S123] · ✔ SUPPORTED</sub>
-
-> Release Frequency. Choose a pace you can keep for months, not your best week.  
-> <sub>[S126, S128] · ✔ SUPPORTED</sub>
-
-> Estimated length. How long you expect your story to run.  
-> <sub>[S129, S130] · ✔ FAITHFUL_PARAPHRASE</sub>
-
-> Posted on other platforms? Answer honestly.  
-> <sub>[S131, S133] · ✔ FAITHFUL_PARAPHRASE</sub>
-
-> If an editor can already hear the show from your outline, you've done the job.  
-> <sub>[S136] · ✔ SUPPORTED</sub>
+> Estimated length: how long you expect it to run. Other platforms? Answer honestly.  
+> <sub>[S129, S130, S131, S133] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 **On-screen text:** “3. Fill in every field” · “7 required fields” · “Who wants what? What's at stake?” · “Make your genre clear early” · “What makes someone tap "next episode"?” · “A pace you can keep for months” · “Answer honestly”
 
-**Visual notes:** Step card '3. Fill in every field'. Cut to a simplified scrolling form mock-up with seven fields, each marked with an asterisk: Email, Story outline, Main character, Book's wow factor, Release Frequency, Estimated length, Have you posted it on other platforms? Each field highlights in accent as it is named and fills with placeholder lines. Short text cards overlay key advice. Release Frequency and Estimated length show dropdowns opening; the platforms question shows Yes / No toggles. Final beat: a sound-wave icon rises from the outline field toward a generic editor character wearing headphones.
+**Visual notes:** Step card '3. Fill in every field'. Cut to a simplified scrolling form mock-up with seven fields, each marked with an asterisk: Email, Story outline, Main character, Book's wow factor, Release Frequency, Estimated length, Have you posted it on other platforms? Each field highlights in accent as it is named and fills with placeholder lines. Short text cards overlay the key advice. Release Frequency and Estimated length show dropdowns opening; the platforms question shows Yes / No options.
 
-**BGM:** Bed continues at a steady, focused energy; keep it even through the long field run.
+**BGM:** Bed continues at a steady, focused energy; keep it even through the field run.
 
 **SFX:** Paper-slide whoosh on step card 3 entrance; Light tick as each field highlights, kept very low
 
 ---
 
-## Scene 9 · Step 4: Check your answers, then select Submit  `2:34.1–2:50.1`
+## Scene 9 · Steps 4 and 5: Submit, then confirm it's in  `2:43.4–3:01.2`
 
 *Purpose:* point
 
 **VO**
 
-> Step four. Check your answers, then select Submit.  
-> <sub>[S137] · ✔ SUPPORTED</sub>
+> Step four: check your answers match your published story, then select Submit.  
+> <sub>[S137, S138, S140] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> Make sure they match the story you've published.  
-> <sub>[S138] · ✔ FAITHFUL_PARAPHRASE</sub>
+> Empty or too-short required fields get flagged in red.  
+> <sub>[S139] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> If a required field is empty or too short, the form flags it in red.  
-> <sub>[S139] · ✔ SUPPORTED</sub>
+> Step five: confirm your application is in. You'll see Application submitted. Then select Continue writing to get back to your story.  
+> <sub>[S142, S143, S144] · ✔ SUPPORTED</sub>
 
-> When everything looks right, select Submit.  
-> <sub>[S140] · ✔ SUPPORTED</sub>
+**On-screen text:** “4. Check your answers, then select Submit” · “5. Confirm your application is in” · “Application submitted”
 
-**On-screen text:** “4. Check your answers, then select Submit” · “Match your published story”
-
-**Visual notes:** Step card '4. Check your answers, then select Submit'. Cut to a two-box diagram: the form on the left, the published story card on the right, with a matching tick between them. Then the form mock-up with one empty field outlined in red, which fills in and turns neutral. A fingertip taps 'Submit'.
+**Visual notes:** Step card '4. Check your answers, then select Submit'. Cut to a two-box diagram: the form on the left, the published story card on the right, with a matching tick between them. The form mock-up shows one empty field outlined in red, which fills in and turns neutral; a fingertip taps 'Submit'. Step card '5. Confirm your application is in'. Cut to a phone mock-up reading 'Application submitted' with a 'Continue writing' button.
 
 **BGM:** Bed continues; slight lift as Submit is pressed.
 
-**SFX:** Paper-slide whoosh on step card 4 entrance; Soft tap on Submit
+**SFX:** Paper-slide whoosh on step card 4 entrance; Paper-slide whoosh on step card 5 entrance; Gentle confirmation chime on 'Application submitted'
 
 ---
 
-## Scene 10 · Step 5: Confirm your application is in, and what happens next  `2:50.1–3:19.7`
+## Scene 10 · What happens next  `3:01.2–3:35.1`
 
 *Purpose:* point
 
 **VO**
 
-> Step five. Confirm it's in. You'll see Application submitted.  
-> <sub>[S142, S143] · ✔ SUPPORTED</sub>
-
-> Reviews can take up to fifteen days. Keep publishing while you wait.  
-> <sub>[S147, S012] · ✔ SUPPORTED</sub>
-
-> Steady publishing, before and after you apply, gets more weight.  
-> <sub>[S150] · ✔ FAITHFUL_PARAPHRASE</sub>
+> Reviews can take up to fifteen days. Keep publishing: writers who publish steadily get more weight.  
+> <sub>[S145, S147, S149, S150] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > Yes or no, your editor tells you why.  
 > <sub>[S153, S154] · ✔ SUPPORTED</sub>
 
-> If it's a yes, select Sign contract.  
-> <sub>[S155, S157] · ✔ SUPPORTED</sub>
+> If it's a yes, you'll see: Congratulations, your Gold contract is ready! Then select Sign contract to review and sign it.  
+> <sub>[S155, S156, S157] · ✔ SUPPORTED</sub>
 
-> If not, select Review feedback to read your editor's note.  
-> <sub>[S160] · ✔ SUPPORTED</sub>
+> If not yet, select Review feedback, read your editor's note, make changes, and Reapply while you have attempts left.  
+> <sub>[S158, S160, S164] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> Make changes, then Reapply right away, as long as you have attempts left.  
-> <sub>[S160, S164] · ✔ FAITHFUL_PARAPHRASE</sub>
+> Fifty thousand words lets you apply, but doesn't guarantee a contract. A great application gets you there.  
+> <sub>[S166, S167, S168] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-**On-screen text:** “5. Confirm your application is in” · “Application submitted” · “Reviews can take up to 15 days” · “Keep publishing” · “Every decision comes with a note”
+**On-screen text:** “Reviews can take up to 15 days” · “Keep publishing” · “Every decision comes with a note” · “Congratulations, your Gold contract is ready!” · “A great application is what gets you there”
 
-**Visual notes:** Step card '5. Confirm your application is in'. Cut to a phone UI mock-up showing 'Application submitted'. Then a simple timeline: a calendar strip with the writer still adding episode cards along it. The timeline forks into two branches with a moving marker: the 'yes' branch ends on a mock-up card with a 'Sign contract' button; the other branch shows a 'Review feedback' button opening a note card, then a 'Reapply' button with remaining attempt tokens beside it.
+**Visual notes:** A simple timeline: a calendar strip labelled 'up to 15 days' with the writer still adding episode cards along it, and a story card reading 'Gold contract review in progress'. A note card drops in. The timeline forks into two branches with a moving marker: the 'yes' branch ends on a story-card mock-up with the congratulations line and a 'Sign contract' button; the other branch shows a 'Review feedback' button opening 'Note from the editor', then a 'Reapply' button with remaining attempt tokens beside it. Final beat: the 50,000 counter from the hook returns, and a gold card reads 'A great application is what gets you there'.
 
 **BGM:** Bed continues; brief lift on the 'yes' branch, settles back for the feedback branch.
 
-**SFX:** Paper-slide whoosh on step card 5 entrance; Gentle confirmation chime on 'Application submitted'; Click as the marker moves onto each branch
+**SFX:** Click as the marker moves onto each branch
 
 ---
 
-## Scene 11 · Recap  `3:19.7–3:38.2`
+## Scene 11 · Recap  `3:35.1–3:41.6`
 
 *Purpose:* recap
 
 **VO**
 
-> Select Apply for contract. Check the top of the form. Fill in every field.  
-> <sub>[S095, S100, S104] · ✔ SUPPORTED</sub>
+> So: Apply for contract, check the top, fill every field, submit, confirm, and keep publishing.  
+> <sub>[S095, S100, S104, S137, S142, S012] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> Check your answers, then Submit. Confirm it's in.  
-> <sub>[S137, S142] · ✔ SUPPORTED</sub>
+**On-screen text:** “1. Select Apply for contract” · “2. Check the top of the form” · “3. Fill in every field” · “4. Check your answers, then select Submit” · “5. Confirm your application is in” · “Keep publishing while you wait”
 
-> Reaching fifty thousand words means you can apply. It doesn't guarantee a contract.  
-> <sub>[S166, S167] · ✔ SUPPORTED</sub>
+**Visual notes:** All five step cards gather on one screen in a grid, each lighting up as it is named, with a small 'Keep publishing while you wait' strip underneath.
 
-> A great application is what gets you there.  
-> <sub>[S168] · ✔ SUPPORTED</sub>
-
-**On-screen text:** “1. Select Apply for contract” · “2. Check the top of the form” · “3. Fill in every field” · “4. Check your answers, then select Submit” · “5. Confirm your application is in” · “A great application gets you there”
-
-**Visual notes:** All five step cards gather on one screen in a grid, each lighting up as it is named. On the final lines the 50,000 counter from the hook returns, then the grid frames a single gold card reading 'A great application gets you there'.
-
-**BGM:** Bed's one change: a gentle lift in warmth and energy for the recap.
+**BGM:** The bed's one change: a gentle lift in warmth and energy for the recap.
 
 **SFX:** Single soft whoosh as the recap grid assembles
 
 ---
 
-## Scene 12 · Is your story at 50,000 words?  `3:38.2–3:45.3`
+## Scene 12 · Is your story at 50,000 words?  `3:41.6–3:46.5`
 
 *Purpose:* cta
 
 **VO**
 
-> Is your story at fifty thousand words?  
-> <sub>[S169] · ✔ NO_CLAIM</sub>
+> Is your story at fifty thousand words? Open it in Sherpa.  
+> <sub>[S169, S170] · ✔ SUPPORTED</sub>
 
-> Open it in Sherpa, and select Apply for contract.  
-> <sub>[S007, S170] · ✔ SUPPORTED</sub>
+**On-screen text:** “Is your story at 50,000 words?” · “Open it in Sherpa” · “When it's eligible, the contract card on your story shows Apply for contract.” · “Open Sherpa”
 
-**On-screen text:** “Is your story at 50,000 words?” · “Open it in Sherpa”
-
-**Visual notes:** Writer character from the hook closes a coffee mug lid, opens the laptop and taps 'Apply for contract' on the contract card mock-up. Final text card in accent colour, then fade to the Sherpa end card.
+**Visual notes:** The writer character from the hook opens the laptop; the contract card mock-up shows 'Apply for contract'. Final screen: the question in bold, the subtitle line beneath it, and a UI-style button labelled exactly 'Open Sherpa' in accent colour. Hold on the end card.
 
 **BGM:** Bed resolves and fades out with the end card.
 
-**SFX:** Soft paper slide on the final text card
+**SFX:** Soft paper slide as the 'Open Sherpa' button appears
 
 ---

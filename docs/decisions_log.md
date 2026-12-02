@@ -371,10 +371,20 @@ Each entry gives the decision, the alternatives considered, and the reason. Newe
 - **Warning:** a method step under 8 s.
 - **Supersedes D47's list rule** ("2–4 in depth and a fast recap"). Items may differ in depth, but none may be skipped, merged or reordered.
 
-### D51. The four other samples are being rewritten under D47–D50 (in progress)
-- How listeners find your story, How to apply for a Gold contract, My Vampire System and Outline your first 10 episodes were written before the narrative and coverage rules. All four fail the new checks:
-  - each misses at least one article section
-  - three introduce later sections before earlier ones
-  - My Vampire System (7 numbered decisions) is now planned at 4.0–4.5 min, and its 3:53 script is too short
-- **Decision:** rewrite each one with the current agent: a length plan, the viewer-and-goal brief, complete coverage in the article's order, and a fresh fact-check. Their v1 scripts are kept for comparison.
-- **Status:** in progress after the Cliffhangers v3 storyboard. Until then, their scripts in `samples/` are the pre-D47 versions.
+### D51. The four other samples rewritten under D47–D50
+- How listeners find your story, How to apply for a Gold contract, My Vampire System and Outline your first 10 episodes were written before the narrative and coverage rules, and all four failed the new checks:
+  - each missed at least one article section
+  - three introduced later sections before earlier ones
+  - My Vampire System (7 numbered decisions) needed the extended length
+- **Each was rewritten with the current agent:** a length plan, the viewer-and-goal brief, complete coverage in the article's order, and a fresh fact-check. The previous scripts are kept in each sample's `v1/` folder.
+- **Articles re-fetched first**, so closing-box buttons are captured. Every existing sentence ID was unchanged. Only Gold has buttons ("Open Sherpa", "Contract FAQ").
+- **Sherpa only where the article mentions it.** Three of the four articles never mention Sherpa, so their videos end on the article's own closing advice, with no Sherpa logo or end card. The writer rule and the validator now enforce this.
+- **Genres come from each article.** My Vampire System's article gives no genre, so it's introduced the way that article describes it, as Pocket FM's biggest show, with no "fantasy".
+
+| Sample | Length plan | Result | Fact-check |
+|---|---|---|---|
+| How listeners find your story | default | 556 words · 3:56 · all 6 units | 1 UNSURE: the approved "45 to 80 of every 100" card (D31), listed for review |
+| How to apply for a Gold contract | default | 535 words · 3:47 · all 15 units | clean |
+| My Vampire System | extended, 4.0–4.5 min | 612 words · 4:22 · all 10 units | clean after one citation fix |
+| Outline your first 10 episodes | default | 559 words · 3:58 · all 7 units | clean after two citation fixes |
+

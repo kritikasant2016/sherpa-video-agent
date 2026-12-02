@@ -1,0 +1,596 @@
+{
+ "article_slug": "how-listeners-find-your-story",
+ "title": "Who Hears Your Story? How Pocket FM Finds Your Listeners",
+ "article_type": "concept",
+ "revision": 1,
+ "scenes": [
+  {
+   "scene": 1,
+   "name": "Hook: a few dozen strangers decide",
+   "purpose": "hook",
+   "vo": [
+    {
+     "line": "Say you publish Episode 1 tonight.",
+     "sources": [
+      "S011"
+     ]
+    },
+    {
+     "line": "By tomorrow, a few dozen people have pressed play.",
+     "sources": [
+      "S012"
+     ]
+    },
+    {
+     "line": "Between them, they decide whether anyone else gets to hear it.",
+     "sources": [
+      "S013"
+     ]
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Episode 1: published tonight",
+     "sources": [
+      "S011"
+     ]
+    },
+    {
+     "text": "Does anyone else get to hear it?",
+     "sources": [
+      "S013"
+     ]
+    }
+   ],
+   "visual_notes": "Flat cut-out illustration on textured paper. Our recurring writer character taps 'publish' on a simplified phone mock-up at night. Cut to morning: a few dozen small listener silhouettes with play icons above their heads. On the last line they turn toward a large, dim crowd behind a closed gate.",
+   "bgm": "Fade in from silence. Near-silent, warm ambient pad, about 20 dB under the voice. Low energy.",
+   "sfx": [
+    "Single soft low hit as the listeners turn toward the gate on 'whether anyone else gets to hear it'"
+   ]
+  },
+  {
+   "scene": 2,
+   "name": "Promise",
+   "purpose": "promise",
+   "vo": [
+    {
+     "line": "Here's how Pocket FM decides who hears your series, and what you can do about it.",
+     "sources": [
+      "S001"
+     ]
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Who hears your series, and why",
+     "sources": [
+      "S001"
+     ]
+    }
+   ],
+   "visual_notes": "Full-screen text card, bold condensed sans, white on dark textured background, with a small orange-red ear icon. Hold at least 2 s.",
+   "bgm": "Same pad, unchanged.",
+   "sfx": []
+  },
+  {
+   "scene": 3,
+   "name": "Not everyone at once",
+   "purpose": "context",
+   "vo": [
+    {
+     "line": "Your series doesn't go out to everyone at once.",
+     "sources": [
+      "S015"
+     ]
+    },
+    {
+     "line": "It goes to a small group first, and that group's listening decides who hears it next.",
+     "sources": [
+      "S016"
+     ]
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Not everyone at once",
+     "sources": [
+      "S015"
+     ]
+    },
+    {
+     "text": "A small group first",
+     "sources": [
+      "S016"
+     ]
+    }
+   ],
+   "visual_notes": "Misbelief vs reality. Left: a megaphone blasting the series cover shape to a huge crowd, then a red strike-through. Right: a small ring of listeners around the writer's story, drawn as a campfire prop. This small ring becomes the centre of the diagram that builds over the next scenes.",
+   "bgm": "Pad continues, slight lift in warmth.",
+   "sfx": []
+  },
+  {
+   "scene": 4,
+   "name": "Mechanism 1: read, pick, show a small group",
+   "purpose": "point",
+   "vo": [
+    {
+     "line": "Pocket FM's recommendation system works in steps, and it repeats them as your series grows.",
+     "sources": [
+      "S019"
+     ]
+    },
+    {
+     "line": "It reads your title, description, genre and story, and works out what your series is.",
+     "sources": [
+      "S020",
+      "S021"
+     ]
+    },
+    {
+     "line": "Then it picks the listeners most likely to enjoy it, and shows your series to a small group first.",
+     "sources": [
+      "S022",
+      "S023",
+      "S024",
+      "S025"
+     ]
+    },
+    {
+     "line": "It waits for at least 30 to 40 people to start listening.",
+     "sources": [
+      "S026"
+     ]
+    },
+    {
+     "line": "Until then, it doesn't have enough to judge.",
+     "sources": [
+      "S027"
+     ]
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Reads what you gave it",
+     "sources": [
+      "S021"
+     ]
+    },
+    {
+     "text": "Picks likely listeners",
+     "sources": [
+      "S023"
+     ]
+    },
+    {
+     "text": "At least 30 to 40 listeners",
+     "sources": [
+      "S026"
+     ]
+    }
+   ],
+   "visual_notes": "Loop diagram draws on: a circular arrow with stations. The system is drawn as a friendly librarian prop with a magnifying glass reading four cards labelled title, description, genre, story. It hands the story to a small cluster of listeners. A counter fills slowly toward '30 to 40', with a small 'not enough to judge yet' scale tilting until it fills.",
+   "bgm": "Pad continues, steady.",
+   "sfx": []
+  },
+  {
+   "scene": 5,
+   "name": "Mechanism 2: watch, then widen the circle",
+   "purpose": "point",
+   "vo": [
+    {
+     "line": "Then it watches who presses play on the next episode, and who stops.",
+     "sources": [
+      "S028",
+      "S029"
+     ]
+    },
+    {
+     "line": "If they keep going, it widens the circle to more people like them.",
+     "sources": [
+      "S030",
+      "S031"
+     ]
+    },
+    {
+     "line": "30 to 40 becomes 100, then 300, then 1,000, and so on.",
+     "sources": [
+      "S032"
+     ]
+    },
+    {
+     "line": "Each time, it starts again with the bigger group, and asks one thing.",
+     "sources": [
+      "S033",
+      "S036"
+     ]
+    },
+    {
+     "line": "Did the people who heard it want more?",
+     "sources": [
+      "S036"
+     ]
+    },
+    {
+     "line": "Each circle of listeners earns you the next one.",
+     "sources": [
+      "S034"
+     ]
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "30 to 40 → 100 → 300 → 1,000…",
+     "sources": [
+      "S032"
+     ]
+    },
+    {
+     "text": "Did they want more?",
+     "sources": [
+      "S036"
+     ]
+    },
+    {
+     "text": "Each circle earns the next",
+     "sources": [
+      "S034"
+     ]
+    }
+   ],
+   "visual_notes": "In the small ring, some listeners tap a 'next episode' arrow, others drift off. Concentric rings ripple outward from the writer, each ring labelled as the VO reads the numbers, ending with an open ellipsis ring. The loop arrow from scene 4 goes round once more. Final hold: the question as a text card.",
+   "bgm": "Pad gains a gentle pulse as the rings expand, then settles.",
+   "sfx": [
+    "Soft paper-slide whoosh as the rings ripple outward on '30 to 40 becomes 100'"
+   ]
+  },
+  {
+   "scene": 6,
+   "name": "Mechanism 3: who is in your first group",
+   "purpose": "point",
+   "vo": [
+    {
+     "line": "Your title, cover, description and genre decide who's in that first group.",
+     "sources": [
+      "S006"
+     ]
+    },
+    {
+     "line": "The system can only find the right people if you tell it, clearly, what your series is.",
+     "sources": [
+      "S038"
+     ]
+    },
+    {
+     "line": "Choose the genre your first episodes deliver.",
+     "sources": [
+      "S042"
+     ]
+    },
+    {
+     "line": "A romance with a magic twist in Episode 40 is a romance until Episode 40.",
+     "sources": [
+      "S043"
+     ]
+    },
+    {
+     "line": "And your cover has to tell listeners the genre at a glance.",
+     "sources": [
+      "S050",
+      "S051"
+     ]
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Title · Cover · Description · Genre",
+     "sources": [
+      "S006"
+     ]
+    },
+    {
+     "text": "Genre = what your first episodes deliver",
+     "sources": [
+      "S042"
+     ]
+    },
+    {
+     "text": "Genre at a glance",
+     "sources": [
+      "S051"
+     ]
+    }
+   ],
+   "visual_notes": "The writer holds up four signposts pointing to the small inner ring. A bookshelf prop: the series slides onto a 'romance' shelf; a tiny 'magic' sparkle appears far down a timeline at Episode 40, while the shelf label stays 'romance'. Last beat: a small square cover on a simplified phone grid, with a clear genre icon.",
+   "bgm": "Pad continues, steady.",
+   "sfx": []
+  },
+  {
+   "scene": 7,
+   "name": "Example: the bigger-genre trap",
+   "purpose": "example",
+   "vo": [
+    {
+     "line": "Here's the trap.",
+     "sources": [
+      "S052"
+     ]
+    },
+    {
+     "line": "Picking a bigger genre does reach more people. But they're the wrong people.",
+     "sources": [
+      "S053"
+     ]
+    },
+    {
+     "line": "A fantasy fan who presses play on a contract-marriage romance stops after one episode.",
+     "sources": [
+      "S054"
+     ]
+    },
+    {
+     "line": "To the system, that looks like your story didn't hold listeners.",
+     "sources": [
+      "S055"
+     ]
+    },
+    {
+     "line": "The wrong first group can stop a good series before the right listeners ever see it.",
+     "sources": [
+      "S056"
+     ]
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Bigger genre, wrong people",
+     "sources": [
+      "S053"
+     ]
+    },
+    {
+     "text": "Looks like: didn't hold listeners",
+     "sources": [
+      "S055"
+     ]
+    }
+   ],
+   "visual_notes": "A listener with a dragon badge presses play on a card marked 'contract-marriage romance', then walks away after one episode tile. The system librarian notes a red down-arrow. The inner ring stops expanding; outside it, faint listeners holding romance hearts never see the series.",
+   "bgm": "Pad dips slightly darker and quieter for this scene.",
+   "sfx": [
+    "Gentle muted thud as the inner ring stops expanding"
+   ]
+  },
+  {
+   "scene": 8,
+   "name": "Mechanism 4: the drop from Episode 1 to Episode 2",
+   "purpose": "point",
+   "vo": [
+    {
+     "line": "In every one of Pocket FM's biggest shows, the biggest drop is between Episode 1 and Episode 2.",
+     "sources": [
+      "S059"
+     ]
+    },
+    {
+     "line": "Look at shows that have earned more than a million dollars.",
+     "sources": [
+      "S060"
+     ]
+    },
+    {
+     "line": "Somewhere between about 45 and 80 of every 100 Episode 1 listeners press play on Episode 2.",
+     "sources": [
+      "S060"
+     ]
+    },
+    {
+     "line": "That gap is the difference between a circle that widens fast and one that widens slowly.",
+     "sources": [
+      "S061"
+     ]
+    },
+    {
+     "line": "So the early episodes are where your series earns its next audience.",
+     "sources": [
+      "S063"
+     ]
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Biggest drop: Episode 1 → Episode 2",
+     "sources": [
+      "S059"
+     ]
+    },
+    {
+     "text": "About 45 to 80 of every 100 press play on Episode 2",
+     "sources": [
+      "S060"
+     ]
+    },
+    {
+     "text": "Early episodes earn your next audience",
+     "sources": [
+      "S063"
+     ]
+    }
+   ],
+   "visual_notes": "Simple step-down chart: a tall bar for Episode 1, a clear step to Episode 2, then a nearly flat line. A shaded band marks 'about 45 to 80 of 100' at Episode 2. Beside it, two rings: one expanding fast, one slowly, tied to the top and bottom of the band.",
+   "bgm": "Pad returns to its warm level.",
+   "sfx": []
+  },
+  {
+   "scene": 9,
+   "name": "What it means for you",
+   "purpose": "point",
+   "vo": [
+    {
+     "line": "End Episode 1 on something a listener has to resolve.",
+     "sources": [
+      "S065"
+     ]
+    },
+    {
+     "line": "A question, a threat, a choice, a reveal.",
+     "sources": [
+      "S066"
+     ]
+    },
+    {
+     "line": "Get to your story's promise fast.",
+     "sources": [
+      "S068"
+     ]
+    },
+    {
+     "line": "If it's about revenge, the betrayal belongs in the opening episodes, not Episode 15.",
+     "sources": [
+      "S069"
+     ]
+    },
+    {
+     "line": "Keep the first ten episodes tight. That's when the system decides how far to widen the circle.",
+     "sources": [
+      "S070",
+      "S071"
+     ]
+    },
+    {
+     "line": "Then keep publishing. Visibility depends on new episodes arriving.",
+     "sources": [
+      "S078",
+      "S008"
+     ]
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "End Episode 1 unresolved",
+     "sources": [
+      "S065"
+     ]
+    },
+    {
+     "text": "Promise fast",
+     "sources": [
+      "S068"
+     ]
+    },
+    {
+     "text": "First ten episodes: tight",
+     "sources": [
+      "S070"
+     ]
+    },
+    {
+     "text": "Keep publishing",
+     "sources": [
+      "S078"
+     ]
+    }
+   ],
+   "visual_notes": "The writer at a desk. Episode 1 tile ends on four small icons: question mark, warning sign, fork in a road, opened curtain. A timeline shows a 'betrayal' dagger icon sliding from Episode 15 back to the opening episodes. Ten episode tiles snap close together. Last beat: new episode tiles keep arriving on a calendar, and the rings glow.",
+   "bgm": "Pad lifts slightly in energy as the advice lands.",
+   "sfx": []
+  },
+  {
+   "scene": 10,
+   "name": "Recap",
+   "purpose": "recap",
+   "vo": [
+    {
+     "line": "So, a small group hears your series first.",
+     "sources": [
+      "S016"
+     ]
+    },
+    {
+     "line": "Your title, cover, description and genre decide who's in it.",
+     "sources": [
+      "S006"
+     ]
+    },
+    {
+     "line": "Your first episodes decide whether there's a second group.",
+     "sources": [
+      "S007"
+     ]
+    },
+    {
+     "line": "To reach more people, give the ones who found you a reason to keep going.",
+     "sources": [
+      "S101"
+     ]
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Small group first",
+     "sources": [
+      "S016"
+     ]
+    },
+    {
+     "text": "Packaging picks the group",
+     "sources": [
+      "S006"
+     ]
+    },
+    {
+     "text": "First episodes earn the next circle",
+     "sources": [
+      "S007"
+     ]
+    },
+    {
+     "text": "Give them a reason to keep going",
+     "sources": [
+      "S101"
+     ]
+    }
+   ],
+   "visual_notes": "The full ring diagram from scenes 3 to 9 on one screen. Each recap line lights one part: inner ring, the four signposts, the Episode 1 to 2 step, then the outer rings expanding.",
+   "bgm": "Pad swells gently to about 6 dB under in the pauses between lines.",
+   "sfx": [
+    "Soft paper slide as the full diagram assembles"
+   ]
+  },
+  {
+   "scene": 11,
+   "name": "Call to action: read it as a stranger",
+   "purpose": "cta",
+   "vo": [
+    {
+     "line": "Before you publish your next series, read your title, cover and description as a stranger would.",
+     "sources": [
+      "S102"
+     ]
+    },
+    {
+     "line": "Ask whether they promise the same story your first episode delivers.",
+     "sources": [
+      "S102"
+     ]
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Read it as a stranger would",
+     "sources": [
+      "S102"
+     ]
+    },
+    {
+     "text": "Same promise as Episode 1?",
+     "sources": [
+      "S102"
+     ]
+    }
+   ],
+   "visual_notes": "A generic stranger character picks up the writer's title, cover and description cards and holds them next to an Episode 1 tile; a dotted line checks they match. End on a full-screen text card, then Sherpa end slate.",
+   "bgm": "Pad resolves and fades out at the end.",
+   "sfx": []
+  }
+ ]
+}

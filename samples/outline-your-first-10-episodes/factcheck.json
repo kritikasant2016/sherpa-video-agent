@@ -1,95 +1,1040 @@
 {
-  "article_slug": "outline-your-first-10-episodes",
-  "target": "screenplay",
-  "pass": 1,
-  "items": [
-    {"ref": "s1.vo1", "text": "Picture your Episode four and Episode eight changing places.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S184"], "cited_ids_ok": true, "note": "Recasts S184's Episodes 4 and 8 swap as an imagined scenario. Nothing added."},
-    {"ref": "s1.vo2", "text": "If nothing breaks, your story isn't building.", "verdict": "SUPPORTED", "evidence": ["S184"], "cited_ids_ok": true, "note": "Matches S184's 'nothing breaks, the story isn't building'."},
-    {"ref": "s1.vo3", "text": "Plan your first ten episodes as a chain. Each one should cause the next.", "verdict": "SUPPORTED", "evidence": ["S003", "S004"], "cited_ids_ok": true, "note": "Near-verbatim S003 and S004."},
-    {"ref": "s1.txt1", "text": "EP 4 ⇄ EP 8", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S184"], "cited_ids_ok": true, "note": "Label for S184's swap of Episodes 4 and 8."},
-    {"ref": "s1.txt2", "text": "Nothing breaks?", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S184"], "cited_ids_ok": true, "note": "Fragment of S184's swap test."},
-    {"ref": "s1.txt3", "text": "Each episode causes the next", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S004"], "cited_ids_ok": true, "note": "Drops S004's 'should'. Acceptable as a principle caption beside the VO, which keeps 'should'."},
-    {"ref": "s2.vo1", "text": "Five steps, so every episode makes the next one necessary.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S036", "S001"], "cited_ids_ok": true, "note": "Combines the five-steps heading (S036) with the subtitle's aim (S001)."},
-    {"ref": "s2.txt1", "text": "1. Write your promise", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S037"], "cited_ids_ok": true, "note": "Shortened S037 (drops 'in one line')."},
-    {"ref": "s2.txt2", "text": "2. Pick your engine", "verdict": "SUPPORTED", "evidence": ["S041"], "cited_ids_ok": true, "note": "Verbatim S041."},
-    {"ref": "s2.txt3", "text": "3. Give each episode four lines", "verdict": "SUPPORTED", "evidence": ["S045"], "cited_ids_ok": true, "note": "Verbatim S045."},
-    {"ref": "s2.txt4", "text": "4. Split what the lead knows from what the listener knows", "verdict": "SUPPORTED", "evidence": ["S049"], "cited_ids_ok": true, "note": "Verbatim S049."},
-    {"ref": "s2.txt5", "text": "5. Test the chain", "verdict": "SUPPORTED", "evidence": ["S052"], "cited_ids_ok": true, "note": "Verbatim S052."},
-    {"ref": "s3.vo1", "text": "A ten-episode outline is a short plan for your opening stretch.", "verdict": "SUPPORTED", "evidence": ["S027", "S028"], "cited_ids_ok": true, "note": "S028 says this directly."},
-    {"ref": "s3.vo2", "text": "A few lines per episode: what changes, and what the listener is left wanting.", "verdict": "SUPPORTED", "evidence": ["S028"], "cited_ids_ok": true, "note": "Near-verbatim S028."},
-    {"ref": "s3.vo3", "text": "Why ten? A new listener spends this stretch deciding whether the show is theirs.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S031", "S032"], "cited_ids_ok": true, "note": "Drops S032's reason (most top shows are free for the first hours), but the claim itself is unchanged."},
-    {"ref": "s3.vo4", "text": "Each episode has to give them a fresh reason to stay.", "verdict": "SUPPORTED", "evidence": ["S034"], "cited_ids_ok": true, "note": "Near-verbatim S034."},
-    {"ref": "s3.txt1", "text": "What changes · What the listener is left wanting", "verdict": "SUPPORTED", "evidence": ["S028"], "cited_ids_ok": true, "note": "The two elements named in S028."},
-    {"ref": "s3.txt2", "text": "Why 10?", "verdict": "SUPPORTED", "evidence": ["S031"], "cited_ids_ok": true, "note": "Verbatim S031."},
-    {"ref": "s3.txt3", "text": "A fresh reason to stay", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S034"], "cited_ids_ok": true, "note": "Fragment of S034."},
-    {"ref": "s4.vo1", "text": "Step one. Write your promise in one line. What does the title tell the listener they'll get?", "verdict": "SUPPORTED", "evidence": ["S037", "S038"], "cited_ids_ok": true, "note": "Verbatim S037 and S038."},
-    {"ref": "s4.vo2", "text": "For Twists of Love and Revenge: a betrayed woman who marries her ex's cousin to get back at him.", "verdict": "SUPPORTED", "evidence": ["S039", "S020"], "cited_ids_ok": true, "note": "S039 gives the promise. S020 gives the full title, which S039 shortens to 'Twists'."},
-    {"ref": "s4.vo3", "text": "Every episode in the plan should move that promise forward.", "verdict": "SUPPORTED", "evidence": ["S040"], "cited_ids_ok": true, "note": "Verbatim S040."},
-    {"ref": "s4.txt1", "text": "1. Write your promise in one line", "verdict": "SUPPORTED", "evidence": ["S037"], "cited_ids_ok": true, "note": "Verbatim S037."},
-    {"ref": "s4.txt2", "text": "A betrayed woman who marries her ex's cousin to get back at him", "verdict": "SUPPORTED", "evidence": ["S039"], "cited_ids_ok": true, "note": "Verbatim S039."},
-    {"ref": "s4.txt3", "text": "TWISTS OF LOVE & REVENGE", "verdict": "SUPPORTED", "evidence": ["S039", "S020"], "cited_ids_ok": true, "note": "Correct show attribution. The full title appears in S020; S039 uses the short name."},
-    {"ref": "s5.vo1", "text": "Step two. Pick your engine.", "verdict": "SUPPORTED", "evidence": ["S041"], "cited_ids_ok": true, "note": "Verbatim S041."},
-    {"ref": "s5.vo2", "text": "The two most common engines on Pocket FM? A big event the story is heading for, or a ladder of small gains.", "verdict": "SUPPORTED", "evidence": ["S043"], "cited_ids_ok": true, "note": "Matches S043."},
-    {"ref": "s5.vo3", "text": "A big event suits romance, drama, and revenge.", "verdict": "SUPPORTED", "evidence": ["S173"], "cited_ids_ok": true, "note": "Verbatim S173."},
-    {"ref": "s5.vo4", "text": "From Twists, Episode three:", "verdict": "SUPPORTED", "evidence": ["S019"], "cited_ids_ok": true, "note": "S019 attributes the quote to Twists, Episode 3."},
-    {"ref": "s5.vo5", "text": "\"If you really want to marry me,\" he said coldly, \"come to the County Clerk's office the moment it opens.\"", "verdict": "SUPPORTED", "evidence": ["S017"], "cited_ids_ok": true, "note": "Matches the S017 excerpt exactly."},
-    {"ref": "s5.vo6", "text": "It sets a time and a place, so the next three episodes all point at a single door.", "verdict": "SUPPORTED", "evidence": ["S022"], "cited_ids_ok": true, "note": "S022, shortened."},
-    {"ref": "s5.vo7", "text": "Choose one moment the listener can't wait for, and place it inside your first ten episodes. Point every earlier episode at it.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S174", "S176"], "cited_ids_ok": true, "note": "S174 and S176 with the examples and the 'plant secrets' clause dropped. Meaning kept."},
-    {"ref": "s5.txt1", "text": "2. Pick your engine", "verdict": "SUPPORTED", "evidence": ["S041"], "cited_ids_ok": true, "note": "Verbatim S041."},
-    {"ref": "s5.txt2", "text": "Big event · Ladder of small gains", "verdict": "SUPPORTED", "evidence": ["S043"], "cited_ids_ok": true, "note": "The two engines named in S043."},
-    {"ref": "s5.txt3", "text": "Romance · Drama · Revenge", "verdict": "SUPPORTED", "evidence": ["S173"], "cited_ids_ok": true, "note": "The genres listed in S173."},
-    {"ref": "s5.txt4", "text": "\"If you really want to marry me,\" he said coldly, \"come to the County Clerk's office the moment it opens.\"", "verdict": "SUPPORTED", "evidence": ["S017"], "cited_ids_ok": true, "note": "Matches the S017 excerpt exactly."},
-    {"ref": "s5.txt5", "text": "TWISTS OF LOVE & REVENGE · EPISODE 3 · ROMANTASY", "verdict": "SUPPORTED", "evidence": ["S019"], "cited_ids_ok": true, "note": "Matches the S019 attribution line."},
-    {"ref": "s5.txt6", "text": "A time and a place", "verdict": "SUPPORTED", "evidence": ["S022"], "cited_ids_ok": true, "note": "Phrase taken from S022."},
-    {"ref": "s6.vo1", "text": "A ladder of gains suits system fantasy, beast tamers, and any story about getting stronger.", "verdict": "SUPPORTED", "evidence": ["S177"], "cited_ids_ok": true, "note": "Verbatim S177."},
-    {"ref": "s6.vo2", "text": "In First Legendary Beast Master, Karl is working out a power nobody can identify.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S132", "S133"], "cited_ids_ok": true, "note": "Merges S132 (a power nobody can identify) and S133 (Karl working out what he is)."},
-    {"ref": "s6.vo3", "text": "Each episode answers one small question about his power and opens another.", "verdict": "SUPPORTED", "evidence": ["S161"], "cited_ids_ok": true, "note": "Near-verbatim S161."},
-    {"ref": "s6.vo4", "text": "Plan one gain per episode: a skill, a clue, a level, a win. And make each gain point at the next.", "verdict": "SUPPORTED", "evidence": ["S165", "S166"], "cited_ids_ok": true, "note": "Near-verbatim S165 and S166."},
-    {"ref": "s6.txt1", "text": "System fantasy · Beast tamers · Getting stronger", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S177"], "cited_ids_ok": true, "note": "Compresses the S177 list."},
-    {"ref": "s6.txt2", "text": "FIRST LEGENDARY BEAST MASTER", "verdict": "SUPPORTED", "evidence": ["S130"], "cited_ids_ok": true, "note": "Show title as given in S130."},
-    {"ref": "s6.txt3", "text": "A skill · A clue · A level · A win", "verdict": "SUPPORTED", "evidence": ["S165"], "cited_ids_ok": true, "note": "The four gain types in S165."},
-    {"ref": "s7.vo1", "text": "Step three. Give each episode four lines.", "verdict": "SUPPORTED", "evidence": ["S045"], "cited_ids_ok": true, "note": "Verbatim S045."},
-    {"ref": "s7.vo2", "text": "The lead's goal. What stands in the way. What changes by the end. And the question left open.", "verdict": "SUPPORTED", "evidence": ["S046"], "cited_ids_ok": true, "note": "Verbatim S046."},
-    {"ref": "s7.vo3", "text": "The change line is the one writers skip most.", "verdict": "SUPPORTED", "evidence": ["S047"], "cited_ids_ok": true, "note": "Verbatim S047."},
-    {"ref": "s7.vo4", "text": "A character can argue for a whole episode and end exactly where they started.", "verdict": "SUPPORTED", "evidence": ["S048"], "cited_ids_ok": true, "note": "Verbatim S048."},
-    {"ref": "s7.txt1", "text": "3. Give each episode four lines", "verdict": "SUPPORTED", "evidence": ["S045"], "cited_ids_ok": true, "note": "Verbatim S045."},
-    {"ref": "s7.txt2", "text": "Goal", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S046"], "cited_ids_ok": true, "note": "Short label for S046's 'the lead's goal'."},
-    {"ref": "s7.txt3", "text": "What stands in the way", "verdict": "SUPPORTED", "evidence": ["S046"], "cited_ids_ok": true, "note": "Verbatim from S046."},
-    {"ref": "s7.txt4", "text": "What changes by the end", "verdict": "SUPPORTED", "evidence": ["S046"], "cited_ids_ok": true, "note": "Verbatim from S046."},
-    {"ref": "s7.txt5", "text": "Question left open", "verdict": "SUPPORTED", "evidence": ["S046"], "cited_ids_ok": true, "note": "Verbatim from S046."},
-    {"ref": "s7.txt6", "text": "Skipped most", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S047"], "cited_ids_ok": true, "note": "Tag compressing S047, attached to the change line in the visuals."},
-    {"ref": "s8.vo1", "text": "Step four. Split what the lead knows from what the listener knows.", "verdict": "SUPPORTED", "evidence": ["S049"], "cited_ids_ok": true, "note": "Verbatim S049."},
-    {"ref": "s8.vo2", "text": "Add a note when the listener learns something the lead doesn't.", "verdict": "SUPPORTED", "evidence": ["S050"], "cited_ids_ok": true, "note": "Verbatim S050."},
-    {"ref": "s8.vo3", "text": "By Episode five of Twists, the listener knows three things Susan doesn't.", "verdict": "SUPPORTED", "evidence": ["S119"], "cited_ids_ok": true, "note": "S119 states this. Episode number and count are correct."},
-    {"ref": "s8.vo4", "text": "Those notes are what make the slower episodes tense.", "verdict": "SUPPORTED", "evidence": ["S051"], "cited_ids_ok": true, "note": "Verbatim S051."},
-    {"ref": "s8.txt1", "text": "4. Split what the lead knows from what the listener knows", "verdict": "SUPPORTED", "evidence": ["S049"], "cited_ids_ok": true, "note": "Verbatim S049."},
-    {"ref": "s8.txt2", "text": "Lead knows | Listener knows", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S049", "S007"], "cited_ids_ok": true, "note": "Column headers from S049 and S007."},
-    {"ref": "s8.txt3", "text": "Her parents are using her", "verdict": "SUPPORTED", "evidence": ["S120"], "cited_ids_ok": true, "note": "Verbatim S120."},
-    {"ref": "s8.txt4", "text": "Her husband-to-be is far richer than anyone thinks", "verdict": "SUPPORTED", "evidence": ["S121"], "cited_ids_ok": true, "note": "Verbatim S121."},
-    {"ref": "s8.txt5", "text": "Her family's company depends on whether she makes it in time", "verdict": "SUPPORTED", "evidence": ["S122"], "cited_ids_ok": true, "note": "Verbatim S122."},
-    {"ref": "s9.vo1", "text": "Step five. Test the chain. Read only your change lines, top to bottom.", "verdict": "SUPPORTED", "evidence": ["S052", "S053"], "cited_ids_ok": true, "note": "Verbatim S052 and S053."},
-    {"ref": "s9.vo2", "text": "Does each one cause the next?", "verdict": "SUPPORTED", "evidence": ["S054"], "cited_ids_ok": true, "note": "Verbatim S054."},
-    {"ref": "s9.vo3", "text": "If you can swap two episodes and nothing breaks, find what one causes in the other.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S006", "S184", "S185"], "cited_ids_ok": true, "note": "Joins S006's swap condition to S185's fix. S184/S185 pair them the same way."},
-    {"ref": "s9.vo4", "text": "Then read only your questions. If they're all \"who just walked in?\", vary them.", "verdict": "SUPPORTED", "evidence": ["S055", "S056"], "cited_ids_ok": true, "note": "Verbatim S055 and S056."},
-    {"ref": "s9.txt1", "text": "5. Test the chain", "verdict": "SUPPORTED", "evidence": ["S052"], "cited_ids_ok": true, "note": "Verbatim S052."},
-    {"ref": "s9.txt2", "text": "Does each one cause the next?", "verdict": "SUPPORTED", "evidence": ["S054"], "cited_ids_ok": true, "note": "Verbatim S054."},
-    {"ref": "s9.txt3", "text": "\"Who just walked in?\"", "verdict": "SUPPORTED", "evidence": ["S056"], "cited_ids_ok": true, "note": "Quoted question from S056, only capitalised."},
-    {"ref": "s10.vo1", "text": "Two more traps. Ten versions of the premise. Each episode needs something new to happen.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S179", "S180", "S182"], "cited_ids_ok": true, "note": "'Traps' reframes 'Mistakes to avoid'. The article lists five; presenting two more of them is accurate."},
-    {"ref": "s10.vo2", "text": "And saving every answer. A listener who learns nothing for ten episodes stops trusting you.", "verdict": "SUPPORTED", "evidence": ["S186", "S187"], "cited_ids_ok": true, "note": "Verbatim S186 and S187."},
-    {"ref": "s10.vo3", "text": "When your big event lands, the next problem should already be on its way.", "verdict": "SUPPORTED", "evidence": ["S128"], "cited_ids_ok": true, "note": "Verbatim S128."},
-    {"ref": "s10.txt1", "text": "Ten versions of the premise", "verdict": "SUPPORTED", "evidence": ["S180"], "cited_ids_ok": true, "note": "Verbatim S180."},
-    {"ref": "s10.txt2", "text": "Saving every answer", "verdict": "SUPPORTED", "evidence": ["S186"], "cited_ids_ok": true, "note": "Verbatim S186."},
-    {"ref": "s10.txt3", "text": "Next problem already on its way", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S128"], "cited_ids_ok": true, "note": "Compresses S128."},
-    {"ref": "s11.vo1", "text": "Write your promise. Pick your engine. Give each episode four lines.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S037", "S041", "S045"], "cited_ids_ok": true, "note": "Recap of steps 1 to 3. Drops 'in one line' from step 1."},
-    {"ref": "s11.vo2", "text": "Split what the lead and the listener know. Then test the chain.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S049", "S052"], "cited_ids_ok": true, "note": "Compressed recap of steps 4 and 5."},
-    {"ref": "s11.txt1", "text": "1. Write your promise", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S037"], "cited_ids_ok": true, "note": "Shortened S037."},
-    {"ref": "s11.txt2", "text": "2. Pick your engine", "verdict": "SUPPORTED", "evidence": ["S041"], "cited_ids_ok": true, "note": "Verbatim S041."},
-    {"ref": "s11.txt3", "text": "3. Give each episode four lines", "verdict": "SUPPORTED", "evidence": ["S045"], "cited_ids_ok": true, "note": "Verbatim S045."},
-    {"ref": "s11.txt4", "text": "4. Split what the lead knows from what the listener knows", "verdict": "SUPPORTED", "evidence": ["S049"], "cited_ids_ok": true, "note": "Verbatim S049."},
-    {"ref": "s11.txt5", "text": "5. Test the chain", "verdict": "SUPPORTED", "evidence": ["S052"], "cited_ids_ok": true, "note": "Verbatim S052."},
-    {"ref": "s12.vo1", "text": "Try it before you write your next episode. Fill in the change column for Episodes one to ten.", "verdict": "SUPPORTED", "evidence": ["S195", "S196"], "cited_ids_ok": true, "note": "Verbatim S195 and the first half of S196."},
-    {"ref": "s12.vo2", "text": "Then read it top to bottom, and check that each line causes the next.", "verdict": "SUPPORTED", "evidence": ["S196"], "cited_ids_ok": true, "note": "Verbatim second half of S196."},
-    {"ref": "s12.txt1", "text": "Try it before your next episode", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S195"], "cited_ids_ok": true, "note": "Shortened S195."},
-    {"ref": "s12.txt2", "text": "Fill in the change column: Episodes 1–10", "verdict": "SUPPORTED", "evidence": ["S196"], "cited_ids_ok": true, "note": "Matches S196."}
-  ]
+ "article_slug": "outline-your-first-10-episodes",
+ "target": "screenplay",
+ "pass": 2,
+ "items": [
+  {
+   "ref": "s1.vo1",
+   "text": "Picture two early episodes changing places.",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S006"
+   ],
+   "cited_ids_ok": true,
+   "note": "Rhetorical setup of S006's swap test; 'early' fits the first-10 context."
+  },
+  {
+   "ref": "s1.vo2",
+   "text": "If nothing breaks, one of them isn't doing its job.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S006"
+   ],
+   "cited_ids_ok": true,
+   "note": "Near-verbatim S006."
+  },
+  {
+   "ref": "s1.vo3",
+   "text": "Plan your first ten episodes as a chain. Each one should cause the next.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S003",
+    "S004"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S003 and S004."
+  },
+  {
+   "ref": "s1.txt1",
+   "text": "Swap two episodes. Nothing breaks?",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S006"
+   ],
+   "cited_ids_ok": true,
+   "note": "Compressed S006 swap test."
+  },
+  {
+   "ref": "s1.txt2",
+   "text": "Each episode causes the next",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S004"
+   ],
+   "cited_ids_ok": true,
+   "note": "S004 says 'should cause'; as a label, the imperative sense holds."
+  },
+  {
+   "ref": "s2.vo1",
+   "text": "Here's how to plan an opening where every episode makes the next one necessary.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S001"
+   ],
+   "cited_ids_ok": true,
+   "note": "Restates subtitle S001."
+  },
+  {
+   "ref": "s2.vo2",
+   "text": "Start with a ten-episode outline: a few lines per episode on what changes, and what the listener is left wanting.",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S027",
+    "S028"
+   ],
+   "cited_ids_ok": true,
+   "note": "Matches S028 definition."
+  },
+  {
+   "ref": "s2.vo3",
+   "text": "Why ten? A new listener spends this whole stretch deciding whether the show is theirs.",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S031",
+    "S032"
+   ],
+   "cited_ids_ok": true,
+   "note": "Main clause of S032; the free-hours reason is dropped, not contradicted."
+  },
+  {
+   "ref": "s2.vo4",
+   "text": "Each episode has to give them a fresh reason to stay.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S034"
+   ],
+   "cited_ids_ok": true,
+   "note": "Near-verbatim S034."
+  },
+  {
+   "ref": "s2.vo5",
+   "text": "Your outline checks that, before you write words you'd have to cut.",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S035"
+   ],
+   "cited_ids_ok": true,
+   "note": "S035 without the 15,000-word figure."
+  },
+  {
+   "ref": "s2.txt1",
+   "text": "Every episode makes the next one necessary",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S001"
+   ],
+   "cited_ids_ok": true,
+   "note": "From subtitle S001."
+  },
+  {
+   "ref": "s2.txt2",
+   "text": "What changes · What the listener is left wanting",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S028",
+    "S061",
+    "S062"
+   ],
+   "cited_ids_ok": true,
+   "note": "Matches S028 and the table headers."
+  },
+  {
+   "ref": "s2.txt3",
+   "text": "Why 10?",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S031"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S031."
+  },
+  {
+   "ref": "s2.txt4",
+   "text": "A fresh reason to stay",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S034"
+   ],
+   "cited_ids_ok": true,
+   "note": "Phrase from S034."
+  },
+  {
+   "ref": "s3.vo1",
+   "text": "Here's how, in five steps.",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S036"
+   ],
+   "cited_ids_ok": true,
+   "note": "Section heading S036."
+  },
+  {
+   "ref": "s3.vo2",
+   "text": "Step one: write your promise in one line. What does your title tell listeners they'll get?",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S037",
+    "S038"
+   ],
+   "cited_ids_ok": true,
+   "note": "S037-S038, minor rewording."
+  },
+  {
+   "ref": "s3.vo3",
+   "text": "In Twists of Love and Revenge, a Pocket FM romantasy show, it's a betrayed woman who marries her ex's cousin to get back at him.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S019",
+    "S020",
+    "S039"
+   ],
+   "cited_ids_ok": true,
+   "note": "Genre from S019, promise verbatim S039; Pocket FM confirmed by S020 (not cited, but S019 is a show attribution)."
+  },
+  {
+   "ref": "s3.vo4",
+   "text": "Every episode should move that promise forward.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S040"
+   ],
+   "cited_ids_ok": true,
+   "note": "Near-verbatim S040."
+  },
+  {
+   "ref": "s3.txt1",
+   "text": "1. Write your promise in one line",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S037"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S037."
+  },
+  {
+   "ref": "s3.txt2",
+   "text": "TWISTS OF LOVE & REVENGE · ROMANTASY",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S019"
+   ],
+   "cited_ids_ok": true,
+   "note": "Title and genre from S019."
+  },
+  {
+   "ref": "s3.txt3",
+   "text": "A betrayed woman who marries her ex's cousin to get back at him",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S039"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S039."
+  },
+  {
+   "ref": "s4.vo1",
+   "text": "Step two: pick your engine, what pulls listeners episode to episode.",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S041",
+    "S042"
+   ],
+   "cited_ids_ok": true,
+   "note": "S041-S042 compressed."
+  },
+  {
+   "ref": "s4.vo2",
+   "text": "The two most common on Pocket FM: a big event the story heads for, or a ladder of small gains.",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S043"
+   ],
+   "cited_ids_ok": true,
+   "note": "S043 reworded, 'most common' kept."
+  },
+  {
+   "ref": "s4.txt1",
+   "text": "2. Pick your engine",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S041"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S041."
+  },
+  {
+   "ref": "s4.txt2",
+   "text": "Big event · Ladder of small gains",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S043"
+   ],
+   "cited_ids_ok": true,
+   "note": "Labels the two engines in S043."
+  },
+  {
+   "ref": "s5.vo1",
+   "text": "Step three: give each episode four lines.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S045"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S045."
+  },
+  {
+   "ref": "s5.vo2",
+   "text": "The lead's goal. What stands in the way. What changes by the end. The question left open.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S046"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S046 split into fragments."
+  },
+  {
+   "ref": "s5.vo3",
+   "text": "The change line is the one writers skip most.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S047"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S047."
+  },
+  {
+   "ref": "s5.txt1",
+   "text": "3. Give each episode four lines",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S045"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S045."
+  },
+  {
+   "ref": "s5.txt2",
+   "text": "Goal",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S046"
+   ],
+   "cited_ids_ok": true,
+   "note": "Short label for 'the lead's goal'."
+  },
+  {
+   "ref": "s5.txt3",
+   "text": "What stands in the way",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S046"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S046."
+  },
+  {
+   "ref": "s5.txt4",
+   "text": "What changes by the end",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S046"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S046."
+  },
+  {
+   "ref": "s5.txt5",
+   "text": "Question left open",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S046"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S046."
+  },
+  {
+   "ref": "s5.txt6",
+   "text": "Skipped most",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S047"
+   ],
+   "cited_ids_ok": true,
+   "note": "Tag on the change line per S047."
+  },
+  {
+   "ref": "s6.vo1",
+   "text": "Step four: split what the lead knows from what the listener knows.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S049"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S049."
+  },
+  {
+   "ref": "s6.vo2",
+   "text": "Note when the listener learns something the lead doesn't.",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S050"
+   ],
+   "cited_ids_ok": true,
+   "note": "S050 'Add a note when...' compressed."
+  },
+  {
+   "ref": "s6.vo3",
+   "text": "Those notes make the slower episodes tense.",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S051"
+   ],
+   "cited_ids_ok": true,
+   "note": "S051 minus 'are what'; meaning kept."
+  },
+  {
+   "ref": "s6.txt1",
+   "text": "4. Split what the lead knows from what the listener knows",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S049"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S049."
+  },
+  {
+   "ref": "s6.txt2",
+   "text": "Lead knows | Listener knows",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S049"
+   ],
+   "cited_ids_ok": true,
+   "note": "Column labels from S049."
+  },
+  {
+   "ref": "s6.txt3",
+   "text": "Slower episodes, tense",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S051"
+   ],
+   "cited_ids_ok": true,
+   "note": "Compressed S051."
+  },
+  {
+   "ref": "s7.vo1",
+   "text": "Step five: test the chain. Read only your change lines. Does each one cause the next?",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S052",
+    "S053",
+    "S054"
+   ],
+   "cited_ids_ok": true,
+   "note": "S052-S054, 'top to bottom' dropped."
+  },
+  {
+   "ref": "s7.vo2",
+   "text": "Then read only your questions. If they're all \"who just walked in?\", vary them.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S055",
+    "S056"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S055-S056."
+  },
+  {
+   "ref": "s7.txt1",
+   "text": "5. Test the chain",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S052"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S052."
+  },
+  {
+   "ref": "s7.txt2",
+   "text": "Does each one cause the next?",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S054"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S054."
+  },
+  {
+   "ref": "s7.txt3",
+   "text": "\"Who just walked in?\"",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S056"
+   ],
+   "cited_ids_ok": true,
+   "note": "Quoted example from S056."
+  },
+  {
+   "ref": "s8.vo1",
+   "text": "Now, two openings, mapped. First, a big event.",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S057",
+    "S058"
+   ],
+   "cited_ids_ok": true,
+   "note": "Section headings S057-S058."
+  },
+  {
+   "ref": "s8.vo2",
+   "text": "In Twists, Episode three, a cold stranger tells Susan to come to the clerk's office if she really wants to marry him.",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S066",
+    "S075",
+    "S017",
+    "S019"
+   ],
+   "cited_ids_ok": true,
+   "note": "Ep 3 row S075; 'cold stranger' from S066/S014; Ep 3 confirmed by S019."
+  },
+  {
+   "ref": "s8.vo3",
+   "text": "In Episode six, they marry.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S087",
+    "S088",
+    "S025"
+   ],
+   "cited_ids_ok": true,
+   "note": "Ep 6 row S088; S025 'Episode 6 is the wedding'."
+  },
+  {
+   "ref": "s8.vo4",
+   "text": "The listener learns what Susan doesn't. Here's the stranger, Ethan, at the end of Episode four.",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S080",
+    "S111",
+    "S119"
+   ],
+   "cited_ids_ok": true,
+   "note": "S119 listener knows more; S111 end of Ep 4; S080 names Ethan."
+  },
+  {
+   "ref": "s8.vo5",
+   "text": "\"Felix,\" Ethan said coldly, \"start preparing to bankrupt the Drew Corporation. If that woman doesn't show up… I want them to bleed in the market.\"",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S112",
+    "S113",
+    "S114"
+   ],
+   "cited_ids_ok": true,
+   "note": "Exact match to excerpt S112-S114."
+  },
+  {
+   "ref": "s8.vo6",
+   "text": "After the wedding, Susan's job is handed to her sister.",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S125",
+    "S127",
+    "S064"
+   ],
+   "cited_ids_ok": true,
+   "note": "S127 job handed to Sophia; S064 Sophia is her sister."
+  },
+  {
+   "ref": "s8.vo7",
+   "text": "When your big event lands, the next problem should already be on its way.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S128"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S128."
+  },
+  {
+   "ref": "s8.txt1",
+   "text": "1. The big event",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S058"
+   ],
+   "cited_ids_ok": true,
+   "note": "From heading S058."
+  },
+  {
+   "ref": "s8.txt2",
+   "text": "Ep 3: Come to the clerk's office",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S073",
+    "S075"
+   ],
+   "cited_ids_ok": true,
+   "note": "Ep 3 row S075 compressed."
+  },
+  {
+   "ref": "s8.txt3",
+   "text": "Ep 6: They marry",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S087",
+    "S088"
+   ],
+   "cited_ids_ok": true,
+   "note": "Ep 6 row S088."
+  },
+  {
+   "ref": "s8.txt4",
+   "text": "\"Felix,\" Ethan said coldly, \"start preparing to bankrupt the Drew Corporation. If that woman doesn't show up… I want them to bleed in the market.\"",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S112",
+    "S113",
+    "S114"
+   ],
+   "cited_ids_ok": true,
+   "note": "Exact match to excerpt S112-S114."
+  },
+  {
+   "ref": "s8.txt5",
+   "text": "TWISTS OF LOVE & REVENGE · EPISODE 4 · ROMANTASY",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S118"
+   ],
+   "cited_ids_ok": true,
+   "note": "Attribution S118."
+  },
+  {
+   "ref": "s8.txt6",
+   "text": "Eps 9–10: Her job goes to her sister",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S064",
+    "S127"
+   ],
+   "cited_ids_ok": true,
+   "note": "S127: Episodes 9 and 10 take Susan's job and hand it to Sophia. S064 says Sophia is her sister. Nothing added."
+  },
+  {
+   "ref": "s8.txt7",
+   "text": "Next problem already on its way",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S128"
+   ],
+   "cited_ids_ok": true,
+   "note": "Compressed S128."
+  },
+  {
+   "ref": "s9.vo1",
+   "text": "Second, a ladder of small gains: First Legendary Beast Master, a Pocket FM fantasy show.",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S129",
+    "S158",
+    "S043",
+    "S044"
+   ],
+   "cited_ids_ok": true,
+   "note": "Genre from S158/S130. Pocket FM implied by excerpt attribution and S043-S044, not stated outright."
+  },
+  {
+   "ref": "s9.vo2",
+   "text": "Karl, a poor boy from a mining town, gains a power nobody can identify.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S132"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S132, first clause."
+  },
+  {
+   "ref": "s9.vo3",
+   "text": "Each episode answers one small question about his power and opens another.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S161"
+   ],
+   "cited_ids_ok": true,
+   "note": "Near-verbatim S161."
+  },
+  {
+   "ref": "s9.vo4",
+   "text": "Plan one gain per episode, each pointing at the next.",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S165",
+    "S166"
+   ],
+   "cited_ids_ok": true,
+   "note": "S165-S166 combined."
+  },
+  {
+   "ref": "s9.vo5",
+   "text": "Which engine is yours? You can use both, but one should lead.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S169",
+    "S170",
+    "S172"
+   ],
+   "cited_ids_ok": true,
+   "note": "S169, S170, S172."
+  },
+  {
+   "ref": "s9.vo6",
+   "text": "A big event suits romance, drama and revenge. A ladder suits system fantasy, beast tamers, and stories about getting stronger.",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S173",
+    "S177"
+   ],
+   "cited_ids_ok": true,
+   "note": "S173 and S177; 'any story' softened to 'stories', no meaning change."
+  },
+  {
+   "ref": "s9.txt1",
+   "text": "2. The ladder of small gains",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S129"
+   ],
+   "cited_ids_ok": true,
+   "note": "From heading S129."
+  },
+  {
+   "ref": "s9.txt2",
+   "text": "FIRST LEGENDARY BEAST MASTER · FANTASY",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S158"
+   ],
+   "cited_ids_ok": true,
+   "note": "Attribution S158."
+  },
+  {
+   "ref": "s9.txt3",
+   "text": "Ep 1: A mark that isn't in the guidebook",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S136",
+    "S137"
+   ],
+   "cited_ids_ok": true,
+   "note": "Ep 1 row S137."
+  },
+  {
+   "ref": "s9.txt4",
+   "text": "Ep 4: His first beast, a Windspeed Hawk",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S142",
+    "S143"
+   ],
+   "cited_ids_ok": true,
+   "note": "Ep 4 row S143."
+  },
+  {
+   "ref": "s9.txt5",
+   "text": "Ep 10: He's grown taller since the morning",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S150",
+    "S151"
+   ],
+   "cited_ids_ok": true,
+   "note": "Ep 10 row S151 ('notices he has grown taller')."
+  },
+  {
+   "ref": "s9.txt6",
+   "text": "One gain per episode",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S165",
+    "S178"
+   ],
+   "cited_ids_ok": true,
+   "note": "S165."
+  },
+  {
+   "ref": "s9.txt7",
+   "text": "Which engine is yours?",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S169"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim heading S169."
+  },
+  {
+   "ref": "s9.txt8",
+   "text": "Big event: romance · drama · revenge",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S173"
+   ],
+   "cited_ids_ok": true,
+   "note": "S173."
+  },
+  {
+   "ref": "s9.txt9",
+   "text": "Ladder: system fantasy · beast tamers · getting stronger",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S177"
+   ],
+   "cited_ids_ok": true,
+   "note": "S177 compressed."
+  },
+  {
+   "ref": "s10.vo1",
+   "text": "Five mistakes to avoid.",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S179",
+    "S180",
+    "S183",
+    "S186",
+    "S189",
+    "S192"
+   ],
+   "cited_ids_ok": true,
+   "note": "Article doesn't say 'five', but under S179 it lists exactly five mistake headings (S180, S183, S186, S189, S192). Count is accurate."
+  },
+  {
+   "ref": "s10.vo2",
+   "text": "Ten versions of the premise. Each episode needs something new.",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S180",
+    "S182"
+   ],
+   "cited_ids_ok": true,
+   "note": "S180, S182 compressed."
+  },
+  {
+   "ref": "s10.vo3",
+   "text": "Episodes you could swap. Find what one causes in the other.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S183",
+    "S185"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S183, S185."
+  },
+  {
+   "ref": "s10.vo4",
+   "text": "Saving every answer. A listener who learns nothing for ten episodes stops trusting you.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S186",
+    "S187"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S186-S187."
+  },
+  {
+   "ref": "s10.vo5",
+   "text": "Planning only what the lead knows.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S189"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S189."
+  },
+  {
+   "ref": "s10.vo6",
+   "text": "And writing the outline like prose. Four short lines per episode is enough.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S192",
+    "S193"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S192-S193."
+  },
+  {
+   "ref": "s10.txt1",
+   "text": "Mistakes to avoid",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S179"
+   ],
+   "cited_ids_ok": true,
+   "note": "Heading S179."
+  },
+  {
+   "ref": "s10.txt2",
+   "text": "Ten versions of the premise",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S180"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S180."
+  },
+  {
+   "ref": "s10.txt3",
+   "text": "Episodes you could swap",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S183"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S183."
+  },
+  {
+   "ref": "s10.txt4",
+   "text": "Saving every answer",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S186"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S186."
+  },
+  {
+   "ref": "s10.txt5",
+   "text": "Planning only what the lead knows",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S189"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S189."
+  },
+  {
+   "ref": "s10.txt6",
+   "text": "Writing the outline like prose",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S192"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S192."
+  },
+  {
+   "ref": "s11.vo1",
+   "text": "Promise. Engine. Four lines. Who knows what. Then test the chain.",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S037",
+    "S041",
+    "S045",
+    "S049",
+    "S052"
+   ],
+   "cited_ids_ok": true,
+   "note": "Recap of the five steps."
+  },
+  {
+   "ref": "s11.txt1",
+   "text": "1. Write your promise in one line",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S037"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S037."
+  },
+  {
+   "ref": "s11.txt2",
+   "text": "2. Pick your engine",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S041"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S041."
+  },
+  {
+   "ref": "s11.txt3",
+   "text": "3. Give each episode four lines",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S045"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S045."
+  },
+  {
+   "ref": "s11.txt4",
+   "text": "4. Split what the lead knows from what the listener knows",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S049"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S049."
+  },
+  {
+   "ref": "s11.txt5",
+   "text": "5. Test the chain",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S052"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S052."
+  },
+  {
+   "ref": "s12.vo1",
+   "text": "Try it before you write your next episode.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S195"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S195."
+  },
+  {
+   "ref": "s12.vo2",
+   "text": "Fill in the change column for Episodes one to ten.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S196"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S196, first clause."
+  },
+  {
+   "ref": "s12.vo3",
+   "text": "Then read it top to bottom, checking each line causes the next.",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S196"
+   ],
+   "cited_ids_ok": true,
+   "note": "S196 second clause, reworded."
+  },
+  {
+   "ref": "s12.txt1",
+   "text": "Try it before your next episode",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S195"
+   ],
+   "cited_ids_ok": true,
+   "note": "S195 compressed."
+  },
+  {
+   "ref": "s12.txt2",
+   "text": "Fill in the change column: Episodes 1–10",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S196"
+   ],
+   "cited_ids_ok": true,
+   "note": "S196."
+  },
+  {
+   "ref": "s12.txt3",
+   "text": "Does each line cause the next?",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S196"
+   ],
+   "cited_ids_ok": true,
+   "note": "S196 check turned into a question."
+  }
+ ]
 }

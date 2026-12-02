@@ -1,0 +1,241 @@
+{
+  "article_slug": "how-to-apply-for-a-gold-contract",
+  "title": "How to apply for a Gold contract",
+  "article_type": "how-to",
+  "revision": 0,
+  "scenes": [
+    {
+      "scene": 1,
+      "name": "Fifty thousand words",
+      "purpose": "hook",
+      "vo": [
+        {"line": "Fifty thousand words.", "sources": ["S002"]},
+        {"line": "That's a lot of late nights, a lot of cliffhangers, and probably a lot of coffee.", "sources": ["S003"]},
+        {"line": "Now you're ready to apply for a Gold contract.", "sources": ["S004"]}
+      ],
+      "on_screen_text": [
+        {"text": "50,000 words", "sources": ["S002"]},
+        {"text": "Ready for Gold", "sources": ["S004"]}
+      ],
+      "visual_notes": "Fade in on dark textured background. Kinetic text '50,000 words' slams in, then a word counter ticks up beneath it. Flat cut-out writer character at a desk under a lamp: a moon crosses the window, cliffhanger cards stack up beside the laptop, coffee mugs multiply on the desk. On the turn, the counter hits 50,000 and a gold card slides in reading 'Ready for Gold'.",
+      "bgm": "Fade in a warm, lightly rhythmic lo-fi bed, 15 dB under voice, low energy for the late-night beat, lifting slightly on 'ready to apply'.",
+      "sfx": ["Soft paper slide as '50,000 words' lands", "Single low hit on 'Now you're ready', as the gold card appears"]
+    },
+    {
+      "scene": 2,
+      "name": "Five steps, and what comes after",
+      "purpose": "promise",
+      "vo": [
+        {"line": "Here's how to apply in five steps, and what happens after you select Submit.", "sources": ["S005", "S095", "S142"]}
+      ],
+      "on_screen_text": [
+        {"text": "5 steps to apply", "sources": ["S095", "S142"]},
+        {"text": "Then: what happens next", "sources": ["S005", "S145"]}
+      ],
+      "visual_notes": "Five numbered step cards flash on in quick succession across a paper-textured screen, then stack into a neat column with a small 'Submit' button icon and an arrow pointing to a sixth, blank card labelled 'What happens next'. Must be finished by 20 s.",
+      "bgm": "Bed continues, energy steps up a notch.",
+      "sfx": ["One quick cascading whoosh as the five step cards flash on"]
+    },
+    {
+      "scene": 3,
+      "name": "Can you apply?",
+      "purpose": "context",
+      "vo": [
+        {"line": "You can apply if your story is approved and still ongoing on Pocket FM. Completed stories can't apply.", "sources": ["S029", "S030"]},
+        {"line": "It needs at least fifty thousand words, and it can't be signed with another platform.", "sources": ["S031", "S032"]},
+        {"line": "Each story gets three application attempts, so it pays to get the first one right.", "sources": ["S034"]}
+      ],
+      "on_screen_text": [
+        {"text": "Approved and still ongoing", "sources": ["S030"]},
+        {"text": "At least 50,000 words", "sources": ["S031"]},
+        {"text": "Not signed with another platform", "sources": ["S032"]},
+        {"text": "3 attempts per story", "sources": ["S034"]}
+      ],
+      "visual_notes": "Simple checklist diagram drawn on: three boxes tick one by one as each condition is named. A small 'Completed' story card fades out with a soft cross when that line is read. Then three gold tokens appear in a row, the first one highlighted.",
+      "bgm": "Steady bed, 15 dB under voice.",
+      "sfx": []
+    },
+    {
+      "scene": 4,
+      "name": "What editors look for",
+      "purpose": "context",
+      "vo": [
+        {"line": "Here's what editors look for in Gold today. It may change over time.", "sources": ["S036", "S037"]},
+        {"line": "Listeners who keep coming back, and a strong premise in a genre Pocket FM listeners enjoy.", "sources": ["S040", "S042"]},
+        {"line": "A consistent posting cadence, and episodes that generally run eight to twelve minutes.", "sources": ["S043", "S044"]},
+        {"line": "A story that's yours to sign, and a clean author track record.", "sources": ["S045", "S047"]},
+        {"line": "Your published story shows some of these. The form makes the case for the rest.", "sources": ["S048", "S049"]}
+      ],
+      "on_screen_text": [
+        {"text": "Gold standards today, may change", "sources": ["S036", "S037"]},
+        {"text": "Listeners who keep coming back", "sources": ["S040"]},
+        {"text": "A strong premise, a genre listeners enjoy", "sources": ["S042"]},
+        {"text": "Consistent posting cadence", "sources": ["S043"]},
+        {"text": "Episodes generally 8 to 12 minutes", "sources": ["S044"]},
+        {"text": "Yours to sign", "sources": ["S045"]},
+        {"text": "Clean author track record", "sources": ["S047"]}
+      ],
+      "visual_notes": "A clipboard illustration fills with icon rows as each standard is read: a returning-listener loop arrow, a genre tag, a calendar with even ticks, a clock reading 8 to 12, a pen over a signature line, a clean folder. Small 'today' stamp in the corner. On the last line, the rows split into two boxes with an arrow: 'Your published story' on the left, 'The form' on the right.",
+      "bgm": "Steady bed, no change.",
+      "sfx": []
+    },
+    {
+      "scene": 5,
+      "name": "Before you start: think trailer",
+      "purpose": "context",
+      "vo": [
+        {"line": "Write the application yourself, and avoid AI-generated content. Editors want to hear you, not a tool.", "sources": ["S059", "S060", "S061"]},
+        {"line": "Think of your application as a trailer.", "sources": ["S063"]},
+        {"line": "In one minute, a busy editor should know why listeners will love your story.", "sources": ["S064"]}
+      ],
+      "on_screen_text": [
+        {"text": "Complete this application yourself", "sources": ["S059"]},
+        {"text": "Your application is a trailer", "sources": ["S063"]},
+        {"text": "One minute to show why", "sources": ["S064"]}
+      ],
+      "visual_notes": "The writer character types by hand; a small robot icon slides in and is gently pushed off-screen. Cut to a flat illustrated film-strip trailer frame containing the story card, with a one-minute timer ring sweeping round beside a generic editor character who smiles as the ring completes.",
+      "bgm": "Bed holds; brief swell to about 6 dB under in the pause before 'Think of your application as a trailer'.",
+      "sfx": ["Soft whoosh as the 'trailer' text card enters"]
+    },
+    {
+      "scene": 6,
+      "name": "Step 1: Select Apply for contract",
+      "purpose": "point",
+      "vo": [
+        {"line": "Step one. Open your story in Sherpa.", "sources": ["S095", "S096"]},
+        {"line": "When it's eligible, the contract card shows Apply for contract. Select it to open the application.", "sources": ["S097", "S098"]}
+      ],
+      "on_screen_text": [
+        {"text": "1. Select Apply for contract", "sources": ["S095"]}
+      ],
+      "visual_notes": "Full-screen numbered step card '1. Select Apply for contract' on dark texture. Cut to a clean, simplified phone UI mock-up of a story page in Sherpa with a contract card; the 'Apply for contract' button highlights in accent orange-red and a fingertip icon taps it.",
+      "bgm": "Bed continues.",
+      "sfx": ["Paper-slide whoosh on step card 1 entrance", "Soft tap on the button press"]
+    },
+    {
+      "scene": 7,
+      "name": "Step 2: Check the top of the form",
+      "purpose": "point",
+      "vo": [
+        {"line": "Step two. Check the top of the form.", "sources": ["S100"]},
+        {"line": "A badge next to the title tells you which of your three attempts this is.", "sources": ["S102"]}
+      ],
+      "on_screen_text": [
+        {"text": "2. Check the top of the form", "sources": ["S100"]},
+        {"text": "1/3 APPLICATION ATTEMPT", "sources": ["S102"]}
+      ],
+      "visual_notes": "Step card '2. Check the top of the form'. Cut to a simplified phone UI mock-up titled 'Gold contract application' with a badge reading '1/3 APPLICATION ATTEMPT' beside the title; a circle draws on around the badge.",
+      "bgm": "Bed continues.",
+      "sfx": ["Paper-slide whoosh on step card 2 entrance"]
+    },
+    {
+      "scene": 8,
+      "name": "Step 3: Fill in every field",
+      "purpose": "point",
+      "vo": [
+        {"line": "Step three. Fill in every field. All seven are required.", "sources": ["S104", "S105"]},
+        {"line": "Email. Use one you check often.", "sources": ["S109", "S110"]},
+        {"line": "Story outline. Your hook, and where the story goes.", "sources": ["S113", "S114"]},
+        {"line": "Who wants what, what stands in the way, and what's at stake? Make your genre clear early.", "sources": ["S115", "S116"]},
+        {"line": "Main character. Who your lead is, what they want, and why listeners will follow them episode after episode.", "sources": ["S118", "S119"]},
+        {"line": "Book's wow factor. What makes someone tap next episode? Name the hook, twist, or promise.", "sources": ["S121", "S122", "S123"]},
+        {"line": "Release Frequency. Choose a pace you can keep for months, not your best week.", "sources": ["S126", "S128"]},
+        {"line": "Estimated length. How long you expect your story to run.", "sources": ["S129", "S130"]},
+        {"line": "Posted on other platforms? Answer honestly.", "sources": ["S131", "S133"]},
+        {"line": "If an editor can already hear the show from your outline, you've done the job.", "sources": ["S136"]}
+      ],
+      "on_screen_text": [
+        {"text": "3. Fill in every field", "sources": ["S104"]},
+        {"text": "7 required fields", "sources": ["S105"]},
+        {"text": "Who wants what? What's at stake?", "sources": ["S115"]},
+        {"text": "Make your genre clear early", "sources": ["S116"]},
+        {"text": "What makes someone tap \"next episode\"?", "sources": ["S122"]},
+        {"text": "A pace you can keep for months", "sources": ["S128"]},
+        {"text": "Answer honestly", "sources": ["S133"]}
+      ],
+      "visual_notes": "Step card '3. Fill in every field'. Cut to a simplified scrolling form mock-up with seven fields, each marked with an asterisk: Email, Story outline, Main character, Book's wow factor, Release Frequency, Estimated length, Have you posted it on other platforms? Each field highlights in accent as it is named and fills with placeholder lines. Short text cards overlay key advice. Release Frequency and Estimated length show dropdowns opening; the platforms question shows Yes / No toggles. Final beat: a sound-wave icon rises from the outline field toward a generic editor character wearing headphones.",
+      "bgm": "Bed continues at a steady, focused energy; keep it even through the long field run.",
+      "sfx": ["Paper-slide whoosh on step card 3 entrance", "Light tick as each field highlights, kept very low"]
+    },
+    {
+      "scene": 9,
+      "name": "Step 4: Check your answers, then select Submit",
+      "purpose": "point",
+      "vo": [
+        {"line": "Step four. Check your answers, then select Submit.", "sources": ["S137"]},
+        {"line": "Make sure they match the story you've published.", "sources": ["S138"]},
+        {"line": "If a required field is empty or too short, the form flags it in red.", "sources": ["S139"]},
+        {"line": "When everything looks right, select Submit.", "sources": ["S140"]}
+      ],
+      "on_screen_text": [
+        {"text": "4. Check your answers, then select Submit", "sources": ["S137"]},
+        {"text": "Match your published story", "sources": ["S138"]}
+      ],
+      "visual_notes": "Step card '4. Check your answers, then select Submit'. Cut to a two-box diagram: the form on the left, the published story card on the right, with a matching tick between them. Then the form mock-up with one empty field outlined in red, which fills in and turns neutral. A fingertip taps 'Submit'.",
+      "bgm": "Bed continues; slight lift as Submit is pressed.",
+      "sfx": ["Paper-slide whoosh on step card 4 entrance", "Soft tap on Submit"]
+    },
+    {
+      "scene": 10,
+      "name": "Step 5: Confirm your application is in, and what happens next",
+      "purpose": "point",
+      "vo": [
+        {"line": "Step five. Confirm it's in. You'll see Application submitted.", "sources": ["S142", "S143"]},
+        {"line": "Reviews can take up to fifteen days. Keep publishing while you wait.", "sources": ["S147", "S012"]},
+        {"line": "Steady publishing, before and after you apply, gets more weight.", "sources": ["S150"]},
+        {"line": "Yes or no, your editor tells you why.", "sources": ["S153", "S154"]},
+        {"line": "If it's a yes, select Sign contract.", "sources": ["S155", "S157"]},
+        {"line": "If not, select Review feedback to read your editor's note.", "sources": ["S160"]},
+        {"line": "Make changes, then Reapply right away, as long as you have attempts left.", "sources": ["S160", "S164"]}
+      ],
+      "on_screen_text": [
+        {"text": "5. Confirm your application is in", "sources": ["S142"]},
+        {"text": "Application submitted", "sources": ["S143"]},
+        {"text": "Reviews can take up to 15 days", "sources": ["S147"]},
+        {"text": "Keep publishing", "sources": ["S149"]},
+        {"text": "Every decision comes with a note", "sources": ["S153"]}
+      ],
+      "visual_notes": "Step card '5. Confirm your application is in'. Cut to a phone UI mock-up showing 'Application submitted'. Then a simple timeline: a calendar strip with the writer still adding episode cards along it. The timeline forks into two branches with a moving marker: the 'yes' branch ends on a mock-up card with a 'Sign contract' button; the other branch shows a 'Review feedback' button opening a note card, then a 'Reapply' button with remaining attempt tokens beside it.",
+      "bgm": "Bed continues; brief lift on the 'yes' branch, settles back for the feedback branch.",
+      "sfx": ["Paper-slide whoosh on step card 5 entrance", "Gentle confirmation chime on 'Application submitted'", "Click as the marker moves onto each branch"]
+    },
+    {
+      "scene": 11,
+      "name": "Recap",
+      "purpose": "recap",
+      "vo": [
+        {"line": "Select Apply for contract. Check the top of the form. Fill in every field.", "sources": ["S095", "S100", "S104"]},
+        {"line": "Check your answers, then Submit. Confirm it's in.", "sources": ["S137", "S142"]},
+        {"line": "Reaching fifty thousand words means you can apply. It doesn't guarantee a contract.", "sources": ["S166", "S167"]},
+        {"line": "A great application is what gets you there.", "sources": ["S168"]}
+      ],
+      "on_screen_text": [
+        {"text": "1. Select Apply for contract", "sources": ["S095"]},
+        {"text": "2. Check the top of the form", "sources": ["S100"]},
+        {"text": "3. Fill in every field", "sources": ["S104"]},
+        {"text": "4. Check your answers, then select Submit", "sources": ["S137"]},
+        {"text": "5. Confirm your application is in", "sources": ["S142"]},
+        {"text": "A great application gets you there", "sources": ["S168"]}
+      ],
+      "visual_notes": "All five step cards gather on one screen in a grid, each lighting up as it is named. On the final lines the 50,000 counter from the hook returns, then the grid frames a single gold card reading 'A great application gets you there'.",
+      "bgm": "Bed's one change: a gentle lift in warmth and energy for the recap.",
+      "sfx": ["Single soft whoosh as the recap grid assembles"]
+    },
+    {
+      "scene": 12,
+      "name": "Is your story at 50,000 words?",
+      "purpose": "cta",
+      "vo": [
+        {"line": "Is your story at fifty thousand words?", "sources": ["S169"]},
+        {"line": "Open it in Sherpa, and select Apply for contract.", "sources": ["S007", "S170"]}
+      ],
+      "on_screen_text": [
+        {"text": "Is your story at 50,000 words?", "sources": ["S169"]},
+        {"text": "Open it in Sherpa", "sources": ["S170"]}
+      ],
+      "visual_notes": "Writer character from the hook closes a coffee mug lid, opens the laptop and taps 'Apply for contract' on the contract card mock-up. Final text card in accent colour, then fade to the Sherpa end card.",
+      "bgm": "Bed resolves and fades out with the end card.",
+      "sfx": ["Soft paper slide on the final text card"]
+    }
+  ]
+}

@@ -22,7 +22,7 @@ The agent turns a Sherpa Academy article URL into a fact-checked screenplay, a s
     - script: 20 scenes, 881 words, about 6:18; all 10 types in order; fact-check clean
     - storyboard: rebuilt for v3. Its on-screen-text fact-check was **not run**, at your request; do it before rendering v3.
     - no v3 video yet; that's a separate step.
-- **The other four samples** fail the new coverage checks (D51) and **are being rewritten next**.
+- **The other four samples** are rewritten under D47–D50 and validated, with fresh fact-checks (D51). Their old scripts are in each sample's `v1/`. None has a storyboard or video.
 
 ## Decisions made today (summary; full text in decisions_log.md)
 - **D1–D33 (Stages 0–1):** proven teaching ranks the references and performance only gates them; 4 references; 150 wpm; writer and checker separate; sentence-ID citations; `runs/` is gitignored, and published examples go in `samples/`.

@@ -2,83 +2,81 @@
   "article_slug": "my-vampire-system",
   "title": "My Vampire System: a power that always sends the bill",
   "article_type": "case-study",
-  "revision": 1,
+  "revision": 2,
+  "brief": {
+    "viewer": "A new or early Pocket FM writer who may never have heard of My Vampire System, may not know what a 'system' story is (a game-like power with quests, points and levels), and doesn't yet see why a power's cost matters in a long Pocket FM series that has to keep giving listeners new trouble.",
+    "learning_goal": "Design a power for your own lead whose cost grows with it, so every reward creates the next problem and the story never runs out of road.",
+    "goal_sources": ["S006", "S010", "S275"],
+    "action": "Give your lead a power this week, then write down what it will cost them, and who else will end up paying.",
+    "action_sources": ["S292"],
+    "notes": "The article has no closing-box buttons or cta sentences and names no product, so the action is its closing advice (S292) and the video ends on that advice with no product or brand end slate. The article has no excerpt attribution line giving a genre, so the show is introduced only as a Pocket FM show, then described in the article's own words (S038: a game-like system that slowly turns him into a vampire; S039: our biggest show). Time-sensitive figures are kept as the article states them ('our biggest show', about 2,200 episodes, about half come back for Episode 2); dollar and play counts are left out. The curve section's own caveat (no one can prove which decision did the work) is kept, so no single decision is credited with retention."
+  },
   "scenes": [
     {
       "scene": 1,
-      "name": "Hook: the grin",
+      "name": "Hook: the power that solves everything",
       "purpose": "hook",
       "vo": [
-        {"line": "A bullied boy grins at a fight.", "sources": ["S005", "S023", "S027"]},
-        {"line": "How do you build a power that creates a new problem every time it solves one?", "sources": ["S001"]}
+        {"line": "You've given your lead a power.", "sources": ["S001", "S010"]},
+        {"line": "How do you stop it solving everything?", "sources": ["S001"]},
+        {"line": "Build a power that creates a new problem every time it solves one.", "sources": ["S001"]}
       ],
       "on_screen_text": [
         {"text": "A power that creates a new problem every time it solves one", "sources": ["S001"]}
       ],
-      "visual_notes": "Cold open on a flat cut-out school hallway on paper texture. A generic teen boy with broken glasses faces a bigger student; his mouth curls into a wide grin as a glowing game-style pop-up box flickers beside him. Hard cut to a full-screen dark text card posing the question in bold condensed white type, the word 'problem' in Sherpa orange-red.",
-      "bgm": "Fade in from silence. Low, tense pulse, sparse; holds 15 dB under voice and drops out for a beat on the question.",
-      "sfx": ["Faint UI 'ping' as the pop-up box appears", "Single low hit as the question card lands (the hook's turn)"]
+      "visual_notes": "Fade in on a flat cut-out writer at a desk on paper texture. A glowing power orb rises from their notebook and knocks over every obstacle icon on the page, leaving it empty. Hard cut to a dark full-screen text card with the question in bold condensed white type, 'new problem' in the orange-red accent colour.",
+      "bgm": "Fade in from silence. Low, tense pulse, sparse, 15 dB under voice; drops out for a beat on the final line.",
+      "sfx": ["Single low hit as the text card lands (the hook's turn)"]
     },
     {
       "scene": 2,
-      "name": "Promise: the show and the lesson",
-      "purpose": "promise",
+      "name": "Context and promise: the show in one line",
+      "purpose": "context",
       "vo": [
-        {"line": "The show is My Vampire System.", "sources": ["S005"]},
-        {"line": "Seven decisions from its first two hundred episodes.", "sources": ["S003", "S043", "S063", "S093", "S117", "S147", "S165", "S222"]},
-        {"line": "And one lesson: give your lead a power whose cost grows with it.", "sources": ["S010"]}
+        {"line": "My Vampire System, a Pocket FM show, does exactly that.", "sources": ["S001", "S005", "S039"]},
+        {"line": "Every reward creates its lead's next problem, so the story never runs out of road.", "sources": ["S006"]},
+        {"line": "In one line: a bullied orphan, Quinn, opens the book his parents left him.", "sources": ["S037", "S038"]},
+        {"line": "It gives him a game-like system that makes him stronger, while slowly turning him into a vampire.", "sources": ["S038"]},
+        {"line": "It's our biggest show, at about two thousand two hundred episodes.", "sources": ["S039", "S040"]},
+        {"line": "Here are the decisions that carry it.", "sources": ["S042"]}
       ],
       "on_screen_text": [
-        {"text": "MY VAMPIRE SYSTEM", "sources": ["S005"]},
+        {"text": "MY VAMPIRE SYSTEM · a Pocket FM show", "sources": ["S005", "S039"]},
+        {"text": "Every reward creates the next problem", "sources": ["S006"]},
         {"text": "Spoilers ahead · Episodes 1 to 200", "sources": ["S002", "S003"]},
-        {"text": "A power whose cost grows with it", "sources": ["S010"]}
+        {"text": "Our biggest show · about 2,200 episodes", "sources": ["S039", "S040"]}
       ],
-      "visual_notes": "Title card: show name in bold condensed type on dark textured background, small-caps subtitle with the spoiler note. No cover art. Seven small empty marker slots draw on along a horizontal line beneath it, foreshadowing the structure diagram. Final beat: a simple balance-scale icon, a glowing power orb on one side and a price tag on the other, both growing together.",
+      "visual_notes": "Title card: show name in bold condensed type on a dark textured background, 'a Pocket FM show' in small caps beneath, no cover art. Then a gift-box icon that turns into a new problem icon as it opens, on a road that keeps extending. Then establish the persistent split screen: left, a long horizontal timeline labelled 'Episodes 1 to 200' with an orange marker at the start; right, a flat illustration of a generic teen boy alone opening an old book, a game-style stat panel floating up from it while a faint bat-shaped shadow grows behind him. The marker slots for the decisions are NOT shown yet.",
       "bgm": "Bed settles into a steady, dark-but-curious groove, mid energy, 15 dB under voice.",
       "sfx": ["Soft paper-slide whoosh on the title card entrance"]
     },
     {
       "scene": 3,
-      "name": "Setup: the premise",
-      "purpose": "context",
-      "vo": [
-        {"line": "A bullied orphan opens the book his parents left him.", "sources": ["S038"]},
-        {"line": "It gives him a game-like system that makes him stronger, while slowly turning him into a vampire.", "sources": ["S038"]}
-      ],
-      "on_screen_text": [
-        {"text": "Bullied orphan · game-like system · slowly turning vampire", "sources": ["S038"]},
-        {"text": "Episodes 1 to 200 of about 2,200", "sources": ["S003"]}
-      ],
-      "visual_notes": "Establish the persistent split screen. Left: a long horizontal timeline labelled 'Episodes 1 to 200', with an orange marker parked at the start. Right: flat illustration of the boy alone in a bare flat opening an old book; a stat panel UI mock-up floats up out of it, and a faint bat silhouette shadow slowly grows behind him.",
-      "bgm": "Same bed, steady.",
-      "sfx": []
-    },
-    {
-      "scene": 4,
       "name": "Decision 1: Start at the bottom, then pay something small",
       "purpose": "example",
       "vo": [
-        {"line": "In Episode one, his parents' book finally opens on a drop of his blood.", "sources": ["S050", "S051", "S052", "S055"]},
-        {"line": "Episode two pays something tiny. His vision only turns hazy when he puts his glasses on.", "sources": ["S057", "S058"]},
-        {"line": "A small, personal reward right away buys the patience the big rewards need.", "sources": ["S061"]},
-        {"line": "By Episode ten, a fight pays fifty points, and he grins. The system has changed what he wants.", "sources": ["S025", "S026", "S029", "S031"]}
+        {"line": "Decision one: start at the bottom, then pay something small.", "sources": ["S043"]},
+        {"line": "Episode one starts Quinn mocked, and alone in a government flat.", "sources": ["S044", "S045", "S048"]},
+        {"line": "Then Episode two pays something tiny.", "sources": ["S057"]},
+        {"line": "His vision only turns hazy when he puts his glasses on.", "sources": ["S058"]},
+        {"line": "A small, personal reward right away buys the patience the big rewards need.", "sources": ["S061"]}
       ],
       "on_screen_text": [
         {"text": "1. Start at the bottom, then pay something small", "sources": ["S043"]},
-        {"text": "112 ways tried. Then: blood.", "sources": ["S050", "S051"]},
-        {"text": "[Reward: 50 Exp]", "sources": ["S021"]}
+        {"text": "\"Try not to die by tripping over yourself, Quinn!\"", "sources": ["S045"]},
+        {"text": "Small reward now, patience later", "sources": ["S061"]}
       ],
-      "visual_notes": "Numbered decision card '1' enters full screen, then back to split screen. Left: marker clicks to Ep 1, then Ep 2, then Ep 10 on the timeline. Right: a drop of blood falls onto the closed book and it springs open; the boy lifts his glasses and the world goes blurry, lowers them and it is sharp; finally a quote-card styled system pop-up '[Reward: 50 Exp]' with MY VAMPIRE SYSTEM in small caps beneath, and the boy's grin returns from the hook.",
-      "bgm": "Bed continues; slight lift on the Episode ten grin.",
+      "visual_notes": "Numbered decision card '1' full screen, then the split screen. Left: marker clicks to Ep 1, then Ep 2. Right: quote card of the hallway taunt, script-page style, MY VAMPIRE SYSTEM in small caps; then the boy alone in a bare flat, a TV glowing unwatched. At Ep 2 he lifts his broken glasses and the world goes blurry, lowers them and it is sharp.",
+      "bgm": "Bed continues, steady.",
       "sfx": ["Paper-slide whoosh on the decision card", "Marker click on each timeline move"]
     },
     {
-      "scene": 5,
+      "scene": 4,
       "name": "Decision 2: Make every reward send a bill",
       "purpose": "example",
       "vo": [
-        {"line": "In Episode seventeen, he becomes a Halfling, with a new attack skill.", "sources": ["S068", "S069"]},
-        {"line": "Straight after the reward, My Vampire System sends the bill:", "sources": ["S070"]},
+        {"line": "Decision two: make every reward send a bill.", "sources": ["S063"]},
+        {"line": "In Episode seventeen, Quinn becomes a Halfling with a new attack skill, and the bill comes straight after.", "sources": ["S068", "S069", "S070"]},
         {"line": "Your HP will decrease by minus one HP every hour until you have consumed human blood!", "sources": ["S073"]},
         {"line": "The gift and the price come together, so every upgrade is good news and bad news at once.", "sources": ["S089"]}
       ],
@@ -87,47 +85,69 @@
         {"text": "[Your HP will decrease by -1 HP every hour until you have consumed human blood!]", "sources": ["S073"]},
         {"text": "Good news and bad news at once", "sources": ["S089"]}
       ],
-      "visual_notes": "Decision card '2'. Split screen: marker clicks to Ep 17. Right: an 'UPGRADE: Halfling' badge pops in, immediately followed by a receipt-style bill sliding out beneath it. The hunger message is shown as a quote card set like a script page, system brackets intact, MY VAMPIRE SYSTEM in small caps; an HP bar ticks down one notch. Closing beat: a coin flipping, one face a gift box, the other a price tag.",
+      "visual_notes": "Decision card '2'. Split screen: marker clicks to Ep 17. Right: an 'UPGRADE: Halfling' badge pops in, immediately followed by a receipt-style bill sliding out beneath it. The hunger message as a quote card, system brackets intact, MY VAMPIRE SYSTEM in small caps; an HP bar ticks down one notch. Closing beat: a coin flipping, one face a gift box, the other a price tag.",
       "bgm": "Duck the bed fully under the quoted system message, then return at 15 dB under.",
       "sfx": ["Paper-slide whoosh on the decision card", "Marker click to Ep 17"]
     },
     {
-      "scene": 6,
-      "name": "Decisions 3 and 4 (merged): Turn the rules into a puzzle; keep the label while the strength climbs",
+      "scene": 5,
+      "name": "Decision 3: Turn the rules into a puzzle",
       "purpose": "example",
       "vo": [
-        {"line": "Closing a vampire book earns Quinn ten Exp, his first clue.", "sources": ["S096", "S097", "S100"]},
-        {"line": "Later, blood types A, B and AB each give a stat. What O does stays open for nine episodes.", "sources": ["S106", "S107", "S110"]},
-        {"line": "A rule that's only partly revealed turns the listener into a player.", "sources": ["S114"]},
-        {"line": "His watch says level one, and the writer never lets it change.", "sources": ["S118", "S119", "S120"]},
-        {"line": "Each time someone sees that one, you're in on the secret.", "sources": ["S145", "S146"]}
+        {"line": "Decision three: turn the rules into a puzzle.", "sources": ["S093"]},
+        {"line": "The system never hands Quinn a manual.", "sources": ["S094"]},
+        {"line": "In Episode twenty-six, he spots a pattern.", "sources": ["S104"]},
+        {"line": "A type had given him strength, B gave him Agility and AB stamina.", "sources": ["S106"]},
+        {"line": "That leaves O, kept open for nine episodes.", "sources": ["S107", "S110"]},
+        {"line": "A rule that's only partly revealed turns the listener into a player.", "sources": ["S114"]}
       ],
       "on_screen_text": [
         {"text": "3. Turn the rules into a puzzle", "sources": ["S093"]},
         {"text": "A = strength · B = agility · AB = stamina · O = ?", "sources": ["S106", "S107"]},
-        {"text": "4. Keep the label while the strength climbs", "sources": ["S117"]},
-        {"text": "Humiliation → mystery → shield", "sources": ["S121", "S122", "S132"]}
+        {"text": "The listener becomes a player", "sources": ["S114"]}
       ],
-      "visual_notes": "Decision card '3'. Split screen: marker clicks Ep 9, then Ep 26. Right: '[10 Exp received]' pop-up over a closing book; then a four-slot grid of blood-drop icons, A, B and AB filling with stat icons, O left as a glowing question mark. Decision card '4'. Right: a wristwatch UI mock-up reading 'Level 1' while a hidden strength bar behind it climbs; the three label stages appear as a small three-step strip. A listener silhouette gets a small 'shh' icon as the secret is shared.",
-      "bgm": "Bed steady; a light plucked motif added on the puzzle grid, kept low.",
-      "sfx": ["Paper-slide whoosh on each decision card", "Marker click on the Ep 26 move"]
+      "visual_notes": "Decision card '3'. Split screen: marker clicks to Ep 26, then a bracket stretches nine episodes forward to Ep 35. Right: the excerpt as a quote card, MY VAMPIRE SYSTEM in small caps; then a four-slot grid of blood-drop icons, A, B and AB filling with stat icons, O left as a glowing question mark. A listener silhouette leans in with a pencil, filling in a puzzle grid.",
+      "bgm": "Duck fully for the quoted line; then a light plucked motif over the grid, kept low.",
+      "sfx": ["Paper-slide whoosh on the decision card", "Marker click to Ep 26"]
+    },
+    {
+      "scene": 6,
+      "name": "Decision 4: Keep the label while the strength climbs",
+      "purpose": "example",
+      "vo": [
+        {"line": "Decision four: keep the label while the strength climbs.", "sources": ["S117"]},
+        {"line": "Quinn's watch says level one, and the writer never lets it change.", "sources": ["S118", "S119", "S120"]},
+        {"line": "At first, it's a humiliation. By Episode thirty, a mystery.", "sources": ["S121", "S122"]},
+        {"line": "By Episode thirty-eight, a shield: level one makes people doubt he's the attacker.", "sources": ["S132", "S139", "S140"]},
+        {"line": "Each time someone sees that one, you know what they don't.", "sources": ["S145", "S146"]}
+      ],
+      "on_screen_text": [
+        {"text": "4. Keep the label while the strength climbs", "sources": ["S117"]},
+        {"text": "Humiliation → mystery → shield", "sources": ["S121", "S122", "S132"]},
+        {"text": "\"Hmm, just what are you hiding Quinn?\"", "sources": ["S130"]}
+      ],
+      "visual_notes": "Decision card '4'. Split screen: marker clicks Ep 6, Ep 30, Ep 38. Right: a wristwatch UI mock-up fixed on 'Level 1' while a hidden strength bar behind it climbs. The three label stages appear as a three-step strip. At Ep 30 a short quote card of the teacher's line. Final beat: an onlooker squints at the watch, while a listener silhouette gets a small 'shh' icon.",
+      "bgm": "Bed steady, 15 dB under.",
+      "sfx": ["Paper-slide whoosh on the decision card", "Marker click on each timeline move"]
     },
     {
       "scene": 7,
       "name": "Decision 5: Let a side character flip the scene",
       "purpose": "example",
       "vo": [
-        {"line": "Biting Layla should be a disaster. Instead, she asks:", "sources": ["S148", "S151"]},
+        {"line": "Decision five: let a side character flip the scene.", "sources": ["S147"]},
+        {"line": "Biting his classmate Layla should be a disaster.", "sources": ["S148", "S149"]},
+        {"line": "Instead, in Episode twenty-two, she asks:", "sources": ["S151"]},
         {"line": "I want you to make me a Vampire.", "sources": ["S153"]},
-        {"line": "In three episodes, a horror scene has turned into a comedy, and a secret into a partnership.", "sources": ["S161"]},
-        {"line": "A dark story needs somewhere to breathe. A side character who reacts the wrong way, on purpose, gives it one.", "sources": ["S164"]}
+        {"line": "Horror turns into comedy, and a secret into a partnership.", "sources": ["S161"]},
+        {"line": "A side character who reacts the wrong way, on purpose, gives a dark story room to breathe.", "sources": ["S164"]}
       ],
       "on_screen_text": [
         {"text": "5. Let a side character flip the scene", "sources": ["S147"]},
         {"text": "\"I want you to make me a Vampire.\"", "sources": ["S153"]},
         {"text": "Horror → comedy · Secret → partnership", "sources": ["S161"]}
       ],
-      "visual_notes": "Decision card '5'. Split screen: marker clicks to Ep 22. Right: the quote card of Layla's line, script-page style, MY VAMPIRE SYSTEM in small caps. Then a flat illustration of a generic girl arriving with a garlic bulb and a tube of sun cream. A two-mask icon (horror mask flipping to comedy mask) and a padlock turning into two linked hands.",
+      "visual_notes": "Decision card '5'. Split screen: marker clicks to Ep 22. Right: a tense frame of the boy waiting, a padlock icon over his head. Then the quote card of Layla's line, script-page style, MY VAMPIRE SYSTEM in small caps. A two-mask icon flips from horror to comedy, and the padlock turns into two linked hands. Last beat: a generic girl arrives holding a garlic bulb and a tube of sun cream.",
       "bgm": "Duck fully for the quoted line; return with a brief lighter, playful lift, then settle.",
       "sfx": ["Paper-slide whoosh on the decision card", "Marker click to Ep 22"]
     },
@@ -136,19 +156,20 @@
       "name": "Decision 6: Give him a way around the price, then send the bill somewhere else",
       "purpose": "example",
       "vo": [
+        {"line": "Decision six: give him a way around the price, then send the bill somewhere else.", "sources": ["S165"]},
         {"line": "Episodes thirty to one hundred are where a lot of system stories sag.", "sources": ["S166"]},
-        {"line": "So the writer gives Quinn a virtual reality game. His system works there, and the hunger doesn't.", "sources": ["S168", "S169", "S171", "S172"]},
-        {"line": "But grinding against level one players makes him look, from the outside, like a bully.", "sources": ["S183", "S192"]},
-        {"line": "Then Peter pushes him into a red portal, and the hunger returns.", "sources": ["S200", "S205", "S207"]},
-        {"line": "When your lead finds a way around the cost, make the shortcut create a debt of its own.", "sources": ["S220", "S282"]}
+        {"line": "In Episode fifty-three, a virtual reality game lets Quinn level up without the hunger.", "sources": ["S170", "S171", "S172", "S175"]},
+        {"line": "But grinding makes him look like a bully, and draws attention.", "sources": ["S183", "S192", "S218"]},
+        {"line": "Then his roommate Peter pushes him into a red portal, and the hunger returns.", "sources": ["S200", "S205", "S207"]},
+        {"line": "Make the shortcut create a debt of its own.", "sources": ["S220"]}
       ],
       "on_screen_text": [
         {"text": "6. Give him a way around the price, then send the bill somewhere else", "sources": ["S165"]},
         {"text": "It looks like a free lunch", "sources": ["S180"]},
         {"text": "Make the shortcut create a debt", "sources": ["S220"]}
       ],
-      "visual_notes": "Decision card '6'. Split screen: the timeline segment Ep 30 to Ep 100 sags downward as a dotted line. Marker clicks Ep 53, Ep 61, Ep 63. Right: a VR headset UI mock-up with the HP bar frozen; a 'free lunch' tray icon slides in. A spectator silhouette watches the boy topple small level-1 avatars, and the boy's outline turns into the bully shape from the hook. A swirling red portal opens; the same hunger HP bar reappears and starts ticking down again.",
-      "bgm": "Bed darkens and thins at the portal push; first and only mood change, heading into the back half.",
+      "visual_notes": "Decision card '6'. Split screen: the timeline segment Ep 30 to Ep 100 sags downward as a dotted line. Marker clicks Ep 53, Ep 61, Ep 63. Right: a VR headset UI mock-up with the HP bar frozen and a 'free lunch' tray icon. A spectator silhouette watches the boy topple small level-1 avatars, and his outline becomes the bully shape. A swirling red portal opens; the hunger HP bar reappears and starts ticking down again. End on the debt text card.",
+      "bgm": "Bed darkens and thins at the portal push; the one mood change, heading into the back half.",
       "sfx": ["Paper-slide whoosh on the decision card", "Marker click on the Ep 63 move"]
     },
     {
@@ -156,9 +177,10 @@
       "name": "Decision 7: Show the listener the knife early, then let the price spread",
       "purpose": "example",
       "vo": [
-        {"line": "You saw it coming. Fourteen episodes earlier, a gang breaks Peter's fingers until his mind gives in.", "sources": ["S224", "S225", "S226", "S228", "S230"]},
-        {"line": "From then on, every friendly scene plays twice: once as friendship, once as a countdown.", "sources": ["S231"]},
-        {"line": "Quinn's blood ritual saves Peter, but Peter wakes up a ghoul who needs human flesh.", "sources": ["S244", "S246", "S248"]},
+        {"line": "Decision seven: show the listener the knife early, then let the price spread.", "sources": ["S222"]},
+        {"line": "You saw the push coming: fourteen episodes earlier, a gang broke Peter's fingers until his mind gave in.", "sources": ["S223", "S224", "S225", "S228", "S229", "S230"]},
+        {"line": "Quinn later saves Peter with a blood ritual.", "sources": ["S235", "S244", "S246"]},
+        {"line": "Peter wakes up a ghoul, and a ghoul needs human flesh.", "sources": ["S248"]},
         {"line": "Once the cost lands on the people your lead loves, every choice gets heavier.", "sources": ["S260"]}
       ],
       "on_screen_text": [
@@ -166,26 +188,29 @@
         {"text": "Friendship / countdown", "sources": ["S231"]},
         {"text": "The price spreads", "sources": ["S247"]}
       ],
-      "visual_notes": "Decision card '7'. Split screen: marker jumps back to Ep 49, a dotted arc links it forward to Ep 63. Right: a dark alley silhouette scene, no gore, shown only as a cracked hand icon. Then two friends side by side with a translucent countdown clock overlaid on the same frame. Finally the receipt-style bill from scene 5 splits in two and one half drifts over to the second character.",
+      "visual_notes": "Decision card '7'. Split screen: marker jumps back to Ep 49 and a dotted arc links it forward to Ep 63. Right: a dark alley silhouette, no gore, shown only as a cracked hand icon. Two friends side by side with a translucent countdown clock over the frame. Then the receipt-style bill from scene 4 splits in two and one half drifts onto the second character.",
       "bgm": "Darker bed continues, restrained.",
       "sfx": ["Paper-slide whoosh on the decision card", "Marker click on the jump back to Ep 49"]
     },
     {
       "scene": 10,
-      "name": "The lesson: borrow the engine, not the vampires",
+      "name": "Reading the curve honestly, and what to borrow",
       "purpose": "point",
       "vo": [
-        {"line": "Borrow the engine, not the vampires.", "sources": ["S010", "S274"]},
-        {"line": "The engine is a gain that costs something. It works with dragons, beasts, money, memories, or fame.", "sources": ["S275", "S276"]},
-        {"line": "Once you set a rule, keep it. A broken rule tells listeners the puzzle doesn't matter.", "sources": ["S290", "S291"]}
+        {"line": "About half of the people who start this show come back for Episode two.", "sources": ["S264", "S265"]},
+        {"line": "But it keeps the people it hooks.", "sources": ["S268"]},
+        {"line": "No one can prove which decision did that.", "sources": ["S271"]},
+        {"line": "Borrow the engine, not the vampires: a gain that costs something.", "sources": ["S010", "S273", "S274", "S275"]},
+        {"line": "It works with dragons, beasts, money, memories, or fame.", "sources": ["S276"]}
       ],
       "on_screen_text": [
-        {"text": "Borrow the engine, not the vampires", "sources": ["S010"]},
-        {"text": "A gain that costs something", "sources": ["S275"]},
-        {"text": "Set a rule. Keep it.", "sources": ["S290"]}
+        {"text": "About half come back for Episode 2", "sources": ["S265"]},
+        {"text": "It keeps the people it hooks", "sources": ["S268"]},
+        {"text": "Borrow the engine, not the vampires", "sources": ["S010", "S274"]},
+        {"text": "A gain that costs something", "sources": ["S275"]}
       ],
-      "visual_notes": "Full-screen text card for the lesson. Then a simple engine diagram: a gear labelled 'gain' meshing with a gear labelled 'cost'. Icons cycle through the gear's centre: dragon, beast, coins, memory bubble, spotlight for fame. Last beat: a rule card stamped and locked with a small padlock.",
-      "bgm": "Bed swells slightly in the gap before the lesson card, then sits 15 dB under.",
+      "visual_notes": "A simple retention line graph draws on: a drop at Episode 2, then a long, nearly flat line. A small 'cause?' label with a question mark hovers over it and stays unanswered. Hard cut to a full-screen lesson card. Then an engine diagram: a gear labelled 'gain' meshing with a gear labelled 'cost'; icons cycle through its centre: dragon, beast, coins, memory bubble, spotlight.",
+      "bgm": "Bed lifts back toward the steadier groove; swells slightly in the gap before the lesson card.",
       "sfx": ["Single low hit on the lesson card"]
     },
     {
@@ -193,9 +218,8 @@
       "name": "Recap: seven decisions",
       "purpose": "recap",
       "vo": [
-        {"line": "Start at the bottom and pay something small. Make every reward send a bill.", "sources": ["S043", "S061", "S063"]},
-        {"line": "Hide the rules in clues. Keep the label. Let a side character flip the scene.", "sources": ["S007", "S093", "S117", "S147"]},
-        {"line": "Make every shortcut cost something. And let the price spread.", "sources": ["S282", "S222"]}
+        {"line": "Start small. Send the bill. Make it a puzzle. Keep the label.", "sources": ["S043", "S063", "S093", "S117"]},
+        {"line": "Flip the scene. Make the shortcut cost. Spread the price.", "sources": ["S147", "S220", "S222"]}
       ],
       "on_screen_text": [
         {"text": "1. Start at the bottom, pay something small", "sources": ["S043"]},
@@ -203,12 +227,12 @@
         {"text": "3. Rules as a puzzle", "sources": ["S093"]},
         {"text": "4. Keep the label", "sources": ["S117"]},
         {"text": "5. A side character flips the scene", "sources": ["S147"]},
-        {"text": "6. Shortcuts cost something too", "sources": ["S282"]},
+        {"text": "6. The shortcut creates a debt", "sources": ["S220"]},
         {"text": "7. Let the price spread", "sources": ["S222"]}
       ],
-      "visual_notes": "The full timeline returns on the left with all seven marker positions lit; on the right the seven decision cards stack into one screen, each lighting up as it is named.",
-      "bgm": "Bed lifts back toward the steadier groove for the close.",
-      "sfx": ["Soft tick as each of the seven cards lights, grouped into three bursts to match the three VO lines"]
+      "visual_notes": "The full timeline returns on the left with all seven marker positions lit; on the right the seven decision cards stack into one grid, each lighting up as it is named.",
+      "bgm": "Steady groove, slight lift for the close.",
+      "sfx": ["Soft tick as each card lights, grouped into two bursts to match the two VO lines"]
     },
     {
       "scene": 12,
@@ -222,9 +246,9 @@
         {"text": "Give your lead a power this week", "sources": ["S292"]},
         {"text": "What will it cost? Who else pays?", "sources": ["S292"]}
       ],
-      "visual_notes": "Flat illustration of a generic writer at a desk with a notebook; they draw a glowing orb, then beneath it write a price tag and a small group of figures. End on the text card, then fade to the Sherpa end slate.",
+      "visual_notes": "Flat illustration of a generic writer at a desk with a notebook; they draw a glowing orb, then beneath it write a price tag and a small group of figures. Hold on the closing text card, then fade to black.",
       "bgm": "Bed resolves on a final chord and fades out with the picture.",
-      "sfx": ["Pen-scratch on the notebook", "Final soft hit on the end card"]
+      "sfx": ["Pen-scratch on the notebook", "Final soft hit on the closing text card"]
     }
   ]
 }

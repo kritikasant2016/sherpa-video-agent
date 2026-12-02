@@ -2,50 +2,62 @@
 
 **Source article:** [My Vampire System: a power that always sends the bill](https://sherpa.pocketfm.com/academy/learn-from-the-hits/my-vampire-system)  
 **Module:** learn-from-the-hits · **Article type:** case-study  
-**Spoken words:** 549 · **Estimated runtime:** 3:52.8 at 150 wpm · **Scenes:** 12
+**Spoken words:** 612 · **Estimated runtime:** 4:21.6 at 150 wpm · **Scenes:** 12
 
-**Fact-check:** 78 lines checked, 0 flagged for human review (see [factcheck.md](factcheck.md)).
+**Fact-check:** 94 lines checked, 0 flagged for human review (see [factcheck.md](factcheck.md)).
 
-## Scene 1 · Hook: the grin  `0:00.0–0:09.9`
+## Scene 1 · Hook: the power that solves everything  `0:00.0–0:11.4`
 
 *Purpose:* hook
 
 **VO**
 
-> A bullied boy grins at a fight.  
-> <sub>[S005, S023, S027] · ✔ FAITHFUL_PARAPHRASE</sub>
+> You've given your lead a power.  
+> <sub>[S001, S010] · ✔ NO_CLAIM</sub>
 
-> How do you build a power that creates a new problem every time it solves one?  
-> <sub>[S001] · ✔ FAITHFUL_PARAPHRASE</sub>
+> How do you stop it solving everything?  
+> <sub>[S001] · ✔ NO_CLAIM</sub>
+
+> Build a power that creates a new problem every time it solves one.  
+> <sub>[S001] · ✔ SUPPORTED</sub>
 
 **On-screen text:** “A power that creates a new problem every time it solves one”
 
-**Visual notes:** Cold open on a flat cut-out school hallway on paper texture. A generic teen boy with broken glasses faces a bigger student; his mouth curls into a wide grin as a glowing game-style pop-up box flickers beside him. Hard cut to a full-screen dark text card posing the question in bold condensed white type, the word 'problem' in Sherpa orange-red.
+**Visual notes:** Fade in on a flat cut-out writer at a desk on paper texture. A glowing power orb rises from their notebook and knocks over every obstacle icon on the page, leaving it empty. Hard cut to a dark full-screen text card with the question in bold condensed white type, 'new problem' in the orange-red accent colour.
 
-**BGM:** Fade in from silence. Low, tense pulse, sparse; holds 15 dB under voice and drops out for a beat on the question.
+**BGM:** Fade in from silence. Low, tense pulse, sparse, 15 dB under voice; drops out for a beat on the final line.
 
-**SFX:** Faint UI 'ping' as the pop-up box appears; Single low hit as the question card lands (the hook's turn)
+**SFX:** Single low hit as the text card lands (the hook's turn)
 
 ---
 
-## Scene 2 · Promise: the show and the lesson  `0:09.9–0:21.8`
+## Scene 2 · Context and promise: the show in one line  `0:11.4–0:42.8`
 
-*Purpose:* promise
+*Purpose:* context
 
 **VO**
 
-> The show is My Vampire System.  
-> <sub>[S005] · ✔ SUPPORTED</sub>
+> My Vampire System, a Pocket FM show, does exactly that.  
+> <sub>[S001, S005, S039] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> Seven decisions from its first two hundred episodes.  
-> <sub>[S003, S043, S063, S093, S117, S147, S165, S222] · ✔ FAITHFUL_PARAPHRASE</sub>
+> Every reward creates its lead's next problem, so the story never runs out of road.  
+> <sub>[S006] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> And one lesson: give your lead a power whose cost grows with it.  
-> <sub>[S010] · ✔ SUPPORTED</sub>
+> In one line: a bullied orphan, Quinn, opens the book his parents left him.  
+> <sub>[S037, S038] · ✔ SUPPORTED</sub>
 
-**On-screen text:** “MY VAMPIRE SYSTEM” · “Spoilers ahead · Episodes 1 to 200” · “A power whose cost grows with it”
+> It gives him a game-like system that makes him stronger, while slowly turning him into a vampire.  
+> <sub>[S038] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-**Visual notes:** Title card: show name in bold condensed type on dark textured background, small-caps subtitle with the spoiler note. No cover art. Seven small empty marker slots draw on along a horizontal line beneath it, foreshadowing the structure diagram. Final beat: a simple balance-scale icon, a glowing power orb on one side and a price tag on the other, both growing together.
+> It's our biggest show, at about two thousand two hundred episodes.  
+> <sub>[S039, S040] · ✔ SUPPORTED</sub>
+
+> Here are the decisions that carry it.  
+> <sub>[S042] · ✔ SUPPORTED</sub>
+
+**On-screen text:** “MY VAMPIRE SYSTEM · a Pocket FM show” · “Every reward creates the next problem” · “Spoilers ahead · Episodes 1 to 200” · “Our biggest show · about 2,200 episodes”
+
+**Visual notes:** Title card: show name in bold condensed type on a dark textured background, 'a Pocket FM show' in small caps beneath, no cover art. Then a gift-box icon that turns into a new problem icon as it opens, on a road that keeps extending. Then establish the persistent split screen: left, a long horizontal timeline labelled 'Episodes 1 to 200' with an orange marker at the start; right, a flat illustration of a generic teen boy alone opening an old book, a game-style stat panel floating up from it while a faint bat-shaped shadow grows behind him. The marker slots for the decisions are NOT shown yet.
 
 **BGM:** Bed settles into a steady, dark-but-curious groove, mid energy, 15 dB under voice.
 
@@ -53,77 +65,58 @@
 
 ---
 
-## Scene 3 · Setup: the premise  `0:21.8–0:33.3`
-
-*Purpose:* context
-
-**VO**
-
-> A bullied orphan opens the book his parents left him.  
-> <sub>[S038] · ✔ SUPPORTED</sub>
-
-> It gives him a game-like system that makes him stronger, while slowly turning him into a vampire.  
-> <sub>[S038] · ✔ SUPPORTED</sub>
-
-**On-screen text:** “Bullied orphan · game-like system · slowly turning vampire” · “Episodes 1 to 200 of about 2,200”
-
-**Visual notes:** Establish the persistent split screen. Left: a long horizontal timeline labelled 'Episodes 1 to 200', with an orange marker parked at the start. Right: flat illustration of the boy alone in a bare flat opening an old book; a stat panel UI mock-up floats up out of it, and a faint bat silhouette shadow slowly grows behind him.
-
-**BGM:** Same bed, steady.
-
-**SFX:** —
-
----
-
-## Scene 4 · Decision 1: Start at the bottom, then pay something small  `0:33.3–0:59.0`
+## Scene 3 · Decision 1: Start at the bottom, then pay something small  `0:42.8–1:04.7`
 
 *Purpose:* example
 
 **VO**
 
-> In Episode one, his parents' book finally opens on a drop of his blood.  
-> <sub>[S050, S051, S052, S055] · ✔ FAITHFUL_PARAPHRASE</sub>
+> Decision one: start at the bottom, then pay something small.  
+> <sub>[S043] · ✔ SUPPORTED</sub>
 
-> Episode two pays something tiny. His vision only turns hazy when he puts his glasses on.  
-> <sub>[S057, S058] · ✔ SUPPORTED</sub>
+> Episode one starts Quinn mocked, and alone in a government flat.  
+> <sub>[S044, S045, S048] · ✔ FAITHFUL_PARAPHRASE</sub>
+
+> Then Episode two pays something tiny.  
+> <sub>[S057] · ✔ FAITHFUL_PARAPHRASE</sub>
+
+> His vision only turns hazy when he puts his glasses on.  
+> <sub>[S058] · ✔ SUPPORTED</sub>
 
 > A small, personal reward right away buys the patience the big rewards need.  
 > <sub>[S061] · ✔ SUPPORTED</sub>
 
-> By Episode ten, a fight pays fifty points, and he grins. The system has changed what he wants.  
-> <sub>[S025, S026, S029, S031] · ✔ SUPPORTED</sub>
+**On-screen text:** “1. Start at the bottom, then pay something small” · “"Try not to die by tripping over yourself, Quinn!"” · “Small reward now, patience later”
 
-**On-screen text:** “1. Start at the bottom, then pay something small” · “112 ways tried. Then: blood.” · “[Reward: 50 Exp]”
+**Visual notes:** Numbered decision card '1' full screen, then the split screen. Left: marker clicks to Ep 1, then Ep 2. Right: quote card of the hallway taunt, script-page style, MY VAMPIRE SYSTEM in small caps; then the boy alone in a bare flat, a TV glowing unwatched. At Ep 2 he lifts his broken glasses and the world goes blurry, lowers them and it is sharp.
 
-**Visual notes:** Numbered decision card '1' enters full screen, then back to split screen. Left: marker clicks to Ep 1, then Ep 2, then Ep 10 on the timeline. Right: a drop of blood falls onto the closed book and it springs open; the boy lifts his glasses and the world goes blurry, lowers them and it is sharp; finally a quote-card styled system pop-up '[Reward: 50 Exp]' with MY VAMPIRE SYSTEM in small caps beneath, and the boy's grin returns from the hook.
-
-**BGM:** Bed continues; slight lift on the Episode ten grin.
+**BGM:** Bed continues, steady.
 
 **SFX:** Paper-slide whoosh on the decision card; Marker click on each timeline move
 
 ---
 
-## Scene 5 · Decision 2: Make every reward send a bill  `0:59.0–1:22.6`
+## Scene 4 · Decision 2: Make every reward send a bill  `1:04.7–1:29.9`
 
 *Purpose:* example
 
 **VO**
 
-> In Episode seventeen, he becomes a Halfling, with a new attack skill.  
-> <sub>[S068, S069] · ✔ SUPPORTED</sub>
+> Decision two: make every reward send a bill.  
+> <sub>[S063] · ✔ SUPPORTED</sub>
 
-> Straight after the reward, My Vampire System sends the bill:  
-> <sub>[S070] · ✔ FAITHFUL_PARAPHRASE</sub>
+> In Episode seventeen, Quinn becomes a Halfling with a new attack skill, and the bill comes straight after.  
+> <sub>[S068, S069, S070] · ✔ SUPPORTED</sub>
 
 > Your HP will decrease by minus one HP every hour until you have consumed human blood!  
-> <sub>[S073] · ✔ FAITHFUL_PARAPHRASE</sub>
+> <sub>[S073] · ✔ SUPPORTED</sub>
 
 > The gift and the price come together, so every upgrade is good news and bad news at once.  
 > <sub>[S089] · ✔ SUPPORTED</sub>
 
 **On-screen text:** “2. Make every reward send a bill” · “[Your HP will decrease by -1 HP every hour until you have consumed human blood!]” · “Good news and bad news at once”
 
-**Visual notes:** Decision card '2'. Split screen: marker clicks to Ep 17. Right: an 'UPGRADE: Halfling' badge pops in, immediately followed by a receipt-style bill sliding out beneath it. The hunger message is shown as a quote card set like a script page, system brackets intact, MY VAMPIRE SYSTEM in small caps; an HP bar ticks down one notch. Closing beat: a coin flipping, one face a gift box, the other a price tag.
+**Visual notes:** Decision card '2'. Split screen: marker clicks to Ep 17. Right: an 'UPGRADE: Halfling' badge pops in, immediately followed by a receipt-style bill sliding out beneath it. The hunger message as a quote card, system brackets intact, MY VAMPIRE SYSTEM in small caps; an HP bar ticks down one notch. Closing beat: a coin flipping, one face a gift box, the other a price tag.
 
 **BGM:** Duck the bed fully under the quoted system message, then return at 15 dB under.
 
@@ -131,58 +124,98 @@
 
 ---
 
-## Scene 6 · Decisions 3 and 4 (merged): Turn the rules into a puzzle; keep the label while the strength climbs  `1:22.6–1:50.1`
+## Scene 5 · Decision 3: Turn the rules into a puzzle  `1:29.9–1:53.7`
 
 *Purpose:* example
 
 **VO**
 
-> Closing a vampire book earns Quinn ten Exp, his first clue.  
-> <sub>[S096, S097, S100] · ✔ FAITHFUL_PARAPHRASE</sub>
+> Decision three: turn the rules into a puzzle.  
+> <sub>[S093] · ✔ SUPPORTED</sub>
 
-> Later, blood types A, B and AB each give a stat. What O does stays open for nine episodes.  
-> <sub>[S106, S107, S110] · ✔ SUPPORTED</sub>
+> The system never hands Quinn a manual.  
+> <sub>[S094] · ✔ SUPPORTED</sub>
+
+> In Episode twenty-six, he spots a pattern.  
+> <sub>[S104] · ✔ SUPPORTED</sub>
+
+> A type had given him strength, B gave him Agility and AB stamina.  
+> <sub>[S106] · ✔ SUPPORTED</sub>
+
+> That leaves O, kept open for nine episodes.  
+> <sub>[S107, S110] · ✔ SUPPORTED</sub>
 
 > A rule that's only partly revealed turns the listener into a player.  
 > <sub>[S114] · ✔ SUPPORTED</sub>
 
-> His watch says level one, and the writer never lets it change.  
-> <sub>[S118, S119, S120] · ✔ SUPPORTED</sub>
+**On-screen text:** “3. Turn the rules into a puzzle” · “A = strength · B = agility · AB = stamina · O = ?” · “The listener becomes a player”
 
-> Each time someone sees that one, you're in on the secret.  
-> <sub>[S145, S146] · ✔ FAITHFUL_PARAPHRASE</sub>
+**Visual notes:** Decision card '3'. Split screen: marker clicks to Ep 26, then a bracket stretches nine episodes forward to Ep 35. Right: the excerpt as a quote card, MY VAMPIRE SYSTEM in small caps; then a four-slot grid of blood-drop icons, A, B and AB filling with stat icons, O left as a glowing question mark. A listener silhouette leans in with a pencil, filling in a puzzle grid.
 
-**On-screen text:** “3. Turn the rules into a puzzle” · “A = strength · B = agility · AB = stamina · O = ?” · “4. Keep the label while the strength climbs” · “Humiliation → mystery → shield”
+**BGM:** Duck fully for the quoted line; then a light plucked motif over the grid, kept low.
 
-**Visual notes:** Decision card '3'. Split screen: marker clicks Ep 9, then Ep 26. Right: '[10 Exp received]' pop-up over a closing book; then a four-slot grid of blood-drop icons, A, B and AB filling with stat icons, O left as a glowing question mark. Decision card '4'. Right: a wristwatch UI mock-up reading 'Level 1' while a hidden strength bar behind it climbs; the three label stages appear as a small three-step strip. A listener silhouette gets a small 'shh' icon as the secret is shared.
-
-**BGM:** Bed steady; a light plucked motif added on the puzzle grid, kept low.
-
-**SFX:** Paper-slide whoosh on each decision card; Marker click on the Ep 26 move
+**SFX:** Paper-slide whoosh on the decision card; Marker click to Ep 26
 
 ---
 
-## Scene 7 · Decision 5: Let a side character flip the scene  `1:50.1–2:12.9`
+## Scene 6 · Decision 4: Keep the label while the strength climbs  `1:53.7–2:17.2`
 
 *Purpose:* example
 
 **VO**
 
-> Biting Layla should be a disaster. Instead, she asks:  
-> <sub>[S148, S151] · ✔ FAITHFUL_PARAPHRASE</sub>
+> Decision four: keep the label while the strength climbs.  
+> <sub>[S117] · ✔ SUPPORTED</sub>
+
+> Quinn's watch says level one, and the writer never lets it change.  
+> <sub>[S118, S119, S120] · ✔ SUPPORTED</sub>
+
+> At first, it's a humiliation. By Episode thirty, a mystery.  
+> <sub>[S121, S122] · ✔ SUPPORTED</sub>
+
+> By Episode thirty-eight, a shield: level one makes people doubt he's the attacker.  
+> <sub>[S132, S139, S140] · ✔ FAITHFUL_PARAPHRASE</sub>
+
+> Each time someone sees that one, you know what they don't.  
+> <sub>[S145, S146] · ✔ FAITHFUL_PARAPHRASE</sub>
+
+**On-screen text:** “4. Keep the label while the strength climbs” · “Humiliation → mystery → shield” · “"Hmm, just what are you hiding Quinn?"”
+
+**Visual notes:** Decision card '4'. Split screen: marker clicks Ep 6, Ep 30, Ep 38. Right: a wristwatch UI mock-up fixed on 'Level 1' while a hidden strength bar behind it climbs. The three label stages appear as a three-step strip. At Ep 30 a short quote card of the teacher's line. Final beat: an onlooker squints at the watch, while a listener silhouette gets a small 'shh' icon.
+
+**BGM:** Bed steady, 15 dB under.
+
+**SFX:** Paper-slide whoosh on the decision card; Marker click on each timeline move
+
+---
+
+## Scene 7 · Decision 5: Let a side character flip the scene  `2:17.2–2:42.1`
+
+*Purpose:* example
+
+**VO**
+
+> Decision five: let a side character flip the scene.  
+> <sub>[S147] · ✔ SUPPORTED</sub>
+
+> Biting his classmate Layla should be a disaster.  
+> <sub>[S148, S149] · ✔ SUPPORTED</sub>
+
+> Instead, in Episode twenty-two, she asks:  
+> <sub>[S151] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > I want you to make me a Vampire.  
 > <sub>[S153] · ✔ SUPPORTED</sub>
 
-> In three episodes, a horror scene has turned into a comedy, and a secret into a partnership.  
-> <sub>[S161] · ✔ SUPPORTED</sub>
+> Horror turns into comedy, and a secret into a partnership.  
+> <sub>[S161] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> A dark story needs somewhere to breathe. A side character who reacts the wrong way, on purpose, gives it one.  
-> <sub>[S164] · ✔ SUPPORTED</sub>
+> A side character who reacts the wrong way, on purpose, gives a dark story room to breathe.  
+> <sub>[S164] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 **On-screen text:** “5. Let a side character flip the scene” · “"I want you to make me a Vampire."” · “Horror → comedy · Secret → partnership”
 
-**Visual notes:** Decision card '5'. Split screen: marker clicks to Ep 22. Right: the quote card of Layla's line, script-page style, MY VAMPIRE SYSTEM in small caps. Then a flat illustration of a generic girl arriving with a garlic bulb and a tube of sun cream. A two-mask icon (horror mask flipping to comedy mask) and a padlock turning into two linked hands.
+**Visual notes:** Decision card '5'. Split screen: marker clicks to Ep 22. Right: a tense frame of the boy waiting, a padlock icon over his head. Then the quote card of Layla's line, script-page style, MY VAMPIRE SYSTEM in small caps. A two-mask icon flips from horror to comedy, and the padlock turns into two linked hands. Last beat: a generic girl arrives holding a garlic bulb and a tube of sun cream.
 
 **BGM:** Duck fully for the quoted line; return with a brief lighter, playful lift, then settle.
 
@@ -190,58 +223,64 @@
 
 ---
 
-## Scene 8 · Decision 6: Give him a way around the price, then send the bill somewhere else  `2:12.9–2:44.4`
+## Scene 8 · Decision 6: Give him a way around the price, then send the bill somewhere else  `2:42.1–3:14.2`
 
 *Purpose:* example
 
 **VO**
 
+> Decision six: give him a way around the price, then send the bill somewhere else.  
+> <sub>[S165] · ✔ SUPPORTED</sub>
+
 > Episodes thirty to one hundred are where a lot of system stories sag.  
 > <sub>[S166] · ✔ SUPPORTED</sub>
 
-> So the writer gives Quinn a virtual reality game. His system works there, and the hunger doesn't.  
-> <sub>[S168, S169, S171, S172] · ✔ FAITHFUL_PARAPHRASE</sub>
+> In Episode fifty-three, a virtual reality game lets Quinn level up without the hunger.  
+> <sub>[S170, S171, S172, S175] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> But grinding against level one players makes him look, from the outside, like a bully.  
-> <sub>[S183, S192] · ✔ SUPPORTED</sub>
+> But grinding makes him look like a bully, and draws attention.  
+> <sub>[S183, S192, S218] · ✔ SUPPORTED</sub>
 
-> Then Peter pushes him into a red portal, and the hunger returns.  
+> Then his roommate Peter pushes him into a red portal, and the hunger returns.  
 > <sub>[S200, S205, S207] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> When your lead finds a way around the cost, make the shortcut create a debt of its own.  
-> <sub>[S220, S282] · ✔ FAITHFUL_PARAPHRASE</sub>
+> Make the shortcut create a debt of its own.  
+> <sub>[S220] · ✔ SUPPORTED</sub>
 
 **On-screen text:** “6. Give him a way around the price, then send the bill somewhere else” · “It looks like a free lunch” · “Make the shortcut create a debt”
 
-**Visual notes:** Decision card '6'. Split screen: the timeline segment Ep 30 to Ep 100 sags downward as a dotted line. Marker clicks Ep 53, Ep 61, Ep 63. Right: a VR headset UI mock-up with the HP bar frozen; a 'free lunch' tray icon slides in. A spectator silhouette watches the boy topple small level-1 avatars, and the boy's outline turns into the bully shape from the hook. A swirling red portal opens; the same hunger HP bar reappears and starts ticking down again.
+**Visual notes:** Decision card '6'. Split screen: the timeline segment Ep 30 to Ep 100 sags downward as a dotted line. Marker clicks Ep 53, Ep 61, Ep 63. Right: a VR headset UI mock-up with the HP bar frozen and a 'free lunch' tray icon. A spectator silhouette watches the boy topple small level-1 avatars, and his outline becomes the bully shape. A swirling red portal opens; the hunger HP bar reappears and starts ticking down again. End on the debt text card.
 
-**BGM:** Bed darkens and thins at the portal push; first and only mood change, heading into the back half.
+**BGM:** Bed darkens and thins at the portal push; the one mood change, heading into the back half.
 
 **SFX:** Paper-slide whoosh on the decision card; Marker click on the Ep 63 move
 
 ---
 
-## Scene 9 · Decision 7: Show the listener the knife early, then let the price spread  `2:44.4–3:10.1`
+## Scene 9 · Decision 7: Show the listener the knife early, then let the price spread  `3:14.2–3:41.3`
 
 *Purpose:* example
 
 **VO**
 
-> You saw it coming. Fourteen episodes earlier, a gang breaks Peter's fingers until his mind gives in.  
-> <sub>[S224, S225, S226, S228, S230] · ✔ FAITHFUL_PARAPHRASE</sub>
+> Decision seven: show the listener the knife early, then let the price spread.  
+> <sub>[S222] · ✔ SUPPORTED</sub>
 
-> From then on, every friendly scene plays twice: once as friendship, once as a countdown.  
-> <sub>[S231] · ✔ FAITHFUL_PARAPHRASE</sub>
+> You saw the push coming: fourteen episodes earlier, a gang broke Peter's fingers until his mind gave in.  
+> <sub>[S223, S224, S225, S228, S229, S230] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> Quinn's blood ritual saves Peter, but Peter wakes up a ghoul who needs human flesh.  
-> <sub>[S244, S246, S248] · ✔ FAITHFUL_PARAPHRASE</sub>
+> Quinn later saves Peter with a blood ritual.  
+> <sub>[S235, S244, S246] · ✔ FAITHFUL_PARAPHRASE</sub>
+
+> Peter wakes up a ghoul, and a ghoul needs human flesh.  
+> <sub>[S248] · ✔ SUPPORTED</sub>
 
 > Once the cost lands on the people your lead loves, every choice gets heavier.  
-> <sub>[S260] · ✔ SUPPORTED</sub>
+> <sub>[S260] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 **On-screen text:** “7. Show the listener the knife early, then let the price spread” · “Friendship / countdown” · “The price spreads”
 
-**Visual notes:** Decision card '7'. Split screen: marker jumps back to Ep 49, a dotted arc links it forward to Ep 63. Right: a dark alley silhouette scene, no gore, shown only as a cracked hand icon. Then two friends side by side with a translucent countdown clock overlaid on the same frame. Finally the receipt-style bill from scene 5 splits in two and one half drifts over to the second character.
+**Visual notes:** Decision card '7'. Split screen: marker jumps back to Ep 49 and a dotted arc links it forward to Ep 63. Right: a dark alley silhouette, no gore, shown only as a cracked hand icon. Two friends side by side with a translucent countdown clock over the frame. Then the receipt-style bill from scene 4 splits in two and one half drifts onto the second character.
 
 **BGM:** Darker bed continues, restrained.
 
@@ -249,57 +288,60 @@
 
 ---
 
-## Scene 10 · The lesson: borrow the engine, not the vampires  `3:10.1–3:26.7`
+## Scene 10 · Reading the curve honestly, and what to borrow  `3:41.3–4:02.4`
 
 *Purpose:* point
 
 **VO**
 
-> Borrow the engine, not the vampires.  
-> <sub>[S010, S274] · ✔ SUPPORTED</sub>
+> About half of the people who start this show come back for Episode two.  
+> <sub>[S264, S265] · ✔ SUPPORTED</sub>
 
-> The engine is a gain that costs something. It works with dragons, beasts, money, memories, or fame.  
-> <sub>[S275, S276] · ✔ SUPPORTED</sub>
+> But it keeps the people it hooks.  
+> <sub>[S268] · ✔ SUPPORTED</sub>
 
-> Once you set a rule, keep it. A broken rule tells listeners the puzzle doesn't matter.  
-> <sub>[S290, S291] · ✔ FAITHFUL_PARAPHRASE</sub>
+> No one can prove which decision did that.  
+> <sub>[S271] · ✔ SUPPORTED</sub>
 
-**On-screen text:** “Borrow the engine, not the vampires” · “A gain that costs something” · “Set a rule. Keep it.”
+> Borrow the engine, not the vampires: a gain that costs something.  
+> <sub>[S010, S273, S274, S275] · ✔ SUPPORTED</sub>
 
-**Visual notes:** Full-screen text card for the lesson. Then a simple engine diagram: a gear labelled 'gain' meshing with a gear labelled 'cost'. Icons cycle through the gear's centre: dragon, beast, coins, memory bubble, spotlight for fame. Last beat: a rule card stamped and locked with a small padlock.
+> It works with dragons, beasts, money, memories, or fame.  
+> <sub>[S276] · ✔ SUPPORTED</sub>
 
-**BGM:** Bed swells slightly in the gap before the lesson card, then sits 15 dB under.
+**On-screen text:** “About half come back for Episode 2” · “It keeps the people it hooks” · “Borrow the engine, not the vampires” · “A gain that costs something”
+
+**Visual notes:** A simple retention line graph draws on: a drop at Episode 2, then a long, nearly flat line. A small 'cause?' label with a question mark hovers over it and stays unanswered. Hard cut to a full-screen lesson card. Then an engine diagram: a gear labelled 'gain' meshing with a gear labelled 'cost'; icons cycle through its centre: dragon, beast, coins, memory bubble, spotlight.
+
+**BGM:** Bed lifts back toward the steadier groove; swells slightly in the gap before the lesson card.
 
 **SFX:** Single low hit on the lesson card
 
 ---
 
-## Scene 11 · Recap: seven decisions  `3:26.7–3:43.3`
+## Scene 11 · Recap: seven decisions  `4:02.4–4:12.0`
 
 *Purpose:* recap
 
 **VO**
 
-> Start at the bottom and pay something small. Make every reward send a bill.  
-> <sub>[S043, S061, S063] · ✔ SUPPORTED</sub>
+> Start small. Send the bill. Make it a puzzle. Keep the label.  
+> <sub>[S043, S063, S093, S117] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> Hide the rules in clues. Keep the label. Let a side character flip the scene.  
-> <sub>[S007, S093, S117, S147] · ✔ FAITHFUL_PARAPHRASE</sub>
+> Flip the scene. Make the shortcut cost. Spread the price.  
+> <sub>[S147, S220, S222] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> Make every shortcut cost something. And let the price spread.  
-> <sub>[S282, S222] · ✔ FAITHFUL_PARAPHRASE</sub>
+**On-screen text:** “1. Start at the bottom, pay something small” · “2. Every reward sends a bill” · “3. Rules as a puzzle” · “4. Keep the label” · “5. A side character flips the scene” · “6. The shortcut creates a debt” · “7. Let the price spread”
 
-**On-screen text:** “1. Start at the bottom, pay something small” · “2. Every reward sends a bill” · “3. Rules as a puzzle” · “4. Keep the label” · “5. A side character flips the scene” · “6. Shortcuts cost something too” · “7. Let the price spread”
+**Visual notes:** The full timeline returns on the left with all seven marker positions lit; on the right the seven decision cards stack into one grid, each lighting up as it is named.
 
-**Visual notes:** The full timeline returns on the left with all seven marker positions lit; on the right the seven decision cards stack into one screen, each lighting up as it is named.
+**BGM:** Steady groove, slight lift for the close.
 
-**BGM:** Bed lifts back toward the steadier groove for the close.
-
-**SFX:** Soft tick as each of the seven cards lights, grouped into three bursts to match the three VO lines
+**SFX:** Soft tick as each card lights, grouped into two bursts to match the two VO lines
 
 ---
 
-## Scene 12 · Call to action  `3:43.3–3:52.8`
+## Scene 12 · Call to action  `4:12.0–4:21.6`
 
 *Purpose:* cta
 
@@ -313,10 +355,10 @@
 
 **On-screen text:** “Give your lead a power this week” · “What will it cost? Who else pays?”
 
-**Visual notes:** Flat illustration of a generic writer at a desk with a notebook; they draw a glowing orb, then beneath it write a price tag and a small group of figures. End on the text card, then fade to the Sherpa end slate.
+**Visual notes:** Flat illustration of a generic writer at a desk with a notebook; they draw a glowing orb, then beneath it write a price tag and a small group of figures. Hold on the closing text card, then fade to black.
 
 **BGM:** Bed resolves on a final chord and fades out with the picture.
 
-**SFX:** Pen-scratch on the notebook; Final soft hit on the end card
+**SFX:** Pen-scratch on the notebook; Final soft hit on the closing text card
 
 ---

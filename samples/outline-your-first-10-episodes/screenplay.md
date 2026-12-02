@@ -2,100 +2,87 @@
 
 **Source article:** [Outline your first 10 episodes](https://sherpa.pocketfm.com/academy/plan-your-story/outline-your-first-10-episodes)  
 **Module:** plan-your-story · **Article type:** how-to  
-**Spoken words:** 537 · **Estimated runtime:** 3:48.1 at 150 wpm · **Scenes:** 12
+**Spoken words:** 559 · **Estimated runtime:** 3:57.8 at 150 wpm · **Scenes:** 12
 
-**Fact-check:** 88 lines checked, 0 flagged for human review (see [factcheck.md](factcheck.md)).
+**Fact-check:** 98 lines checked, 0 flagged for human review (see [factcheck.md](factcheck.md)).
 
-## Scene 1 · Hook: the swap test  `0:00.0–0:13.0`
+## Scene 1 · Hook: episodes you could swap  `0:00.0–0:13.0`
 
 *Purpose:* hook
 
 **VO**
 
-> Picture your Episode four and Episode eight changing places.  
-> <sub>[S184] · ✔ FAITHFUL_PARAPHRASE</sub>
+> Picture two early episodes changing places.  
+> <sub>[S006] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> If nothing breaks, your story isn't building.  
-> <sub>[S184] · ✔ SUPPORTED</sub>
+> If nothing breaks, one of them isn't doing its job.  
+> <sub>[S006] · ✔ SUPPORTED</sub>
 
 > Plan your first ten episodes as a chain. Each one should cause the next.  
 > <sub>[S003, S004] · ✔ SUPPORTED</sub>
 
-**On-screen text:** “EP 4 ⇄ EP 8” · “Nothing breaks?” · “Each episode causes the next”
+**On-screen text:** “Swap two episodes. Nothing breaks?” · “Each episode causes the next”
 
-**Visual notes:** Fade in on dark textured paper. A row of ten flat paper episode cards, numbered 1 to 10. Cards 4 and 8 lift and slide past each other into each other's places; the row looks unchanged. On the flip, the cards snap together into a chain, each link drawn on with a small arrow to the next, in Sherpa orange-red.
+**Visual notes:** Fade in on dark textured paper. A row of ten flat paper episode cards, numbered 1 to 10. Two cards lift, slide past each other and swap places, and the row looks no different. On the flip, the cards snap together into a chain, with a small orange-red accent arrow drawn from each link to the next.
 
-**BGM:** Silence for the first line, then a light, curious plucked bed enters under the flip at 15 dB below voice.
+**BGM:** Silence for the first two lines, then a light, curious plucked bed enters on the flip at 15 dB under the voice.
 
-**SFX:** Soft paper slide as cards 4 and 8 swap; Single low hit as the cards lock into a chain on 'Plan your first ten episodes as a chain'
-
----
-
-## Scene 2 · Promise: five steps  `0:13.0–0:17.5`
-
-*Purpose:* promise
-
-**VO**
-
-> Five steps, so every episode makes the next one necessary.  
-> <sub>[S036, S001] · ✔ FAITHFUL_PARAPHRASE</sub>
-
-**On-screen text:** “1. Write your promise” · “2. Pick your engine” · “3. Give each episode four lines” · “4. Split what the lead knows from what the listener knows” · “5. Test the chain”
-
-**Visual notes:** Five numbered step cards, white bold condensed sans on dark texture, flash in quickly one after another and stack into a column, then hold briefly as a whole.
-
-**BGM:** Bed continues, steady and light, 15 dB under.
-
-**SFX:** Quick paper flick on the stack of five cards landing
+**SFX:** Soft paper slide as the two cards swap; Single low hit as the cards lock into a chain on 'as a chain'
 
 ---
 
-## Scene 3 · What a 10-episode outline is, and why 10  `0:17.5–0:38.8`
+## Scene 2 · Context: what a 10-episode outline is, and why 10  `0:13.0–0:43.3`
 
 *Purpose:* context
 
 **VO**
 
-> A ten-episode outline is a short plan for your opening stretch.  
-> <sub>[S028] · ✔ SUPPORTED</sub>
+> Here's how to plan an opening where every episode makes the next one necessary.  
+> <sub>[S001] · ✔ SUPPORTED</sub>
 
-> A few lines per episode: what changes, and what the listener is left wanting.  
-> <sub>[S028] · ✔ SUPPORTED</sub>
+> Start with a ten-episode outline: a few lines per episode on what changes, and what the listener is left wanting.  
+> <sub>[S027, S028] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> Why ten? A new listener spends this stretch deciding whether the show is theirs.  
+> Why ten? A new listener spends this whole stretch deciding whether the show is theirs.  
 > <sub>[S031, S032] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > Each episode has to give them a fresh reason to stay.  
 > <sub>[S034] · ✔ SUPPORTED</sub>
 
-**On-screen text:** “What changes · What the listener is left wanting” · “Why 10?” · “A fresh reason to stay”
+> Your outline checks that, before you write words you'd have to cut.  
+> <sub>[S035] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-**Visual notes:** A flat illustrated writer at a desk pins a short sheet with ten rows to a corkboard; two column headers appear: 'What changes' and 'What the listener is left wanting'. On 'Why ten?', cut to a generic illustrated listener with headphones, weighing the show; a small orange spark appears above each of the ten episode cards as they pass.
+**On-screen text:** “Every episode makes the next one necessary” · “What changes · What the listener is left wanting” · “Why 10?” · “A fresh reason to stay”
 
-**BGM:** Bed steady, 15 dB under; slight swell in the pause after 'Why ten?'.
+**Visual notes:** The promise line appears as a text card. Then a flat illustrated writer at a desk pins a short ten-row sheet to a corkboard, and two column headers draw on: 'What changes' and 'What the listener is left wanting'. On 'Why ten?', cut to a generic illustrated listener in headphones, weighing up the show as the ten cards pass, with a small orange spark over each card. On the last line, a thick stack of draft pages beside the sheet gets a red 'cut' line through it.
 
-**SFX:** —
+**BGM:** Bed steady at 15 dB under, swelling slightly in the pause after 'Why ten?'.
+
+**SFX:** Soft whoosh on the promise text card
 
 ---
 
-## Scene 4 · Step 1: Write your promise in one line  `0:38.8–0:58.1`
+## Scene 3 · Step 1: Write your promise in one line  `0:43.3–1:05.8`
 
 *Purpose:* point
 
 **VO**
 
-> Step one. Write your promise in one line. What does the title tell the listener they'll get?  
-> <sub>[S037, S038] · ✔ SUPPORTED</sub>
+> Here's how, in five steps.  
+> <sub>[S036] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> For Twists of Love and Revenge: a betrayed woman who marries her ex's cousin to get back at him.  
-> <sub>[S039] · ✔ SUPPORTED</sub>
+> Step one: write your promise in one line. What does your title tell listeners they'll get?  
+> <sub>[S037, S038] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> Every episode in the plan should move that promise forward.  
+> In Twists of Love and Revenge, a Pocket FM romantasy show, it's a betrayed woman who marries her ex's cousin to get back at him.  
+> <sub>[S019, S039] · ✔ SUPPORTED</sub>
+
+> Every episode should move that promise forward.  
 > <sub>[S040] · ✔ SUPPORTED</sub>
 
-**On-screen text:** “1. Write your promise in one line” · “A betrayed woman who marries her ex's cousin to get back at him” · “TWISTS OF LOVE & REVENGE”
+**On-screen text:** “1. Write your promise in one line” · “TWISTS OF LOVE & REVENGE · ROMANTASY” · “A betrayed woman who marries her ex's cousin to get back at him”
 
-**Visual notes:** Opens on full-screen numbered step card '1. Write your promise in one line'. Cut to a single line typed onto a paper strip, show name in small caps beneath as a quote card (no cover art). The strip slides above the row of ten episode cards and a thin orange arrow runs along all ten.
+**Visual notes:** Opens on a full-screen numbered step card, '1. Write your promise in one line'. Cut to a show title card in small caps with its genre, with no cover art. The promise is typed onto a paper strip, which slides above the row of ten episode cards, and a thin orange arrow runs along all ten.
 
 **BGM:** Bed steady, 15 dB under.
 
@@ -103,92 +90,46 @@
 
 ---
 
-## Scene 5 · Step 2: Pick your engine (the big event)  `0:58.1–1:39.8`
+## Scene 4 · Step 2: Pick your engine  `1:05.8–1:18.9`
 
 *Purpose:* point
 
 **VO**
 
-> Step two. Pick your engine.  
-> <sub>[S041] · ✔ SUPPORTED</sub>
+> Step two: pick your engine, what pulls listeners episode to episode.  
+> <sub>[S041, S042] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> The two most common engines on Pocket FM? A big event the story is heading for, or a ladder of small gains.  
-> <sub>[S043] · ✔ SUPPORTED</sub>
+> The two most common on Pocket FM: a big event the story heads for, or a ladder of small gains.  
+> <sub>[S043] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> A big event suits romance, drama, and revenge.  
-> <sub>[S173] · ✔ SUPPORTED</sub>
+**On-screen text:** “2. Pick your engine” · “Big event · Ladder of small gains”
 
-> From Twists, Episode three:  
-> <sub>[S019] · ✔ SUPPORTED</sub>
+**Visual notes:** Opens on step card '2. Pick your engine'. A simple engine icon pulls a listener icon from one episode card to the next. It then splits into two icons side by side: a flag on a hilltop for the big event, and a ladder for small gains. Both hold, ready for the examples later.
 
-> "If you really want to marry me," he said coldly, "come to the County Clerk's office the moment it opens."  
-> <sub>[S017] · ✔ SUPPORTED</sub>
+**BGM:** Bed steady, 15 dB under.
 
-> It sets a time and a place, so the next three episodes all point at a single door.  
-> <sub>[S022] · ✔ SUPPORTED</sub>
-
-> Choose one moment the listener can't wait for, and place it inside your first ten episodes. Point every earlier episode at it.  
-> <sub>[S174, S176] · ✔ FAITHFUL_PARAPHRASE</sub>
-
-**On-screen text:** “2. Pick your engine” · “Big event · Ladder of small gains” · “Romance · Drama · Revenge” · “"If you really want to marry me," he said coldly, "come to the County Clerk's office the moment it opens."” · “TWISTS OF LOVE & REVENGE · EPISODE 3 · ROMANTASY” · “A time and a place”
-
-**Visual notes:** Opens on step card '2. Pick your engine'. Split into two simple icons: a flag on a hilltop (big event) and a ladder (small gains); the ladder dims as the big-event icon enlarges. Quote card set like a script page, show name in small caps. Then a simple timeline of ten episode cards with a single door icon on it; arrows from the following three episodes point at the door. On the last line, a marker places the door inside the ten and every earlier card gets an arrow pointing to it.
-
-**BGM:** Bed steady; duck fully under the quoted show line, return at 15 dB under after it.
-
-**SFX:** Whoosh on step card 2 entrance; Soft click as the door icon lands on the timeline
+**SFX:** Whoosh on step card 2 entrance
 
 ---
 
-## Scene 6 · Step 2, continued: the ladder of small gains  `1:39.8–2:05.8`
-
-*Purpose:* example
-
-**VO**
-
-> A ladder of gains suits system fantasy, beast tamers, and any story about getting stronger.  
-> <sub>[S177] · ✔ SUPPORTED</sub>
-
-> In First Legendary Beast Master, Karl is working out a power nobody can identify.  
-> <sub>[S132, S133] · ✔ FAITHFUL_PARAPHRASE</sub>
-
-> Each episode answers one small question about his power and opens another.  
-> <sub>[S161] · ✔ SUPPORTED</sub>
-
-> Plan one gain per episode: a skill, a clue, a level, a win. And make each gain point at the next.  
-> <sub>[S165, S166] · ✔ SUPPORTED</sub>
-
-**On-screen text:** “System fantasy · Beast tamers · Getting stronger” · “FIRST LEGENDARY BEAST MASTER” · “A skill · A clue · A level · A win”
-
-**Visual notes:** The ladder icon returns and grows to fill the frame. Show title card in small caps (no cover art). A generic flat cut-out boy climbs rung by rung; each rung gets a small icon label in turn: skill, clue, level, win. A small question mark appears above each rung and turns into the next rung.
-
-**BGM:** Bed lifts slightly in energy, still 15 dB under.
-
-**SFX:** Light tick on each rung label appearing, kept very soft
-
----
-
-## Scene 7 · Step 3: Give each episode four lines  `2:05.8–2:26.2`
+## Scene 5 · Step 3: Give each episode four lines  `1:18.9–1:33.1`
 
 *Purpose:* point
 
 **VO**
 
-> Step three. Give each episode four lines.  
+> Step three: give each episode four lines.  
 > <sub>[S045] · ✔ SUPPORTED</sub>
 
-> The lead's goal. What stands in the way. What changes by the end. And the question left open.  
+> The lead's goal. What stands in the way. What changes by the end. The question left open.  
 > <sub>[S046] · ✔ SUPPORTED</sub>
 
 > The change line is the one writers skip most.  
 > <sub>[S047] · ✔ SUPPORTED</sub>
 
-> A character can argue for a whole episode and end exactly where they started.  
-> <sub>[S048] · ✔ SUPPORTED</sub>
-
 **On-screen text:** “3. Give each episode four lines” · “Goal” · “What stands in the way” · “What changes by the end” · “Question left open” · “Skipped most”
 
-**Visual notes:** Opens on step card '3. Give each episode four lines'. An index card fills in four short lines one at a time. The third line, 'What changes by the end', glows orange and a 'Skipped most' tag flaps onto it. Then a flat illustrated character argues in a circle, arrows looping back to the starting spot.
+**Visual notes:** Opens on step card '3. Give each episode four lines'. An index card fills in four short lines, one per spoken label. The third line, 'What changes by the end', glows orange and a 'Skipped most' tag flaps onto it.
 
 **BGM:** Bed steady, 15 dB under.
 
@@ -196,27 +137,24 @@
 
 ---
 
-## Scene 8 · Step 4: Split what the lead knows from what the listener knows  `2:26.2–2:45.1`
+## Scene 6 · Step 4: Split what the lead knows from what the listener knows  `1:33.1–1:45.3`
 
 *Purpose:* point
 
 **VO**
 
-> Step four. Split what the lead knows from what the listener knows.  
+> Step four: split what the lead knows from what the listener knows.  
 > <sub>[S049] · ✔ SUPPORTED</sub>
 
-> Add a note when the listener learns something the lead doesn't.  
-> <sub>[S050] · ✔ SUPPORTED</sub>
+> Note when the listener learns something the lead doesn't.  
+> <sub>[S050] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> By Episode five of Twists, the listener knows three things Susan doesn't.  
-> <sub>[S119] · ✔ SUPPORTED</sub>
+> Those notes make the slower episodes tense.  
+> <sub>[S051] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> Those notes are what make the slower episodes tense.  
-> <sub>[S051] · ✔ SUPPORTED</sub>
+**On-screen text:** “4. Split what the lead knows from what the listener knows” · “Lead knows \| Listener knows” · “Slower episodes, tense”
 
-**On-screen text:** “4. Split what the lead knows from what the listener knows” · “Lead knows \| Listener knows” · “Her parents are using her” · “Her husband-to-be is far richer than anyone thinks” · “Her family's company depends on whether she makes it in time”
-
-**Visual notes:** Opens on step card '4. Split what the lead knows from what the listener knows'. Two side-by-side columns headed 'Lead knows' and 'Listener knows'. Sticky notes land only in the listener column, the three Twists facts appearing one by one as short labels. A tension meter beside the columns rises with each note.
+**Visual notes:** Opens on step card '4. Split what the lead knows from what the listener knows'. Two side-by-side columns are headed 'Lead knows' and 'Listener knows'. Blank sticky notes land only in the listener column, and a small tension meter beside the columns rises with each note.
 
 **BGM:** Bed thins out and darkens slightly for tension, 15 dB under.
 
@@ -224,27 +162,21 @@
 
 ---
 
-## Scene 9 · Step 5: Test the chain  `2:45.1–3:05.9`
+## Scene 7 · Step 5: Test the chain  `1:45.3–1:58.0`
 
 *Purpose:* point
 
 **VO**
 
-> Step five. Test the chain. Read only your change lines, top to bottom.  
-> <sub>[S052, S053] · ✔ SUPPORTED</sub>
-
-> Does each one cause the next?  
-> <sub>[S054] · ✔ SUPPORTED</sub>
-
-> If you can swap two episodes and nothing breaks, find what one causes in the other.  
-> <sub>[S006, S185] · ✔ FAITHFUL_PARAPHRASE</sub>
+> Step five: test the chain. Read only your change lines. Does each one cause the next?  
+> <sub>[S052, S053, S054] · ✔ SUPPORTED</sub>
 
 > Then read only your questions. If they're all "who just walked in?", vary them.  
 > <sub>[S055, S056] · ✔ SUPPORTED</sub>
 
 **On-screen text:** “5. Test the chain” · “Does each one cause the next?” · “"Who just walked in?"”
 
-**Visual notes:** Opens on step card '5. Test the chain'. The ten change lines stack top to bottom; a marker slides down, drawing a link between each pair. Two lines that swap leave a gap in the chain, and a new link is drawn between them. Then the question column shows the same speech bubble repeated, which shuffles into varied bubbles.
+**Visual notes:** Opens on step card '5. Test the chain'. Ten change lines stack top to bottom, and a marker slides down, drawing a link between each pair. Then a question column shows the same speech bubble repeated, 'Who just walked in?', which shuffles into ten different bubbles.
 
 **BGM:** Bed returns to its main energy, 15 dB under.
 
@@ -252,24 +184,104 @@
 
 ---
 
-## Scene 10 · Watch out: two more mistakes  `3:05.9–3:24.6`
+## Scene 8 · Two openings, mapped. 1: the big event in Twists of Love & Revenge  `1:58.0–2:40.1`
+
+*Purpose:* example
+
+**VO**
+
+> Now, two openings, mapped. First, a big event.  
+> <sub>[S057, S058] · ✔ FAITHFUL_PARAPHRASE</sub>
+
+> In Twists, Episode three, a cold stranger tells Susan to come to the clerk's office if she really wants to marry him.  
+> <sub>[S066, S075] · ✔ FAITHFUL_PARAPHRASE</sub>
+
+> In Episode six, they marry.  
+> <sub>[S088] · ✔ SUPPORTED</sub>
+
+> The listener learns what Susan doesn't. Here's the stranger, Ethan, at the end of Episode four.  
+> <sub>[S080, S111, S119] · ✔ FAITHFUL_PARAPHRASE</sub>
+
+> "Felix," Ethan said coldly, "start preparing to bankrupt the Drew Corporation. If that woman doesn't show up… I want them to bleed in the market."  
+> <sub>[S112, S113, S114] · ✔ SUPPORTED</sub>
+
+> After the wedding, Susan's job is handed to her sister.  
+> <sub>[S064, S127] · ✔ FAITHFUL_PARAPHRASE</sub>
+
+> When your big event lands, the next problem should already be on its way.  
+> <sub>[S128] · ✔ SUPPORTED</sub>
+
+**On-screen text:** “1. The big event” · “Ep 3: Come to the clerk's office” · “Ep 6: They marry” · “"Felix," Ethan said coldly, "start preparing to bankrupt the Drew Corporation. If that woman doesn't show up… I want them to bleed in the market."” · “TWISTS OF LOVE & REVENGE · EPISODE 4 · ROMANTASY” · “Eps 9–10: Her job goes to her sister” · “Next problem already on its way”
+
+**Visual notes:** Section card 'Two openings, mapped', then the flag icon from scene 4 grows into a timeline of ten episode cards with a door icon set on Episode 6. A marker clicks along: at Episode 3 a label appears, and arrows from Episodes 4 and 5 point at the door. On 'The listener learns what Susan doesn't', the two-column 'Lead knows | Listener knows' board from scene 6 slides in beside the timeline, and a note lands in the listener column only. The Ethan line is set as a script-page quote card with the show name in small caps. Then the marker passes the door, and a new storm cloud is already drawn over Episodes 9 and 10.
+
+**BGM:** Bed steady, 15 dB under; ducks fully under the quoted show line and returns after it.
+
+**SFX:** Paper slide on the section card; Click each time the timeline marker moves
+
+---
+
+## Scene 9 · 2: the ladder of small gains in First Legendary Beast Master, and which engine is yours  `2:40.1–3:15.0`
+
+*Purpose:* example
+
+**VO**
+
+> Second, a ladder of small gains: First Legendary Beast Master, a Pocket FM fantasy show.  
+> <sub>[S129, S158] · ✔ FAITHFUL_PARAPHRASE</sub>
+
+> Karl, a poor boy from a mining town, gains a power nobody can identify.  
+> <sub>[S132] · ✔ SUPPORTED</sub>
+
+> Each episode answers one small question about his power and opens another.  
+> <sub>[S161] · ✔ SUPPORTED</sub>
+
+> Plan one gain per episode, each pointing at the next.  
+> <sub>[S165, S166] · ✔ FAITHFUL_PARAPHRASE</sub>
+
+> Which engine is yours? You can use both, but one should lead.  
+> <sub>[S169, S170, S172] · ✔ SUPPORTED</sub>
+
+> A big event suits romance, drama and revenge. A ladder suits system fantasy, beast tamers, and stories about getting stronger.  
+> <sub>[S173, S177] · ✔ FAITHFUL_PARAPHRASE</sub>
+
+**On-screen text:** “2. The ladder of small gains” · “FIRST LEGENDARY BEAST MASTER · FANTASY” · “Ep 1: A mark that isn't in the guidebook” · “Ep 4: His first beast, a Windspeed Hawk” · “Ep 10: He's grown taller since the morning” · “One gain per episode” · “Which engine is yours?” · “Big event: romance · drama · revenge” · “Ladder: system fantasy · beast tamers · getting stronger”
+
+**Visual notes:** The ladder icon from scene 4 grows to fill the frame. A show title card in small caps with its genre, with no cover art. A generic flat cut-out boy with three red claw marks on his arm climbs rung by rung. Three rungs get labels, for Episodes 1, 4 and 10, and a small question mark above each rung turns into the next rung. On 'Which engine is yours?', the flag and the ladder sit side by side, with genre tags dropping under each one. The ladder dims slightly behind the flag to show that one engine leads.
+
+**BGM:** Bed lifts slightly in energy, still 15 dB under.
+
+**SFX:** Light tick on each rung label, kept very soft; Paper slide on the 'Which engine is yours?' card
+
+---
+
+## Scene 10 · Watch out: mistakes to avoid  `3:15.0–3:39.9`
 
 *Purpose:* point
 
 **VO**
 
-> Two more traps. Ten versions of the premise. Each episode needs something new to happen.  
-> <sub>[S179, S180, S182] · ✔ FAITHFUL_PARAPHRASE</sub>
+> Five mistakes to avoid.  
+> <sub>[S179, S180, S183, S186, S189, S192] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> And saving every answer. A listener who learns nothing for ten episodes stops trusting you.  
+> Ten versions of the premise. Each episode needs something new.  
+> <sub>[S180, S182] · ✔ FAITHFUL_PARAPHRASE</sub>
+
+> Episodes you could swap. Find what one causes in the other.  
+> <sub>[S183, S185] · ✔ SUPPORTED</sub>
+
+> Saving every answer. A listener who learns nothing for ten episodes stops trusting you.  
 > <sub>[S186, S187] · ✔ SUPPORTED</sub>
 
-> When your big event lands, the next problem should already be on its way.  
-> <sub>[S128] · ✔ SUPPORTED</sub>
+> Planning only what the lead knows.  
+> <sub>[S189] · ✔ SUPPORTED</sub>
 
-**On-screen text:** “Ten versions of the premise” · “Saving every answer” · “Next problem already on its way”
+> And writing the outline like prose. Four short lines per episode is enough.  
+> <sub>[S192, S193] · ✔ SUPPORTED</sub>
 
-**Visual notes:** Warning-style text cards with an orange outline. First: ten identical cards in a row, then each gets a different small icon. Second: a locked box of question marks, and an illustrated listener turning away. Last: the big-event flag is reached, and a new storm cloud is already drawn on the horizon.
+**On-screen text:** “Mistakes to avoid” · “Ten versions of the premise” · “Episodes you could swap” · “Saving every answer” · “Planning only what the lead knows” · “Writing the outline like prose”
+
+**Visual notes:** Warning-style text cards with an orange outline, one per mistake, each with a quick fix image. Ten identical cards each gain a different small icon. Two swapped cards get a causal link drawn between them. A locked box of question marks, with an illustrated listener turning away. The listener column of the scene 6 board stands empty. A dense paragraph shrinks into four short lines.
 
 **BGM:** Bed steady, 15 dB under.
 
@@ -277,21 +289,18 @@
 
 ---
 
-## Scene 11 · Recap: all five steps  `3:24.6–3:34.5`
+## Scene 11 · Recap: all five steps  `3:39.9–3:44.8`
 
 *Purpose:* recap
 
 **VO**
 
-> Write your promise. Pick your engine. Give each episode four lines.  
-> <sub>[S037, S041, S045] · ✔ FAITHFUL_PARAPHRASE</sub>
+> Promise. Engine. Four lines. Who knows what. Then test the chain.  
+> <sub>[S037, S041, S045, S049, S052] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> Split what the lead and the listener know. Then test the chain.  
-> <sub>[S049, S052] · ✔ FAITHFUL_PARAPHRASE</sub>
+**On-screen text:** “1. Write your promise in one line” · “2. Pick your engine” · “3. Give each episode four lines” · “4. Split what the lead knows from what the listener knows” · “5. Test the chain”
 
-**On-screen text:** “1. Write your promise” · “2. Pick your engine” · “3. Give each episode four lines” · “4. Split what the lead knows from what the listener knows” · “5. Test the chain”
-
-**Visual notes:** All five numbered step cards on one screen in a grid, each highlighting in orange as it is named. They then link together into the chain from the hook.
+**Visual notes:** All five numbered step cards on one screen in a grid, each highlighting in orange as it's named. They then link together into the chain from the hook.
 
 **BGM:** Bed swells gently to its fullest point, still under the voice.
 
@@ -299,21 +308,24 @@
 
 ---
 
-## Scene 12 · Call to action: fill in the change column  `3:34.5–3:48.1`
+## Scene 12 · Call to action: fill in the change column  `3:44.8–3:57.8`
 
 *Purpose:* cta
 
 **VO**
 
-> Try it before you write your next episode. Fill in the change column for Episodes one to ten.  
-> <sub>[S195, S196] · ✔ SUPPORTED</sub>
+> Try it before you write your next episode.  
+> <sub>[S195] · ✔ SUPPORTED</sub>
 
-> Then read it top to bottom, and check that each line causes the next.  
+> Fill in the change column for Episodes one to ten.  
 > <sub>[S196] · ✔ SUPPORTED</sub>
 
-**On-screen text:** “Try it before your next episode” · “Fill in the change column: Episodes 1–10”
+> Then read it top to bottom, checking each line causes the next.  
+> <sub>[S196] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-**Visual notes:** A blank worksheet with ten rows and one column headed 'What changes'. A pencil fills a few rows, then a marker runs down the column linking each line to the next. Fade to Sherpa end card.
+**On-screen text:** “Try it before your next episode” · “Fill in the change column: Episodes 1–10” · “Does each line cause the next?”
+
+**Visual notes:** A blank worksheet with ten rows and one column headed 'What changes'. A pencil fills the rows, then a marker runs down the column linking each line to the next. Hold on the finished, linked column with the text 'Does each line cause the next?', then fade to the dark textured background.
 
 **BGM:** Bed resolves on a final chord and fades out with the picture.
 

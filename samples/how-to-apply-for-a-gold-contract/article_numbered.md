@@ -172,3 +172,5 @@ S168 · [What happens next > If it’s not a yes yet] · para · A great applica
 S169 · [Is your story at 50,000 words?] · heading · Is your story at 50,000 words?
 S170 · [Is your story at 50,000 words?] · closing · Open it in Sherpa.
 S171 · [Is your story at 50,000 words?] · closing · When it's eligible, the contract card on your story shows Apply for contract.
+S172 · [Is your story at 50,000 words?] · cta · Open Sherpa
+S173 · [Is your story at 50,000 words?] · cta · Contract FAQ
