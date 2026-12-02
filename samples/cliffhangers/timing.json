@@ -1,8 +1,8 @@
 {
  "wpm": 150,
  "provisional_params": false,
- "total_words": 535,
- "total_s": 230.25,
+ "total_words": 542,
+ "total_s": 233.05,
  "scenes": [
   {
    "scene": 1,
@@ -241,8 +241,8 @@
   {
    "scene": 10,
    "start_s": 125.4,
-   "end_s": 142.0,
-   "duration_s": 16.6,
+   "end_s": 144.8,
+   "duration_s": 19.4,
    "vo": [
     {
      "line": "Seven. One problem solved, a new one opens.",
@@ -257,172 +257,172 @@
      "end_s": 133.9
     },
     {
-     "line": "The catch: if the father ever wants to be present, she and the child must live in his home.",
-     "words": 19,
+     "line": "The catch: if the father wants to be present at any point in the next eighteen years, she and the child must live in his home.",
+     "words": 26,
      "start_s": 134.15,
-     "end_s": 141.75
+     "end_s": 144.55
     }
    ]
   },
   {
    "scene": 11,
-   "start_s": 142.0,
-   "end_s": 161.65,
+   "start_s": 144.8,
+   "end_s": 164.45,
    "duration_s": 19.65,
    "vo": [
     {
      "line": "Eight. The dilemma.",
      "words": 3,
-     "start_s": 142.25,
-     "end_s": 143.45
+     "start_s": 145.05,
+     "end_s": 146.25
     },
     {
      "line": "The lead faces two bad options, and the episode ends before they choose.",
      "words": 13,
-     "start_s": 143.7,
-     "end_s": 148.9
+     "start_s": 146.5,
+     "end_s": 151.7
     },
     {
      "line": "In Insta Empire, if Lily says no, her company falls. If she says yes, she takes on a deal that has already humiliated her family.",
      "words": 25,
-     "start_s": 149.15,
-     "end_s": 159.15
+     "start_s": 151.95,
+     "end_s": 161.95
     },
     {
      "line": "\"What choice did Lily have?\"",
      "words": 5,
-     "start_s": 159.4,
-     "end_s": 161.4
+     "start_s": 162.2,
+     "end_s": 164.2
     }
    ]
   },
   {
    "scene": 12,
-   "start_s": 161.65,
-   "end_s": 179.55,
+   "start_s": 164.45,
+   "end_s": 182.35,
    "duration_s": 17.9,
    "vo": [
     {
      "line": "Nine. The refusal.",
      "words": 3,
-     "start_s": 161.9,
-     "end_s": 163.1
+     "start_s": 164.7,
+     "end_s": 165.9
     },
     {
      "line": "The lead flatly refuses the very thing the show promises.",
      "words": 10,
-     "start_s": 163.35,
-     "end_s": 167.35
+     "start_s": 166.15,
+     "end_s": 170.15
     },
     {
      "line": "In The Alpha's Bride, the Elders want Damon married.",
      "words": 9,
-     "start_s": 167.6,
-     "end_s": 171.2
+     "start_s": 170.4,
+     "end_s": 174.0
     },
     {
      "line": "\"Watch me,\" Damon spat.",
      "words": 4,
-     "start_s": 171.45,
-     "end_s": 173.05
+     "start_s": 174.25,
+     "end_s": 175.85
     },
     {
      "line": "The show is called The Alpha's Bride, and its hero just refused to take one.",
      "words": 15,
-     "start_s": 173.3,
-     "end_s": 179.3
+     "start_s": 176.1,
+     "end_s": 182.1
     }
    ]
   },
   {
    "scene": 13,
-   "start_s": 179.55,
-   "end_s": 201.2,
+   "start_s": 182.35,
+   "end_s": 204.0,
    "duration_s": 21.65,
    "vo": [
     {
      "line": "Ten. The hidden card.",
      "words": 4,
-     "start_s": 179.8,
-     "end_s": 181.4
+     "start_s": 182.6,
+     "end_s": 184.2
     },
     {
      "line": "The lead everyone looks down on secretly holds real power, and the episode ends the moment they decide to use it.",
      "words": 21,
-     "start_s": 181.65,
-     "end_s": 190.05
+     "start_s": 184.45,
+     "end_s": 192.85
     },
     {
      "line": "In Insta Empire, Kevin's in-laws treat him as a broke failure. He calls his grandfather and offers his money.",
      "words": 19,
-     "start_s": 190.3,
-     "end_s": 197.9
+     "start_s": 193.1,
+     "end_s": 200.7
     },
     {
      "line": "Nobody in Kevin's life knows. You do.",
      "words": 7,
-     "start_s": 198.15,
-     "end_s": 200.95
+     "start_s": 200.95,
+     "end_s": 203.75
     }
    ]
   },
   {
    "scene": 14,
-   "start_s": 201.2,
-   "end_s": 212.2,
+   "start_s": 204.0,
+   "end_s": 215.0,
    "duration_s": 11.0,
    "vo": [
     {
      "line": "Rotate your endings.",
      "words": 3,
-     "start_s": 201.45,
-     "end_s": 202.65
+     "start_s": 204.25,
+     "end_s": 205.45
     },
     {
      "line": "Ten life-or-death endings in a row, and listeners stop believing anyone is in danger.",
      "words": 14,
-     "start_s": 202.9,
-     "end_s": 208.5
+     "start_s": 205.7,
+     "end_s": 211.3
     },
     {
      "line": "And never close the story for the night.",
      "words": 8,
-     "start_s": 208.75,
-     "end_s": 211.95
+     "start_s": 211.55,
+     "end_s": 214.75
     }
    ]
   },
   {
    "scene": 15,
-   "start_s": 212.2,
-   "end_s": 221.1,
+   "start_s": 215.0,
+   "end_s": 223.9,
    "duration_s": 8.9,
    "vo": [
     {
      "line": "Twist. Question. Half a secret. Life or death. Emotional ending. Teased reveal. Problem solved, new one opens. Dilemma. Refusal. Hidden card.",
      "words": 21,
-     "start_s": 212.45,
-     "end_s": 220.85
+     "start_s": 215.25,
+     "end_s": 223.65
     }
    ]
   },
   {
    "scene": 16,
-   "start_s": 221.1,
-   "end_s": 230.25,
+   "start_s": 223.9,
+   "end_s": 233.05,
    "duration_s": 9.15,
    "vo": [
     {
      "line": "Try it on your next episode.",
      "words": 6,
-     "start_s": 221.35,
-     "end_s": 223.75
+     "start_s": 224.15,
+     "end_s": 226.55
     },
     {
      "line": "Find the question, find the line where the answer lands, and cut just before it.",
      "words": 15,
-     "start_s": 224.0,
-     "end_s": 230.0
+     "start_s": 226.8,
+     "end_s": 232.8
     }
    ]
   }

@@ -4,13 +4,11 @@ Article: [Cliffhangers: 10 types, with real endings from our shows](https://sher
 
 Checked by the `fact-checker` subagent, which sees only the article and the script. It never sees the writer's notes or the extraction.
 
-**Verdicts:** FAITHFUL_PARAPHRASE 20 · NO_CLAIM 2 · SUPPORTED 72 · UNSURE 1
+**Verdicts:** FAITHFUL_PARAPHRASE 21 · NO_CLAIM 2 · SUPPORTED 72
 
 ## Flags for human review
 
-- **s10.vo3** · UNSURE  
-  “The catch: if the father ever wants to be present, she and the child must live in his home.”  
-  S238 limits it to 'at any point in the next eighteen years'; 'ever' drops that window. Shared custody also omitted. Suggest restoring the time limit.
+None. Every line is supported by the article or carries no factual claim.
 
 ## All lines
 
@@ -67,7 +65,7 @@ Checked by the `fact-checker` subagent, which sees only the article and the scri
 | s9.txt3 | THE ECLIPSE PRINCESS · EP 1 · ROMANTASY | SUPPORTED | S214: The Eclipse Princess, Episode 1, Romantasy | Matches attribution. |
 | s10.vo1 | Seven. One problem solved, a new one opens. | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas<br>S224: 7. One problem solved, a new one opens | Item 7 name. |
 | s10.vo2 | In The Royal Accident, Amelia is offered eighteen years of financial support. | SUPPORTED | S226: In The Royal Accident, Amelia is pregnant from a one-night stand.<br>S228: The lawyer comes back with an offer: eighteen years of financial support. | S228 states the eighteen-year offer. |
-| s10.vo3 | The catch: if the father ever wants to be present, she and the child must live in his home. | UNSURE | S227: She has told the baby's father, through his lawyer, that she's keeping the baby.<br>S230: Then she asks about the catch.<br>S238: "If at any point in the next eighteen years, my client decides he wants to be present in the child's life, you | S238 limits it to 'at any point in the next eighteen years'; 'ever' drops that window. Shared custody also omitted. Suggest restoring the time limit. |
+| s10.vo3 | The catch: if the father wants to be present at any point in the next eighteen years, she and the child must live in his home. | FAITHFUL_PARAPHRASE | S227: She has told the baby's father, through his lawyer, that she's keeping the baby.<br>S230: Then she asks about the catch.<br>S238: "If at any point in the next eighteen years, my client decides he wants to be present in the child's life, you | Compresses S238's clause accurately; client = father per S227. Omits 'immediate shared custody' and shortens 'present in the child's life', but adds nothing. |
 | s10.txt1 | 7 · One problem solved, a new one opens | SUPPORTED | S224: 7. One problem solved, a new one opens | Heading. |
 | s10.txt2 | THE ROYAL ACCIDENT · EP 2 · ROMANCE | SUPPORTED | S239: The Royal Accident, Episode 2, Romance | Matches attribution. |
 | s11.vo1 | Eight. The dilemma. | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas<br>S243: 8. The dilemma | Item 8 name. |
@@ -119,7 +117,7 @@ Article: [Cliffhangers: 10 types, with real endings from our shows](https://sher
 
 Checked by the `fact-checker` subagent, which sees only the article and the script. It never sees the writer's notes or the extraction.
 
-**Verdicts:** FAITHFUL_PARAPHRASE 8 · NO_CLAIM 52 · SUPPORTED 64
+**Verdicts:** FAITHFUL_PARAPHRASE 8 · NO_CLAIM 48 · SUPPORTED 70
 
 ## Flags for human review
 
@@ -190,15 +188,15 @@ None. Every line is supported by the article or carries no factual claim.
 | s9.txt6 | The hook is dread | SUPPORTED | S216: The hook here is dread. | Near-verbatim 'The hook here is dread'. No sources cited. |
 | s9.txt7 | 6/10 | NO_CLAIM | — | Progress tag. |
 | s9.txt8 | 6/10 | NO_CLAIM | — | Progress tag. |
-| s10.txt1 | 7 · One problem solved, a new one opens | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas<br>S224: 7. One problem solved, a new one opens | Item 7 name matches. No sources cited. |
-| s10.txt2 | 7/10 | NO_CLAIM | — | Progress tag. |
-| s10.txt3 | THE ROYAL ACCIDENT · EP 2 · ROMANCE | SUPPORTED | S103: The Royal Accident, Episode 2, Romance<br>S239: The Royal Accident, Episode 2, Romance | Attribution matches. No sources cited. |
-| s10.txt4 | 18 years of financial support | SUPPORTED | S228: The lawyer comes back with an offer: eighteen years of financial support.<br>S232: The eighteen years of financial support I outlined for your child is guaranteed as long as you sign this agree | Eighteen years of financial support, tied to the agreement. No sources cited. |
-| s10.txt5 | 7/10 | NO_CLAIM | — | Progress tag. |
-| s10.txt6 | 18 years of financial support | SUPPORTED | S228: The lawyer comes back with an offer: eighteen years of financial support.<br>S232: The eighteen years of financial support I outlined for your child is guaranteed as long as you sign this agree | Same as s10.txt4. No sources cited. |
-| s10.txt7 | 7/10 | NO_CLAIM | — | Progress tag. |
-| s10.txt8 | 18 years of financial support | SUPPORTED | S228: The lawyer comes back with an offer: eighteen years of financial support.<br>S232: The eighteen years of financial support I outlined for your child is guaranteed as long as you sign this agree | Same as s10.txt4. No sources cited. |
-| s10.txt9 | 7/10 | NO_CLAIM | — | Progress tag. |
+| s10.txt1 | 7 · One problem solved, a new one opens | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas<br>S100: One problem solved, a new one opens<br>S224: 7. One problem solved, a new one opens | Item 7 name matches the article's list and heading exactly. |
+| s10.txt2 | 7/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas<br>S224: 7. One problem solved, a new one opens | Progress tag; the article numbers this item seventh of ten. |
+| s10.txt3 | THE ROYAL ACCIDENT · EP 2 · ROMANCE | SUPPORTED | S103: The Royal Accident, Episode 2, Romance<br>S239: The Royal Accident, Episode 2, Romance | Attribution matches 'The Royal Accident, Episode 2, Romance'; EP abbreviation only. |
+| s10.txt4 | 18 years of financial support | SUPPORTED | S228: The lawyer comes back with an offer: eighteen years of financial support.<br>S232: The eighteen years of financial support I outlined for your child is guaranteed as long as you sign this agree | Article: lawyer offers eighteen years of financial support; numeral form only. |
+| s10.txt5 | 7/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas<br>S224: 7. One problem solved, a new one opens | Progress tag; item seven of ten. |
+| s10.txt6 | 18 years of financial support | SUPPORTED | S228: The lawyer comes back with an offer: eighteen years of financial support.<br>S232: The eighteen years of financial support I outlined for your child is guaranteed as long as you sign this agree | Same clause label as txt4; eighteen years of financial support stated in article. |
+| s10.txt7 | 7/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas<br>S224: 7. One problem solved, a new one opens | Progress tag; item seven of ten. |
+| s10.txt8 | 18 years of financial support | SUPPORTED | S228: The lawyer comes back with an offer: eighteen years of financial support.<br>S232: The eighteen years of financial support I outlined for your child is guaranteed as long as you sign this agree | Same clause label; supported by S228 and the excerpt S232. |
+| s10.txt9 | 7/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas<br>S224: 7. One problem solved, a new one opens | Progress tag; item seven of ten. |
 | s11.txt1 | 8 · The dilemma | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas<br>S243: 8. The dilemma | Item 8 name matches. No sources cited. |
 | s11.txt2 | 8/10 | NO_CLAIM | — | Progress tag. |
 | s11.txt3 | 8/10 | NO_CLAIM | — | Progress tag. |
@@ -253,3 +251,5 @@ None. Every line is supported by the article or carries no factual claim.
 | s15.txt15 | The hidden card | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | List item name. No sources cited. |
 | s16.txt1 | Try it on your next episode | NO_CLAIM | S326: Try it on your next episode | Call to action; mirrors the article heading. |
 | s16.txt2 | Find the question. Cut before the answer. | FAITHFUL_PARAPHRASE | S327: Find the question, find the line where the answer lands, and cut just before it.<br>S007: Let something change, then cut before anyone answers. | Compresses the closing line; drops 'find the line' step without changing meaning. No sources cited. |
+| s10.txt10 | 18 years of financial support | SUPPORTED | S228: The lawyer comes back with an offer: eighteen years of financial support.<br>S232: The eighteen years of financial support I outlined for your child is guaranteed as long as you sign this agree | Same clause label, partly cropped; supported by S228 and S232. |
+| s10.txt11 | 7/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas<br>S224: 7. One problem solved, a new one opens | Progress tag; item seven of ten. |

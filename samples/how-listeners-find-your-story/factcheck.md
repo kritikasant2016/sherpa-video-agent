@@ -4,13 +4,11 @@ Article: [How does Pocket FM decide who hears my story?](https://sherpa.pocketfm
 
 Checked by the `fact-checker` subagent, which sees only the article and the script. It never sees the writer's notes or the extraction.
 
-**Verdicts:** FAITHFUL_PARAPHRASE 36 · NO_CLAIM 1 · SUPPORTED 35 · UNSURE 1
+**Verdicts:** FAITHFUL_PARAPHRASE 37 · NO_CLAIM 1 · SUPPORTED 35
 
 ## Flags for human review
 
-- **s8.txt2** · UNSURE  
-  “About 45 to 80 of every 100”  
-  Numbers correct, but follows 'Biggest drop' card without saying these continue; could read as 45-80 dropping. Add 'press play on Ep 2'.
+None. Every line is supported by the article or carries no factual claim.
 
 ## All lines
 
@@ -65,7 +63,7 @@ Checked by the `fact-checker` subagent, which sees only the article and the scri
 | s8.vo4 | That gap is the difference between a circle that widens fast and one that widens slowly. | SUPPORTED | S061: That gap, from 45 to 80, is the difference between a circle that widens fast and one that widens slowly. | S061 minus 'from 45 to 80'. |
 | s8.vo5 | So the early episodes are where your series earns its next audience. | SUPPORTED | S063: So the early episodes are where your series earns its next audience. | Verbatim. |
 | s8.txt1 | Biggest drop: Episode 1 → Episode 2 | SUPPORTED | S059: The first place they can stop is between Episode 1 and Episode 2, and in every one of our biggest shows, that' | S059 states biggest drop is Ep1 to Ep2. |
-| s8.txt2 | About 45 to 80 of every 100 | UNSURE | S060: Even among our shows that have earned more than a million dollars, somewhere between about 45 and 80 of every  | Numbers correct, but follows 'Biggest drop' card without saying these continue; could read as 45-80 dropping. Add 'press play on Ep 2'. |
+| s8.txt2 | About 45 to 80 of every 100 press play on Episode 2 | FAITHFUL_PARAPHRASE | S060: Even among our shows that have earned more than a million dollars, somewhere between about 45 and 80 of every <br>S059: The first place they can stop is between Episode 1 and Episode 2, and in every one of our biggest shows, that' | Matches S060 range and 'about' hedge. After txt1 ('Episode 1 → Episode 2'), it reads as Episode 1 listeners. The million-dollar-show scope comes from VO s8.vo2. |
 | s8.txt3 | Early episodes earn your next audience | FAITHFUL_PARAPHRASE | S063: So the early episodes are where your series earns its next audience. | Compression of S063. |
 | s9.vo1 | End Episode 1 on something a listener has to resolve. | SUPPORTED | S065: End Episode 1 on something a listener has to resolve. | Verbatim. |
 | s9.vo2 | A question, a threat, a choice, a reveal. | SUPPORTED | S066: A question, a threat, a choice, a reveal. | Verbatim. |

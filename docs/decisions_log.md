@@ -163,5 +163,25 @@ Each entry gives the decision, the alternatives considered, and the reason. Newe
 - **Design gap found by the storyboard checker:** on-screen text in the storyboard has no `sources`, so `cited_ids_ok` was meaningless there and came back `false` on 72 lines. It's now "not applicable" in storyboard mode, in `validate.py`, `render.py` and the checker prompt. The checker's own evidence IDs are still recorded.
 - **Close call accepted:** the Outline s1.txt3 caption drops "should", but the VO beside it keeps it.
 
+## 2026-12-02: Resolving the two flags for human review
+
+### D30. Cliffhangers s10.vo3: restore the eighteen-year limit (your decision)
+- **Was:** "The catch: if the father ever wants to be present, she and the child must live in his home." The checker rated it UNSURE, because "ever" drops the article's limit of "at any point in the next eighteen years" (S238).
+- **Now:** "The catch: if the father wants to be present at any point in the next eighteen years, she and the child must live in his home." It cites S227, S230 and S238.
+- **Effect:** +7 words, so 535 becomes 542 and the runtime goes from 3:50.25 to 3:53.05, still inside 180–240 s.
+- **Storyboard:** re-timed with the new `scripts/stage1/retime_storyboard.py`, which maps each old time onto the new VO anchors and shifts scenes 10–16. There's no re-drawing.
+  - The stretched VO span in scene 10 (11 s) was split into three shots of about 3.7 s each, to stay inside the list type's 3–4.5 s shot length. The beats are: clause unfolds, then the adult and child icons appear, then the house stamp.
+  - The second clause stays wordless on screen, and the VO carries the full condition.
+- **Re-check:** a fresh `fact-checker` checked s10.vo3 alone and rated it **FAITHFUL_PARAPHRASE**, with its citations confirmed. It leaves out "immediate shared custody", which doesn't change the meaning.
+- Because the split repeated two on-screen strings in the new shot, all of scene 10's on-screen text was re-checked in storyboard mode too.
+
+### D31. How listeners find your story s8.txt2: make the number impossible to misread (your decision)
+- **Was:** the on-screen card "About 45 to 80 of every 100". It was rated UNSURE because, straight after the "Biggest drop" card, it could be read as the share who *leave*.
+- **Now:** "About 45 to 80 of every 100 press play on Episode 2". It cites S060. Only the on-screen text changed, so word count and runtime are unchanged.
+- **Re-check:** a fresh `fact-checker` checked s8.txt2 alone and rated it **FAITHFUL_PARAPHRASE**. It noted that the card doesn't say the figure is from shows that earned over a million dollars, but the VO said over that card (s8.vo2) does. Keep the card with that VO.
+
+### D32. How re-checks are recorded
+- Targeted re-checks write `factcheck_recheck.json`, and `scripts/stage1/merge_recheck.py` merges them into the full fact-check by ref. The previous version is kept as `factcheck_pass1.json`, and `validate.py` still requires exactly one verdict per current line.
+
 ### D14. Contact sheets for visual review
 - FFmpeg tiles one frame per scene into 5×4 contact sheets, so I can review a whole video in 2–4 images instead of 60+ single frames.

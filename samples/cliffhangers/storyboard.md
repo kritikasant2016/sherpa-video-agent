@@ -1,7 +1,7 @@
 # Storyboard: Cliffhangers: 10 ways to end an episode
 
 **Source article:** [Cliffhangers: 10 types, with real endings from our shows](https://sherpa.pocketfm.com/academy/write-your-episodes/cliffhangers)  
-**Format:** 16:9, 1920x1080, 30 fps · **Runtime:** 3:50.2 · **Scenes:** 16
+**Format:** 16:9, 1920x1080, 30 fps · **Runtime:** 3:53.1 · **Scenes:** 16
 
 ## Global
 
@@ -235,7 +235,7 @@
 
 ---
 
-## Scene 10 · 7/10 One problem solved, a new one opens  `2:05.4–2:22.0` (16.6 s)
+## Scene 10 · 7/10 One problem solved, a new one opens  `2:05.4–2:24.8` (19.4 s)
 
 **Transition in:** push-left (0.4 s) · Item-card entrance.
 
@@ -243,168 +243,169 @@
 |---|---|---|---|---|
 | 2:05.4–2:09.4 | Item card (template): numeral '7', icon of one ticked box with a larger box opening beside it. | Item card template. The name wraps to two lines at 96px. Progress tag top-right. | Template entrance at 125.4 s. The tick draws in the small box at 126.6 s, then the larger box's lid opens at 127.6 s. | “7 · One problem solved, a new one opens” <sub>2:05.5–2:09.4 · Item name: Bebas Neue 96px (two lines), paper colour, with the numeral '7' as a 280px accent glyph</sub><br>“7/10” <sub>2:05.5–2:09.4 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
 | 2:09.4–2:13.8 | Top-down flat diagram: a wooden table (flat wood-grain texture). A contract page slides across it. The first clause is labelled, and an accent checkmark stamps over it. | Contract 760x960 centred, slightly rotated 3 degrees. First clause label at 30% page height. Attribution lower third at the bottom 12%. Progress tag top-right. | Contract slides in from the left from 129.5 to 130.0 s (ease-out). Clause label writes on at 130.0 s. Checkmark stamps at 132.9 s (scale 1.3 to 1.0, 0.15 s). Lower third slides in at 129.5 s. | “THE ROYAL ACCIDENT · EP 2 · ROMANCE” <sub>2:09.5–2:13.8 · Lower-third attribution: Inter SemiBold small caps 28px, paper on 60% charcoal strip</sub><br>“18 years of financial support” <sub>2:10.0–2:13.8 · Contract clause label: Inter SemiBold 40px, charcoal on paper</sub><br>“7/10” <sub>2:09.4–2:13.8 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
-| 2:13.8–2:17.9 | The same contract: a second clause unfolds beneath the ticked first clause. It is drawn only as three grey, unlabelled text bars, with no words. Two small generic icons (an adult and a child) appear beside it. | Contract centred at 1.08x. Second clause at 60% page height. Adult and child icons (120px) to the right of the contract at x 1500. Progress tag top-right. | Hard cut to 1.08x. The second clause unfolds like a paper flap from 134.2 to 134.8 s ('The catch'). The icons pop in at 135.8 s (scale 0.8 to 1.0, 0.2 s). Slow push to 1.12x. | “18 years of financial support” <sub>2:13.8–2:17.9 · Contract clause label: Inter SemiBold 40px, charcoal on paper</sub><br>“7/10” <sub>2:13.8–2:17.9 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
-| 2:17.9–2:22.0 | Close on the second clause: an accent house-outline icon stamps onto it, and the adult and child icons slide into the house outline. Still no words on the clause. | Second clause centred at 1.3x, house icon 260px over its right half, first-clause label visible at the top edge. Progress tag top-right. | Hard cut. The house stamps at 140.6 s (scale 1.3 to 1.0 with a small bounce, 0.2 s), and the icons slide into it from 140.9 to 141.3 s. Hold. | “18 years of financial support” <sub>2:17.9–2:22.0 · Contract clause label: Inter SemiBold 40px, charcoal on paper (partly cropped at the top edge)</sub><br>“7/10” <sub>2:17.9–2:22.0 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
+| 2:13.8–2:17.5 | The same contract: a second clause unfolds beneath the ticked first clause, drawn only as three grey, unlabelled text bars (no words). | Contract centred at 1.08x. Second clause at 60% page height. Adult and child icons (120px) to the right of the contract at x 1500. Progress tag top-right. | Hard cut in. Clause unfolds downward like a folded page from 133.80 to 134.40 s (ease-out); grey bars draw left-to-right, staggered 0.1 s; slow push 1.00x to 1.04x. | “18 years of financial support” <sub>2:13.8–2:17.5 · Contract clause label: Inter SemiBold 40px, charcoal on paper</sub><br>“7/10” <sub>2:13.8–2:17.5 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
+| 2:17.5–2:21.1 | Same contract, slightly closer on the second clause. Two small generic icons appear beside it: an adult and a child, flat cut-out style. | Contract centred at 1.12x; clause in the middle third; adult and child icons to its right at 60% height. | Hard cut to the 1.12x framing. Adult icon pops in at 137.77 s, child icon at 137.92 s (scale 0 to 1, 0.2 s, ease-out-back); both hold with a subtle 2-frame bob. | “18 years of financial support” <sub>2:17.5–2:21.1 · Contract clause label: Inter SemiBold 40px, charcoal on paper</sub><br>“7/10” <sub>2:17.5–2:21.1 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
+| 2:21.1–2:24.8 | Close on the second clause: an accent house-outline icon stamps onto it, and the adult and child icons slide into the house outline. Still no words on the clause. | Second clause centred at 1.3x, house icon 260px over its right half, first-clause label visible at the top edge. Progress tag top-right. | Hard cut. The house stamps at 140.6 s (scale 1.3 to 1.0 with a small bounce, 0.2 s), and the icons slide into it from 140.9 to 141.3 s. Hold. | “18 years of financial support” <sub>2:21.1–2:24.8 · Contract clause label: Inter SemiBold 40px, charcoal on paper (partly cropped at the top edge)</sub><br>“7/10” <sub>2:21.1–2:24.8 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
 
 **VO**
 
 - `2:05.7` Seven. One problem solved, a new one opens.
 - `2:09.1` In The Royal Accident, Amelia is offered eighteen years of financial support.
-- `2:14.2` The catch: if the father ever wants to be present, she and the child must live in his home.
+- `2:14.2` The catch: if the father wants to be present at any point in the next eighteen years, she and the child must live in his home.
 
 **Music & sound**
 
 - `2:05.4` **BGM** continue · -24 dB · Steady bed.
-- `2:05.4` **SFX** ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms (same file) · -18 dB · Factcheck flags s10.vo3 as UNSURE (the 'ever' versus 18-year window). The VO is kept as written, and the condition is deliberately left off the screen: the second clause is drawn as unlabelled bars.
+- `2:05.4` **SFX** ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms (same file) · -18 dB · Item-card entrance, same file as every item. The second clause stays wordless on screen; the VO carries the full condition, including the eighteen-year window (decision D30).
 
 ---
 
-## Scene 11 · 8/10 The dilemma  `2:22.0–2:41.7` (19.7 s)
+## Scene 11 · 8/10 The dilemma  `2:24.8–2:44.4` (19.6 s)
 
 **Transition in:** push-left (0.4 s) · Item-card entrance.
 
 | Time | Visual | Layout | Motion | On-screen text |
 |---|---|---|---|---|
-| 2:22.0–2:26.0 | Item card (template): numeral '8', icon of a fork in a path with an X on each branch. | Item card template, with the progress tag top-right. | Template entrance at 142.0 s. The icon's two X marks draw on at 143.9 s and 144.2 s. | “8 · The dilemma” <sub>2:22.2–2:26.0 · Item name: Bebas Neue 110px, paper colour, with the numeral '8' as a 280px accent glyph</sub><br>“8/10” <sub>2:22.2–2:26.0 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
-| 2:26.0–2:29.6 | Diagram on paper: a path drawn from the bottom of the frame splits into two branches. A generic figure stands at the fork, and both branch ends carry an accent X. | Fork point at frame centre (960, 600). Branches go up-left and up-right to x 420 and x 1500 at 25% height. Figure (220px) at the fork. Progress tag top-right. | Path draws on from 146.0 to 146.6 s. The X marks stamp at 146.8 s and 147.1 s. The figure looks left, then right (147.6 s and 148.3 s), and does not move. | “8/10” <sub>2:26.0–2:29.6 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
-| 2:29.6–2:33.0 | Two boxes and an arrow, building on the fork. The left branch is labelled 'No', and an arrow from it leads to a box holding an office-building icon that tilts and falls. | Same fork, figure at centre. Left branch box (320x260) at x 260-580, y 180-440, with the 'No' label on the branch. Right branch greyed. Attribution lower third at the bottom 12%. Progress tag top-right. | The 'No' label pops in at 149.9 s. The arrow draws to the box from 150.2 to 150.6 s. The building icon tilts 20 degrees and drops 60px at 151.9 s ('her company falls'). Lower third slides in at 149.65 s. | “INSTA EMPIRE · EP 8 · DRAMA” <sub>2:29.7–2:33.0 · Lower-third attribution: Inter SemiBold small caps 28px, paper on 60% charcoal strip</sub><br>“No” <sub>2:29.9–2:33.0 · Branch label: Bebas Neue 56px, accent</sub><br>“8/10” <sub>2:29.6–2:33.0 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
-| 2:33.0–2:37.4 | The right branch lights up, labelled 'Yes', and an arrow leads to a box holding a deal-folder icon. A small cracked picture-frame icon (family) pins to the folder. The left branch stays visible with its fallen building. | Both branch boxes visible. The right box (320x260) at x 1340-1660, y 180-440. The label line centred in the bottom 18%. Progress tag top-right. | The 'Yes' label pops in at 153.0 s. The arrow draws from 153.3 to 153.7 s, and the folder slides in at 153.8 s. Label line fades up at 154.8 s. The cracked frame pins to the folder at 156.9 s with a small shake. | “No” <sub>2:33.0–2:37.4 · Branch label: Bebas Neue 56px, accent</sub><br>“Yes” <sub>2:33.0–2:37.4 · Branch label: Bebas Neue 56px, accent</sub><br>“Both choices cost her” <sub>2:34.8–2:37.4 · H2 Bebas Neue 72px, charcoal on paper</sub><br>“8/10” <sub>2:33.0–2:37.4 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
-| 2:37.4–2:41.7 | Wide shot of the whole diagram with the figure at the fork. The frame dims and a quote card lands over it, with the show name underneath. | Full diagram at 0.9x. Quote card 1200x420 centred once on. Progress tag top-right. | Hard cut to the wide. The figure's shoulders drop at 158.2 s. The diagram dims 50% at 159.2 s. The quote card snaps on at 159.3 s, and the quote appears at 159.35 s. | “No” <sub>2:37.4–2:39.3 · Branch label: Bebas Neue 56px, accent</sub><br>“Yes” <sub>2:37.4–2:39.3 · Branch label: Bebas Neue 56px, accent</sub><br>“What choice did Lily have?” <sub>2:39.3–2:41.7 · Quote card: Courier Prime 56px charcoal on paper</sub><br>“INSTA EMPIRE · EP 8 · DRAMA” <sub>2:39.3–2:41.7 · Quote attribution: Inter SemiBold small caps 26px, accent</sub><br>“8/10” <sub>2:37.4–2:41.7 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
+| 2:24.8–2:28.8 | Item card (template): numeral '8', icon of a fork in a path with an X on each branch. | Item card template, with the progress tag top-right. | Template entrance at 142.0 s. The icon's two X marks draw on at 143.9 s and 144.2 s. | “8 · The dilemma” <sub>2:24.9–2:28.8 · Item name: Bebas Neue 110px, paper colour, with the numeral '8' as a 280px accent glyph</sub><br>“8/10” <sub>2:24.9–2:28.8 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
+| 2:28.8–2:32.4 | Diagram on paper: a path drawn from the bottom of the frame splits into two branches. A generic figure stands at the fork, and both branch ends carry an accent X. | Fork point at frame centre (960, 600). Branches go up-left and up-right to x 420 and x 1500 at 25% height. Figure (220px) at the fork. Progress tag top-right. | Path draws on from 146.0 to 146.6 s. The X marks stamp at 146.8 s and 147.1 s. The figure looks left, then right (147.6 s and 148.3 s), and does not move. | “8/10” <sub>2:28.8–2:32.4 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
+| 2:32.4–2:35.8 | Two boxes and an arrow, building on the fork. The left branch is labelled 'No', and an arrow from it leads to a box holding an office-building icon that tilts and falls. | Same fork, figure at centre. Left branch box (320x260) at x 260-580, y 180-440, with the 'No' label on the branch. Right branch greyed. Attribution lower third at the bottom 12%. Progress tag top-right. | The 'No' label pops in at 149.9 s. The arrow draws to the box from 150.2 to 150.6 s. The building icon tilts 20 degrees and drops 60px at 151.9 s ('her company falls'). Lower third slides in at 149.65 s. | “INSTA EMPIRE · EP 8 · DRAMA” <sub>2:32.4–2:35.8 · Lower-third attribution: Inter SemiBold small caps 28px, paper on 60% charcoal strip</sub><br>“No” <sub>2:32.7–2:35.8 · Branch label: Bebas Neue 56px, accent</sub><br>“8/10” <sub>2:32.4–2:35.8 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
+| 2:35.8–2:40.2 | The right branch lights up, labelled 'Yes', and an arrow leads to a box holding a deal-folder icon. A small cracked picture-frame icon (family) pins to the folder. The left branch stays visible with its fallen building. | Both branch boxes visible. The right box (320x260) at x 1340-1660, y 180-440. The label line centred in the bottom 18%. Progress tag top-right. | The 'Yes' label pops in at 153.0 s. The arrow draws from 153.3 to 153.7 s, and the folder slides in at 153.8 s. Label line fades up at 154.8 s. The cracked frame pins to the folder at 156.9 s with a small shake. | “No” <sub>2:35.8–2:40.2 · Branch label: Bebas Neue 56px, accent</sub><br>“Yes” <sub>2:35.8–2:40.2 · Branch label: Bebas Neue 56px, accent</sub><br>“Both choices cost her” <sub>2:37.6–2:40.2 · H2 Bebas Neue 72px, charcoal on paper</sub><br>“8/10” <sub>2:35.8–2:40.2 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
+| 2:40.2–2:44.4 | Wide shot of the whole diagram with the figure at the fork. The frame dims and a quote card lands over it, with the show name underneath. | Full diagram at 0.9x. Quote card 1200x420 centred once on. Progress tag top-right. | Hard cut to the wide. The figure's shoulders drop at 158.2 s. The diagram dims 50% at 159.2 s. The quote card snaps on at 159.3 s, and the quote appears at 159.35 s. | “No” <sub>2:40.2–2:42.1 · Branch label: Bebas Neue 56px, accent</sub><br>“Yes” <sub>2:40.2–2:42.1 · Branch label: Bebas Neue 56px, accent</sub><br>“What choice did Lily have?” <sub>2:42.2–2:44.4 · Quote card: Courier Prime 56px charcoal on paper</sub><br>“INSTA EMPIRE · EP 8 · DRAMA” <sub>2:42.2–2:44.4 · Quote attribution: Inter SemiBold small caps 26px, accent</sub><br>“8/10” <sub>2:40.2–2:44.4 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
 
 **VO**
 
-- `2:22.2` Eight. The dilemma.
-- `2:23.7` The lead faces two bad options, and the episode ends before they choose.
-- `2:29.2` In Insta Empire, if Lily says no, her company falls. If she says yes, she takes on a deal that has already humiliated her family.
-- `2:39.4` "What choice did Lily have?"
+- `2:25.1` Eight. The dilemma.
+- `2:26.5` The lead faces two bad options, and the episode ends before they choose.
+- `2:31.9` In Insta Empire, if Lily says no, her company falls. If she says yes, she takes on a deal that has already humiliated her family.
+- `2:42.2` "What choice did Lily have?"
 
 **Music & sound**
 
-- `2:22.0` **BGM** continue · -24 dB · Steady bed.
-- `2:22.0` **SFX** ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms (same file) · -18 dB
-- `2:39.3` **BGM** duck · -60 dB · Fully ducked under the quoted line.
-- `2:41.4` **BGM** continue · -24 dB · Back up into the transition (0.2 s fade).
+- `2:24.8` **BGM** continue · -24 dB · Steady bed.
+- `2:24.8` **SFX** ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms (same file) · -18 dB
+- `2:42.1` **BGM** duck · -60 dB · Fully ducked under the quoted line.
+- `2:44.2` **BGM** continue · -24 dB · Back up into the transition (0.2 s fade).
 
 ---
 
-## Scene 12 · 9/10 The refusal  `2:41.7–2:59.6` (17.9 s)
+## Scene 12 · 9/10 The refusal  `2:44.4–3:02.3` (17.9 s)
 
 **Transition in:** push-left (0.4 s) · Item-card entrance.
 
 | Time | Visual | Layout | Motion | On-screen text |
 |---|---|---|---|---|
-| 2:41.7–2:45.0 | Item card (template): numeral '9', icon of a hand raised in a stop gesture. | Item card template, with the progress tag top-right. | Template entrance at 161.65 s. The icon's hand pushes forward 8px at 163.8 s. | “9 · The refusal” <sub>2:41.8–2:45.0 · Item name: Bebas Neue 110px, paper colour, with the numeral '9' as a 280px accent glyph</sub><br>“9/10” <sub>2:41.8–2:45.0 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
-| 2:45.0–2:48.3 | A large cut-out hand raised in a stop gesture. A plain accent ring outline (standing for the promised marriage) floats toward it and halts in mid-air. | Hand (500px) in the right half, palm facing left. Ring (160px) entering from the left at mid-height. Charcoal background. Progress tag top-right. | The ring drifts in from the left from 165.1 to 166.4 s and stops dead 80px short of the palm at 166.5 s ('refuses'), wobbling once. Hold. | “9/10” <sub>2:45.0–2:48.3 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
-| 2:48.3–2:51.3 | Flat illustration: a semicircle of five generic robed elder silhouettes faces a lone tall figure in a dark coat (Damon). The accent ring floats from the elders toward him. | Elders in an arc across the left 60%, Damon standing in the right third, facing them. Ring between them at 40% height. Attribution lower third at the bottom 12%. Progress tag top-right. | The elders lean forward 4 degrees at 169.6 s ('the Elders'). The ring floats toward Damon from 170.4 to 171.2 s ('want Damon married'). Lower third slides in at 168.4 s. | “THE ALPHA'S BRIDE · EP 1 · ROMANTASY” <sub>2:48.4–2:51.3 · Lower-third attribution: Inter SemiBold small caps 28px, paper on 60% charcoal strip</sub><br>“9/10” <sub>2:48.3–2:51.3 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
-| 2:51.3–2:55.1 | Quote card with Damon's line and the show name in small caps. Then the attribution's show name lifts off the card and grows into a full-screen show-name title card (plain text, not cover art). | Quote card centred. After 173.3 s the title text is centred full frame on charcoal. Progress tag top-right. | Hard snap-on at 171.3 s, with the quote appearing at once. At 173.3 s the card falls away (0.25 s, ease-in), and the show name scales from 26px to 160px and recentres over 0.4 s (ease-in-out). Hold. | “"Watch me," Damon spat.” <sub>2:51.3–2:53.3 · Quote card: Courier Prime 64px charcoal on paper</sub><br>“THE ALPHA'S BRIDE · EP 1 · ROMANTASY” <sub>2:51.3–2:53.3 · Quote attribution: Inter SemiBold small caps 26px, accent</sub><br>“THE ALPHA'S BRIDE” <sub>2:53.3–2:55.1 · Title card: Bebas Neue 160px, paper colour on charcoal</sub><br>“9/10” <sub>2:51.3–2:55.1 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
-| 2:55.1–2:59.6 | The show-name title card, closer. A red accent strike-through draws across the word 'BRIDE'. | Title at 1.1x, centred. Strike line 12px thick across 'BRIDE' only, at the word's x-height midpoint. Progress tag top-right. | Hard cut to 1.1x, with a slow push to 1.15x. The strike-through draws left to right from 178.5 to 178.85 s ('refused to take one'). Hold. | “THE ALPHA'S BRIDE” <sub>2:55.1–2:59.6 · Title card: Bebas Neue 176px, paper colour on charcoal, accent strike-through on 'BRIDE' from 178.5 s</sub><br>“9/10” <sub>2:55.1–2:59.6 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
+| 2:44.4–2:47.8 | Item card (template): numeral '9', icon of a hand raised in a stop gesture. | Item card template, with the progress tag top-right. | Template entrance at 161.65 s. The icon's hand pushes forward 8px at 163.8 s. | “9 · The refusal” <sub>2:44.6–2:47.8 · Item name: Bebas Neue 110px, paper colour, with the numeral '9' as a 280px accent glyph</sub><br>“9/10” <sub>2:44.6–2:47.8 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
+| 2:47.8–2:51.1 | A large cut-out hand raised in a stop gesture. A plain accent ring outline (standing for the promised marriage) floats toward it and halts in mid-air. | Hand (500px) in the right half, palm facing left. Ring (160px) entering from the left at mid-height. Charcoal background. Progress tag top-right. | The ring drifts in from the left from 165.1 to 166.4 s and stops dead 80px short of the palm at 166.5 s ('refuses'), wobbling once. Hold. | “9/10” <sub>2:47.8–2:51.1 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
+| 2:51.1–2:54.1 | Flat illustration: a semicircle of five generic robed elder silhouettes faces a lone tall figure in a dark coat (Damon). The accent ring floats from the elders toward him. | Elders in an arc across the left 60%, Damon standing in the right third, facing them. Ring between them at 40% height. Attribution lower third at the bottom 12%. Progress tag top-right. | The elders lean forward 4 degrees at 169.6 s ('the Elders'). The ring floats toward Damon from 170.4 to 171.2 s ('want Damon married'). Lower third slides in at 168.4 s. | “THE ALPHA'S BRIDE · EP 1 · ROMANTASY” <sub>2:51.2–2:54.1 · Lower-third attribution: Inter SemiBold small caps 28px, paper on 60% charcoal strip</sub><br>“9/10” <sub>2:51.1–2:54.1 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
+| 2:54.1–2:57.9 | Quote card with Damon's line and the show name in small caps. Then the attribution's show name lifts off the card and grows into a full-screen show-name title card (plain text, not cover art). | Quote card centred. After 173.3 s the title text is centred full frame on charcoal. Progress tag top-right. | Hard snap-on at 171.3 s, with the quote appearing at once. At 173.3 s the card falls away (0.25 s, ease-in), and the show name scales from 26px to 160px and recentres over 0.4 s (ease-in-out). Hold. | “"Watch me," Damon spat.” <sub>2:54.1–2:56.1 · Quote card: Courier Prime 64px charcoal on paper</sub><br>“THE ALPHA'S BRIDE · EP 1 · ROMANTASY” <sub>2:54.1–2:56.1 · Quote attribution: Inter SemiBold small caps 26px, accent</sub><br>“THE ALPHA'S BRIDE” <sub>2:56.1–2:57.9 · Title card: Bebas Neue 160px, paper colour on charcoal</sub><br>“9/10” <sub>2:54.1–2:57.9 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
+| 2:57.9–3:02.3 | The show-name title card, closer. A red accent strike-through draws across the word 'BRIDE'. | Title at 1.1x, centred. Strike line 12px thick across 'BRIDE' only, at the word's x-height midpoint. Progress tag top-right. | Hard cut to 1.1x, with a slow push to 1.15x. The strike-through draws left to right from 178.5 to 178.85 s ('refused to take one'). Hold. | “THE ALPHA'S BRIDE” <sub>2:57.9–3:02.3 · Title card: Bebas Neue 176px, paper colour on charcoal, accent strike-through on 'BRIDE' from 178.5 s</sub><br>“9/10” <sub>2:57.9–3:02.3 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
 
 **VO**
 
-- `2:41.9` Nine. The refusal.
-- `2:43.3` The lead flatly refuses the very thing the show promises.
-- `2:47.6` In The Alpha's Bride, the Elders want Damon married.
-- `2:51.4` "Watch me," Damon spat.
-- `2:53.3` The show is called The Alpha's Bride, and its hero just refused to take one.
+- `2:44.7` Nine. The refusal.
+- `2:46.2` The lead flatly refuses the very thing the show promises.
+- `2:50.4` In The Alpha's Bride, the Elders want Damon married.
+- `2:54.2` "Watch me," Damon spat.
+- `2:56.1` The show is called The Alpha's Bride, and its hero just refused to take one.
 
 **Music & sound**
 
-- `2:41.7` **BGM** continue · -24 dB · Steady bed.
-- `2:41.7` **SFX** ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms (same file) · -18 dB
-- `2:51.3` **BGM** duck · -60 dB · Fully ducked under the quoted line.
-- `2:53.1` **BGM** continue · -24 dB · Back up for the title-card line (0.2 s fade).
+- `2:44.4` **BGM** continue · -24 dB · Steady bed.
+- `2:44.4` **SFX** ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms (same file) · -18 dB
+- `2:54.1` **BGM** duck · -60 dB · Fully ducked under the quoted line.
+- `2:55.9` **BGM** continue · -24 dB · Back up for the title-card line (0.2 s fade).
 
 ---
 
-## Scene 13 · 10/10 The hidden card  `2:59.6–3:21.2` (21.6 s)
+## Scene 13 · 10/10 The hidden card  `3:02.3–3:24.0` (21.7 s)
 
 **Transition in:** push-left (0.4 s) · Item-card entrance.
 
 | Time | Visual | Layout | Motion | On-screen text |
 |---|---|---|---|---|
-| 2:59.6–3:03.2 | Item card (template): numeral '10', icon of a playing card held face down. | Item card template (numeral '10' at 240px to fit the left third), with the progress tag top-right. | Template entrance at 179.55 s. The icon's card corner lifts 5 degrees and settles at 181.6 s. | “10 · The hidden card” <sub>2:59.7–3:03.2 · Item name: Bebas Neue 110px, paper colour, with the numeral '10' as a 240px accent glyph</sub><br>“10/10” <sub>2:59.7–3:03.2 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
-| 3:03.2–3:06.8 | Flat illustration: a small, plainly dressed figure in the centre, surrounded by taller generic figures looking down at him with arms crossed. Behind his back he holds a face-down playing card (accent back pattern) that only the viewer can see. | Small figure centred (300px), four tall figures (600px) in an arc around him. The card is visible behind his back, at waist height, facing the camera. Progress tag top-right. | The tall figures tilt their heads down at 183.3 s. The card slides into his hand behind his back at 183.9 s ('secretly holds real power'). Slow push from 1.0 to 1.05x. | “10/10” <sub>3:03.2–3:06.8 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
-| 3:06.8–3:10.3 | Close-up of his hand behind his back. His thumb lifts the corner of the face-down card, and a thin accent glow leaks from underneath. | Hand and card centred, filling 50% of the frame. Blurred tall figures in the background. Progress tag top-right. | Hard cut. The thumb lifts the corner 12 degrees at 189.0 s ('decide to use it') and the glow fades up from 189.0 to 189.5 s. Hold. | “10/10” <sub>3:06.8–3:10.3 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
-| 3:10.3–3:14.0 | Flat illustration: a family dinner table. Five generic figures (Kevin's in-laws) sit turned away from a man in a plain shirt (Kevin) at the end of the table, who has an empty plate in front of him. | Table running diagonally across the frame. Kevin at the near left end, in-laws along the far side with backs or shoulders turned to him. Attribution lower third at the bottom 12%. Progress tag top-right. | The in-laws turn their shoulders away in sequence (0.1 s stagger) at 190.8 s. Kevin's head lowers slightly at 192.4 s ('broke failure'). Lower third slides in at 190.4 s. | “INSTA EMPIRE · EP 3 · DRAMA” <sub>3:10.4–3:14.0 · Lower-third attribution: Inter SemiBold small caps 28px, paper on 60% charcoal strip</sub><br>“10/10” <sub>3:10.3–3:14.0 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
-| 3:14.0–3:17.9 | Kevin steps aside into a hallway with a phone to his ear. A simple outgoing-call bubble shows a generic elderly-figure contact icon (no name label). A small stack-of-coins icon floats out from the phone. | Kevin in the left third, mid-shot. Call bubble (420x200) in the upper right at 30% height. Coins icon between the phone and the bubble. Dinner table blurred in the far background. Progress tag top-right. | Kevin walks in from the left and stops at 194.6 s. The call bubble pops in at 195.0 s with three call-wave arcs pulsing. The coins icon rises from the phone toward the bubble from 196.8 to 197.6 s ('offers his money'). | “10/10” <sub>3:14.0–3:17.9 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
-| 3:17.9–3:21.2 | Back to the dinner table, wide. The face-down card hovers in the foreground and flips to face the camera only, showing a plain accent face with a single star glyph. The figures at the table stay turned away. | Table in the background at 70% scale. Card (360x500) in the foreground, centre-right. Text centred in the top 18%. Progress tag top-right. | Hard cut. The card flips on its Y axis toward the camera at 199.8 s ('You do.', 0.3 s). The table figures do not move. Text fades up at 198.2 s. | “You're in on the secret” <sub>3:18.2–3:21.2 · H2 Bebas Neue 72px, paper colour, with 'secret' in accent</sub><br>“10/10” <sub>3:17.9–3:21.2 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
+| 3:02.3–3:06.0 | Item card (template): numeral '10', icon of a playing card held face down. | Item card template (numeral '10' at 240px to fit the left third), with the progress tag top-right. | Template entrance at 179.55 s. The icon's card corner lifts 5 degrees and settles at 181.6 s. | “10 · The hidden card” <sub>3:02.5–3:06.0 · Item name: Bebas Neue 110px, paper colour, with the numeral '10' as a 240px accent glyph</sub><br>“10/10” <sub>3:02.5–3:06.0 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
+| 3:06.0–3:09.6 | Flat illustration: a small, plainly dressed figure in the centre, surrounded by taller generic figures looking down at him with arms crossed. Behind his back he holds a face-down playing card (accent back pattern) that only the viewer can see. | Small figure centred (300px), four tall figures (600px) in an arc around him. The card is visible behind his back, at waist height, facing the camera. Progress tag top-right. | The tall figures tilt their heads down at 183.3 s. The card slides into his hand behind his back at 183.9 s ('secretly holds real power'). Slow push from 1.0 to 1.05x. | “10/10” <sub>3:06.0–3:09.6 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
+| 3:09.6–3:13.1 | Close-up of his hand behind his back. His thumb lifts the corner of the face-down card, and a thin accent glow leaks from underneath. | Hand and card centred, filling 50% of the frame. Blurred tall figures in the background. Progress tag top-right. | Hard cut. The thumb lifts the corner 12 degrees at 189.0 s ('decide to use it') and the glow fades up from 189.0 to 189.5 s. Hold. | “10/10” <sub>3:09.6–3:13.1 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
+| 3:13.1–3:16.8 | Flat illustration: a family dinner table. Five generic figures (Kevin's in-laws) sit turned away from a man in a plain shirt (Kevin) at the end of the table, who has an empty plate in front of him. | Table running diagonally across the frame. Kevin at the near left end, in-laws along the far side with backs or shoulders turned to him. Attribution lower third at the bottom 12%. Progress tag top-right. | The in-laws turn their shoulders away in sequence (0.1 s stagger) at 190.8 s. Kevin's head lowers slightly at 192.4 s ('broke failure'). Lower third slides in at 190.4 s. | “INSTA EMPIRE · EP 3 · DRAMA” <sub>3:13.2–3:16.8 · Lower-third attribution: Inter SemiBold small caps 28px, paper on 60% charcoal strip</sub><br>“10/10” <sub>3:13.1–3:16.8 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
+| 3:16.8–3:20.7 | Kevin steps aside into a hallway with a phone to his ear. A simple outgoing-call bubble shows a generic elderly-figure contact icon (no name label). A small stack-of-coins icon floats out from the phone. | Kevin in the left third, mid-shot. Call bubble (420x200) in the upper right at 30% height. Coins icon between the phone and the bubble. Dinner table blurred in the far background. Progress tag top-right. | Kevin walks in from the left and stops at 194.6 s. The call bubble pops in at 195.0 s with three call-wave arcs pulsing. The coins icon rises from the phone toward the bubble from 196.8 to 197.6 s ('offers his money'). | “10/10” <sub>3:16.8–3:20.7 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
+| 3:20.7–3:24.0 | Back to the dinner table, wide. The face-down card hovers in the foreground and flips to face the camera only, showing a plain accent face with a single star glyph. The figures at the table stay turned away. | Table in the background at 70% scale. Card (360x500) in the foreground, centre-right. Text centred in the top 18%. Progress tag top-right. | Hard cut. The card flips on its Y axis toward the camera at 199.8 s ('You do.', 0.3 s). The table figures do not move. Text fades up at 198.2 s. | “You're in on the secret” <sub>3:21.0–3:24.0 · H2 Bebas Neue 72px, paper colour, with 'secret' in accent</sub><br>“10/10” <sub>3:20.7–3:24.0 · Progress tag: Inter SemiBold 32px, warm grey, top-right</sub> |
 
 **VO**
 
-- `2:59.8` Ten. The hidden card.
-- `3:01.7` The lead everyone looks down on secretly holds real power, and the episode ends the moment they decide to use it.
-- `3:10.3` In Insta Empire, Kevin's in-laws treat him as a broke failure. He calls his grandfather and offers his money.
-- `3:18.2` Nobody in Kevin's life knows. You do.
+- `3:02.6` Ten. The hidden card.
+- `3:04.4` The lead everyone looks down on secretly holds real power, and the episode ends the moment they decide to use it.
+- `3:13.1` In Insta Empire, Kevin's in-laws treat him as a broke failure. He calls his grandfather and offers his money.
+- `3:20.9` Nobody in Kevin's life knows. You do.
 
 **Music & sound**
 
-- `2:59.6` **BGM** continue · -24 dB · Steady bed.
-- `2:59.6` **SFX** ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms (same file) · -18 dB
-- `3:19.8` **BGM** swell · -21 dB · Small lift on 'You do.' (piano motif up an octave for one bar), then settles back to -24 by 201.2.
+- `3:02.3` **BGM** continue · -24 dB · Steady bed.
+- `3:02.3` **SFX** ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms (same file) · -18 dB
+- `3:22.6` **BGM** swell · -21 dB · Small lift on 'You do.' (piano motif up an octave for one bar), then settles back to -24 by 201.2.
 
 ---
 
-## Scene 14 · Rotate your endings  `3:21.2–3:32.2` (11.0 s)
+## Scene 14 · Rotate your endings  `3:24.0–3:35.0` (11.0 s)
 
 **Transition in:** match-cut (0.4 s) · The face-up card from scene 13 shrinks into slot 10 of the icon wheel.
 
 | Time | Visual | Layout | Motion | On-screen text |
 |---|---|---|---|---|
-| 3:21.2–3:24.2 | The ten item icons (the same line icons as the item cards) arranged in a wheel on charcoal, with the title in the hub. The icon in the top slot is accent, and the rest are paper colour. | Wheel radius 340px centred, icons 110px each at 36-degree spacing. Title centred in the hub, in two lines. | The wheel turns one notch (36 degrees, 0.3 s, ease-in-out) every 0.6 s from 201.5 s. Each new top icon turns accent as it arrives. Title fades in at 201.4 s. | “Rotate your endings” <sub>3:21.4–3:24.2 · H1 Bebas Neue 84px, paper colour, centred in the wheel hub</sub> |
-| 3:24.2–3:28.4 | A row of ten identical heartbeat-line icons (the item 4 icon), all accent at first, fading to grey one by one. | Row of ten 120px icons across the centre, x 200-1720, at 50% height, on charcoal. | Icons pop in left to right from 204.3 to 205.2 s (0.09 s stagger). From 205.9 to 208.1 s they desaturate from accent to warm grey one after another, and their lines flatten slightly ('stop believing'). | — |
-| 3:28.4–3:32.2 | Flat illustration of a bedroom at night: a window with a moon, and a generic character climbing into bed and pulling up the blanket. A large accent cross stamps over the scene. | Bed in the lower centre, window upper left. Cross (700px) centred over the bed. Text in the bottom 18%, centred. | The character climbs in from 208.5 to 209.6 s and the blanket rises. Text fades up at 208.8 s. The cross stamps at 211.0 s (scale 1.3 to 1.0, 0.15 s, with a slight frame shake). | “Don't close the night” <sub>3:28.8–3:32.2 · H2 Bebas Neue 72px, paper colour on a 60% charcoal bar</sub> |
+| 3:24.0–3:27.0 | The ten item icons (the same line icons as the item cards) arranged in a wheel on charcoal, with the title in the hub. The icon in the top slot is accent, and the rest are paper colour. | Wheel radius 340px centred, icons 110px each at 36-degree spacing. Title centred in the hub, in two lines. | The wheel turns one notch (36 degrees, 0.3 s, ease-in-out) every 0.6 s from 201.5 s. Each new top icon turns accent as it arrives. Title fades in at 201.4 s. | “Rotate your endings” <sub>3:24.2–3:27.0 · H1 Bebas Neue 84px, paper colour, centred in the wheel hub</sub> |
+| 3:27.0–3:31.2 | A row of ten identical heartbeat-line icons (the item 4 icon), all accent at first, fading to grey one by one. | Row of ten 120px icons across the centre, x 200-1720, at 50% height, on charcoal. | Icons pop in left to right from 204.3 to 205.2 s (0.09 s stagger). From 205.9 to 208.1 s they desaturate from accent to warm grey one after another, and their lines flatten slightly ('stop believing'). | — |
+| 3:31.2–3:35.0 | Flat illustration of a bedroom at night: a window with a moon, and a generic character climbing into bed and pulling up the blanket. A large accent cross stamps over the scene. | Bed in the lower centre, window upper left. Cross (700px) centred over the bed. Text in the bottom 18%, centred. | The character climbs in from 208.5 to 209.6 s and the blanket rises. Text fades up at 208.8 s. The cross stamps at 211.0 s (scale 1.3 to 1.0, 0.15 s, with a slight frame shake). | “Don't close the night” <sub>3:31.6–3:35.0 · H2 Bebas Neue 72px, paper colour on a 60% charcoal bar</sub> |
 
 **VO**
 
-- `3:21.4` Rotate your endings.
-- `3:22.9` Ten life-or-death endings in a row, and listeners stop believing anyone is in danger.
-- `3:28.8` And never close the story for the night.
+- `3:24.2` Rotate your endings.
+- `3:25.7` Ten life-or-death endings in a row, and listeners stop believing anyone is in danger.
+- `3:31.6` And never close the story for the night.
 
 **Music & sound**
 
-- `3:21.2` **BGM** continue · -24 dB · Steady bed, no change.
+- `3:24.0` **BGM** continue · -24 dB · Steady bed, no change.
 
 ---
 
-## Scene 15 · Recap: all ten endings  `3:32.2–3:41.1` (8.9 s)
+## Scene 15 · Recap: all ten endings  `3:35.0–3:43.9` (8.9 s)
 
 **Transition in:** wipe (0.4 s) · Left-to-right wipe with a 6px accent leading edge.
 
 | Time | Visual | Layout | Motion | On-screen text |
 |---|---|---|---|---|
-| 3:32.2–3:36.7 | The recap grid: the same 5 by 2 grid of ten item cards from the promise (numeral plus icon on charcoal tiles). The top-row cards (1-5) show their names. The bottom-row cards (6-10) show only numeral and icon for now. Each card highlights in accent as its name is spoken. | Grid centred, cards 340x250 with 28px gutters. Names in the lower third of each card. Static frame at 1.0x. | Cards slide up 40px and fade in, staggered 0.04 s, from 212.2 to 212.7 s. Highlights (card fill turns accent, text turns paper, scale 1.06x for 0.5 s, then settles to an accent outline): card 1 at 212.45 s, 2 at 212.85 s, 3 at 213.25 s, 4 at 214.45 s, 5 at 215.65 s. | “The sudden twist” <sub>3:32.5–3:36.7 · Card name: Bebas Neue 40px, paper colour (charcoal on accent while highlighted)</sub><br>“The unanswered question” <sub>3:32.5–3:36.7 · Card name: Bebas Neue 40px, paper colour</sub><br>“Half a secret” <sub>3:32.5–3:36.7 · Card name: Bebas Neue 40px, paper colour</sub><br>“Life or death” <sub>3:32.5–3:36.7 · Card name: Bebas Neue 40px, paper colour</sub><br>“The emotional ending” <sub>3:32.5–3:36.7 · Card name: Bebas Neue 40px, paper colour</sub> |
-| 3:36.7–3:41.1 | The same grid. The bottom-row names flip on, and cards 6-10 highlight in accent as they are spoken, until all ten cards carry an accent outline. | Grid centred, cards 340x250, the same positions as the previous shot. | Hard cut, with a slow push from 1.0 to 1.05x across the shot. Bottom-row name labels flip on at 216.7 s (0.05 s stagger). Highlights: card 6 at 216.7 s, 7 at 217.25 s, 8 at 219.25 s, 9 at 219.65 s, 10 at 220.05 s. At 220.9 s all ten outlines pulse once together. | “The sudden twist” <sub>3:36.7–3:41.1 · Card name: Bebas Neue 40px, paper colour</sub><br>“The unanswered question” <sub>3:36.7–3:41.1 · Card name: Bebas Neue 40px, paper colour</sub><br>“Half a secret” <sub>3:36.7–3:41.1 · Card name: Bebas Neue 40px, paper colour</sub><br>“Life or death” <sub>3:36.7–3:41.1 · Card name: Bebas Neue 40px, paper colour</sub><br>“The emotional ending” <sub>3:36.7–3:41.1 · Card name: Bebas Neue 40px, paper colour</sub><br>“The teased reveal” <sub>3:36.7–3:41.1 · Card name: Bebas Neue 40px, paper colour (charcoal on accent while highlighted)</sub><br>“One problem solved, a new one opens” <sub>3:36.7–3:41.1 · Card name: Bebas Neue 34px (two lines), paper colour</sub><br>“The dilemma” <sub>3:36.7–3:41.1 · Card name: Bebas Neue 40px, paper colour</sub><br>“The refusal” <sub>3:36.7–3:41.1 · Card name: Bebas Neue 40px, paper colour</sub><br>“The hidden card” <sub>3:36.7–3:41.1 · Card name: Bebas Neue 40px, paper colour</sub> |
+| 3:35.0–3:39.4 | The recap grid: the same 5 by 2 grid of ten item cards from the promise (numeral plus icon on charcoal tiles). The top-row cards (1-5) show their names. The bottom-row cards (6-10) show only numeral and icon for now. Each card highlights in accent as its name is spoken. | Grid centred, cards 340x250 with 28px gutters. Names in the lower third of each card. Static frame at 1.0x. | Cards slide up 40px and fade in, staggered 0.04 s, from 212.2 to 212.7 s. Highlights (card fill turns accent, text turns paper, scale 1.06x for 0.5 s, then settles to an accent outline): card 1 at 212.45 s, 2 at 212.85 s, 3 at 213.25 s, 4 at 214.45 s, 5 at 215.65 s. | “The sudden twist” <sub>3:35.3–3:39.4 · Card name: Bebas Neue 40px, paper colour (charcoal on accent while highlighted)</sub><br>“The unanswered question” <sub>3:35.3–3:39.4 · Card name: Bebas Neue 40px, paper colour</sub><br>“Half a secret” <sub>3:35.3–3:39.4 · Card name: Bebas Neue 40px, paper colour</sub><br>“Life or death” <sub>3:35.3–3:39.4 · Card name: Bebas Neue 40px, paper colour</sub><br>“The emotional ending” <sub>3:35.3–3:39.4 · Card name: Bebas Neue 40px, paper colour</sub> |
+| 3:39.4–3:43.9 | The same grid. The bottom-row names flip on, and cards 6-10 highlight in accent as they are spoken, until all ten cards carry an accent outline. | Grid centred, cards 340x250, the same positions as the previous shot. | Hard cut, with a slow push from 1.0 to 1.05x across the shot. Bottom-row name labels flip on at 216.7 s (0.05 s stagger). Highlights: card 6 at 216.7 s, 7 at 217.25 s, 8 at 219.25 s, 9 at 219.65 s, 10 at 220.05 s. At 220.9 s all ten outlines pulse once together. | “The sudden twist” <sub>3:39.4–3:43.9 · Card name: Bebas Neue 40px, paper colour</sub><br>“The unanswered question” <sub>3:39.4–3:43.9 · Card name: Bebas Neue 40px, paper colour</sub><br>“Half a secret” <sub>3:39.4–3:43.9 · Card name: Bebas Neue 40px, paper colour</sub><br>“Life or death” <sub>3:39.4–3:43.9 · Card name: Bebas Neue 40px, paper colour</sub><br>“The emotional ending” <sub>3:39.4–3:43.9 · Card name: Bebas Neue 40px, paper colour</sub><br>“The teased reveal” <sub>3:39.5–3:43.9 · Card name: Bebas Neue 40px, paper colour (charcoal on accent while highlighted)</sub><br>“One problem solved, a new one opens” <sub>3:39.5–3:43.9 · Card name: Bebas Neue 34px (two lines), paper colour</sub><br>“The dilemma” <sub>3:39.5–3:43.9 · Card name: Bebas Neue 40px, paper colour</sub><br>“The refusal” <sub>3:39.5–3:43.9 · Card name: Bebas Neue 40px, paper colour</sub><br>“The hidden card” <sub>3:39.5–3:43.9 · Card name: Bebas Neue 40px, paper colour</sub> |
 
 **VO**
 
-- `3:32.4` Twist. Question. Half a secret. Life or death. Emotional ending. Teased reveal. Problem solved, new one opens. Dilemma. Refusal. Hidden card.
+- `3:35.2` Twist. Question. Half a secret. Life or death. Emotional ending. Teased reveal. Problem solved, new one opens. Dilemma. Refusal. Hidden card.
 
 **Music & sound**
 
-- `3:32.2` **BGM** change · -24 dB · The single track change: cut on the wipe to the brighter variation of the same theme (glockenspiel plus lifted pad), which runs to the end.
-- `3:32.3` **SFX** Soft paper slide (a single longer slide, 500 ms, slightly brighter than the item whoosh) · -20 dB · As the full grid assembles.
+- `3:35.0` **BGM** change · -24 dB · The single track change: cut on the wipe to the brighter variation of the same theme (glockenspiel plus lifted pad), which runs to the end.
+- `3:35.1` **SFX** Soft paper slide (a single longer slide, 500 ms, slightly brighter than the item whoosh) · -20 dB · As the full grid assembles.
 
 ---
 
-## Scene 16 · Call to action: try it on your next episode  `3:41.1–3:50.2` (9.2 s)
+## Scene 16 · Call to action: try it on your next episode  `3:43.9–3:53.1` (9.2 s)
 
 **Transition in:** push-left (0.4 s)
 
 | Time | Visual | Layout | Motion | On-screen text |
 |---|---|---|---|---|
-| 3:41.1–3:44.1 | Full-screen text card on charcoal with paper grain, with an accent underline beneath the line. | Text centred at 48% height. Underline (8px, accent) 40px beneath it, spanning 'next episode'. | Text slides up 40px and fades in at 221.3 s (0.3 s, ease-out). The underline draws left to right from 221.8 to 222.3 s. | “Try it on your next episode” <sub>3:41.3–3:44.1 · H1 Bebas Neue 120px, paper colour</sub> |
-| 3:44.1–3:47.2 | Flat illustration: a generic, gender-neutral writer at a laptop, seen over the shoulder. On screen is a script page of grey text-bars. An accent question-mark marker pops into the margin, the page scrolls, and a highlighter sweeps one line. | Writer's shoulder and head in the left foreground. The laptop screen fills the centre-right 60%. The question marker in the left margin of the page. | The question marker pops in at 224.3 s ('Find the question'). The page scrolls up 3 lines from 224.8 to 225.6 s. The highlighter (accent at 50% opacity) sweeps one line left to right from 226.0 to 226.6 s ('the line where the answer lands'). | — |
-| 3:47.2–3:50.2 | Close on the script page: flat scissors snip a horizontal cut just above the highlighted line, and the part of the page above lifts away. The closing line sits above. Then everything fades to black. | Page fills the lower 65%, with the highlighted line at 70% height. Scissors entering from the left at the cut line. Text centred in the top 25%. | Hard cut. Text fades in at 227.3 s. The scissors travel across from 227.9 to 228.6 s and snip at 228.5 s ('cut just before it'), and the upper page lifts 20px. Final fade to black from 229.65 to 230.25 s (all elements). | “Find the question. Cut before the answer.” <sub>3:47.3–3:50.2 · H2 Bebas Neue 80px, paper colour on charcoal band, with 'Cut' in accent</sub> |
+| 3:43.9–3:46.9 | Full-screen text card on charcoal with paper grain, with an accent underline beneath the line. | Text centred at 48% height. Underline (8px, accent) 40px beneath it, spanning 'next episode'. | Text slides up 40px and fades in at 221.3 s (0.3 s, ease-out). The underline draws left to right from 221.8 to 222.3 s. | “Try it on your next episode” <sub>3:44.1–3:46.9 · H1 Bebas Neue 120px, paper colour</sub> |
+| 3:46.9–3:49.9 | Flat illustration: a generic, gender-neutral writer at a laptop, seen over the shoulder. On screen is a script page of grey text-bars. An accent question-mark marker pops into the margin, the page scrolls, and a highlighter sweeps one line. | Writer's shoulder and head in the left foreground. The laptop screen fills the centre-right 60%. The question marker in the left margin of the page. | The question marker pops in at 224.3 s ('Find the question'). The page scrolls up 3 lines from 224.8 to 225.6 s. The highlighter (accent at 50% opacity) sweeps one line left to right from 226.0 to 226.6 s ('the line where the answer lands'). | — |
+| 3:49.9–3:53.1 | Close on the script page: flat scissors snip a horizontal cut just above the highlighted line, and the part of the page above lifts away. The closing line sits above. Then everything fades to black. | Page fills the lower 65%, with the highlighted line at 70% height. Scissors entering from the left at the cut line. Text centred in the top 25%. | Hard cut. Text fades in at 227.3 s. The scissors travel across from 227.9 to 228.6 s and snip at 228.5 s ('cut just before it'), and the upper page lifts 20px. Final fade to black from 229.65 to 230.25 s (all elements). | “Find the question. Cut before the answer.” <sub>3:50.1–3:53.1 · H2 Bebas Neue 80px, paper colour on charcoal band, with 'Cut' in accent</sub> |
 
 **VO**
 
-- `3:41.3` Try it on your next episode.
-- `3:44.0` Find the question, find the line where the answer lands, and cut just before it.
+- `3:44.2` Try it on your next episode.
+- `3:46.8` Find the question, find the line where the answer lands, and cut just before it.
 
 **Music & sound**
 
-- `3:41.1` **BGM** continue · -24 dB · Bright bed continues under the call to action.
-- `3:48.9` **BGM** hit · -22 dB · Bed resolves on its final chord (track ending, not an SFX), ringing out under the last words.
-- `3:50.2` **BGM** stop · -60 dB · Ring-out fades with the picture from 229.65 s, silent at 230.25 s.
+- `3:43.9` **BGM** continue · -24 dB · Bright bed continues under the call to action.
+- `3:51.7` **BGM** hit · -22 dB · Bed resolves on its final chord (track ending, not an SFX), ringing out under the last words.
+- `3:53.1` **BGM** stop · -60 dB · Ring-out fades with the picture from 229.65 s, silent at 230.25 s.
 
 ---

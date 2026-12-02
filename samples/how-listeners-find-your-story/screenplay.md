@@ -4,7 +4,7 @@
 **Module:** grow-your-audience · **Article type:** concept  
 **Spoken words:** 532 · **Estimated runtime:** 3:46.6 at 150 wpm · **Scenes:** 11
 
-**Fact-check:** 73 lines checked, 1 flagged for human review (see [factcheck.md](factcheck.md)).
+**Fact-check:** 73 lines checked, 0 flagged for human review (see [factcheck.md](factcheck.md)).
 
 ## Scene 1 · Hook: a few dozen strangers decide  `0:00.0–0:11.4`
 
@@ -220,7 +220,7 @@
 > So the early episodes are where your series earns its next audience.  
 > <sub>[S063] · ✔ SUPPORTED</sub>
 
-**On-screen text:** “Biggest drop: Episode 1 → Episode 2” · “About 45 to 80 of every 100” · “Early episodes earn your next audience”
+**On-screen text:** “Biggest drop: Episode 1 → Episode 2” · “About 45 to 80 of every 100 press play on Episode 2” · “Early episodes earn your next audience”
 
 **Visual notes:** Simple step-down chart: a tall bar for Episode 1, a clear step to Episode 2, then a nearly flat line. A shaded band marks 'about 45 to 80 of 100' at Episode 2. Beside it, two rings: one expanding fast, one slowly, tied to the top and bottom of the band.
 

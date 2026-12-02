@@ -2,9 +2,9 @@
 
 **Source article:** [Cliffhangers: 10 types, with real endings from our shows](https://sherpa.pocketfm.com/academy/write-your-episodes/cliffhangers)  
 **Module:** write-your-episodes · **Article type:** list  
-**Spoken words:** 535 · **Estimated runtime:** 3:50.2 at 150 wpm · **Scenes:** 16
+**Spoken words:** 542 · **Estimated runtime:** 3:53.1 at 150 wpm · **Scenes:** 16
 
-**Fact-check:** 95 lines checked, 1 flagged for human review (see [factcheck.md](factcheck.md)).
+**Fact-check:** 95 lines checked, 0 flagged for human review (see [factcheck.md](factcheck.md)).
 
 ## Scene 1 · Hook: Hazel's proposal  `0:00.0–0:10.2`
 
@@ -231,7 +231,7 @@
 
 ---
 
-## Scene 10 · 7/10 One problem solved, a new one opens  `2:05.4–2:22.0`
+## Scene 10 · 7/10 One problem solved, a new one opens  `2:05.4–2:24.8`
 
 *Purpose:* point
 
@@ -243,8 +243,8 @@
 > In The Royal Accident, Amelia is offered eighteen years of financial support.  
 > <sub>[S226, S228] · ✔ SUPPORTED</sub>
 
-> The catch: if the father ever wants to be present, she and the child must live in his home.  
-> <sub>[S227, S230, S238] · ⚠ **UNSURE**</sub>
+> The catch: if the father wants to be present at any point in the next eighteen years, she and the child must live in his home.  
+> <sub>[S227, S230, S238] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 **On-screen text:** “7 · One problem solved, a new one opens” · “THE ROYAL ACCIDENT · EP 2 · ROMANCE”
 
@@ -256,7 +256,7 @@
 
 ---
 
-## Scene 11 · 8/10 The dilemma  `2:22.0–2:41.7`
+## Scene 11 · 8/10 The dilemma  `2:24.8–2:44.4`
 
 *Purpose:* point
 
@@ -284,7 +284,7 @@
 
 ---
 
-## Scene 12 · 9/10 The refusal  `2:41.7–2:59.6`
+## Scene 12 · 9/10 The refusal  `2:44.4–3:02.3`
 
 *Purpose:* point
 
@@ -315,7 +315,7 @@
 
 ---
 
-## Scene 13 · 10/10 The hidden card  `2:59.6–3:21.2`
+## Scene 13 · 10/10 The hidden card  `3:02.3–3:24.0`
 
 *Purpose:* point
 
@@ -343,7 +343,7 @@
 
 ---
 
-## Scene 14 · Rotate your endings  `3:21.2–3:32.2`
+## Scene 14 · Rotate your endings  `3:24.0–3:35.0`
 
 *Purpose:* point
 
@@ -368,7 +368,7 @@
 
 ---
 
-## Scene 15 · Recap: all ten endings  `3:32.2–3:41.1`
+## Scene 15 · Recap: all ten endings  `3:35.0–3:43.9`
 
 *Purpose:* recap
 
@@ -387,7 +387,7 @@
 
 ---
 
-## Scene 16 · Call to action: try it on your next episode  `3:41.1–3:50.2`
+## Scene 16 · Call to action: try it on your next episode  `3:43.9–3:53.1`
 
 *Purpose:* cta
 

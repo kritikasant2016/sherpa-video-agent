@@ -1,80 +1,758 @@
 {
-  "article_slug": "how-listeners-find-your-story",
-  "target": "screenplay",
-  "pass": 1,
-  "items": [
-    {"ref": "s1.vo1", "text": "Say you publish Episode 1 tonight.", "verdict": "SUPPORTED", "evidence": ["S011"], "cited_ids_ok": true, "note": "Verbatim."},
-    {"ref": "s1.vo2", "text": "By tomorrow, a few dozen people have pressed play.", "verdict": "SUPPORTED", "evidence": ["S012"], "cited_ids_ok": true, "note": "Near-verbatim; drops 'on it'."},
-    {"ref": "s1.vo3", "text": "Between them, they decide whether anyone else gets to hear it.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S013"], "cited_ids_ok": true, "note": "Compresses S013's 'about to make the most important decision... whether anyone else gets to hear it'."},
-    {"ref": "s1.txt1", "text": "Episode 1: published tonight", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S011"], "cited_ids_ok": true, "note": "Label form of the hypothetical in S011."},
-    {"ref": "s1.txt2", "text": "Does anyone else get to hear it?", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S013"], "cited_ids_ok": true, "note": "Rephrases S013's decision as a question."},
-    {"ref": "s2.vo1", "text": "Here's how Pocket FM decides who hears your series, and what you can do about it.", "verdict": "SUPPORTED", "evidence": ["S001"], "cited_ids_ok": true, "note": "Matches subtitle S001."},
-    {"ref": "s2.txt1", "text": "Who hears your series, and why", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S001"], "cited_ids_ok": true, "note": "Compressed title card of S001."},
-    {"ref": "s3.vo1", "text": "Your series doesn't go out to everyone at once.", "verdict": "SUPPORTED", "evidence": ["S015"], "cited_ids_ok": true, "note": "Verbatim."},
-    {"ref": "s3.vo2", "text": "It goes to a small group first, and that group's listening decides who hears it next.", "verdict": "SUPPORTED", "evidence": ["S016", "S025"], "cited_ids_ok": true, "note": "S016 verbatim plus 'first', which S025/S003 support."},
-    {"ref": "s3.txt1", "text": "Not everyone at once", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S015"], "cited_ids_ok": true, "note": "Compression of S015."},
-    {"ref": "s3.txt2", "text": "A small group first", "verdict": "SUPPORTED", "evidence": ["S025", "S016"], "cited_ids_ok": true, "note": "Verbatim S025; S016 also supports."},
-    {"ref": "s4.vo1", "text": "Pocket FM's recommendation system works in steps, and it repeats them as your series grows.", "verdict": "SUPPORTED", "evidence": ["S019"], "cited_ids_ok": true, "note": "S019 with 'Our' rendered as 'Pocket FM's'."},
-    {"ref": "s4.vo2", "text": "It reads your title, description, genre and story, and works out what your series is.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S020", "S021"], "cited_ids_ok": true, "note": "Combines S020 and S021; same four inputs."},
-    {"ref": "s4.vo3", "text": "Then it picks the listeners most likely to enjoy it, and shows your series to a small group first.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S023", "S024", "S025", "S003"], "cited_ids_ok": true, "note": "Matches S023-S025; S003 phrasing nearly identical."},
-    {"ref": "s4.vo4", "text": "It waits for at least 30 to 40 people to start listening.", "verdict": "SUPPORTED", "evidence": ["S026"], "cited_ids_ok": true, "note": "Verbatim."},
-    {"ref": "s4.vo5", "text": "Until then, it doesn't have enough to judge.", "verdict": "SUPPORTED", "evidence": ["S027"], "cited_ids_ok": true, "note": "Verbatim."},
-    {"ref": "s4.txt1", "text": "Reads what you gave it", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S021"], "cited_ids_ok": true, "note": "Compression of S021."},
-    {"ref": "s4.txt2", "text": "Picks likely listeners", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S023"], "cited_ids_ok": true, "note": "Compression of S023."},
-    {"ref": "s4.txt3", "text": "At least 30 to 40 listeners", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S026", "S004"], "cited_ids_ok": true, "note": "Threshold matches S026; 'people start listening' rendered as 'listeners'."},
-    {"ref": "s5.vo1", "text": "Then it watches who presses play on the next episode, and who stops.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S028", "S029"], "cited_ids_ok": true, "note": "Merges S028 and S029."},
-    {"ref": "s5.vo2", "text": "If they keep going, it widens the circle to more people like them.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S030", "S031"], "cited_ids_ok": true, "note": "Merges S030 and S031."},
-    {"ref": "s5.vo3", "text": "30 to 40 becomes 100, then 300, then 1,000, and so on.", "verdict": "SUPPORTED", "evidence": ["S032"], "cited_ids_ok": true, "note": "Verbatim; numbers match."},
-    {"ref": "s5.vo4", "text": "Each time, it starts again with the bigger group, and asks one thing.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S033", "S036", "S019"], "cited_ids_ok": true, "note": "S033 plus 'asks one thing at each step' (S036); repetition per S019."},
-    {"ref": "s5.vo5", "text": "Did the people who heard it want more?", "verdict": "SUPPORTED", "evidence": ["S036"], "cited_ids_ok": true, "note": "Verbatim question from S036."},
-    {"ref": "s5.vo6", "text": "Each circle of listeners earns you the next one.", "verdict": "SUPPORTED", "evidence": ["S034"], "cited_ids_ok": true, "note": "Verbatim."},
-    {"ref": "s5.txt1", "text": "30 to 40 → 100 → 300 → 1,000…", "verdict": "SUPPORTED", "evidence": ["S032"], "cited_ids_ok": true, "note": "Same sequence and numbers."},
-    {"ref": "s5.txt2", "text": "Did they want more?", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S036"], "cited_ids_ok": true, "note": "Shortened S036 question."},
-    {"ref": "s5.txt3", "text": "Each circle earns the next", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S034"], "cited_ids_ok": true, "note": "Shortened S034."},
-    {"ref": "s6.vo1", "text": "Your title, cover, description and genre decide who's in that first group.", "verdict": "SUPPORTED", "evidence": ["S006"], "cited_ids_ok": true, "note": "S006 minus 'small'."},
-    {"ref": "s6.vo2", "text": "The system can only find the right people if you tell it, clearly, what your series is.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S038"], "cited_ids_ok": true, "note": "'show your series to the right people' rendered as 'find the right people'; same meaning."},
-    {"ref": "s6.vo3", "text": "Choose the genre your first episodes deliver.", "verdict": "SUPPORTED", "evidence": ["S042"], "cited_ids_ok": true, "note": "Verbatim."},
-    {"ref": "s6.vo4", "text": "A romance with a magic twist in Episode 40 is a romance until Episode 40.", "verdict": "SUPPORTED", "evidence": ["S043"], "cited_ids_ok": true, "note": "Verbatim."},
-    {"ref": "s6.vo5", "text": "And your cover has to tell listeners the genre at a glance.", "verdict": "SUPPORTED", "evidence": ["S049", "S051"], "cited_ids_ok": true, "note": "S051 with 'it'/'them' resolved."},
-    {"ref": "s6.txt1", "text": "Title · Cover · Description · Genre", "verdict": "SUPPORTED", "evidence": ["S006"], "cited_ids_ok": true, "note": "Same four items as S006."},
-    {"ref": "s6.txt2", "text": "Genre = what your first episodes deliver", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S042"], "cited_ids_ok": true, "note": "Compression of S042."},
-    {"ref": "s6.txt3", "text": "Genre at a glance", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S051"], "cited_ids_ok": true, "note": "Compression of S051."},
-    {"ref": "s7.vo1", "text": "Here's the trap.", "verdict": "NO_CLAIM", "evidence": ["S052"], "cited_ids_ok": true, "note": "Rhetorical transition mirroring S052."},
-    {"ref": "s7.vo2", "text": "Picking a bigger genre does reach more people. But they're the wrong people.", "verdict": "SUPPORTED", "evidence": ["S053"], "cited_ids_ok": true, "note": "S053 minus 'to reach more people'; meaning intact."},
-    {"ref": "s7.vo3", "text": "A fantasy fan who presses play on a contract-marriage romance stops after one episode.", "verdict": "SUPPORTED", "evidence": ["S054"], "cited_ids_ok": true, "note": "Verbatim."},
-    {"ref": "s7.vo4", "text": "To the system, that looks like your story didn't hold listeners.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S055"], "cited_ids_ok": true, "note": "Truncated S055; the 'wrong people' clause is carried by vo2 and vo5."},
-    {"ref": "s7.vo5", "text": "The wrong first group can stop a good series before the right listeners ever see it.", "verdict": "SUPPORTED", "evidence": ["S056"], "cited_ids_ok": true, "note": "Verbatim; hedge 'can' kept."},
-    {"ref": "s7.txt1", "text": "Bigger genre, wrong people", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S053"], "cited_ids_ok": true, "note": "Compression of S053."},
-    {"ref": "s7.txt2", "text": "Looks like: didn't hold listeners", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S055"], "cited_ids_ok": true, "note": "Compression of S055."},
-    {"ref": "s8.vo1", "text": "In every one of Pocket FM's biggest shows, the biggest drop is between Episode 1 and Episode 2.", "verdict": "SUPPORTED", "evidence": ["S059"], "cited_ids_ok": true, "note": "Restates S059; 'our' rendered as 'Pocket FM's'."},
-    {"ref": "s8.vo2", "text": "Look at shows that have earned more than a million dollars.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S060"], "cited_ids_ok": true, "note": "Sets up S060's group; drops 'Even', but the threshold is correct."},
-    {"ref": "s8.vo3", "text": "Somewhere between about 45 and 80 of every 100 Episode 1 listeners press play on Episode 2.", "verdict": "SUPPORTED", "evidence": ["S060"], "cited_ids_ok": true, "note": "Verbatim numbers and hedge 'about'."},
-    {"ref": "s8.vo4", "text": "That gap is the difference between a circle that widens fast and one that widens slowly.", "verdict": "SUPPORTED", "evidence": ["S061"], "cited_ids_ok": true, "note": "S061 minus 'from 45 to 80'."},
-    {"ref": "s8.vo5", "text": "So the early episodes are where your series earns its next audience.", "verdict": "SUPPORTED", "evidence": ["S063"], "cited_ids_ok": true, "note": "Verbatim."},
-    {"ref": "s8.txt1", "text": "Biggest drop: Episode 1 → Episode 2", "verdict": "SUPPORTED", "evidence": ["S059"], "cited_ids_ok": true, "note": "S059 states biggest drop is Ep1 to Ep2."},
-    {"ref": "s8.txt2", "text": "About 45 to 80 of every 100", "verdict": "UNSURE", "evidence": ["S060"], "cited_ids_ok": true, "note": "Numbers correct, but follows 'Biggest drop' card without saying these continue; could read as 45-80 dropping. Add 'press play on Ep 2'."},
-    {"ref": "s8.txt3", "text": "Early episodes earn your next audience", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S063"], "cited_ids_ok": true, "note": "Compression of S063."},
-    {"ref": "s9.vo1", "text": "End Episode 1 on something a listener has to resolve.", "verdict": "SUPPORTED", "evidence": ["S065"], "cited_ids_ok": true, "note": "Verbatim."},
-    {"ref": "s9.vo2", "text": "A question, a threat, a choice, a reveal.", "verdict": "SUPPORTED", "evidence": ["S066"], "cited_ids_ok": true, "note": "Verbatim."},
-    {"ref": "s9.vo3", "text": "Get to your story's promise fast.", "verdict": "SUPPORTED", "evidence": ["S068"], "cited_ids_ok": true, "note": "Verbatim."},
-    {"ref": "s9.vo4", "text": "If it's about revenge, the betrayal belongs in the opening episodes, not Episode 15.", "verdict": "SUPPORTED", "evidence": ["S069"], "cited_ids_ok": true, "note": "S069 with 'your series' shortened to 'it'."},
-    {"ref": "s9.vo5", "text": "Keep the first ten episodes tight. That's when the system decides how far to widen the circle.", "verdict": "SUPPORTED", "evidence": ["S070", "S071"], "cited_ids_ok": true, "note": "S070 and S071; 'is deciding' rendered as 'decides'."},
-    {"ref": "s9.vo6", "text": "Then keep publishing. Visibility depends on new episodes arriving.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S008", "S077", "S078"], "cited_ids_ok": true, "note": "S008 says visibility 'also' depends on new episodes; S078 states it unhedged. Fine."},
-    {"ref": "s9.txt1", "text": "End Episode 1 unresolved", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S065"], "cited_ids_ok": true, "note": "Compression of S065."},
-    {"ref": "s9.txt2", "text": "Promise fast", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S068"], "cited_ids_ok": true, "note": "Compression of S068."},
-    {"ref": "s9.txt3", "text": "First ten episodes: tight", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S070"], "cited_ids_ok": true, "note": "Compression of S070."},
-    {"ref": "s9.txt4", "text": "Keep publishing", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S078", "S008"], "cited_ids_ok": true, "note": "Advice drawn from S078/S008."},
-    {"ref": "s10.vo1", "text": "So, a small group hears your series first.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S016", "S025", "S003"], "cited_ids_ok": true, "note": "Restates S016/S025."},
-    {"ref": "s10.vo2", "text": "Your title, cover, description and genre decide who's in it.", "verdict": "SUPPORTED", "evidence": ["S006"], "cited_ids_ok": true, "note": "Restates S006."},
-    {"ref": "s10.vo3", "text": "Your first episodes decide whether there's a second group.", "verdict": "SUPPORTED", "evidence": ["S007"], "cited_ids_ok": true, "note": "Verbatim."},
-    {"ref": "s10.vo4", "text": "To reach more people, give the ones who found you a reason to keep going.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S101"], "cited_ids_ok": true, "note": "S101 reworded; drops 'best way', a softening rather than a strengthening."},
-    {"ref": "s10.txt1", "text": "Small group first", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S016", "S025"], "cited_ids_ok": true, "note": "Compression of S016/S025."},
-    {"ref": "s10.txt2", "text": "Packaging picks the group", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S006"], "cited_ids_ok": true, "note": "'Packaging' labels the four items in S006 (title, cover, description, genre). Loose but not misleading."},
-    {"ref": "s10.txt3", "text": "First episodes earn the next circle", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S007", "S063"], "cited_ids_ok": true, "note": "Combines S007 and S063."},
-    {"ref": "s10.txt4", "text": "Give them a reason to keep going", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S101"], "cited_ids_ok": true, "note": "Compression of S101."},
-    {"ref": "s11.vo1", "text": "Before you publish your next series, read your title, cover and description as a stranger would.", "verdict": "SUPPORTED", "evidence": ["S102"], "cited_ids_ok": true, "note": "Verbatim first clause of S102."},
-    {"ref": "s11.vo2", "text": "Ask whether they promise the same story your first episode delivers.", "verdict": "SUPPORTED", "evidence": ["S102"], "cited_ids_ok": true, "note": "Verbatim second clause of S102."},
-    {"ref": "s11.txt1", "text": "Read it as a stranger would", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S102"], "cited_ids_ok": true, "note": "Compression of S102."},
-    {"ref": "s11.txt2", "text": "Same promise as Episode 1?", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S102"], "cited_ids_ok": true, "note": "Compression of S102's check."}
-  ]
+ "article_slug": "how-listeners-find-your-story",
+ "target": "screenplay",
+ "pass": 2,
+ "items": [
+  {
+   "ref": "s1.vo1",
+   "text": "Say you publish Episode 1 tonight.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S011"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim."
+  },
+  {
+   "ref": "s1.vo2",
+   "text": "By tomorrow, a few dozen people have pressed play.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S012"
+   ],
+   "cited_ids_ok": true,
+   "note": "Near-verbatim; drops 'on it'."
+  },
+  {
+   "ref": "s1.vo3",
+   "text": "Between them, they decide whether anyone else gets to hear it.",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S013"
+   ],
+   "cited_ids_ok": true,
+   "note": "Compresses S013's 'about to make the most important decision... whether anyone else gets to hear it'."
+  },
+  {
+   "ref": "s1.txt1",
+   "text": "Episode 1: published tonight",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S011"
+   ],
+   "cited_ids_ok": true,
+   "note": "Label form of the hypothetical in S011."
+  },
+  {
+   "ref": "s1.txt2",
+   "text": "Does anyone else get to hear it?",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S013"
+   ],
+   "cited_ids_ok": true,
+   "note": "Rephrases S013's decision as a question."
+  },
+  {
+   "ref": "s2.vo1",
+   "text": "Here's how Pocket FM decides who hears your series, and what you can do about it.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S001"
+   ],
+   "cited_ids_ok": true,
+   "note": "Matches subtitle S001."
+  },
+  {
+   "ref": "s2.txt1",
+   "text": "Who hears your series, and why",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S001"
+   ],
+   "cited_ids_ok": true,
+   "note": "Compressed title card of S001."
+  },
+  {
+   "ref": "s3.vo1",
+   "text": "Your series doesn't go out to everyone at once.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S015"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim."
+  },
+  {
+   "ref": "s3.vo2",
+   "text": "It goes to a small group first, and that group's listening decides who hears it next.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S016",
+    "S025"
+   ],
+   "cited_ids_ok": true,
+   "note": "S016 verbatim plus 'first', which S025/S003 support."
+  },
+  {
+   "ref": "s3.txt1",
+   "text": "Not everyone at once",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S015"
+   ],
+   "cited_ids_ok": true,
+   "note": "Compression of S015."
+  },
+  {
+   "ref": "s3.txt2",
+   "text": "A small group first",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S025",
+    "S016"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim S025; S016 also supports."
+  },
+  {
+   "ref": "s4.vo1",
+   "text": "Pocket FM's recommendation system works in steps, and it repeats them as your series grows.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S019"
+   ],
+   "cited_ids_ok": true,
+   "note": "S019 with 'Our' rendered as 'Pocket FM's'."
+  },
+  {
+   "ref": "s4.vo2",
+   "text": "It reads your title, description, genre and story, and works out what your series is.",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S020",
+    "S021"
+   ],
+   "cited_ids_ok": true,
+   "note": "Combines S020 and S021; same four inputs."
+  },
+  {
+   "ref": "s4.vo3",
+   "text": "Then it picks the listeners most likely to enjoy it, and shows your series to a small group first.",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S023",
+    "S024",
+    "S025",
+    "S003"
+   ],
+   "cited_ids_ok": true,
+   "note": "Matches S023-S025; S003 phrasing nearly identical."
+  },
+  {
+   "ref": "s4.vo4",
+   "text": "It waits for at least 30 to 40 people to start listening.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S026"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim."
+  },
+  {
+   "ref": "s4.vo5",
+   "text": "Until then, it doesn't have enough to judge.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S027"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim."
+  },
+  {
+   "ref": "s4.txt1",
+   "text": "Reads what you gave it",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S021"
+   ],
+   "cited_ids_ok": true,
+   "note": "Compression of S021."
+  },
+  {
+   "ref": "s4.txt2",
+   "text": "Picks likely listeners",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S023"
+   ],
+   "cited_ids_ok": true,
+   "note": "Compression of S023."
+  },
+  {
+   "ref": "s4.txt3",
+   "text": "At least 30 to 40 listeners",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S026",
+    "S004"
+   ],
+   "cited_ids_ok": true,
+   "note": "Threshold matches S026; 'people start listening' rendered as 'listeners'."
+  },
+  {
+   "ref": "s5.vo1",
+   "text": "Then it watches who presses play on the next episode, and who stops.",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S028",
+    "S029"
+   ],
+   "cited_ids_ok": true,
+   "note": "Merges S028 and S029."
+  },
+  {
+   "ref": "s5.vo2",
+   "text": "If they keep going, it widens the circle to more people like them.",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S030",
+    "S031"
+   ],
+   "cited_ids_ok": true,
+   "note": "Merges S030 and S031."
+  },
+  {
+   "ref": "s5.vo3",
+   "text": "30 to 40 becomes 100, then 300, then 1,000, and so on.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S032"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim; numbers match."
+  },
+  {
+   "ref": "s5.vo4",
+   "text": "Each time, it starts again with the bigger group, and asks one thing.",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S033",
+    "S036",
+    "S019"
+   ],
+   "cited_ids_ok": true,
+   "note": "S033 plus 'asks one thing at each step' (S036); repetition per S019."
+  },
+  {
+   "ref": "s5.vo5",
+   "text": "Did the people who heard it want more?",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S036"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim question from S036."
+  },
+  {
+   "ref": "s5.vo6",
+   "text": "Each circle of listeners earns you the next one.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S034"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim."
+  },
+  {
+   "ref": "s5.txt1",
+   "text": "30 to 40 → 100 → 300 → 1,000…",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S032"
+   ],
+   "cited_ids_ok": true,
+   "note": "Same sequence and numbers."
+  },
+  {
+   "ref": "s5.txt2",
+   "text": "Did they want more?",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S036"
+   ],
+   "cited_ids_ok": true,
+   "note": "Shortened S036 question."
+  },
+  {
+   "ref": "s5.txt3",
+   "text": "Each circle earns the next",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S034"
+   ],
+   "cited_ids_ok": true,
+   "note": "Shortened S034."
+  },
+  {
+   "ref": "s6.vo1",
+   "text": "Your title, cover, description and genre decide who's in that first group.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S006"
+   ],
+   "cited_ids_ok": true,
+   "note": "S006 minus 'small'."
+  },
+  {
+   "ref": "s6.vo2",
+   "text": "The system can only find the right people if you tell it, clearly, what your series is.",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S038"
+   ],
+   "cited_ids_ok": true,
+   "note": "'show your series to the right people' rendered as 'find the right people'; same meaning."
+  },
+  {
+   "ref": "s6.vo3",
+   "text": "Choose the genre your first episodes deliver.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S042"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim."
+  },
+  {
+   "ref": "s6.vo4",
+   "text": "A romance with a magic twist in Episode 40 is a romance until Episode 40.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S043"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim."
+  },
+  {
+   "ref": "s6.vo5",
+   "text": "And your cover has to tell listeners the genre at a glance.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S049",
+    "S051"
+   ],
+   "cited_ids_ok": true,
+   "note": "S051 with 'it'/'them' resolved."
+  },
+  {
+   "ref": "s6.txt1",
+   "text": "Title · Cover · Description · Genre",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S006"
+   ],
+   "cited_ids_ok": true,
+   "note": "Same four items as S006."
+  },
+  {
+   "ref": "s6.txt2",
+   "text": "Genre = what your first episodes deliver",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S042"
+   ],
+   "cited_ids_ok": true,
+   "note": "Compression of S042."
+  },
+  {
+   "ref": "s6.txt3",
+   "text": "Genre at a glance",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S051"
+   ],
+   "cited_ids_ok": true,
+   "note": "Compression of S051."
+  },
+  {
+   "ref": "s7.vo1",
+   "text": "Here's the trap.",
+   "verdict": "NO_CLAIM",
+   "evidence": [
+    "S052"
+   ],
+   "cited_ids_ok": true,
+   "note": "Rhetorical transition mirroring S052."
+  },
+  {
+   "ref": "s7.vo2",
+   "text": "Picking a bigger genre does reach more people. But they're the wrong people.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S053"
+   ],
+   "cited_ids_ok": true,
+   "note": "S053 minus 'to reach more people'; meaning intact."
+  },
+  {
+   "ref": "s7.vo3",
+   "text": "A fantasy fan who presses play on a contract-marriage romance stops after one episode.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S054"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim."
+  },
+  {
+   "ref": "s7.vo4",
+   "text": "To the system, that looks like your story didn't hold listeners.",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S055"
+   ],
+   "cited_ids_ok": true,
+   "note": "Truncated S055; the 'wrong people' clause is carried by vo2 and vo5."
+  },
+  {
+   "ref": "s7.vo5",
+   "text": "The wrong first group can stop a good series before the right listeners ever see it.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S056"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim; hedge 'can' kept."
+  },
+  {
+   "ref": "s7.txt1",
+   "text": "Bigger genre, wrong people",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S053"
+   ],
+   "cited_ids_ok": true,
+   "note": "Compression of S053."
+  },
+  {
+   "ref": "s7.txt2",
+   "text": "Looks like: didn't hold listeners",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S055"
+   ],
+   "cited_ids_ok": true,
+   "note": "Compression of S055."
+  },
+  {
+   "ref": "s8.vo1",
+   "text": "In every one of Pocket FM's biggest shows, the biggest drop is between Episode 1 and Episode 2.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S059"
+   ],
+   "cited_ids_ok": true,
+   "note": "Restates S059; 'our' rendered as 'Pocket FM's'."
+  },
+  {
+   "ref": "s8.vo2",
+   "text": "Look at shows that have earned more than a million dollars.",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S060"
+   ],
+   "cited_ids_ok": true,
+   "note": "Sets up S060's group; drops 'Even', but the threshold is correct."
+  },
+  {
+   "ref": "s8.vo3",
+   "text": "Somewhere between about 45 and 80 of every 100 Episode 1 listeners press play on Episode 2.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S060"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim numbers and hedge 'about'."
+  },
+  {
+   "ref": "s8.vo4",
+   "text": "That gap is the difference between a circle that widens fast and one that widens slowly.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S061"
+   ],
+   "cited_ids_ok": true,
+   "note": "S061 minus 'from 45 to 80'."
+  },
+  {
+   "ref": "s8.vo5",
+   "text": "So the early episodes are where your series earns its next audience.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S063"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim."
+  },
+  {
+   "ref": "s8.txt1",
+   "text": "Biggest drop: Episode 1 → Episode 2",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S059"
+   ],
+   "cited_ids_ok": true,
+   "note": "S059 states biggest drop is Ep1 to Ep2."
+  },
+  {
+   "ref": "s8.txt2",
+   "text": "About 45 to 80 of every 100 press play on Episode 2",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S060",
+    "S059"
+   ],
+   "cited_ids_ok": true,
+   "note": "Matches S060 range and 'about' hedge. After txt1 ('Episode 1 → Episode 2'), it reads as Episode 1 listeners. The million-dollar-show scope comes from VO s8.vo2."
+  },
+  {
+   "ref": "s8.txt3",
+   "text": "Early episodes earn your next audience",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S063"
+   ],
+   "cited_ids_ok": true,
+   "note": "Compression of S063."
+  },
+  {
+   "ref": "s9.vo1",
+   "text": "End Episode 1 on something a listener has to resolve.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S065"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim."
+  },
+  {
+   "ref": "s9.vo2",
+   "text": "A question, a threat, a choice, a reveal.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S066"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim."
+  },
+  {
+   "ref": "s9.vo3",
+   "text": "Get to your story's promise fast.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S068"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim."
+  },
+  {
+   "ref": "s9.vo4",
+   "text": "If it's about revenge, the betrayal belongs in the opening episodes, not Episode 15.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S069"
+   ],
+   "cited_ids_ok": true,
+   "note": "S069 with 'your series' shortened to 'it'."
+  },
+  {
+   "ref": "s9.vo5",
+   "text": "Keep the first ten episodes tight. That's when the system decides how far to widen the circle.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S070",
+    "S071"
+   ],
+   "cited_ids_ok": true,
+   "note": "S070 and S071; 'is deciding' rendered as 'decides'."
+  },
+  {
+   "ref": "s9.vo6",
+   "text": "Then keep publishing. Visibility depends on new episodes arriving.",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S008",
+    "S077",
+    "S078"
+   ],
+   "cited_ids_ok": true,
+   "note": "S008 says visibility 'also' depends on new episodes; S078 states it unhedged. Fine."
+  },
+  {
+   "ref": "s9.txt1",
+   "text": "End Episode 1 unresolved",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S065"
+   ],
+   "cited_ids_ok": true,
+   "note": "Compression of S065."
+  },
+  {
+   "ref": "s9.txt2",
+   "text": "Promise fast",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S068"
+   ],
+   "cited_ids_ok": true,
+   "note": "Compression of S068."
+  },
+  {
+   "ref": "s9.txt3",
+   "text": "First ten episodes: tight",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S070"
+   ],
+   "cited_ids_ok": true,
+   "note": "Compression of S070."
+  },
+  {
+   "ref": "s9.txt4",
+   "text": "Keep publishing",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S078",
+    "S008"
+   ],
+   "cited_ids_ok": true,
+   "note": "Advice drawn from S078/S008."
+  },
+  {
+   "ref": "s10.vo1",
+   "text": "So, a small group hears your series first.",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S016",
+    "S025",
+    "S003"
+   ],
+   "cited_ids_ok": true,
+   "note": "Restates S016/S025."
+  },
+  {
+   "ref": "s10.vo2",
+   "text": "Your title, cover, description and genre decide who's in it.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S006"
+   ],
+   "cited_ids_ok": true,
+   "note": "Restates S006."
+  },
+  {
+   "ref": "s10.vo3",
+   "text": "Your first episodes decide whether there's a second group.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S007"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim."
+  },
+  {
+   "ref": "s10.vo4",
+   "text": "To reach more people, give the ones who found you a reason to keep going.",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S101"
+   ],
+   "cited_ids_ok": true,
+   "note": "S101 reworded; drops 'best way', a softening rather than a strengthening."
+  },
+  {
+   "ref": "s10.txt1",
+   "text": "Small group first",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S016",
+    "S025"
+   ],
+   "cited_ids_ok": true,
+   "note": "Compression of S016/S025."
+  },
+  {
+   "ref": "s10.txt2",
+   "text": "Packaging picks the group",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S006"
+   ],
+   "cited_ids_ok": true,
+   "note": "'Packaging' labels the four items in S006 (title, cover, description, genre). Loose but not misleading."
+  },
+  {
+   "ref": "s10.txt3",
+   "text": "First episodes earn the next circle",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S007",
+    "S063"
+   ],
+   "cited_ids_ok": true,
+   "note": "Combines S007 and S063."
+  },
+  {
+   "ref": "s10.txt4",
+   "text": "Give them a reason to keep going",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S101"
+   ],
+   "cited_ids_ok": true,
+   "note": "Compression of S101."
+  },
+  {
+   "ref": "s11.vo1",
+   "text": "Before you publish your next series, read your title, cover and description as a stranger would.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S102"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim first clause of S102."
+  },
+  {
+   "ref": "s11.vo2",
+   "text": "Ask whether they promise the same story your first episode delivers.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S102"
+   ],
+   "cited_ids_ok": true,
+   "note": "Verbatim second clause of S102."
+  },
+  {
+   "ref": "s11.txt1",
+   "text": "Read it as a stranger would",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S102"
+   ],
+   "cited_ids_ok": true,
+   "note": "Compression of S102."
+  },
+  {
+   "ref": "s11.txt2",
+   "text": "Same promise as Episode 1?",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S102"
+   ],
+   "cited_ids_ok": true,
+   "note": "Compression of S102's check."
+  }
+ ]
 }
