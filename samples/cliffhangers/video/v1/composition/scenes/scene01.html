@@ -1,0 +1,124 @@
+<template>
+  <!-- Scene 1 · Hook: Hazel's proposal (0.000–10.264 s). Hand-built worked example for the scene-builder agent. -->
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #s01-stage { position: absolute; inset: 0; background: var(--charcoal); }
+    #s01-stage .shot { position: absolute; inset: 0; opacity: 0; }
+
+    /* shot 1: empty wedding hall */
+    #s01-hall { position: absolute; inset: 0; transform-origin: 50% 70%; }
+    #s01-floor { position: absolute; left: 0; right: 0; bottom: 0; height: 330px; background: #E3D7C3; }
+    #s01-arch { position: absolute; left: 760px; top: 150px; width: 400px; height: 600px; }
+    #s01-chairs { position: absolute; left: 140px; top: 610px; width: 1640px; height: 220px; }
+    #s01-bride-walk { position: absolute; left: 230px; top: 410px; width: 230px; height: 460px; }
+    #s01-bride-bob { width: 100%; height: 100%; }
+    #s01-suit1 { position: absolute; left: 1330px; top: 330px; width: 270px; height: 540px; }
+
+    /* shot 2: two-shot */
+    #s01-two { position: absolute; inset: 0; }
+    #s01-bride2 { position: absolute; left: 470px; top: 250px; width: 320px; height: 640px; }
+    #s01-arm { position: absolute; left: 690px; top: 470px; width: 170px; height: 34px; border-radius: 17px;
+      background: #F7F2EA; transform-origin: 0% 50%; }
+    #s01-suit2 { position: absolute; left: 1080px; top: 140px; width: 380px; height: 760px; transform-origin: 50% 100%; }
+
+    /* shot 3: crop then black */
+    #s01-crop { position: absolute; inset: 0; transform-origin: 50% 46%; }
+    #s01-black { position: absolute; inset: 0; background: #000; opacity: 0; }
+    #s01-play { position: absolute; left: 928px; top: 508px; width: 64px; height: 64px; opacity: 0; }
+  </style>
+
+  <div id="root" data-composition-id="s01" data-width="1920" data-height="1080">
+    <div id="s01-stage">
+
+      <!-- SHOT 1 · 0.00–2.99 -->
+      <div id="s01-shot1" class="shot sk-paper sk-grain">
+        <div id="s01-hall">
+          <div id="s01-floor"></div>
+          <svg id="s01-arch" viewBox="0 0 400 600">
+            <path d="M40 600 V230 A160 160 0 0 1 360 230 V600" fill="none" stroke="#C9B89E" stroke-width="34"/>
+            <g fill="#E8472B" opacity=".85">
+              <circle cx="60" cy="220" r="22"/><circle cx="110" cy="120" r="20"/><circle cx="200" cy="78" r="24"/>
+              <circle cx="290" cy="120" r="20"/><circle cx="340" cy="220" r="22"/>
+            </g>
+            <g fill="#8C8279"><circle cx="85" cy="168" r="14"/><circle cx="155" cy="92" r="13"/><circle cx="245" cy="92" r="13"/><circle cx="315" cy="168" r="14"/></g>
+          </svg>
+          <svg id="s01-chairs" viewBox="0 0 1640 220">
+            <g fill="#C9B89E">
+              <rect x="0" y="40" width="70" height="90" rx="8"/><rect x="110" y="40" width="70" height="90" rx="8"/><rect x="220" y="40" width="70" height="90" rx="8"/>
+              <rect x="330" y="40" width="70" height="90" rx="8"/><rect x="440" y="40" width="70" height="90" rx="8"/>
+              <rect x="1130" y="40" width="70" height="90" rx="8"/><rect x="1240" y="40" width="70" height="90" rx="8"/><rect x="1350" y="40" width="70" height="90" rx="8"/>
+              <rect x="1460" y="40" width="70" height="90" rx="8"/><rect x="1570" y="40" width="70" height="90" rx="8"/>
+            </g>
+            <g fill="#E8472B" opacity=".7"><circle cx="640" cy="190" r="7"/><circle cx="760" cy="170" r="6"/><circle cx="900" cy="200" r="7"/><circle cx="1010" cy="176" r="6"/><circle cx="830" cy="206" r="5"/></g>
+          </svg>
+          <div id="s01-bride-walk"><svg id="s01-bride-bob" class="sk-figure" viewBox="0 0 100 200"><use href="assets/kit/icons.svg#fig-bride"/></svg></div>
+          <svg id="s01-suit1" class="sk-figure" viewBox="0 0 100 200"><use href="assets/kit/icons.svg#fig-suit"/></svg>
+        </div>
+        <div id="s01-lt1" class="sk-lower-third">SIGNED &amp; BOUND · EPISODE 1 · ROMANCE</div>
+      </div>
+
+      <!-- SHOT 2 · 2.99–7.05 -->
+      <div id="s01-shot2" class="shot sk-paper sk-grain">
+        <div id="s01-two">
+          <div id="s01-arm"></div>
+          <svg id="s01-bride2" class="sk-figure" viewBox="0 0 100 200"><use href="assets/kit/icons.svg#fig-bride"/></svg>
+          <svg id="s01-suit2" class="sk-figure" viewBox="0 0 100 200"><use href="assets/kit/icons.svg#fig-suit"/></svg>
+        </div>
+        <div id="s01-q2" class="sk-quote" style="opacity:0">
+          <div id="s01-q2-text" class="sk-quote-text">"Sir, would you like to get married?"</div>
+          <div class="sk-quote-rule"></div>
+          <div id="s01-q2-attr" class="sk-quote-attr">SIGNED &amp; BOUND · EPISODE 1 · ROMANCE</div>
+        </div>
+      </div>
+
+      <!-- SHOT 3 · 7.05–10.264 -->
+      <div id="s01-shot3" class="shot sk-charcoal">
+        <div id="s01-crop">
+          <div class="sk-quote">
+            <div id="s01-q3-text" class="sk-quote-text">"Sir, would you like to get married?"</div>
+            <div class="sk-quote-rule"></div>
+            <div id="s01-q3-attr" class="sk-quote-attr">SIGNED &amp; BOUND · EPISODE 1 · ROMANCE</div>
+          </div>
+        </div>
+        <div id="s01-black"></div>
+        <svg id="s01-play" class="sk-icon accent" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#play"/></svg>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const $ = (id) => document.getElementById(id);
+      const tl = gsap.timeline({ paused: true });
+      const HIT = 8.14; // sfx low hit (voice-timed)
+
+      SK.transitionIn(tl, $("s01-stage"), "fade-from-black", 0.5);
+
+      // shot windows (hard cuts)
+      SK.shotWindow(tl, $("s01-shot1"), 0, 2.99);
+      SK.shotWindow(tl, $("s01-shot2"), 2.99, 7.05);
+      SK.shotWindow(tl, $("s01-shot3"), 7.05, 10.264);
+
+      // shot 1: slow push, bride walks 35% of frame width with a 2-steps/s bob, lower third slides in
+      SK.push(tl, $("s01-hall"), 0, 2.99, 1.0, 1.06);
+      tl.fromTo($("s01-bride-walk"), { x: 0 }, { x: 670, duration: 2.99, ease: "none" }, 0);
+      tl.fromTo($("s01-bride-bob"), { y: 0 }, { y: -10, duration: 0.25, ease: "sine.inOut", yoyo: true, repeat: 11 }, 0);
+      SK.slideIn(tl, $("s01-lt1"), 0.5, "left", 0.3, 60);
+
+      // shot 2: arm extends 3.6-4.4, uncle tilts 8deg at 4.6, quote card snaps on at the quote's in_s (5.28)
+      tl.fromTo($("s01-arm"), { scaleX: 0.2 }, { scaleX: 1, duration: 0.8, ease: "power2.out" }, 3.6);
+      tl.fromTo($("s01-suit2"), { rotation: 0 }, { rotation: -4, duration: 0.4, ease: "power2.out" }, 4.6);
+      SK.snapOn(tl, $("s01-q2"), 5.28);
+
+      // shot 3: 1.15x crop pushing to 1.22x until the hit, snap to black on the hit, play triangle
+      tl.fromTo($("s01-crop"), { scale: 1.15 }, { scale: 1.22, duration: HIT - 7.05, ease: "none" }, 7.05);
+      tl.set($("s01-black"), { opacity: 1 }, HIT);
+      tl.fromTo($("s01-play"), { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power1.out" }, HIT + 0.5);
+      tl.fromTo($("s01-play"), { scale: 1 }, { scale: 1.15, duration: 0.3, ease: "power2.out", yoyo: true, repeat: 1 }, HIT + 0.6);
+      tl.fromTo($("s01-play"), { rotation: 0 }, { rotation: 90, duration: 0.26, ease: "power2.in" }, 10.0);
+
+      window.__timelines["s01"] = tl;
+    })();
+  </script>
+</template>

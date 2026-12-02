@@ -1,0 +1,177 @@
+<template>
+  <!-- Scene 2 · Promise: what a cliffhanger is, four steps and ten endings (10.720–18.862 s abs, 8.142 s local; holds 0.4 s under scene 3's push). -->
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #s02-stage { position: absolute; inset: 0; background: var(--charcoal); }
+    #s02-stage .shot { position: absolute; inset: 0; opacity: 0; }
+
+    /* shot 1: listener in profile (match-cut from scene 1), question mark, strip, scissors, answer bubble */
+    #s02-listener { position: absolute; left: 1100px; top: 270px; width: 300px; height: 700px; z-index: 2; overflow: visible; }
+    #s02-qdrop { position: absolute; left: 330px; top: 410px; width: 140px; height: 140px; z-index: 3; }
+    #s02-t1 { position: absolute; left: 0; top: 90px; width: 1920px; text-align: center; font-size: 80px; white-space: nowrap; }
+    #s02-diagram { position: absolute; inset: 0; z-index: 2; }
+    #s02-strip { position: absolute; left: 640px; top: 450px; width: 740px; height: 140px; z-index: 2; }
+    #s02-bars-clip { position: absolute; left: 640px; top: 450px; width: 740px; height: 140px; z-index: 3; }
+    #s02-bars { position: absolute; inset: 0; }
+    #s02-tab { position: absolute; left: 1380px; top: 450px; width: 52px; height: 140px; z-index: 2; }
+    #s02-answer { position: absolute; left: 1440px; top: 422px; width: 320px; height: 196px; z-index: 2; }
+    #s02-scissors { position: absolute; left: 1282px; top: 260px; width: 200px; height: 240px; z-index: 4; }
+
+    /* shot 2: four step tiles + 5x2 grid of ten endings */
+    #s02-board { position: absolute; inset: 0; transform-origin: 50% 40%; }
+    #s02-stage .step { position: absolute; top: 120px; width: 260px; height: 160px; border-radius: 16px; background: var(--paper); z-index: 2; }
+    #s02-stage .step .num { position: absolute; left: 26px; top: 26px; font-family: var(--display); font-size: 120px; line-height: .9; color: var(--accent); }
+    #s02-stage .step .ico { position: absolute; left: 120px; top: 30px; width: 100px; height: 100px; }
+    #s02-stage .card { position: absolute; width: 240px; height: 150px; border-radius: 14px; background: #2B2725;
+      border: 2px solid rgba(140,130,121,.45); z-index: 2; }
+    #s02-stage .card .num { position: absolute; left: 16px; top: 12px; font-family: var(--display); font-size: 44px;
+      line-height: 1; color: var(--paper); opacity: .6; }
+    #s02-stage .card .ico { position: absolute; left: 82px; top: 33px; width: 84px; height: 84px; opacity: .6; }
+    #s02-t2 { position: absolute; left: 0; top: 724px; width: 1920px; text-align: center; font-size: 72px; white-space: nowrap; }
+  </style>
+
+  <div id="root" data-composition-id="s02" data-width="1920" data-height="1080">
+    <div id="s02-stage">
+
+      <!-- SHOT 1 · 0.000–3.690 -->
+      <div id="s02-shot1" class="shot sk-paper sk-grain">
+        <div id="s02-t1" class="sk-h2 sk-ink">Cliffhanger: <span class="sk-accent">stop</span> before the answer</div>
+        <!-- same cut-out as scene 1's final pose; starts on its exact position, then settles left -->
+        <svg id="s02-listener" viewBox="0 0 300 700">
+          <g fill="#4F6D8A">
+            <rect x="105" y="470" width="42" height="210" rx="16"/>
+            <rect x="155" y="470" width="42" height="210" rx="16"/>
+            <path d="M95 230 Q150 200 205 230 L215 490 H85 Z"/>
+            <rect x="135" y="164" width="34" height="56" rx="12"/>
+            <circle cx="150" cy="110" r="68"/>
+            <path d="M212 96 L238 126 L210 132 Z"/>
+          </g>
+          <rect x="105" y="670" width="72" height="26" rx="12" fill="#1E1B1A"/>
+          <rect x="155" y="670" width="72" height="26" rx="12" fill="#1E1B1A"/>
+          <rect x="148" y="240" width="40" height="200" rx="20" fill="#43607C"/>
+          <path d="M84 104 A70 70 0 0 1 214 86" fill="none" stroke="#1E1B1A" stroke-width="16" stroke-linecap="round"/>
+          <rect x="106" y="86" width="42" height="64" rx="16" fill="#1E1B1A"/>
+        </svg>
+        <svg id="s02-qdrop" viewBox="-80 -80 160 160">
+          <path d="M-28 -36 Q-28 -66 2 -66 Q32 -66 32 -38 Q32 -16 2 -2 V18" fill="none" stroke="#E8472B" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="2" cy="50" r="11" fill="#E8472B"/>
+        </svg>
+        <div id="s02-diagram">
+        <!-- speech strip: rounded start, flat cut edge at x 1380 -->
+        <svg id="s02-strip" viewBox="0 0 740 140">
+          <path d="M70 12 H740 V128 H70 A58 58 0 0 1 70 12 Z" fill="#E3D7C3" stroke="#8C8279" stroke-width="5" stroke-linejoin="round"/>
+        </svg>
+        <div id="s02-bars-clip">
+          <svg id="s02-bars" viewBox="0 0 740 140">
+            <g fill="#8C8279">
+              <rect x="50" y="52" width="170" height="36" rx="18"/><rect x="240" y="52" width="110" height="36" rx="18"/>
+              <rect x="370" y="52" width="190" height="36" rx="18"/><rect x="580" y="52" width="140" height="36" rx="18"/>
+            </g>
+          </svg>
+        </div>
+        <!-- the piece that gets snipped off, carrying the strip's last bar -->
+        <svg id="s02-tab" viewBox="0 0 52 140">
+          <path d="M2 12 H16 Q48 12 48 44 V96 Q48 128 16 128 H2" fill="#E3D7C3" stroke="#8C8279" stroke-width="5"/>
+          <rect x="0" y="14.5" width="5" height="111" fill="#E3D7C3"/>
+          <rect x="4" y="52" width="30" height="36" rx="18" fill="#8C8279"/>
+        </svg>
+        <svg id="s02-answer" viewBox="0 0 360 220">
+          <path d="M60 10 H300 A50 50 0 0 1 350 60 V140 A50 50 0 0 1 300 190 H120 L70 215 L84 190 H60 A50 50 0 0 1 10 140 V60 A50 50 0 0 1 60 10 Z" fill="none" stroke="#1E1B1A" stroke-width="6" stroke-linejoin="round"/>
+        </svg>
+        </div>
+        <!-- flat scissors, pivot at (1382, 400) abs, blades pointing down across the strip's top edge -->
+        <svg id="s02-scissors" viewBox="-100 -140 200 240">
+          <g id="s02-blade-a">
+            <path d="M0 0 L-4 96 L10 6 Z" fill="#8C8279"/>
+            <path d="M-6 -4 L-40 -62" stroke="#E8472B" stroke-width="12" stroke-linecap="round"/>
+            <circle cx="-48" cy="-88" r="26" fill="none" stroke="#E8472B" stroke-width="12"/>
+          </g>
+          <g id="s02-blade-b">
+            <path d="M0 0 L4 96 L-10 6 Z" fill="#8C8279"/>
+            <path d="M6 -4 L40 -62" stroke="#E8472B" stroke-width="12" stroke-linecap="round"/>
+            <circle cx="48" cy="-88" r="26" fill="none" stroke="#E8472B" stroke-width="12"/>
+          </g>
+          <circle cx="0" cy="0" r="7" fill="#1E1B1A"/>
+        </svg>
+      </div>
+
+      <!-- SHOT 2 · 3.690–8.142 (holds to 8.542 while scene 3 pushes it off) -->
+      <div id="s02-shot2" class="shot sk-charcoal sk-grain">
+        <div id="s02-board">
+          <!-- four step tiles: 260x160, 40 px gutters, row starts x 380 -->
+          <div id="s02-st1" class="step" style="left:380px"><div class="num">1</div><svg class="sk-icon ink ico" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#pen"/></svg></div>
+          <div id="s02-st2" class="step" style="left:680px"><div class="num">2</div><svg class="sk-icon ink ico" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#loop"/></svg></div>
+          <div id="s02-st3" class="step" style="left:980px"><div class="num">3</div>
+            <svg class="ico" viewBox="0 0 100 100" fill="none" stroke="#1E1B1A" stroke-width="6" stroke-linecap="round">
+              <circle cx="26" cy="74" r="13"/><circle cx="74" cy="74" r="13"/><path d="M35 64 L72 14"/><path d="M65 64 L28 14"/>
+            </svg>
+          </div>
+          <div id="s02-st4" class="step" style="left:1280px"><div class="num">4</div><svg class="sk-icon ink ico" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#play"/></svg></div>
+
+          <!-- ten ending tiles: 240x150, 24 px gutters, grid at x 312 y 330 (dim state, icons only) -->
+          <div id="s02-c1" class="card" style="left:312px;top:330px"><div class="num">1</div><svg class="sk-icon ico" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#flip-box"/></svg></div>
+          <div id="s02-c2" class="card" style="left:576px;top:330px"><div class="num">2</div><svg class="sk-icon ico" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#question-bubble"/></svg></div>
+          <div id="s02-c3" class="card" style="left:840px;top:330px"><div class="num">3</div><svg class="sk-icon ico" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#torn-page"/></svg></div>
+          <div id="s02-c4" class="card" style="left:1104px;top:330px"><div class="num">4</div><svg class="sk-icon ico" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#heartbeat"/></svg></div>
+          <div id="s02-c5" class="card" style="left:1368px;top:330px"><div class="num">5</div><svg class="sk-icon ico" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#meter"/></svg></div>
+          <div id="s02-c6" class="card" style="left:312px;top:504px"><div class="num">6</div><svg class="sk-icon ico" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#curtain"/></svg></div>
+          <div id="s02-c7" class="card" style="left:576px;top:504px"><div class="num">7</div><svg class="sk-icon ico" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#tick-open-box"/></svg></div>
+          <div id="s02-c8" class="card" style="left:840px;top:504px"><div class="num">8</div><svg class="sk-icon ico" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#fork"/></svg></div>
+          <div id="s02-c9" class="card" style="left:1104px;top:504px"><div class="num">9</div><svg class="sk-icon ico" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#hand-stop"/></svg></div>
+          <div id="s02-c10" class="card" style="left:1368px;top:504px"><div class="num">10</div><svg class="sk-icon ico" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#card-down"/></svg></div>
+        </div>
+        <div id="s02-t2" class="sk-h2"><span class="sk-accent">4</span> steps · <span class="sk-accent">10</span> endings from our biggest hits</div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const $ = (id) => document.getElementById(id);
+      const tl = gsap.timeline({ paused: true });
+      const S2 = 3.69, END = 8.142, TAIL = 0.4; // scene 3 pushes in over our last 0.4 s
+
+      SK.transitionIn(tl, $("s02-stage"), "match-cut", 0.3);
+
+      SK.shotWindow(tl, $("s02-shot1"), 0, S2);
+      SK.shotWindow(tl, $("s02-shot2"), S2, END + TAIL);
+
+      // ---- shot 1
+      // match cut: the listener holds scene 1's final position, then settles into the diagram slot (x 200-560, head at 45%)
+      tl.fromTo($("s02-listener"), { x: 0, y: 0, scale: 1, transformOrigin: "0% 0%" },
+        { x: -900, y: 84, scale: 1.2, transformOrigin: "0% 0%", duration: 0.42, ease: "power2.inOut" }, 0.28);
+      // the diagram (strip, answer bubble) appears once the listener has cleared the middle
+      SK.fadeIn(tl, $("s02-diagram"), 0.5, 0.3);
+      SK.textWindow(tl, $("s02-t1"), 0.3, 3.69, "slide");
+      // question mark drops into the head on "cliffhanger", small bounce
+      const DROP = 0.55;
+      tl.fromTo($("s02-qdrop"), { y: -560 }, { y: 6, duration: 0.35, ease: "power2.in" }, DROP);
+      tl.fromTo($("s02-qdrop"), { y: 6 }, { y: -12, duration: 0.09, ease: "power2.out", immediateRender: false }, DROP + 0.35);
+      tl.fromTo($("s02-qdrop"), { y: -12 }, { y: 0, duration: 0.09, ease: "power2.in", immediateRender: false }, DROP + 0.44);
+      // scissors arrive, bars write on from "stops", blades close on "before", the last piece falls 40 px away
+      SK.slideIn(tl, $("s02-scissors"), 0.85, "up", 0.3, 60);
+      tl.fromTo($("s02-bars-clip"), { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.4, ease: "none" }, 1.05);
+      const SNIP = 1.55;
+      tl.fromTo($("s02-blade-a"), { rotation: -16, svgOrigin: "0 0" }, { rotation: 0, svgOrigin: "0 0", duration: 0.12, ease: "power3.in" }, SNIP - 0.12);
+      tl.fromTo($("s02-blade-b"), { rotation: 16, svgOrigin: "0 0" }, { rotation: 0, svgOrigin: "0 0", duration: 0.12, ease: "power3.in" }, SNIP - 0.12);
+      tl.fromTo($("s02-tab"), { y: 0, rotation: 0 }, { y: 40, rotation: 10, duration: 0.4, ease: "power2.in" }, SNIP);
+      // the answer bubble never fills: fades to 20% on "want"
+      tl.fromTo($("s02-answer"), { opacity: 1 }, { opacity: 0.2, duration: 0.4, ease: "power1.inOut" }, 2.8);
+
+      // ---- shot 2
+      SK.textWindow(tl, $("s02-t2"), 3.89, 8.14, "slide");
+      // step tiles pop in left to right on "four steps"
+      tl.fromTo(["s02-st1", "s02-st2", "s02-st3", "s02-st4"].map($), { opacity: 0, scale: 0.8 },
+        { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(1.4)", stagger: 0.08 }, 4.3);
+      // grid flips in on "ten endings" (paper-slide SFX at 5.43), reading order
+      SK.flipIn(tl, ["s02-c1", "s02-c2", "s02-c3", "s02-c4", "s02-c5", "s02-c6", "s02-c7", "s02-c8", "s02-c9", "s02-c10"].map($), 5.43, 0.25, 0.06);
+      // hold with a gentle drift through the push
+      SK.push(tl, $("s02-board"), 6.25, END + TAIL - 6.25, 1.0, 1.03);
+      // true push: the outgoing frame is carried off left with its tiles, in step with scene 3's push-left
+      tl.fromTo($("s02-stage"), { xPercent: 0 }, { xPercent: -100, duration: TAIL, ease: "power3.inOut", immediateRender: false }, END);
+
+      window.__timelines["s02"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,178 @@
+<template>
+  <!-- Scene 3 · What a cliffhanger is, and why the stop matters (16.582–27.220 s abs, 10.638 s local). -->
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #s03-stage { position: absolute; inset: 0; background: var(--charcoal); }
+    #s03-stage .shot { position: absolute; inset: 0; opacity: 0; }
+
+    /* shot 1: listener in profile, question mark drops into the head */
+    #s03-listener { position: absolute; left: 500px; top: 220px; width: 400px; height: 700px; z-index: 2; }
+    #s03-qdrop { position: absolute; left: 640px; top: 352px; width: 160px; height: 160px; z-index: 3; }
+
+    /* shot 2: dialogue strip, scissors, answer bubble */
+    #s03-t2 { top: 110px; white-space: nowrap; }
+    #s03-strip { position: absolute; left: 140px; top: 460px; width: 1220px; height: 180px; z-index: 2; }
+    #s03-bars-clip { position: absolute; left: 140px; top: 460px; width: 1220px; height: 180px; z-index: 3; }
+    #s03-bars { position: absolute; inset: 0; }
+    #s03-tab { position: absolute; left: 1338px; top: 460px; width: 70px; height: 180px; z-index: 2; }
+    #s03-answer { position: absolute; left: 1400px; top: 430px; width: 360px; height: 220px; z-index: 2; }
+    #s03-scissors { position: absolute; left: 1240px; top: 260px; width: 200px; height: 240px; z-index: 4; }
+
+    /* shot 3: phone player */
+    #s03-phone { position: absolute; left: 620px; top: 20px; width: 520px; height: 1040px; z-index: 2; }
+    #s03-wave { position: absolute; left: 652px; top: 380px; width: 456px; height: 200px; z-index: 3; }
+    #s03-wave .bar { position: absolute; top: 40px; width: 10px; height: 120px; border-radius: 5px; background: var(--accent); transform-origin: 50% 50%; }
+    #s03-btn { position: absolute; left: 800px; top: 750px; width: 160px; height: 160px; z-index: 3; }
+    #s03-finger { position: absolute; left: 935px; top: 890px; width: 420px; height: 520px; z-index: 4; }
+    #s03-t3 { position: absolute; left: 1240px; top: 430px; width: 620px; text-align: left; }
+  </style>
+
+  <div id="root" data-composition-id="s03" data-width="1920" data-height="1080">
+    <div id="s03-stage">
+
+      <!-- SHOT 1 · 0.000–3.268 -->
+      <div id="s03-shot1" class="shot sk-paper sk-grain">
+        <svg id="s03-listener" viewBox="0 0 400 700">
+          <!-- torso (static) -->
+          <path d="M120 330 Q200 300 280 330 L330 700 H70 Z" fill="#4F6D8A"/>
+          <rect x="175" y="280" width="50" height="70" rx="14" fill="#4F6D8A"/>
+          <!-- head group nods around the neck -->
+          <g id="s03-head">
+            <circle id="s03-skull" cx="200" cy="212" r="95" fill="#4F6D8A" stroke="#4F6D8A" stroke-width="10"/>
+            <path d="M290 200 L318 232 L292 240 Z" fill="#4F6D8A"/>
+            <path d="M104 200 A100 100 0 0 1 296 176" fill="none" stroke="#1E1B1A" stroke-width="18" stroke-linecap="round"/>
+            <rect x="130" y="180" width="48" height="76" rx="18" fill="#1E1B1A"/>
+          </g>
+        </svg>
+        <svg id="s03-qdrop" viewBox="-80 -80 160 160">
+          <path d="M-28 -36 Q-28 -66 2 -66 Q32 -66 32 -38 Q32 -16 2 -2 V18" fill="none" stroke="#E8472B" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="2" cy="50" r="11" fill="#E8472B"/>
+        </svg>
+      </div>
+
+      <!-- SHOT 2 · 3.268–6.538 -->
+      <div id="s03-shot2" class="shot sk-paper sk-grain">
+        <div id="s03-t2" class="sk-h2 sk-ink sk-center">Question in. <span class="sk-accent">Stop</span> before the answer.</div>
+        <!-- strip body x160-1340 (abs), cut edge flat at 1340 -->
+        <svg id="s03-strip" viewBox="0 0 1220 180">
+          <path d="M80 20 H1200 V140 H140 L70 175 L90 140 H80 A60 60 0 0 1 80 20 Z" fill="#E3D7C3" stroke="#8C8279" stroke-width="5" stroke-linejoin="round"/>
+        </svg>
+        <div id="s03-bars-clip">
+          <svg id="s03-bars" viewBox="0 0 1220 180">
+            <g fill="#8C8279">
+              <rect x="70" y="62" width="210" height="34" rx="17"/><rect x="300" y="62" width="140" height="34" rx="17"/>
+              <rect x="460" y="62" width="260" height="34" rx="17"/><rect x="740" y="62" width="120" height="34" rx="17"/>
+              <rect x="880" y="62" width="230" height="34" rx="17"/><rect x="1130" y="62" width="50" height="34" rx="17"/>
+            </g>
+          </svg>
+        </div>
+        <!-- the piece that gets snipped off (x1340-1408 abs) -->
+        <svg id="s03-tab" viewBox="0 0 70 180">
+          <path d="M0 20 H10 A60 60 0 0 1 10 140 H0" fill="#E3D7C3" stroke="#8C8279" stroke-width="5"/>
+          <rect x="0" y="22.5" width="6" height="115" fill="#E3D7C3"/>
+        </svg>
+        <svg id="s03-answer" viewBox="0 0 360 220">
+          <path d="M60 10 H300 A50 50 0 0 1 350 60 V140 A50 50 0 0 1 300 190 H120 L70 215 L84 190 H60 A50 50 0 0 1 10 140 V60 A50 50 0 0 1 60 10 Z" fill="none" stroke="#1E1B1A" stroke-width="6" stroke-linejoin="round"/>
+        </svg>
+        <!-- flat scissors, pivot at (1340, 400) abs, blades pointing down -->
+        <svg id="s03-scissors" viewBox="-100 -140 200 240">
+          <g id="s03-blade-a">
+            <path d="M0 0 L-4 96 L10 6 Z" fill="#8C8279"/>
+            <path d="M-6 -4 L-40 -62" stroke="#E8472B" stroke-width="12" stroke-linecap="round"/>
+            <circle cx="-48" cy="-88" r="26" fill="none" stroke="#E8472B" stroke-width="12"/>
+          </g>
+          <g id="s03-blade-b">
+            <path d="M0 0 L4 96 L-10 6 Z" fill="#8C8279"/>
+            <path d="M6 -4 L40 -62" stroke="#E8472B" stroke-width="12" stroke-linecap="round"/>
+            <circle cx="48" cy="-88" r="26" fill="none" stroke="#E8472B" stroke-width="12"/>
+          </g>
+          <circle cx="0" cy="0" r="7" fill="#1E1B1A"/>
+        </svg>
+      </div>
+
+      <!-- SHOT 3 · 6.538–10.638 -->
+      <div id="s03-shot3" class="shot sk-charcoal sk-grain">
+        <svg id="s03-phone" viewBox="0 0 520 1040">
+          <rect x="4" y="4" width="512" height="1032" rx="64" fill="#2B2725" stroke="#8C8279" stroke-width="6"/>
+          <rect x="30" y="40" width="460" height="960" rx="40" fill="#141211"/>
+          <rect x="210" y="62" width="100" height="14" rx="7" fill="#2B2725"/>
+          <!-- generic player chrome: cover placeholder block and a scrubber -->
+          <rect x="140" y="140" width="240" height="160" rx="16" fill="#2B2725"/>
+          <rect x="70" y="640" width="380" height="8" rx="4" fill="#2B2725"/>
+          <rect x="70" y="640" width="190" height="8" rx="4" fill="#4F6D8A"/>
+        </svg>
+        <div id="s03-wave"></div>
+        <svg id="s03-btn" viewBox="0 0 160 160">
+          <circle cx="80" cy="80" r="76" fill="#E8472B"/>
+          <path d="M64 50 L114 80 L64 110 Z" fill="#F2EBDD"/>
+        </svg>
+        <svg id="s03-finger" viewBox="0 0 420 520">
+          <g transform="rotate(-34 40 40)">
+            <rect x="12" y="10" width="60" height="250" rx="30" fill="#C9A88E"/>
+            <rect x="-40" y="200" width="230" height="300" rx="70" fill="#C9A88E"/>
+            <rect x="-40" y="420" width="230" height="140" rx="20" fill="#4F6D8A"/>
+          </g>
+        </svg>
+        <div id="s03-t3" class="sk-h2">Silence. Then: <br><span class="sk-accent">tap or not?</span></div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const $ = (id) => document.getElementById(id);
+      const tl = gsap.timeline({ paused: true });
+      const S2 = 3.268, S3 = 6.538, END = 10.638;
+
+      SK.transitionIn(tl, $("s03-stage"), "push-left", 0.4);
+
+      SK.shotWindow(tl, $("s03-shot1"), 0, S2);
+      SK.shotWindow(tl, $("s03-shot2"), S2, S3);
+      SK.shotWindow(tl, $("s03-shot3"), S3, END + 0.4); // last shot holds under the next scene's push
+
+      // ---- shot 1: gentle 2deg nod loop (finite), question mark drops in with a small bounce, head glows accent
+      tl.fromTo($("s03-head"), { rotation: -1, transformOrigin: "200px 300px" },
+        { rotation: 1, transformOrigin: "200px 300px", duration: 0.6, ease: "sine.inOut", yoyo: true, repeat: 4 }, 0);
+      const DROP = 2.2;
+      tl.fromTo($("s03-qdrop"), { y: -560 }, { y: 6, duration: 0.35, ease: "power2.in" }, DROP);
+      tl.fromTo($("s03-qdrop"), { y: 6 }, { y: -14, duration: 0.09, ease: "power2.out", immediateRender: false }, DROP + 0.35);
+      tl.fromTo($("s03-qdrop"), { y: -14 }, { y: 0, duration: 0.09, ease: "power2.in", immediateRender: false }, DROP + 0.44);
+      tl.fromTo($("s03-skull"), { stroke: "#4F6D8A" }, { stroke: "#E8472B", duration: 0.1, ease: "power1.out" }, DROP + 0.55);
+      tl.fromTo($("s03-skull"), { stroke: "#E8472B" }, { stroke: "#4F6D8A", duration: 0.2, ease: "power1.in", immediateRender: false }, DROP + 0.65);
+
+      // ---- shot 2: bars write on L->R, scissors close, the tab falls away, answer bubble fades to 20%
+      SK.textWindow(tl, $("s03-t2"), 3.348, 6.538);
+      SK.slideIn(tl, $("s03-scissors"), S2 + 0.1, "up", 0.35, 60);
+      tl.fromTo($("s03-bars-clip"), { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.85, ease: "none" }, 3.32);
+      const SNIP = 4.27;
+      tl.fromTo($("s03-blade-a"), { rotation: -16, svgOrigin: "0 0" }, { rotation: 0, svgOrigin: "0 0", duration: 0.12, ease: "power3.in" }, SNIP - 0.12);
+      tl.fromTo($("s03-blade-b"), { rotation: 16, svgOrigin: "0 0" }, { rotation: 0, svgOrigin: "0 0", duration: 0.12, ease: "power3.in" }, SNIP - 0.12);
+      tl.fromTo($("s03-tab"), { y: 0, rotation: 0 }, { y: 40, rotation: 10, duration: 0.4, ease: "power2.in" }, SNIP);
+      tl.fromTo($("s03-answer"), { opacity: 1 }, { opacity: 0.2, duration: 0.4, ease: "power1.inOut" }, 5.37);
+
+      // ---- shot 3: waveform low, then flatline on "silence"; finger rises and hovers; button pulses once
+      const wave = $("s03-wave");
+      const hs = [0.35, 0.55, 0.3, 0.7, 0.45, 0.6, 0.25, 0.5, 0.65, 0.4, 0.3, 0.55, 0.7, 0.35, 0.5, 0.6, 0.3, 0.45, 0.65, 0.4, 0.55, 0.3, 0.5, 0.35];
+      const FLAT = 8.0;
+      hs.forEach((h, i) => {
+        const b = document.createElement("div");
+        b.className = "bar";
+        b.id = "s03-bar" + i;
+        b.style.left = (i * 19) + "px";
+        wave.appendChild(b);
+        const lo = Math.max(0.12, h - 0.2), d = 0.18 + 0.03 * (i % 4);
+        const reps = 2 * Math.floor((FLAT - S3 - 0.05) / (2 * d)) - 1; // odd: ends back on `h`
+        tl.fromTo(b, { scaleY: h }, { scaleY: lo, duration: d, ease: "sine.inOut", yoyo: true, repeat: reps }, S3);
+        tl.fromTo(b, { scaleY: h }, { scaleY: 0.08, duration: 0.15, ease: "power2.out", immediateRender: false }, FLAT);
+      });
+      SK.textWindow(tl, $("s03-t3"), 6.748, END);
+      const RISE = 8.7;
+      tl.fromTo($("s03-finger"), { y: 520, x: 120 }, { y: 0, x: 0, duration: 0.5, ease: "power3.out" }, RISE);
+      tl.fromTo($("s03-finger"), { rotation: 0 }, { rotation: 0.8, duration: 0.09, ease: "sine.inOut", yoyo: true, repeat: 9, immediateRender: false }, RISE + 0.55);
+      tl.fromTo($("s03-btn"), { scale: 1 }, { scale: 1.05, duration: 0.2, ease: "power2.out", yoyo: true, repeat: 1 }, 9.4);
+
+      window.__timelines["s03"] = tl;
+    })();
+  </script>
+</template>

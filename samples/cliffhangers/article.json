@@ -4,10 +4,10 @@
  "module": "write-your-episodes",
  "title": "Cliffhangers: 10 types, with real endings from our shows",
  "subtitle": "How to end an episode so listeners press play on the next one",
- "fetched_at": "2026-12-01T20:38:10+00:00",
- "word_count_excluding_excerpts": 2586,
+ "fetched_at": "2026-12-02T13:44:36+00:00",
+ "word_count_excluding_excerpts": 2595,
  "excerpt_word_count": 865,
- "sentence_count": 327,
+ "sentence_count": 329,
  "sentences": [
   {
    "id": "S001",
@@ -1970,6 +1970,18 @@
    "section": "Try it on your next episode",
    "kind": "closing",
    "text": "Find the question, find the line where the answer lands, and cut just before it."
+  },
+  {
+   "id": "S328",
+   "section": "Try it on your next episode",
+   "kind": "cta",
+   "text": "Open your draft in Sherpa"
+  },
+  {
+   "id": "S329",
+   "section": "Try it on your next episode",
+   "kind": "cta",
+   "text": "Pick an ending type"
   }
  ]
 }

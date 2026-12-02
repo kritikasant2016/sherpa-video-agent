@@ -1,0 +1,194 @@
+<template>
+  <!-- Scene 8 · 5/10 The emotional ending (local 0–18.146 s; clip runs +0.4 s under the next scene's push). -->
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #s08-stage { position: absolute; inset: 0; background: var(--charcoal); }
+    #s08-stage .shot { position: absolute; inset: 0; opacity: 0; }
+
+    /* item-card template */
+    #s08-title { position: absolute; inset: 0; z-index: 2; }
+    #s08-num { position: absolute; left: 0; top: 398px; width: 610px; text-align: right; font-size: 280px; }
+    #s08-dot { position: absolute; left: 662px; top: 510px; font-family: var(--display); font-size: 110px; line-height: .92; color: var(--paper); }
+    #s08-name { position: absolute; left: 760px; top: 510px; width: 1090px; font-size: 110px; text-transform: none; }
+    #s08-icon { position: absolute; left: 760px; top: 290px; width: 200px; height: 200px; z-index: 2; }
+    #s08-progress { font-size: 32px; color: var(--stone); background: rgba(30,27,26,.85); z-index: 6; text-transform: none; }
+    /* shot 2: feeling meter on paper */
+    #s08-meter { position: absolute; left: 560px; top: 115px; width: 160px; height: 700px; border: 8px solid var(--charcoal);
+      border-radius: 80px; overflow: hidden; background: #E6DCCB; z-index: 2; }
+    #s08-fill { position: absolute; left: 0; bottom: 0; width: 100%; height: 600px; background: var(--accent); transform-origin: 50% 100%; }
+    #s08-ticks { position: absolute; left: 736px; top: 200px; width: 60px; height: 610px; z-index: 2; }
+    #s08-topmark { position: absolute; left: 530px; top: 200px; width: 290px; height: 8px; border-radius: 4px; background: var(--charcoal); z-index: 3; }
+    #s08-glint { position: absolute; left: 790px; top: 154px; width: 100px; height: 100px; z-index: 3; }
+    #s08-label { position: absolute; left: 900px; top: 428px; text-transform: none; }
+
+    /* shots 3–4: temple steps illustration (shared layer under both shots) */
+    #s08-illus { position: absolute; inset: 0; opacity: 0; }
+    #s08-world { position: absolute; left: 0; top: 0; width: 1920px; height: 1300px; }
+    #s08-steps { position: absolute; left: 0; top: 0; width: 1920px; height: 1300px; }
+    #s08-boyw { position: absolute; left: 825px; top: 403px; width: 260px; height: 320px; }
+    #s08-boy { position: absolute; left: 0; top: 0; width: 160px; height: 320px; color: #4A3C35; }
+    #s08-cloud { position: absolute; left: 140px; top: 196px; width: 80px; height: 46px; }
+    #s08-dim { position: absolute; inset: 0; background: var(--charcoal); opacity: .4; }
+    #s08-q3 { left: 360px; top: 70px; width: 1200px; height: 460px; padding: 0 70px; opacity: 0; }
+    #s08-q3 .sk-quote-rule { margin: 30px auto 14px; }
+    #s08-lift { position: absolute; left: 360px; top: 70px; width: 1200px; height: 460px; border-radius: 6px; background: var(--paper);
+      box-shadow: 0 30px 80px rgba(0,0,0,.35); opacity: 0; }
+
+    /* shot 5: profile close-up */
+    #s08-mcu { position: absolute; inset: 0; transform-origin: 70% 50%; }
+    #s08-halo { position: absolute; left: 1060px; top: 120px; width: 760px; height: 760px; border-radius: 50%; background: #2C3540; }
+    #s08-profile { position: absolute; left: 1060px; top: 160px; width: 600px; height: 800px; overflow: visible; }
+    #s08-capbar { position: absolute; left: 0; right: 0; bottom: calc(var(--caption-safe) + 20px); height: 96px; background: rgba(30,27,26,.6); z-index: 3; }
+    #s08-cap { position: absolute; left: 0; right: 0; bottom: calc(var(--caption-safe) + 20px); height: 96px; line-height: 96px; text-align: center;
+      font-family: var(--body); font-style: italic; font-weight: 400; font-size: 36px; color: var(--paper); z-index: 4; }
+  </style>
+
+  <div id="root" data-composition-id="s08" data-width="1920" data-height="1080">
+    <div id="s08-stage">
+
+      <!-- SHOT 1 · 0.000–4.448 · item card -->
+      <div id="s08-shot1" class="shot sk-charcoal sk-grain">
+        <div id="s08-title">
+          <div id="s08-num" class="sk-item-num">5</div>
+          <div id="s08-dot">·</div>
+          <div id="s08-name" class="sk-item-name">The emotional ending</div>
+        </div>
+        <!-- meter icon inlined from the kit sprite so the needle can rise to its top mark -->
+        <svg id="s08-icon" class="sk-icon accent" viewBox="0 0 100 100">
+          <path d="M14 70 A36 36 0 0 1 86 70"/>
+          <path id="s08-ic-fill" d="M14 70 A36 36 0 0 1 78.1 47.5" stroke-width="14" opacity=".35" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+          <g id="s08-ic-needle"><path d="M50 70 L80 46"/></g>
+          <circle cx="50" cy="70" r="5"/>
+          <path d="M22 70 H14 M78 70 H86 M50 34 V26"/>
+        </svg>
+      </div>
+
+      <!-- SHOT 2 · 4.448–8.368 · a feeling at its peak -->
+      <div id="s08-shot2" class="shot sk-paper sk-grain">
+        <div id="s08-meter"><div id="s08-fill"></div></div>
+        <svg id="s08-ticks" viewBox="0 0 60 610"><g stroke="#1E1B1A" stroke-width="5" stroke-linecap="round">
+          <path d="M4 100 H34"/><path d="M4 200 H24"/><path d="M4 300 H34"/><path d="M4 400 H24"/><path d="M4 500 H34"/></g></svg>
+        <div id="s08-topmark"></div>
+        <svg id="s08-glint" class="sk-icon accent" viewBox="0 0 100 100" style="opacity:0"><use href="assets/kit/icons.svg#spark"/></svg>
+        <div id="s08-label" class="sk-h2 sk-ink">A feeling at its <span class="sk-accent">peak</span></div>
+      </div>
+
+      <!-- SHOTS 3–4 · 8.368–15.558 · the boy on the temple steps (shared illustration) -->
+      <div id="s08-illus" class="sk-paper">
+        <div id="s08-world">
+          <svg id="s08-steps" viewBox="0 0 1920 1300">
+            <rect width="1920" height="1300" fill="#E3D7C3"/>
+            <!-- temple at the top of the steps -->
+            <g fill="#B9AA95"><rect x="30" y="40" width="260" height="34"/><rect x="50" y="74" width="40" height="226"/><rect x="140" y="74" width="40" height="226"/><rect x="230" y="74" width="40" height="226"/></g>
+            <path d="M10 40 L160 -20 L310 40 Z" fill="#A89880"/>
+            <!-- staircase: tread 110, rise 70, upper left to lower right -->
+            <path id="s08-stair" fill="#C9B89E" stroke="#A89880" stroke-width="6" stroke-linejoin="round"
+              d="M0 300 H300 V370 H410 V440 H520 V510 H630 V580 H740 V650 H850 V720 H960 V790 H1070 V860 H1180 V930 H1290 V1000 H1400 V1070 H1510 V1140 H1620 V1210 H1730 V1280 H1920 V1300 H0 Z"/>
+            <g fill="#8C8279" opacity=".35"><rect x="300" y="370" width="110" height="12"/><rect x="520" y="510" width="110" height="12"/><rect x="740" y="650" width="110" height="12"/><rect x="960" y="790" width="110" height="12"/><rect x="1180" y="930" width="110" height="12"/><rect x="1400" y="1070" width="110" height="12"/></g>
+          </svg>
+          <div id="s08-boyw">
+            <svg id="s08-boy" class="sk-figure" viewBox="0 0 100 200"><use href="assets/kit/icons.svg#fig-child"/></svg>
+            <svg id="s08-cloud" viewBox="0 0 80 46"><g fill="#9A938C"><ellipse cx="22" cy="30" rx="18" ry="13"/><ellipse cx="42" cy="20" rx="20" ry="17"/><ellipse cx="60" cy="30" rx="16" ry="12"/><rect x="10" y="28" width="62" height="15" rx="7"/></g></svg>
+          </div>
+        </div>
+        <div id="s08-dim"></div>
+      </div>
+
+      <!-- SHOT 3 · 8.368–12.718 · quote card over the dimmed illustration -->
+      <div id="s08-shot3" class="shot">
+        <div id="s08-q3" class="sk-quote">
+          <div id="s08-q3-text" class="sk-quote-text">He wouldn't give these brats the pleasure of seeing him cry.</div>
+          <div class="sk-quote-rule"></div>
+          <div id="s08-q3-attr" class="sk-quote-attr">WEAKEST BEAST TAMER · EP 1 · FANTASY</div>
+        </div>
+      </div>
+
+      <!-- SHOT 4 · 12.718–15.558 · full brightness, the card lifts away, camera tracks down -->
+      <div id="s08-shot4" class="shot">
+        <div id="s08-lift"></div>
+      </div>
+
+      <!-- SHOT 5 · 15.558–18.146 · profile close-up with rim light -->
+      <div id="s08-shot5" class="shot sk-charcoal sk-grain">
+        <div id="s08-mcu">
+          <div id="s08-halo"></div>
+          <svg id="s08-profile" viewBox="0 0 600 800">
+            <g id="s08-rim" opacity="0">
+              <path transform="translate(-10 -4)" fill="#E8472B" d="M270 560 L262 492 Q212 474 192 446 L174 402 L182 386 L170 372 L180 360 L142 338 L174 292 Q172 200 232 160 Q332 108 402 190 Q442 282 402 402 Q388 470 382 560 Q522 590 562 800 H42 Q92 600 270 560 Z"/>
+            </g>
+            <path fill="#B48C70" d="M270 560 L262 492 Q212 474 192 446 L174 402 L182 386 L170 372 L180 360 L142 338 L174 292 Q172 200 232 160 Q332 108 402 190 Q442 282 402 402 Q388 470 382 560 Q522 590 562 800 H42 Q92 600 270 560 Z"/>
+            <path fill="#2B2522" d="M176 250 Q182 150 262 128 Q382 108 412 222 Q424 300 402 384 Q366 302 334 262 Q262 232 176 250 Z"/>
+            <path fill="#4A3C35" d="M42 800 Q92 640 250 600 L300 640 L380 600 Q520 630 562 800 Z"/>
+            <ellipse cx="214" cy="292" rx="11" ry="8" fill="#1E1B1A"/>
+            <circle cx="210" cy="289" r="3" fill="#F2EBDD"/>
+            <path d="M200 304 Q212 309 224 303" fill="none" stroke="#7FA0BF" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+          </svg>
+        </div>
+        <div id="s08-capbar"></div>
+        <div id="s08-cap">He wouldn't give these brats the pleasure of seeing him cry.</div>
+      </div>
+
+      <div id="s08-progress" class="sk-progress">5/10</div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const $ = (id) => document.getElementById(id);
+      const tl = gsap.timeline({ paused: true });
+      const DUR = 18.146, END = DUR + 0.4; // last shot stays up under the next scene's push
+
+      SK.transitionIn(tl, $("s08-stage"), "push-left", 0.4);
+
+      SK.shotWindow(tl, $("s08-shot1"), 0, 4.448);
+      SK.shotWindow(tl, $("s08-shot2"), 4.448, 8.368);
+      SK.shotWindow(tl, $("s08-illus"), 8.368, 15.558);
+      SK.shotWindow(tl, $("s08-shot3"), 8.368, 12.718);
+      SK.shotWindow(tl, $("s08-shot4"), 12.718, 15.558);
+      SK.shotWindow(tl, $("s08-shot5"), 15.558, END);
+
+      SK.textWindow(tl, $("s08-progress"), 0.148, DUR);
+
+      // shot 1: item card entrance; the meter needle rises to its top mark 1.1–1.7
+      SK.slideIn(tl, $("s08-num"), 0.148, "left", 0.4, 80);
+      SK.blurIn(tl, $("s08-name"), 0.148, 0.22);
+      SK.blurIn(tl, $("s08-dot"), 0.148, 0.22);
+      SK.fadeOut(tl, $("s08-title"), 4.448 - 0.18 - 1 / 30, 0.18);
+      SK.pop(tl, $("s08-icon"), 0.3, 0.3, 0.6); // icon pops at in_s + 0.15
+      tl.fromTo($("s08-ic-needle"), { rotation: -141, svgOrigin: "50 70" }, { rotation: 0, svgOrigin: "50 70", duration: 0.6, ease: "power2.out" }, 1.1);
+      SK.drawOn(tl, $("s08-ic-fill"), 1.1, 0.6);
+
+      // shot 2: fill rises to the top mark 4.6–6.1 (ease-out), glint at 6.15, label up at 4.528
+      tl.fromTo($("s08-fill"), { scaleY: 0 }, { scaleY: 1, duration: 1.5, ease: "power2.out" }, 4.6);
+      tl.fromTo($("s08-glint"), { opacity: 0, scale: 0.2, rotation: -30 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.1, ease: "power2.out" }, 6.15);
+      tl.fromTo($("s08-glint"), { opacity: 1, scale: 1 }, { opacity: 0, scale: 0.6, duration: 0.12, ease: "power2.in", immediateRender: false }, 6.27);
+      SK.textWindow(tl, $("s08-label"), 4.528, 8.368, "slide");
+
+      // shots 3–4: illustration fades up dimmed; the boy takes steps down (tread 110, rise 70)
+      SK.fadeIn(tl, $("s08-world"), 8.368, 0.3);
+      const steps = [8.7, 9.7, 12.9, 13.8, 14.7];
+      steps.forEach((t, i) => {
+        tl.fromTo($("s08-boyw"), { x: 110 * i, y: 70 * i }, { x: 110 * (i + 1), y: 70 * (i + 1), duration: 0.55, ease: "power1.inOut", immediateRender: false }, t);
+      });
+      tl.fromTo($("s08-cloud"), { y: 0 }, { y: -8, duration: 0.6, ease: "sine.inOut", yoyo: true, repeat: 11 }, 8.368);
+      SK.snapOn(tl, $("s08-q3"), 8.468);
+      tl.set([$("s08-q3-text"), $("s08-q3-attr")], { opacity: 0 }, 0);
+      tl.set([$("s08-q3-text"), $("s08-q3-attr")], { opacity: 1 }, 8.568);
+
+      // shot 4: full brightness; blank card lifts away; camera tracks down 120px
+      tl.set($("s08-dim"), { opacity: 0.4 }, 0);
+      tl.set($("s08-dim"), { opacity: 0 }, 12.718);
+      // QC fix (D44): the card's text window has closed, so fade the empty card out as it lifts rather than flash a blank panel
+      tl.fromTo($("s08-lift"), { opacity: 0.6, y: 0 }, { opacity: 0, y: -260, duration: 0.24, ease: "power3.in" }, 12.718);
+      tl.fromTo($("s08-world"), { y: 0 }, { y: -120, duration: 15.558 - 12.718, ease: "power1.inOut" }, 12.718);
+
+      // shot 5: slow push 1.0–1.04, caption in at 15.638, rim light 16.6–17.6
+      SK.push(tl, $("s08-mcu"), 15.558, END - 15.558, 1.0, 1.04);
+      SK.fadeIn(tl, $("s08-capbar"), 15.638, 0.2);
+      SK.textWindow(tl, $("s08-cap"), 15.638, DUR);
+      tl.fromTo($("s08-rim"), { opacity: 0 }, { opacity: 0.95, duration: 1.0, ease: "power1.inOut" }, 16.6);
+
+      window.__timelines["s08"] = tl;
+    })();
+  </script>
+</template>

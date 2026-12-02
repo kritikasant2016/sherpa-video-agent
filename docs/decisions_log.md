@@ -76,6 +76,9 @@ Each entry gives the decision, the alternatives considered, and the reason. Newe
 - **Alternatives:** source separation (e.g. Demucs, which isn't installed and is heavy on CPU), or listening by ear, which this pipeline can't do.
 - **Why:** the brief asks for this to be measured. These numbers show roughly how loud the music is and how often SFX are used. They can't name instruments or moods, so the style guide marks them as approximate.
 
+### D14. Contact sheets for visual review
+- FFmpeg tiles one frame per scene into 5×4 contact sheets, so I can review a whole video in 2–4 images instead of 60+ single frames.
+
 ### D15. Search depth raised to 25 results per query (same 12 queries)
 - The first run, at 15 results per query, kept only 61 candidates, because the 2–8 min filter drops many results. At 25 per query it kept **101**, which is close to the 70–100 target, so I didn't trim.
 - **Alternatives:** adding more queries, which would break the "about 12 queries" budget; or loosening the duration filter, which would go against your 2–8 min choice.
@@ -187,5 +190,191 @@ Each entry gives the decision, the alternatives considered, and the reason. Newe
 - `/article-to-video` writes to `runs/<slug>/` by default. Those are ad-hoc or test runs, such as the *Villains and rivals* run found in the folder, so `runs/` is now gitignored and stays local.
 - Published examples go to `samples/` (`--out samples`).
 
-### D14. Contact sheets for visual review
-- FFmpeg tiles one frame per scene into 5×4 contact sheets, so I can review a whole video in 2–4 images instead of 60+ single frames.
+## 2026-12-02: Stage 2, rendering the video (`/render-video`)
+
+### D34. The voiceover sets the timing, and the visuals follow it
+- Every VO line is synthesized first and its real length is measured with ffprobe. `timing_actual.json` is built from those lengths, keeping the style guide's pauses (0.25 s between lines, 0.5 s between scenes). The storyboard is then re-timed onto those anchors (`retime_storyboard.py --timing`). Every shot, text window and cue moves with its VO line.
+- **Alternatives:**
+  - Fit the audio to the storyboard's word-count clock by speeding up or slowing down lines.
+  - Leave the clocks apart and sync by eye.
+- **Why:**
+  - Speech can't be stretched without sounding wrong, but motion graphics can be re-timed for free.
+  - Anchoring the visuals to measured audio means they can't drift.
+  - The measurements proved it mattered. Ava came out at exactly 150.0 wpm and the total was 233.02 s vs 233.05 s planned, yet individual scenes moved by up to 3.7 s mid-video, and the recap ran 4.9 s longer than estimated, since lists of names read slower. Without this step the second half would have been out of sync.
+  - Per-scene planned vs actual is in `samples/cliffhangers/video/timing_changes.md`.
+- **Shot lengths after the retime:** 16 shots fall slightly outside the list type's 3–4.5 s. I didn't split them, because they track speech. The scene-builder rule instead is that a shot over 4.5 s must change something on screen at least every 4.5 s.
+
+### D35. Motion graphics in HyperFrames, not AI-generated video or avatars
+- Everything is HTML, CSS, inline SVG and GSAP: kinetic type, flat cut-out figures, icons and simple diagrams, rendered frame by frame by HyperFrames 0.10.7 (Apache-2.0) in headless Chrome.
+- **Why:**
+  - It follows the style guide's AI-makeable visual language from Stage 0. It's deterministic, so the same input gives the same video. Every on-screen word comes verbatim from the fact-checked storyboard.
+  - It carries no likeness or rights risk: no real people, no cover art, no talking-head avatar.
+  - AI video would add invented visual details, can't be edited, and can't guarantee the exact text.
+- **How it was built:**
+  - A shared kit (`render/kit/`: `kit.css`, `kit.js`, `icons.svg`) holds the house style.
+  - Scene 1 was hand-built as the worked example.
+  - Four `scene-builder` subagents built scenes 2–16 in parallel. Scene 4 then became the item-card template, and the other builders aligned to it so all ten list items match.
+- **Simplifications the builders logged:** flat silhouettes instead of detailed figures, a plain blob instead of a horned shape (it looked like a logo), and rotate-and-crossfade instead of a true shape morph.
+
+### D36. Voice: Ava (en-US-AvaMultilingualNeural) via edge-tts, your choice from 3 auditions
+- Ava, Andrew and Neerja each read the same 74 words. At default rate: Ava 147.5 wpm, Andrew 151.4, Neerja 127.1. Neerja would have needed a 15% speed-up to fit under 4:00.
+- You picked Ava. The full read is 150.0 wpm, which matches the style guide (D26) without rate tweaks.
+- **Caveat:** edge-tts is free but uses Microsoft's online Edge read-aloud service. The script text is sent to Microsoft, and the commercial-use terms are informal. That's fine for this prototype. For production, a licensed TTS would replace it (the voice is one argument to `tts.py`).
+
+### D37. Music from Pixabay, sound effects synthesized
+- **Music:** "Tutorial Explainer" by atlasaudio, under the Pixabay Content License. You downloaded it, and it's recorded in `assets/music/LICENSE.txt` with its page URL.
+  - The licence allows use in videos without attribution, but not redistribution as a standalone file. So the MP3 is **not committed**, only the licence note.
+  - The track is 202 s and the video 233 s, so it's looped with a 3 s equal-power crossfade.
+- **SFX:** synthesized in numpy by `scripts/stage2/sfx.py`: paper-slide whoosh, longer slide, low hit, click and chime. They're released as CC0, so there's no licence question.
+  - The storyboard has 12 cues (about 3.1 per minute). Cue descriptions are matched to sounds by keyword, and every list item uses the identical whoosh as an "audio bullet point" (style guide §3).
+
+### D38. Caption-safe band: the bottom 14% (151 px)
+- Burnt-in captions sit at the bottom, so nothing readable is allowed there. This **deviates from the storyboard**, which put lower thirds in "the bottom 12%"; lower thirds are lifted above the band in the kit (`.sk-lower-third`).
+- **Alternative:** captions at the top, which is unusual and fights the cards.
+
+### D39. Mix levels
+- The VO and the music are each loudness-matched to −16 LUFS first.
+- A BGM cue's `level_db` is read the way the storyboard's global note defines it, with VO peaks around −9 dBFS. So the bed gain is `level_db + 9`: −24 becomes −15 dB, 15 dB under the voice (D28), and −60 means silent under quoted lines.
+- The gain changes are smoothed with 120 ms ramps. SFX sit at their cue time and peak level.
+- The final mix goes through a two-pass `loudnorm` (linear) to **−16 LUFS integrated, −1.5 dBTP**, a common web and mobile target.
+- **Measured:** −15.9 LUFS and −1.6 dBTP. The voice sits a median 17 dB above the music during speech (minimum 10.4 dB).
+- **Not used:** the planned sidechain compressor, because the explicit cue envelope already keeps the bed under the voice, and a compressor would pump. The +6 dB swell in gaps of 1 s or more never triggers in this script, since no pause is that long.
+
+### D40. Captions: words from the script, timing from Whisper
+- Whisper (`small`, word timestamps) runs on the exact VO track. Its words are aligned to the script with difflib, so show names and spellings always come from the fact-checked script.
+  - 536 of 543 script words were matched. The other 7 were timed by interpolation inside their line.
+- **Grouping:**
+  - Breaks fall at sentence ends, long-clause commas or pauses. Each phrase is then split into the fewest balanced chunks of at most 42 characters, with no orphan words, and a spoken "One." stays with its item name.
+  - The result is 117 captions, the longest 41 characters.
+- **Style:** Inter SemiBold 46 px, paper colour on a 60% charcoal box, bottom centre inside the safe band. Burnt in with FFmpeg's `ass` filter.
+
+### D41. Delivery format
+- H.264 High, yuv420p, 1920×1080, 30 fps constant, CRF 18 (`-preset slow`), AAC 192 kbps at 48 kHz, `+faststart` for web playback.
+- HyperFrames renders a high-quality silent intermediate (`--quality looks`, CRF 16). FFmpeg then muxes the mix and burns in the captions with one final encode.
+
+### D42. Storyboard prose times are re-anchored to the JSON times
+- Times written inside the storyboard's `motion` prose (e.g. "at 5.25 s…") came from the word-count estimate, and some fall outside their own voice-timed shot.
+- The builders were told that the JSON fields (`in_s`/`out_s`, VO and cue times) are authoritative, and to re-anchor prose beats to the nearest JSON event. Every tween stays inside its shot.
+- **Fix for next time:** have the storyboarder write motion beats relative to a JSON event, not as absolute seconds.
+
+### D43. HyperFrames `check` findings and how they were handled
+- **Fixed:**
+  - A `content_overlap` error in scene 4 was an intended effect (an accent copy of the clause wiping over the charcoal one), so it was opted out with `data-layout-allow-overlap`.
+  - Quote attributions at 26 px were under HyperFrames' 28 px phone-readability floor, so the kit now uses 28 px.
+- **Accepted:**
+  - "Film is silent": audio is mixed in FFmpeg.
+  - "First frame empty": the storyboard opens with a fade from black.
+  - Quote cards "under the reading floor": the narrator reads each quote aloud while it's on screen.
+  - Holds of 3.5–4.3 s: under our 4.5 s limit.
+- **Accepted, but not in `on_screen_text`:** numerals 1–10 on the grid and recap cards. They're the article's own numbering, not new claims.
+
+### D44. QC fix: no blank card flashes
+- In scene 8 the quote card's text window closes at its `out_s`, but the storyboard then has the card "lift away", which showed a blank paper panel for 0.28 s. It now fades from 60% to 0 while lifting.
+- **Rule for the scene-builder:** an exiting card either carries its content or fades. It never moves as a blank shape.
+
+### D45. Captions: snap word starts to the measured pauses
+- Whisper stretched the first word after a pause back over the silence, so "The listener is waiting" was captioned 0.7 s before it was spoken.
+- Both `captions.py` and the QC check now move such word starts to the end of the pause, using the voiceover's `silencedetect` map. That moved 72 of 543 word starts.
+- QC first confirms that the final audio sits at the voiceover's exact position (cross-correlation offset 0.00 s), so the pause map applies to it.
+- **Result:** every measured caption within 0.12 s of speech.
+- QC also matches captions on their first *two* words, because matching on one common word ("the", "in") paired captions with an earlier occurrence.
+
+### D46. Render performance
+- HyperFrames rendered 6,991 frames in about 5 minutes (4 workers, hardware GPU capture).
+- Assembly, with one x264 encode, CRF 18, slow preset, takes under a minute.
+- Total voice-to-MP4 time for a re-render after a scene edit is about 7 minutes.
+
+## 2026-12-02: v2, storytelling fixed at the screenplay stage
+
+### D47. Reviewed v1 as the target viewer; found no context, rushed pacing and no call to action; added a viewer-and-goal brief and narrative structure to the writer, applying to all articles.
+
+**What the v1 review found** (you watched it as a new writer would):
+1. **No context.** It opened inside *Signed & Bound* without saying it's a Pocket FM show or why the viewer was watching. The old style-guide hook rule, "open on the article's most concrete moment: a quoted line…", caused this.
+2. **Rushed pacing.** Ten types at about 18 s each felt like a catalogue, and the article's "four steps to build an ending" method was squeezed into about 11 s.
+3. **No call to action.** The article ends with "Open your draft in Sherpa" and "Pick an ending type", but the fetcher had dropped those buttons as page clutter (D16). The writer never saw them.
+
+**What changed** (Stage 0 untouched; the fixes apply to every article):
+- **Viewer-and-goal brief** in `.claude/agents/screenplay-writer.md`.
+  - The viewer is a new or early writer who may not know Pocket FM's shows.
+  - The script states one learning goal and one action, both cited.
+  - The action is taken from the article itself, preferring its CTA or closing box, and no claims are invented.
+  - The goal of every video: after watching, the writer understands the idea and opens Sherpa to apply it.
+  - The brief is stored in `screenplay.json` (`brief`) and checked by `validate.py`. It's an error if the script mentions Sherpa while neither the article nor its cited action does.
+- **Narrative structure** for all article types, in `style_guide.md` §3:
+  1. hook on the writer's problem
+  2. context: what this is and why it matters on Pocket FM
+  3. the core method
+  4. examples, each show introduced as "a Pocket FM hit" with its genre
+  5. recap
+  6. call to action to open Sherpa
+  
+  The four type templates (§4) now fill in that arc, and the per-type hook rules were rewritten to match.
+- **Pacing for long lists.**
+  - 2–4 items in depth (about 20–30 s each).
+  - The rest in one fast recap (2–4 s each, the grid lighting up).
+  - Nothing is dropped: all 10 cliffhanger types still appear in VO and on screen.
+  - The list type's scene range is now 8–14 (was 10–16).
+- **The article's CTA is now captured.** `fetch_article.py` keeps the closing box's button labels as a new sentence kind `cta`, one sentence per button (Cliffhangers: S328 "Open your draft in Sherpa", S329 "Pick an ending type"). Re-fetching showed all 327 earlier sentence IDs unchanged, so existing citations stay valid.
+
+- **The call to action stays readable:** the final card holds for 2 s after the last line, with the music tail (`end_hold_s` in `style_params.json`).
+
+**Rejected:**
+- Fixing it only in the Cliffhangers script. That would repeat on the next article.
+- Redoing Stage 0. The problem was narrative, not visual style.
+
+**v1 is kept:**
+- The script, fact-checks and storyboard are in `samples/cliffhangers/v1/`.
+- The video, composition, captions and QC are in `samples/cliffhangers/video/v1/`.
+
+### D48. Shows are introduced as "a Pocket FM <genre> show", not "a hit" (your decision after the v2 fact-check)
+- The v2 brief asked for each show to be introduced as "a Pocket FM hit". The fresh fact-checker marked all four instances **UNSUPPORTED**.
+  - S073 says the ten ending *types* "keep turning up in our biggest hits", but describes each example only as "a real example from a Pocket FM show".
+  - S277's "romantasy hits" is general, not about The Alpha's Bride.
+  - The genres were fine, each from its excerpt's attribution line.
+- **Options offered:** keep "hit" as a logged override; "a Pocket FM \<genre\> show"; or "hit" only in one S073 framing line.
+- **You chose "a Pocket FM \<genre\> show".** The "our biggest hits" framing stays as one S073 line before the examples.
+- **Rule updated** in the writer brief and style guide §3: "hit" only where the article says that show is a hit.
+- **Same pass:** "A reader glances ahead" was restored to the article's hedge ("can glance"), and a missing S009 citation was added.
+
+## 2026-12-02: v3 rules, length follows content and coverage is complete
+
+### D49. The brief asked for 3 to 4 minutes. Dense articles were coming out rushed and incomplete, so length now follows content: 3 to 4 minutes by default, up to 7 minutes for dense articles, and a split into parts beyond that. Full coverage in the article's order is now enforced by the validator.
+
+**What the v2 review found** (yours): at 0:17 it previewed "4 steps and 10 cliffhangers", covered types 1, 2, 3, 8 and 9 in depth, and skipped or rushed the rest. The article covers all 10 in order. The root cause was length: 3–4 minutes can't hold context, a method and 10 examples.
+
+**What changed** (it applies to every article):
+- **New pre-writing step `scripts/stage1/plan_length.py`.** It estimates the content load and writes `length_plan.json` with a tier, target seconds and words, the number of parts, a one-line reason, and the ordered coverage units. Measured at 150 wpm:
+
+  | Tier | Seconds | Words |
+  |---|---|---|
+  | default | 180–240 | 450–600 |
+  | extended | up to 420, target set from the estimate | about 2.3 words per second of target |
+  | parts | 3–5 min each, each with its own recap and CTA | per part |
+
+  - **The estimate:** 60 s fixed for hook, context, recap and CTA, plus about 20 s per list item, about 12 s per method step, and 10–25 s per other section.
+  - **What counts as a list item:** an H2 with more than 5 sub-sections, or a run of more than 5 numbered top-level sections ("1. …", as in My Vampire System).
+- **Parameters** in `style_params.json`: `length`.
+- **`validate.py` and the timing checks** now take word and second limits from the plan. The expected scene range scales with the length, and the storyboard limit allows for the end-card hold.
+- **Writer, storyboarder, skill (step 1b), style guide** (§1b length; §3 and §4 rewritten): every unit is covered in order, there are no previews, and the method and each item are introduced when we reach them.
+
+**Cliffhangers result:** extended, 5.4–6.6 min target (745–905 words). The reason given: 10 list items and 4 method steps need about 352 s. The v3 script (20 scenes, about 6:18, all 10 types in order) and its storyboard are in `samples/cliffhangers/`. v1 and v2 are kept unchanged for comparison (`v1/`, `v2/`, `video/`). No v3 video yet; that's a separate step.
+
+### D50. The coverage check: how "every section and item, in order" is enforced
+- **Units** are every H2 and H3 heading in article order.
+  - Skipped: the "In short" box, which may be cited anywhere (e.g. in the hook), and headings whose content is only product-screen UI (Gold's interactive screen viewer).
+  - Same-named headings merge after numbering is stripped: Cliffhangers' quick-look strip with its full sections, and Gold's "Step N:" duplicates.
+- **A unit is covered** when any VO line or on-screen text cites one of its sentence IDs. Its position is the first scene that does.
+- **Errors:**
+  - a unit never appears
+  - a later unit first appears before an earlier one (this is also what forbids up-front previews)
+  - a list item gets under 15 s of VO, or is never named
+- **Warning:** a method step under 8 s.
+- **Supersedes D47's list rule** ("2–4 in depth and a fast recap"). Items may differ in depth, but none may be skipped, merged or reordered.
+
+### D51. The four other samples are being rewritten under D47–D50 (in progress)
+- How listeners find your story, How to apply for a Gold contract, My Vampire System and Outline your first 10 episodes were written before the narrative and coverage rules. All four fail the new checks:
+  - each misses at least one article section
+  - three introduce later sections before earlier ones
+  - My Vampire System (7 numbered decisions) is now planned at 4.0–4.5 min, and its 3:53 script is too short
+- **Decision:** rewrite each one with the current agent: a length plan, the viewer-and-goal brief, complete coverage in the article's order, and a fresh fact-check. Their v1 scripts are kept for comparison.
+- **Status:** in progress after the Cliffhangers v3 storyboard. Until then, their scripts in `samples/` are the pre-D47 versions.

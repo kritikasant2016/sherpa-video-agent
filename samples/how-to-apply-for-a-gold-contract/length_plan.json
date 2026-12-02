@@ -1,0 +1,291 @@
+{
+ "article_slug": "how-to-apply-for-a-gold-contract",
+ "tier": "default",
+ "parts": 1,
+ "estimate_s": 226,
+ "target_seconds": [
+  180,
+  240
+ ],
+ "target_words": [
+  450,
+  600
+ ],
+ "reason": "Fits in 3-4 min: estimated 226 s for 15 units (0 list items, 10 steps).",
+ "rules": "Cover every unit, in this order. List items: name + one-line definition + the article's example, at least min_s of VO each. No skipping, merging or reordering.",
+ "units": [
+  {
+   "n": 1,
+   "title": "Apply for Gold",
+   "kind": "step",
+   "parent": "(intro)",
+   "min_s": 8,
+   "ids": [
+    "S016",
+    "S017",
+    "S018"
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Sign a Gold contract",
+   "kind": "step",
+   "parent": "(intro)",
+   "min_s": 8,
+   "ids": [
+    "S019",
+    "S020",
+    "S021",
+    "S022"
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Get invited to Platinum",
+   "kind": "step",
+   "parent": "(intro)",
+   "min_s": 8,
+   "ids": [
+    "S023",
+    "S024",
+    "S025",
+    "S026",
+    "S027"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Can I apply?",
+   "kind": "section",
+   "parent": null,
+   "min_s": 0,
+   "ids": [
+    "S028",
+    "S029",
+    "S030",
+    "S031",
+    "S032",
+    "S033",
+    "S034"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "What our editors look for",
+   "kind": "section",
+   "parent": null,
+   "min_s": 0,
+   "ids": [
+    "S035",
+    "S036",
+    "S037",
+    "S038",
+    "S039",
+    "S040",
+    "S041",
+    "S042",
+    "S043",
+    "S044",
+    "S045",
+    "S046",
+    "S047",
+    "S048",
+    "S049"
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Before you start",
+   "kind": "section",
+   "parent": null,
+   "min_s": 0,
+   "ids": [
+    "S050",
+    "S051",
+    "S052",
+    "S053",
+    "S054",
+    "S055",
+    "S056",
+    "S057",
+    "S058",
+    "S059",
+    "S060",
+    "S061",
+    "S062",
+    "S063",
+    "S064"
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Select Apply for contract",
+   "kind": "step",
+   "parent": "Apply step by step",
+   "min_s": 8,
+   "ids": [
+    "S068",
+    "S069",
+    "S070",
+    "S071",
+    "S095",
+    "S096",
+    "S097",
+    "S098",
+    "S099"
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Check the top of the form",
+   "kind": "step",
+   "parent": "Apply step by step",
+   "min_s": 8,
+   "ids": [
+    "S072",
+    "S073",
+    "S074",
+    "S075",
+    "S100",
+    "S101",
+    "S102",
+    "S103"
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Fill in every field",
+   "kind": "step",
+   "parent": "Apply step by step",
+   "min_s": 8,
+   "ids": [
+    "S076",
+    "S077",
+    "S078",
+    "S079",
+    "S104",
+    "S105",
+    "S106",
+    "S107",
+    "S108",
+    "S109",
+    "S110",
+    "S111",
+    "S112",
+    "S113",
+    "S114",
+    "S115",
+    "S116",
+    "S117",
+    "S118",
+    "S119",
+    "S120",
+    "S121",
+    "S122",
+    "S123",
+    "S124",
+    "S125",
+    "S126",
+    "S127",
+    "S128",
+    "S129",
+    "S130",
+    "S131",
+    "S132",
+    "S133",
+    "S134",
+    "S135",
+    "S136"
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Step 4: Check your answers, then select Submit",
+   "kind": "step",
+   "parent": "Apply step by step",
+   "min_s": 8,
+   "ids": [
+    "S137",
+    "S138",
+    "S139",
+    "S140",
+    "S141"
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Step 5: Confirm your application is in",
+   "kind": "step",
+   "parent": "Apply step by step",
+   "min_s": 8,
+   "ids": [
+    "S142",
+    "S143",
+    "S144"
+   ]
+  },
+  {
+   "n": 12,
+   "title": "What happens next",
+   "kind": "section",
+   "parent": null,
+   "min_s": 0,
+   "ids": [
+    "S145",
+    "S146",
+    "S147",
+    "S148",
+    "S149",
+    "S150",
+    "S151",
+    "S152",
+    "S153",
+    "S154"
+   ]
+  },
+  {
+   "n": 13,
+   "title": "If it’s a yes",
+   "kind": "step",
+   "parent": "What happens next",
+   "min_s": 8,
+   "ids": [
+    "S155",
+    "S156",
+    "S157"
+   ]
+  },
+  {
+   "n": 14,
+   "title": "If it’s not a yes yet",
+   "kind": "step",
+   "parent": "What happens next",
+   "min_s": 8,
+   "ids": [
+    "S158",
+    "S159",
+    "S160",
+    "S161",
+    "S162",
+    "S163",
+    "S164",
+    "S165",
+    "S166",
+    "S167",
+    "S168"
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Is your story at 50,000 words?",
+   "kind": "closing",
+   "parent": null,
+   "min_s": 0,
+   "ids": [
+    "S169",
+    "S170",
+    "S171"
+   ]
+  }
+ ]
+}

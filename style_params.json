@@ -4,16 +4,121 @@
   "wpm": 150,
   "line_gap_s": 0.25,
   "scene_pad_s": 0.5,
-  "target_words": [450, 600],
-  "target_seconds": [180, 240],
+  "target_words": [
+    450,
+    600
+  ],
+  "target_seconds": [
+    180,
+    240
+  ],
   "per_type": {
-    "concept":    {"scenes": [7, 11],  "hook_max_s": 16, "promise_by_s": 20, "shot_len_s": [3, 5]},
-    "how-to":     {"scenes": [8, 12],  "hook_max_s": 15, "promise_by_s": 20, "shot_len_s": [4, 6]},
-    "list":       {"scenes": [10, 16], "hook_max_s": 12, "promise_by_s": 18, "shot_len_s": [3, 4.5]},
-    "case-study": {"scenes": [8, 12],  "hook_max_s": 12, "promise_by_s": 25, "shot_len_s": [2.5, 4]}
+    "concept": {
+      "scenes": [
+        7,
+        11
+      ],
+      "hook_max_s": 16,
+      "promise_by_s": 20,
+      "shot_len_s": [
+        3,
+        5
+      ]
+    },
+    "how-to": {
+      "scenes": [
+        8,
+        12
+      ],
+      "hook_max_s": 15,
+      "promise_by_s": 20,
+      "shot_len_s": [
+        4,
+        6
+      ]
+    },
+    "list": {
+      "scenes": [
+        8,
+        14
+      ],
+      "hook_max_s": 12,
+      "promise_by_s": 18,
+      "shot_len_s": [
+        3,
+        4.5
+      ]
+    },
+    "case-study": {
+      "scenes": [
+        8,
+        12
+      ],
+      "hook_max_s": 12,
+      "promise_by_s": 25,
+      "shot_len_s": [
+        2.5,
+        4
+      ]
+    }
   },
   "audio": {
-    "bed_below_voice_db": {"concept": 20, "how-to": 15, "list": 15, "case-study": 15},
-    "sfx_per_min": {"concept": [0.5, 1.5], "how-to": [2, 3.5], "list": [2.5, 3.5], "case-study": [2, 3]}
+    "bed_below_voice_db": {
+      "concept": 20,
+      "how-to": 15,
+      "list": 15,
+      "case-study": 15
+    },
+    "sfx_per_min": {
+      "concept": [
+        0.5,
+        1.5
+      ],
+      "how-to": [
+        2,
+        3.5
+      ],
+      "list": [
+        2.5,
+        3.5
+      ],
+      "case-study": [
+        2,
+        3
+      ]
+    }
+  },
+  "end_hold_s": 2.0,
+  "_note_end_hold": "Seconds the final call-to-action card holds after the last VO line (music tail, no speech), so the CTA buttons are readable (decision D47).",
+  "length": {
+    "_note": "Length follows content (decision D49). Seconds at the measured 150 wpm; words derived with speech_fraction (pauses).",
+    "default": {
+      "seconds": [
+        180,
+        240
+      ],
+      "words": [
+        450,
+        600
+      ]
+    },
+    "extended": {
+      "seconds": [
+        240,
+        420
+      ]
+    },
+    "part": {
+      "seconds": [
+        180,
+        300
+      ]
+    },
+    "speech_fraction": 0.92,
+    "min_item_s": 15,
+    "min_step_s": 8,
+    "est_item_s": 20,
+    "est_step_s": 12,
+    "fixed_s": 60
   }
 }

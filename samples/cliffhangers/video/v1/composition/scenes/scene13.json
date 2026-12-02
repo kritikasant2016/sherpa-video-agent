@@ -1,0 +1,165 @@
+{
+ "scene": 13,
+ "name": "10/10 The hidden card",
+ "transition_in": {
+  "type": "push-left",
+  "duration_s": 0.4,
+  "note": "Item-card entrance."
+ },
+ "shots": [
+  {
+   "start_s": 0.0,
+   "end_s": 3.908,
+   "visual": "Item card (template): numeral '10', icon of a playing card held face down.",
+   "layout": "Item card template (numeral '10' at 240px to fit the left third), with the progress tag top-right.",
+   "motion": "Template entrance at 179.55 s. The icon's card corner lifts 5 degrees and settles at 181.6 s.",
+   "on_screen_text": [
+    {
+     "text": "10 · The hidden card",
+     "in_s": 0.148,
+     "out_s": 3.908,
+     "style": "Item name: Bebas Neue 110px, paper colour, with the numeral '10' as a 240px accent glyph"
+    },
+    {
+     "text": "10/10",
+     "in_s": 0.148,
+     "out_s": 3.908,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 3.908,
+   "end_s": 6.908,
+   "visual": "Flat illustration: a small, plainly dressed figure in the centre, surrounded by taller generic figures looking down at him with arms crossed. Behind his back he holds a face-down playing card (accent back pattern) that only the viewer can see.",
+   "layout": "Small figure centred (300px), four tall figures (600px) in an arc around him. The card is visible behind his back, at waist height, facing the camera. Progress tag top-right.",
+   "motion": "The tall figures tilt their heads down at 183.3 s. The card slides into his hand behind his back at 183.9 s ('secretly holds real power'). Slow push from 1.0 to 1.05x.",
+   "on_screen_text": [
+    {
+     "text": "10/10",
+     "in_s": 3.908,
+     "out_s": 6.908,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 6.908,
+   "end_s": 9.868,
+   "visual": "Close-up of his hand behind his back. His thumb lifts the corner of the face-down card, and a thin accent glow leaks from underneath.",
+   "layout": "Hand and card centred, filling 50% of the frame. Blurred tall figures in the background. Progress tag top-right.",
+   "motion": "Hard cut. The thumb lifts the corner 12 degrees at 189.0 s ('decide to use it') and the glow fades up from 189.0 to 189.5 s. Hold.",
+   "on_screen_text": [
+    {
+     "text": "10/10",
+     "in_s": 6.908,
+     "out_s": 9.868,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 9.868,
+   "end_s": 13.588,
+   "visual": "Flat illustration: a family dinner table. Five generic figures (Kevin's in-laws) sit turned away from a man in a plain shirt (Kevin) at the end of the table, who has an empty plate in front of him.",
+   "layout": "Table running diagonally across the frame. Kevin at the near left end, in-laws along the far side with backs or shoulders turned to him. Attribution lower third at the bottom 12%. Progress tag top-right.",
+   "motion": "The in-laws turn their shoulders away in sequence (0.1 s stagger) at 190.8 s. Kevin's head lowers slightly at 192.4 s ('broke failure'). Lower third slides in at 190.4 s.",
+   "on_screen_text": [
+    {
+     "text": "INSTA EMPIRE · EP 3 · DRAMA",
+     "in_s": 9.968,
+     "out_s": 13.588,
+     "style": "Lower-third attribution: Inter SemiBold small caps 28px, paper on 60% charcoal strip"
+    },
+    {
+     "text": "10/10",
+     "in_s": 9.868,
+     "out_s": 13.588,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 13.588,
+   "end_s": 17.498,
+   "visual": "Kevin steps aside into a hallway with a phone to his ear. A simple outgoing-call bubble shows a generic elderly-figure contact icon (no name label). A small stack-of-coins icon floats out from the phone.",
+   "layout": "Kevin in the left third, mid-shot. Call bubble (420x200) in the upper right at 30% height. Coins icon between the phone and the bubble. Dinner table blurred in the far background. Progress tag top-right.",
+   "motion": "Kevin walks in from the left and stops at 194.6 s. The call bubble pops in at 195.0 s with three call-wave arcs pulsing. The coins icon rises from the phone toward the bubble from 196.8 to 197.6 s ('offers his money').",
+   "on_screen_text": [
+    {
+     "text": "10/10",
+     "in_s": 13.588,
+     "out_s": 17.498,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 17.498,
+   "end_s": 21.554,
+   "visual": "Back to the dinner table, wide. The face-down card hovers in the foreground and flips to face the camera only, showing a plain accent face with a single star glyph. The figures at the table stay turned away.",
+   "layout": "Table in the background at 70% scale. Card (360x500) in the foreground, centre-right. Text centred in the top 18%. Progress tag top-right.",
+   "motion": "Hard cut. The card flips on its Y axis toward the camera at 199.8 s ('You do.', 0.3 s). The table figures do not move. Text fades up at 198.2 s.",
+   "on_screen_text": [
+    {
+     "text": "You're in on the secret",
+     "in_s": 17.818,
+     "out_s": 21.558,
+     "style": "H2 Bebas Neue 72px, paper colour, with 'secret' in accent"
+    },
+    {
+     "text": "10/10",
+     "in_s": 17.498,
+     "out_s": 21.558,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  }
+ ],
+ "vo": [
+  {
+   "line": "Ten. The hidden card.",
+   "start_s": 0.25,
+   "end_s": 2.362
+  },
+  {
+   "line": "The lead everyone looks down on secretly holds real power, and the episode ends the moment they decide to use it.",
+   "start_s": 2.612,
+   "end_s": 9.62
+  },
+  {
+   "line": "In Insta Empire, Kevin's in-laws treat him as a broke failure. He calls his grandfather and offers his money.",
+   "start_s": 9.87,
+   "end_s": 17.502
+  },
+  {
+   "line": "Nobody in Kevin's life knows. You do.",
+   "start_s": 17.752,
+   "end_s": 21.304
+  }
+ ],
+ "bgm": [
+  {
+   "at_s": -0.002,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Steady bed."
+  },
+  {
+   "at_s": 19.778,
+   "action": "swell",
+   "level_db": -21,
+   "note": "Small lift on 'You do.' (piano motif up an octave for one bar), then settles back to -24 by 201.2."
+  }
+ ],
+ "sfx": [
+  {
+   "at_s": -0.002,
+   "sound": "ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms (same file)",
+   "level_db": -18
+  }
+ ],
+ "duration_s": 21.554,
+ "start_s_abs": 179.262,
+ "end_s_abs": 200.816
+}

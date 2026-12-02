@@ -5,8 +5,11 @@ piecewise-linearly between VO anchors (scene start, each VO line's start/end, sc
 structure, on-screen text, transitions and cue order are kept; only their clock moves. VO line text is
 copied from the screenplay, so the storyboard's VO always matches it verbatim.
 
-Usage:  python scripts/stage1/retime_storyboard.py runs/<slug>
-Writes: timing.json, storyboard.json (previous copy kept as storyboard.prev.json)
+Usage:  python scripts/stage1/retime_storyboard.py runs/<slug>                       (after a script edit)
+        python scripts/stage1/retime_storyboard.py runs/<slug> --timing runs/<slug>/video/timing_actual.json
+                                                   --backup runs/<slug>/video/storyboard_planned.json
+                                                   (Stage 2: snap the storyboard to the measured voiceover)
+Writes: timing.json (word-count mode only), storyboard.json (previous copy kept as storyboard.prev.json or --backup)
 """
 import json
 import shutil
@@ -35,12 +38,22 @@ def mapper(old_pts, new_pts):
 
 
 def main():
-    d = Path(sys.argv[1])
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("run_dir")
+    ap.add_argument("--timing", help="use this timing file (e.g. video/timing_actual.json from measured audio) "
+                                     "instead of recomputing timing.json from word counts")
+    ap.add_argument("--backup", help="where to keep the previous storyboard (default storyboard.prev.json)")
+    a = ap.parse_args()
+    d = Path(a.run_dir)
     sp = json.loads((d / "screenplay.json").read_text(encoding="utf-8-sig"))
     sb = json.loads((d / "storyboard.json").read_text(encoding="utf-8-sig"))
-    tm = compute(sp)
-    (d / "timing.json").write_text(json.dumps(tm, indent=1, ensure_ascii=False), encoding="utf-8")
-    shutil.copy(d / "storyboard.json", d / "storyboard.prev.json")
+    if a.timing:
+        tm = json.loads(Path(a.timing).read_text(encoding="utf-8-sig"))
+    else:
+        tm = compute(sp)
+        (d / "timing.json").write_text(json.dumps(tm, indent=1, ensure_ascii=False), encoding="utf-8")
+    shutil.copy(d / "storyboard.json", Path(a.backup) if a.backup else d / "storyboard.prev.json")
     if len(sb["scenes"]) != len(tm["scenes"]):
         sys.exit("scene count changed; re-run the storyboarder instead of re-timing")
     changed = []
@@ -63,6 +76,12 @@ def main():
     sb["total_s"] = tm["total_s"]
     (d / "storyboard.json").write_text(json.dumps(sb, indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"re-timed: total {tm['total_s']} s; scenes with moved boundaries: {changed}")
+    # report shots the stretch pushed outside the style guide's shot-length range for this type (fix by split/merge)
+    from timing import load_params
+    lo, hi = load_params()["per_type"].get(sp["article_type"], {}).get("shot_len_s", [0, 1e9])
+    out = [(sc["scene"], k, round(sh["end_s"] - sh["start_s"], 2)) for sc in sb["scenes"]
+           for k, sh in enumerate(sc["shots"], 1) if not lo - 0.1 <= sh["end_s"] - sh["start_s"] <= hi + 0.1]
+    print(f"shots outside {lo}-{hi} s: {out if out else 'none'}")
 
 
 if __name__ == "__main__":

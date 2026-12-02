@@ -1,0 +1,153 @@
+<template>
+  <!-- Scene 10 · 7/10 One problem solved, a new one opens (local 0–18.04 s; clip runs +0.4 s under the next scene's push).
+       Shots 2–5 are reframings of one contract on one table, so they share a single desk layer and a camera wrapper
+       that hard-cuts between framings. The second clause stays wordless (decision D30). -->
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #s10-stage { position: absolute; inset: 0; background: var(--charcoal); }
+    #s10-stage .shot { position: absolute; inset: 0; opacity: 0; }
+
+    /* item-card template (matches scene04): numeral right-aligned in the left third, "·" at x662, icon above the name at x760 */
+    #s10-title { position: absolute; inset: 0; z-index: 2; }
+    #s10-num { position: absolute; left: 0; top: 398px; width: 610px; text-align: right; font-size: 280px; }
+    #s10-dot { position: absolute; left: 662px; top: 510px; font-family: var(--display); font-size: 110px; line-height: .92; color: var(--paper); }
+    #s10-name { position: absolute; left: 760px; top: 510px; width: 1090px; font-size: 96px; text-transform: none; }
+    #s10-icon { position: absolute; left: 760px; top: 290px; width: 200px; height: 200px; z-index: 2; }
+    #s10-progress { font-size: 32px; color: var(--stone); background: rgba(30,27,26,.85); z-index: 6; text-transform: none; }
+    /* shots 2–5: contract on a wooden table */
+    #s10-desk { position: absolute; inset: 0; background: #9C6B45; }
+    #s10-grainlines { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+    #s10-cam { position: absolute; inset: 0; z-index: 2; }
+    #s10-page { position: absolute; left: 580px; top: 60px; width: 760px; height: 960px; background: var(--paper);
+      border-radius: 6px; box-shadow: 0 24px 60px rgba(0,0,0,.35); }
+    #s10-page .bar { position: absolute; height: 16px; border-radius: 8px; background: #CFC5B6; }
+    #s10-lab { position: absolute; left: 60px; top: 252px; font-family: var(--body); font-weight: 600; font-size: 40px;
+      line-height: 1.2; color: var(--charcoal); white-space: nowrap; }
+    #s10-check { position: absolute; left: 470px; top: 280px; width: 200px; height: 200px; }
+    #s10-c2 { position: absolute; left: 40px; top: 512px; width: 680px; height: 166px; border-radius: 6px; background: #EAE1D1;
+      transform-origin: 50% 0%; }
+    #s10-c2 .bar { background: #B9AFA4; transform-origin: 0% 50%; }
+    #s10-sign { position: absolute; left: 60px; top: 800px; width: 360px; height: 100px; }
+    #s10-house { position: absolute; left: 420px; top: 492px; width: 200px; height: 200px; }
+    #s10-adw, #s10-chw { position: absolute; top: 524px; width: 70px; height: 140px; }
+    #s10-adw { left: 800px; }
+    #s10-chw { left: 875px; }
+    #s10-ad, #s10-ch { width: 100%; height: 100%; }
+    #s10-ad { color: var(--charcoal); }
+    #s10-ch { color: var(--slate); }
+    #s10-lt { z-index: 4; text-transform: none; }
+  </style>
+
+  <div id="root" data-composition-id="s10" data-width="1920" data-height="1080">
+    <div id="s10-stage">
+
+      <!-- SHOT 1 · 0.000–4.546 · item card -->
+      <div id="s10-shot1" class="shot sk-charcoal sk-grain">
+        <div id="s10-title"><div id="s10-num" class="sk-item-num">7</div> <div id="s10-dot">·</div> <div id="s10-name" class="sk-item-name">One problem solved, <br>a new one opens</div></div>
+        <!-- tick-open-box icon inlined from the kit sprite so the tick can draw and the lid can open -->
+        <svg id="s10-icon" class="sk-icon accent" viewBox="0 0 100 100">
+          <rect x="6" y="38" width="32" height="32" rx="3"/>
+          <path id="s10-ic-tick" d="M12 54 L20 62 L32 46" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+          <path d="M48 46 H92 V88 H48 Z"/>
+          <g id="s10-ic-lid"><path d="M48 46 L56 28 H100"/><path d="M92 46 L100 28"/></g>
+        </svg>
+      </div>
+
+      <!-- SHOTS 2–5 · 4.546–18.04 · the contract (camera reframes at each hard cut) -->
+      <div id="s10-shot2" class="shot">
+        <div id="s10-desk" class="sk-grain">
+          <svg id="s10-grainlines" viewBox="0 0 1920 1080" fill="none" stroke="#8A5C3A" stroke-width="6" stroke-linecap="round">
+            <path d="M0 90 Q480 70 960 96 T1920 84"/><path d="M0 250 Q520 232 1000 262 T1920 244"/>
+            <path d="M0 420 Q460 404 940 430 T1920 412"/><path d="M0 600 Q500 582 980 612 T1920 594"/>
+            <path d="M0 780 Q470 762 950 790 T1920 772"/><path d="M0 960 Q510 944 990 972 T1920 952"/>
+            <path d="M0 340 H1920 M0 690 H1920" stroke="#7E5234" stroke-width="3" opacity=".6"/>
+          </svg>
+        </div>
+        <div id="s10-cam">
+          <div id="s10-page">
+            <div class="bar" style="left:60px;top:70px;width:300px;height:20px;background:#B9AFA4"></div>
+            <div class="bar" style="left:60px;top:116px;width:200px;height:12px"></div>
+            <div class="bar" style="left:60px;top:180px;width:640px;height:4px;border-radius:2px;background:#D8CFC2"></div>
+            <!-- first clause -->
+            <div id="s10-lab"><span class="w">18</span> <span class="w">years</span> <span class="w">of</span> <span class="w">financial</span> <span class="w">support</span></div>
+            <div class="bar" style="left:60px;top:330px;width:620px"></div>
+            <div class="bar" style="left:60px;top:372px;width:580px"></div>
+            <div class="bar" style="left:60px;top:414px;width:420px"></div>
+            <svg id="s10-check" class="sk-icon accent" viewBox="0 0 100 100" style="opacity:0"><use href="assets/kit/icons.svg#check"/></svg>
+            <!-- second clause: wordless, three grey bars -->
+            <div id="s10-c2">
+              <div class="bar" style="left:20px;top:28px;width:600px"></div>
+              <div class="bar" style="left:20px;top:72px;width:600px"></div>
+              <div class="bar" style="left:20px;top:116px;width:420px"></div>
+            </div>
+            <svg id="s10-sign" viewBox="0 0 360 100" fill="none" stroke="#8C8279" stroke-width="5" stroke-linecap="round">
+              <path d="M20 70 Q60 20 90 66 T160 60 T230 64"/><path d="M10 86 H350" stroke="#CFC5B6" stroke-width="4"/>
+            </svg>
+            <svg id="s10-house" class="sk-icon accent" viewBox="0 0 100 100" style="opacity:0"><use href="assets/kit/icons.svg#house"/></svg>
+            <div id="s10-adw"><svg id="s10-ad" class="sk-figure" viewBox="0 0 100 200" style="opacity:0"><use href="assets/kit/icons.svg#fig-person"/></svg></div>
+            <div id="s10-chw"><svg id="s10-ch" class="sk-figure" viewBox="0 0 100 200" style="opacity:0"><use href="assets/kit/icons.svg#fig-child"/></svg></div>
+          </div>
+        </div>
+        <div id="s10-lt" class="sk-lower-third">THE ROYAL ACCIDENT · EP 2 · ROMANCE</div>
+      </div>
+
+      <div id="s10-progress" class="sk-progress">7/10</div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const $ = (id) => document.getElementById(id);
+      const tl = gsap.timeline({ paused: true });
+      const DUR = 18.04, END = DUR + 0.4; // last shot stays up under the next scene's push
+      const S2 = 4.546, S3 = 9.646, S4 = 12.496, S5 = 15.236;
+
+      SK.transitionIn(tl, $("s10-stage"), "push-left", 0.4);
+
+      SK.shotWindow(tl, $("s10-shot1"), 0, S2);
+      SK.shotWindow(tl, $("s10-shot2"), S2, END);
+
+      // progress tag: one continuous window across all shots
+      SK.textWindow(tl, $("s10-progress"), 0.146, 18.036);
+
+      // shot 1: item card entrance; tick draws in the small box at 2.74 s, the big box's lid opens at 3.74 s
+      const IN = 0.146;
+      SK.slideIn(tl, $("s10-num"), IN, "left", 0.4, 80);
+      SK.textWindow(tl, $("s10-title"), IN, S2);
+      SK.pop(tl, $("s10-icon"), IN + 0.15, 0.3, 0.6);
+      SK.drawOn(tl, $("s10-ic-tick"), 2.736, 0.35);
+      tl.fromTo($("s10-ic-lid"), { scaleY: 0, svgOrigin: "70 46" }, { scaleY: 1, svgOrigin: "70 46", duration: 0.35, ease: "back.out(1.6)" }, 3.736);
+
+      // camera framings (hard cuts): shot 2 1.0x, shot 3 1.08x pushing 4%, shot 4 1.12x on clause 2, shot 5 1.3x on clause 2
+      const cam = $("s10-cam");
+      tl.set(cam, { scale: 1, x: 0, y: 0 }, 0);
+      tl.set(cam, { scale: 1.08, y: 0 }, S3);
+      tl.fromTo(cam, { scale: 1.08 }, { scale: 1.1232, duration: S4 - S3 - 0.05, ease: "none", immediateRender: false }, S3);
+      tl.set(cam, { scale: 1.12, y: -129 }, S4);
+      tl.set(cam, { scale: 1.3, y: -190 }, S5);
+
+      // shot 2: contract slides in from the left (ease-out), clause label writes on, check stamps at 9.04 s
+      tl.fromTo($("s10-page"), { x: -1400, rotation: 3 }, { x: 0, rotation: 3, duration: 0.5, ease: "power3.out" }, S2);
+      SK.textWindow(tl, $("s10-lab"), 5.236, 18.036, "words");
+      tl.fromTo($("s10-check"), { opacity: 0, scale: 1.3 }, { opacity: 1, scale: 1, duration: 0.15, ease: "power2.out" }, 9.036);
+      SK.slideIn(tl, $("s10-lt"), 4.656, "left", 0.3, 60);
+      SK.fadeOut(tl, $("s10-lt"), S3 - 0.18 - 1 / 30, 0.18);
+
+      // shot 3: second clause unfolds downward 9.94–10.54 s, bars draw left to right, staggered 0.1 s
+      tl.fromTo($("s10-c2"), { scaleY: 0 }, { scaleY: 1, duration: 0.6, ease: "power2.out" }, 9.936);
+      tl.fromTo($("s10-c2").querySelectorAll(".bar"), { scaleX: 0 }, { scaleX: 1, duration: 0.3, ease: "power2.out", stagger: 0.1 }, 10.236);
+
+      // shot 4: adult pops at 13.91 s, child at 14.06 s, a small bob, then hold
+      SK.pop(tl, $("s10-ad"), 13.906, 0.2);
+      SK.pop(tl, $("s10-ch"), 14.056, 0.2);
+      tl.fromTo([$("s10-ad"), $("s10-ch")], { y: 0 }, { y: -4, duration: 0.067, ease: "sine.inOut", yoyo: true, repeat: 1 }, 14.5);
+
+      // shot 5: house stamps over the clause's right half at 16.74 s, the figures slide into it 17.04–17.44 s
+      tl.fromTo($("s10-house"), { opacity: 0, scale: 1.3 }, { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(2)" }, 16.736);
+      tl.fromTo($("s10-adw"), { x: 0, scale: 1, transformOrigin: "50% 100%" }, { x: -355, scale: 0.46, transformOrigin: "50% 100%", duration: 0.4, ease: "power2.inOut" }, 17.036);
+      tl.fromTo($("s10-chw"), { x: 0, scale: 1, transformOrigin: "50% 100%" }, { x: -352, scale: 0.5, transformOrigin: "50% 100%", duration: 0.4, ease: "power2.inOut" }, 17.036);
+
+      window.__timelines["s10"] = tl;
+    })();
+  </script>
+</template>

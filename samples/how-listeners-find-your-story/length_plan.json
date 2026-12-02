@@ -1,0 +1,157 @@
+{
+ "article_slug": "how-listeners-find-your-story",
+ "tier": "default",
+ "parts": 1,
+ "estimate_s": 143,
+ "target_seconds": [
+  180,
+  240
+ ],
+ "target_words": [
+  450,
+  600
+ ],
+ "reason": "Fits in 3-4 min: estimated 143 s for 6 units (0 list items, 0 steps).",
+ "rules": "Cover every unit, in this order. List items: name + one-line definition + the article's example, at least min_s of VO each. No skipping, merging or reordering.",
+ "units": [
+  {
+   "n": 1,
+   "title": "How our system finds listeners for your series",
+   "kind": "section",
+   "parent": null,
+   "min_s": 0,
+   "ids": [
+    "S018",
+    "S019",
+    "S020",
+    "S021",
+    "S022",
+    "S023",
+    "S024",
+    "S025",
+    "S026",
+    "S027",
+    "S028",
+    "S029",
+    "S030",
+    "S031",
+    "S032",
+    "S033",
+    "S034",
+    "S035",
+    "S036"
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Who your first 30 to 40 are",
+   "kind": "section",
+   "parent": null,
+   "min_s": 0,
+   "ids": [
+    "S037",
+    "S038",
+    "S039",
+    "S040",
+    "S041",
+    "S042",
+    "S043",
+    "S044",
+    "S045",
+    "S046",
+    "S047",
+    "S048",
+    "S049",
+    "S050",
+    "S051",
+    "S052",
+    "S053",
+    "S054",
+    "S055",
+    "S056"
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Why your first episodes carry so much weight",
+   "kind": "section",
+   "parent": null,
+   "min_s": 0,
+   "ids": [
+    "S057",
+    "S058",
+    "S059",
+    "S060",
+    "S061",
+    "S062",
+    "S063",
+    "S064",
+    "S065",
+    "S066",
+    "S067",
+    "S068",
+    "S069",
+    "S070",
+    "S071"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Why publishing regularly matters",
+   "kind": "section",
+   "parent": null,
+   "min_s": 0,
+   "ids": [
+    "S072",
+    "S073",
+    "S074",
+    "S075",
+    "S076",
+    "S077",
+    "S078",
+    "S079",
+    "S080",
+    "S081"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "The milestones along the way",
+   "kind": "section",
+   "parent": null,
+   "min_s": 0,
+   "ids": [
+    "S082",
+    "S083",
+    "S084",
+    "S085",
+    "S086",
+    "S087",
+    "S088"
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Things that work against you",
+   "kind": "section",
+   "parent": null,
+   "min_s": 0,
+   "ids": [
+    "S089",
+    "S090",
+    "S091",
+    "S092",
+    "S093",
+    "S094",
+    "S095",
+    "S096",
+    "S097",
+    "S098",
+    "S099",
+    "S100",
+    "S101",
+    "S102"
+   ]
+  }
+ ]
+}

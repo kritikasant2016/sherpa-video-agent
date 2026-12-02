@@ -1,0 +1,283 @@
+{
+ "article_slug": "cliffhangers",
+ "title": "Cliffhangers: how to end an episode so listeners press play",
+ "article_type": "list",
+ "revision": 3,
+ "brief": {
+  "viewer": "A new or early writer on Pocket FM, possibly on a first series, often watching on a phone. They may not know any Pocket FM show, so every show (Signed & Bound, My Vampire System, Insta Empire, The Alpha's Bride) is introduced as a Pocket FM show with its genre before any line from it is quoted. They may not have a working definition of a cliffhanger, so it is defined in scene 2. They don't yet know why the ending matters more on an audio app than in a book: the listener gets silence and decides in it whether to tap, and once a show is past its free episodes the ending is what they pay to resolve (spoken in scene 3). The ending-type names and the phrase 'close the night' also need a one-line explanation each.",
+  "learning_goal": "Build an episode ending that makes a listener press play on the next one: name the question, let something change, cut on the line before the answer, start the next episode on the answer, and choose and rotate among ten ending types.",
+  "goal_sources": ["S001", "S034", "S035", "S046", "S061", "S067", "S074", "S321"],
+  "action": "Open your draft in Sherpa and pick an ending type, then find the question, find the line where the answer lands, and cut just before it.",
+  "action_sources": ["S328", "S329", "S327"],
+  "notes": "Scenes 1-2 carry only 40 spoken words so the promise lands by 18 s; the why-it-matters-on-Pocket-FM context (S036-S041) is spoken in its own scene 3, straight after the promise. The paywall point is kept as worded in the article, with no number of free episodes. Each featured show is introduced as 'a Pocket FM <genre> show' (user decision): S073 says each example comes from 'a Pocket FM show', but calls only the ending types, not each show, something that turns up in 'our biggest hits', so 'hit' is used only in the framing lines about the ten kinds. Genres come from the excerpt attribution lines (S025, S154, S255, S270). The 97-99 of 100 retention figure (S043) is time-sensitive and left out. Mistakes other than 'closing the night' and 'the same ending every week' (the cheat, the shock from nowhere, holding the answer too long) are left out per the approved outline; 'a quiet ending is fine' (S322) is on screen only. The article names the two Sherpa buttons but does not describe what they do, so the script only says and shows the labels exactly. The half-secret excerpt is never completed."
+ },
+ "scenes": [
+  {
+   "scene": 1,
+   "name": "Hook: your episode ends, and the listener decides",
+   "purpose": "hook",
+   "vo": [
+    {"line": "Your episode ends. Silence.", "sources": ["S038", "S039"]},
+    {"line": "In that silence, your listener decides whether to tap.", "sources": ["S040"]},
+    {"line": "Your endings decide whether a stranger becomes a listener.", "sources": ["S004"]}
+   ],
+   "on_screen_text": [
+    {"text": "Silence.", "sources": ["S038"]},
+    {"text": "Tap, or not?", "sources": ["S040"]},
+    {"text": "Stranger → listener", "sources": ["S004"]}
+   ],
+   "visual_notes": "Flat cut-out illustration on paper texture. A generic listener with headphones holds a phone; the playback waveform runs out and flattens. A single 'next episode' play button glows, a finger hovers over it. On the last line a stranger silhouette steps toward the listener figure and the two merge as the finger hovers.",
+   "bgm": "Opens near-silent: the bed starts only after 'Silence.' lands, low and curious, 15 dB under voice.",
+   "sfx": ["Single low hit on 'Silence.' as the waveform flattens."]
+  },
+  {
+   "scene": 2,
+   "name": "Promise: what a cliffhanger is, four steps and ten endings",
+   "purpose": "promise",
+   "vo": [
+    {"line": "A cliffhanger stops before an answer they want.", "sources": ["S003", "S034"]},
+    {"line": "Next: four steps, then ten endings from our biggest hits.", "sources": ["S045", "S046", "S073", "S074"]}
+   ],
+   "on_screen_text": [
+    {"text": "Cliffhanger: stop before the answer", "sources": ["S003", "S034"]},
+    {"text": "4 steps · 10 endings from our biggest hits", "sources": ["S045", "S073"]}
+   ],
+   "visual_notes": "Simple diagram: a question mark drops into the listener's head; a line of dialogue is snipped by scissors just before an answer bubble appears. Then four numbered step cards flash in a row, and below them a 5 by 2 grid of ten numbered item cards flips in.",
+   "bgm": "Bed lifts slightly into a steady, light pulse that will carry the method and the list.",
+   "sfx": ["Soft paper-slide whoosh as the grid of ten flips in."]
+  },
+  {
+   "scene": 3,
+   "name": "Why the ending matters more on Pocket FM",
+   "purpose": "context",
+   "vo": [
+    {"line": "On Pocket FM, the stop matters more than in a book.", "sources": ["S036"]},
+    {"line": "A reader can glance ahead. A listener gets silence.", "sources": ["S037", "S038"]},
+    {"line": "Past your free episodes, your ending is what they pay to resolve.", "sources": ["S041"]}
+   ],
+   "on_screen_text": [
+    {"text": "A reader can glance at the next page.", "sources": ["S037"]},
+    {"text": "A listener gets silence.", "sources": ["S038"]},
+    {"text": "What they pay to resolve", "sources": ["S041"]}
+   ],
+   "visual_notes": "Split screen on paper texture: left, a cut-out reader with a book, a page corner lifting as their eyes flick ahead; right, the headphone listener with a silent, flat waveform. The book side fades; the phone side holds. Then a small coin icon drops onto the 'next episode' button, with a 'free episodes' strip behind it running out.",
+   "bgm": "Bed dips under voice; a 1 s near-silence after 'A listener gets silence.', then resumes.",
+   "sfx": []
+  },
+  {
+   "scene": 4,
+   "name": "The method, steps 1-2: name the question, let something change (Signed & Bound)",
+   "purpose": "point",
+   "vo": [
+    {"line": "Here's how to build one.", "sources": ["S045"]},
+    {"line": "In Signed & Bound, a Pocket FM romance show, Hazel is jilted at her own wedding.", "sources": ["S025", "S073", "S058"]},
+    {"line": "Step one. Name the question.", "sources": ["S050"]},
+    {"line": "In one sentence, what does the listener want to know when the episode ends?", "sources": ["S051", "S052"]},
+    {"line": "Step two. Let something change.", "sources": ["S055"]},
+    {"line": "Before you cut, something has to shift.", "sources": ["S056"]},
+    {"line": "Hazel walks up to the groom's uncle, Landon, and proposes.", "sources": ["S058", "S013"]},
+    {"line": "Now the question is: will Landon say yes?", "sources": ["S053"]}
+   ],
+   "on_screen_text": [
+    {"text": "SIGNED & BOUND · ROMANCE", "sources": ["S025"]},
+    {"text": "1 · Name the question", "sources": ["S046", "S050"]},
+    {"text": "Say it in one sentence", "sources": ["S052"]},
+    {"text": "2 · Let something change", "sources": ["S046", "S055"]},
+    {"text": "\"Will Landon say yes?\"", "sources": ["S053"]}
+   ],
+   "visual_notes": "Show title card (name and genre, no cover art). Flat cut-out illustration: a generic bride in a wedding dress alone in an emptying hall. Full-screen numbered step card '1 · Name the question' on dark textured background, with a step tracker '1/4' in the corner. A one-line sentence strip types out. Step card '2 · Let something change'. Back to the hall: the bride crosses toward a tall figure in a suit, hand held out; a question-mark bubble rises over the scene with 'Will Landon say yes?'.",
+   "bgm": "Steady bed under voice.",
+   "sfx": ["Paper slide on the step 1 card entrance.", "Paper slide on the step 2 card entrance."]
+  },
+  {
+   "scene": 5,
+   "name": "The method, steps 3-4: cut before anyone answers, start the next episode on the answer",
+   "purpose": "point",
+   "vo": [
+    {"line": "Step three. Cut before anyone answers.", "sources": ["S060"]},
+    {"line": "End on the line before the reply would land.", "sources": ["S061"]},
+    {"line": "\"Sir, would you like to get married?\"", "sources": ["S024", "S025", "S062"]},
+    {"line": "Landon doesn't get to speak.", "sources": ["S063", "S064"]},
+    {"line": "Step four. Start the next episode on the answer.", "sources": ["S066"]},
+    {"line": "Episode two opens: \"Miss Ellington, are you kidding me?\"", "sources": ["S068", "S027"]},
+    {"line": "Pay it off first, then open a new question.", "sources": ["S067"]},
+    {"line": "Now you want to know why he'd agree.", "sources": ["S069"]}
+   ],
+   "on_screen_text": [
+    {"text": "3 · Cut before anyone answers", "sources": ["S046", "S060"]},
+    {"text": "\"Sir, would you like to get married?\" SIGNED & BOUND · EPISODE 1 · ROMANCE", "sources": ["S024", "S025"]},
+    {"text": "The episode ends.", "sources": ["S063"]},
+    {"text": "4 · Start the next episode on the answer", "sources": ["S046", "S066"]},
+    {"text": "\"Miss Ellington, are you kidding me?\" SIGNED & BOUND · EPISODE 2", "sources": ["S027", "S068"]},
+    {"text": "Pay off, then open a new question", "sources": ["S067"]}
+   ],
+   "visual_notes": "Step card '3 · Cut before anyone answers', tracker '3/4'. A script page scrolls; a highlighter marks Hazel's line, scissors snip just below it, and the next line (Landon's reply) falls away. Quote card set like a script page, then snap to black with 'The episode ends.' Step card '4 · Start the next episode on the answer', tracker '4/4'. A new script page labelled Episode 2 opens on Landon's quote card; a fresh question-mark bubble rises at the bottom of the page on the last line.",
+   "bgm": "Steady bed; ducked fully under both quoted lines; a 1 s near-silence after the snap to black.",
+   "sfx": ["Paper slide on the step 3 card entrance.", "Paper slide on the step 4 card entrance."]
+  },
+  {
+   "scene": 6,
+   "name": "Bridge: one kind of ending, ten in the hits, three up close",
+   "purpose": "bridge",
+   "vo": [
+    {"line": "That's one kind of ending: the unanswered question.", "sources": ["S139", "S141"]},
+    {"line": "Ten kinds keep turning up in our biggest hits.", "sources": ["S073", "S074"]},
+    {"line": "Here are three up close.", "sources": [], "bridge": true}
+   ],
+   "on_screen_text": [
+    {"text": "2 · The unanswered question", "sources": ["S074", "S139"]},
+    {"text": "1 The sudden twist · 2 The unanswered question · 3 Half a secret · 4 Life or death · 5 The emotional ending · 6 The teased reveal · 7 One problem solved, a new one opens · 8 The dilemma · 9 The refusal · 10 The hidden card", "sources": ["S074"]}
+   ],
+   "visual_notes": "The Signed & Bound quote card shrinks into tile 2 of the 5 by 2 grid from scene 2, now labelled with all ten names and small icons. On 'three up close', tiles 3, 8 and 9 lift forward in the accent colour; the others dim.",
+   "bgm": "Steady bed continues.",
+   "sfx": ["Soft paper slide as the grid reassembles."]
+  },
+  {
+   "scene": 7,
+   "name": "In depth 1 of 3: item 3, Half a secret (My Vampire System)",
+   "purpose": "example",
+   "vo": [
+    {"line": "Number three. Half a secret.", "sources": ["S074", "S144"]},
+    {"line": "The listener hears part of an answer, just enough to know it's big.", "sources": ["S145"]},
+    {"line": "In My Vampire System, a Pocket FM fantasy show, Quinn hears one message just before he passes out.", "sources": ["S146", "S151", "S154", "S073"]},
+    {"line": "\"Congratulations you have been granted the Va....\"", "sources": ["S152", "S154"]},
+    {"line": "Even if you guess it, you want to hear what it means for Quinn.", "sources": ["S156", "S157"]}
+   ],
+   "on_screen_text": [
+    {"text": "3 · Half a secret", "sources": ["S074", "S144"]},
+    {"text": "Part of an answer, just enough to know it's big", "sources": ["S145"]},
+    {"text": "<Congratulations you have been granted the Va....> MY VAMPIRE SYSTEM · EPISODE 1 · FANTASY", "sources": ["S152", "S154"]},
+    {"text": "One missing word carries the episode", "sources": ["S155"]}
+   ],
+   "visual_notes": "Item card template: dark textured background, big number 3, item name, tiny icon of a page torn in half; progress indicator '3/10' in the corner. Show title card with name and genre. Flat illustration of a young man slumping as his vision blurs at the edges. Quote card styled as a glowing system message that types out and cuts off mid-word, the rest fading to black.",
+   "bgm": "Steady bed; ducked fully under the quoted message.",
+   "sfx": ["Item-card entrance whoosh (the same sound for every item card)."]
+  },
+  {
+   "scene": 8,
+   "name": "In depth 2 of 3: item 8, The dilemma (Insta Empire)",
+   "purpose": "example",
+   "vo": [
+    {"line": "Number eight. The dilemma.", "sources": ["S074", "S243"]},
+    {"line": "The lead must choose between two bad options, and the episode ends before they choose.", "sources": ["S244"]},
+    {"line": "In Insta Empire, a Pocket FM drama show, Lily's company is millions short.", "sources": ["S245", "S255", "S073"]},
+    {"line": "Say no, her company falls. Say yes, she takes a deal that already humiliated her family.", "sources": ["S256", "S257"]},
+    {"line": "\"What choice did Lily have?\"", "sources": ["S254", "S255"]}
+   ],
+   "on_screen_text": [
+    {"text": "8 · The dilemma", "sources": ["S074", "S243"]},
+    {"text": "Two bad options. Cut before the choice.", "sources": ["S244"]},
+    {"text": "Both choices cost her", "sources": ["S258"]},
+    {"text": "What choice did Lily have? INSTA EMPIRE · EPISODE 8 · DRAMA", "sources": ["S254", "S255"]}
+   ],
+   "visual_notes": "Same item card template, number 8, icon of a fork in a path with both branches marked X; progress '8/10'. Show title card with name and genre. Two boxes and an arrow diagram: a generic businesswoman figure at a fork; 'No' leads to a falling office-building icon, 'Yes' leads to a deal folder stamped with a frown. She stays frozen at the fork as the quote card lands.",
+   "bgm": "Steady bed, slightly tenser; ducked fully under the quoted line.",
+   "sfx": ["Item-card entrance whoosh (same sound)."]
+  },
+  {
+   "scene": 9,
+   "name": "In depth 3 of 3: item 9, The refusal (The Alpha's Bride)",
+   "purpose": "example",
+   "vo": [
+    {"line": "Number nine. The refusal.", "sources": ["S074", "S261"]},
+    {"line": "The lead flatly refuses the very thing the show promises.", "sources": ["S262"]},
+    {"line": "In The Alpha's Bride, a Pocket FM romantasy show, the Elders want Damon married.", "sources": ["S263", "S270", "S073"]},
+    {"line": "\"Watch me,\" Damon spat.", "sources": ["S269", "S270"]},
+    {"line": "The show is called The Alpha's Bride, and its hero just refused to take one.", "sources": ["S273"]},
+    {"line": "So how does he end up married?", "sources": ["S274"]}
+   ],
+   "on_screen_text": [
+    {"text": "9 · The refusal", "sources": ["S074", "S261"]},
+    {"text": "Refuse what the show promises", "sources": ["S262"]},
+    {"text": "\"Watch me,\" Damon spat. THE ALPHA'S BRIDE · EPISODE 1 · ROMANTASY", "sources": ["S269", "S270"]},
+    {"text": "How does he end up married?", "sources": ["S274"]}
+   ],
+   "visual_notes": "Same item card template, number 9, icon of a hand raised in a stop gesture; progress '9/10'. Show title card with name and genre. Flat illustration: a row of robed elder silhouettes facing a lone figure with a wolf-shaped shadow. Quote card. Then the show-name title card returns and the word 'Bride' gets an accent-colour strike-through; a question-mark bubble rises on the last line.",
+   "bgm": "Steady bed; ducked fully under the quoted line; small lift on the strike-through.",
+   "sfx": ["Item-card entrance whoosh (same sound)."]
+  },
+  {
+   "scene": 10,
+   "name": "Fast recap of the other seven: 1, 2, 4, 5, 6, 7, 10 (items 3, 8, 9 were covered in depth)",
+   "purpose": "point",
+   "vo": [
+    {"line": "The other seven, fast.", "sources": ["S074"]},
+    {"line": "The sudden twist: a new fact turns everything upside down.", "sources": ["S117", "S118"]},
+    {"line": "The unanswered question: the episode ends before the answer.", "sources": ["S139", "S140"]},
+    {"line": "Life or death: someone left in real danger.", "sources": ["S159", "S160"]},
+    {"line": "The emotional ending: a feeling at its peak.", "sources": ["S182", "S183"]},
+    {"line": "The teased reveal: something hinted at, then held back.", "sources": ["S206", "S207"]},
+    {"line": "One problem solved, a new one opens, in the same breath.", "sources": ["S224", "S225"]},
+    {"line": "And the hidden card: the underdog lead decides to use secret power.", "sources": ["S279", "S280", "S281"]}
+   ],
+   "on_screen_text": [
+    {"text": "1 · The sudden twist · a new fact flips everything", "sources": ["S117", "S118"]},
+    {"text": "2 · The unanswered question · ends before the answer", "sources": ["S139", "S140"]},
+    {"text": "4 · Life or death · someone in real danger", "sources": ["S159", "S160"]},
+    {"text": "5 · The emotional ending · a feeling at its peak", "sources": ["S182", "S183"]},
+    {"text": "6 · The teased reveal · hinted, then held back", "sources": ["S206", "S207"]},
+    {"text": "7 · One problem solved, a new one opens · in the same breath", "sources": ["S224", "S225"]},
+    {"text": "10 · The hidden card · the lead everyone looks down on holds real power", "sources": ["S279", "S280"]}
+   ],
+   "visual_notes": "The 5 by 2 grid fills the frame; tiles 3, 8 and 9 are already ticked. Each remaining tile lights up in the accent colour and flips to show its short phrase as it is named, about 3-4 s each: 1 arrow flipping a box, 2 empty reply bubble, 4 heartbeat line, 5 feeling meter at its top mark, 6 curtain held half closed, 7 one box ticked and a bigger box opening, 10 playing card held face down. The grid itself carries the pace.",
+   "bgm": "Steady bed with a slightly quicker pulse for the run-through.",
+   "sfx": ["One soft paper slide as the grid comes to full frame (no sound per tile)."]
+  },
+  {
+   "scene": 11,
+   "name": "Rotate your endings, and never close the night",
+   "purpose": "point",
+   "vo": [
+    {"line": "Rotate your endings.", "sources": ["S009", "S321"]},
+    {"line": "Ten life-or-death endings in a row, and listeners stop believing anyone is in danger.", "sources": ["S320"]},
+    {"line": "And never close the night with someone going to sleep.", "sources": ["S009", "S308", "S309"]}
+   ],
+   "on_screen_text": [
+    {"text": "Rotate your endings", "sources": ["S009", "S321"]},
+    {"text": "A quiet ending is fine, if something is still open", "sources": ["S322"]},
+    {"text": "Don't close the night", "sources": ["S308"]}
+   ],
+   "visual_notes": "The ten item icons form a wheel that turns one notch at a time. A row of ten identical heartbeat icons fades to gray. Subtitle card on the quiet-ending note. Last shot: a flat illustration of a character climbing into bed with lights going out, and an accent-colour cross stamped over it.",
+   "bgm": "Steady bed, no change.",
+   "sfx": []
+  },
+  {
+   "scene": 12,
+   "name": "Recap: the four steps and the ten-ending grid",
+   "purpose": "recap",
+   "vo": [
+    {"line": "So: name the question. Let something change. Cut before anyone answers. Start the next episode on the answer.", "sources": ["S046"]},
+    {"line": "Then pick from the ten, and rotate.", "sources": ["S074", "S321"]}
+   ],
+   "on_screen_text": [
+    {"text": "1 Name the question", "sources": ["S046"]},
+    {"text": "2 Let something change", "sources": ["S046"]},
+    {"text": "3 Cut before anyone answers", "sources": ["S046"]},
+    {"text": "4 Start the next episode on the answer", "sources": ["S046"]},
+    {"text": "10 endings · rotate them", "sources": ["S074", "S321"]}
+   ],
+   "visual_notes": "One screen: the four step cards in a row across the top, each lighting as it is named; the 5 by 2 grid of ten ending cards below, all lit together on the last line.",
+   "bgm": "Bed changes once here: a brighter variation of the same theme that runs to the end.",
+   "sfx": ["Soft paper slide as the full recap screen assembles."]
+  },
+  {
+   "scene": 13,
+   "name": "Call to action: try it on your next episode in Sherpa",
+   "purpose": "cta",
+   "vo": [
+    {"line": "Try it on your next episode.", "sources": ["S326"]},
+    {"line": "Find the question, find the line where the answer lands, and cut just before it.", "sources": ["S327"]},
+    {"line": "Open your draft in Sherpa, and pick an ending type.", "sources": ["S328", "S329"]}
+   ],
+   "on_screen_text": [
+    {"text": "Try it on your next episode", "sources": ["S326"]},
+    {"text": "Find the question. Cut just before the answer.", "sources": ["S327"]},
+    {"text": "Open your draft in Sherpa", "sources": ["S328"]},
+    {"text": "Pick an ending type", "sources": ["S329"]}
+   ],
+   "visual_notes": "Flat illustration of a writer at a laptop; a script page scrolls, a highlighter marks one line, and scissors snip just above the next line. Then two clean UI-style buttons appear side by side in the accent colour, labelled exactly 'Open your draft in Sherpa' and 'Pick an ending type'; a cursor presses the first. Generic simplified mock-up only, no invented screens or features. Fade to black.",
+   "bgm": "Bright bed resolves on a final chord and fades with the picture.",
+   "sfx": ["Soft UI click as the cursor presses 'Open your draft in Sherpa'."]
+  }
+ ]
+}

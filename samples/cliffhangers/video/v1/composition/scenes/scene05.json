@@ -1,0 +1,103 @@
+{
+ "scene": 5,
+ "name": "2/10 The unanswered question",
+ "transition_in": {
+  "type": "push-left",
+  "duration_s": 0.4,
+  "note": "Item-card entrance."
+ },
+ "shots": [
+  {
+   "start_s": 0.0,
+   "end_s": 4.906,
+   "visual": "Item card (template): numeral '2', icon of a speech bubble with a question mark beside an empty reply bubble.",
+   "layout": "Item card template, with the progress tag top-right.",
+   "motion": "Template entrance at 43.5 s. The empty reply bubble in the icon blinks its outline twice (45.0 s and 45.6 s).",
+   "on_screen_text": [
+    {
+     "text": "2 · The unanswered question",
+     "in_s": 0.146,
+     "out_s": 4.906,
+     "style": "Item name: Bebas Neue 110px, paper colour, with the numeral '2' as a 280px accent glyph"
+    },
+    {
+     "text": "2/10",
+     "in_s": 0.146,
+     "out_s": 4.906,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 4.906,
+   "end_s": 8.676,
+   "visual": "Diagram on paper: a flat figure on the left with a large speech bubble holding an accent question mark. On the right is an empty reply bubble outline with a blinking text cursor. Beneath runs a thin episode progress bar that fills to its end while the reply stays empty.",
+   "layout": "Figure and question bubble in the left 45%, reply bubble in the right 40%, both at 45% height. Progress bar full width from x 160 to x 1760 at 85% height. Progress tag top-right.",
+   "motion": "Question bubble pops in at 47.7 s (scale 0.8 to 1.0, 0.2 s). Cursor blinks every 0.5 s. Progress bar fills from 47.8 to 50.4 s and hits a small end notch at 50.4 s ('ends before the answer'). The reply bubble stays empty.",
+   "on_screen_text": [
+    {
+     "text": "2/10",
+     "in_s": 4.906,
+     "out_s": 8.676,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 8.676,
+   "end_s": 13.648,
+   "visual": "Callback to the hook illustration (same assets): the bride's outstretched hand in the foreground and the tall suited uncle on the right, with an empty speech bubble above him and a blinking cursor inside it.",
+   "layout": "Hand enters from the lower left, uncle in the right third, empty bubble above his head at 25% height. Text centred along the bottom 20%. Progress tag top-right.",
+   "motion": "Hard cut. Slow push from 1.0 to 1.06x toward the empty bubble. Cursor blinks every 0.5 s for the whole shot. Text fades up at 52.3 s.",
+   "on_screen_text": [
+    {
+     "text": "Waiting for one word",
+     "in_s": 9.456,
+     "out_s": 13.646,
+     "style": "H2 Bebas Neue 72px, charcoal on paper"
+    },
+    {
+     "text": "2/10",
+     "in_s": 8.676,
+     "out_s": 13.646,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  }
+ ],
+ "vo": [
+  {
+   "line": "Two. The unanswered question.",
+   "start_s": 0.25,
+   "end_s": 2.842
+  },
+  {
+   "line": "Someone asks a question that matters, and the episode ends before the answer.",
+   "start_s": 3.092,
+   "end_s": 7.82
+  },
+  {
+   "line": "That's Hazel's proposal. The listener is waiting for one word from Landon.",
+   "start_s": 8.07,
+   "end_s": 13.398
+  }
+ ],
+ "bgm": [
+  {
+   "at_s": -0.004,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Steady bed."
+  }
+ ],
+ "sfx": [
+  {
+   "at_s": -0.004,
+   "sound": "ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms (same file as item 1)",
+   "level_db": -18
+  }
+ ],
+ "duration_s": 13.648,
+ "start_s_abs": 43.484,
+ "end_s_abs": 57.132
+}

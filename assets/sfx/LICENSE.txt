@@ -1,0 +1,2 @@
+These sound effects were synthesized by scripts/stage2/sfx.py for this project (numpy, fixed seeds).
+No third-party audio is used. Dedicated to the public domain under CC0 1.0.

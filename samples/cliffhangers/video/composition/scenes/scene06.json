@@ -1,0 +1,200 @@
+{
+ "scene": 6,
+ "name": "Bridge: one kind of ending, ten in the hits, three up close",
+ "transition_in": {
+  "type": "match-cut",
+  "duration_s": 0.4,
+  "note": "The shrinking frame from scene 5 becomes a thumbnail (bubble still visible) that lands in tile 2 of the grid."
+ },
+ "shots": [
+  {
+   "start_s": 0.0,
+   "end_s": 3.71,
+   "visual": "The 5 by 2 grid (template) on charcoal, dim state. The thumbnail from scene 5 flies into tile 2 and cross-fades into its icon (speech bubble with '?' beside an empty reply bubble); tile 2 lights.",
+   "layout": "Grid centred at y 300-772. Text centred above the grid at y 150.",
+   "motion": "Thumbnail flies into tile 2 over 0.4 s at scene start (ease-in-out) and cross-fades into the icon; the other tiles fade up dim around it, 0.04 s stagger. Text fades up at its in-time. Tile 2 goes lit on 'the unanswered question' (≈90.7 s).",
+   "on_screen_text": [
+    {
+     "text": "2 · The unanswered question",
+     "in_s": 0.57,
+     "out_s": 3.71,
+     "style": "H2 Bebas Neue 72px, paper colour, '2' in accent"
+    }
+   ]
+  },
+  {
+   "start_s": 3.71,
+   "end_s": 6.08,
+   "visual": "Same grid, all ten tiles now showing their names under their icons; tile 2 settles to done state (accent outline and tick).",
+   "layout": "Grid centred at y 300-772, names on each tile's lower edge. No other text.",
+   "motion": "Hard cut. Name labels flip on in reading order from 'Ten kinds' (92.15 s), 0.05 s stagger. Grid drifts 1.0 to 1.03x.",
+   "on_screen_text": [
+    {
+     "text": "1 · The sudden twist",
+     "in_s": 3.96,
+     "out_s": 6.08,
+     "style": "Tile name: Bebas Neue 36px, paper colour"
+    },
+    {
+     "text": "2 · The unanswered question",
+     "in_s": 3.96,
+     "out_s": 6.08,
+     "style": "Tile name: Bebas Neue 36px, paper colour"
+    },
+    {
+     "text": "3 · Half a secret",
+     "in_s": 3.96,
+     "out_s": 6.08,
+     "style": "Tile name: Bebas Neue 36px, paper colour"
+    },
+    {
+     "text": "4 · Life or death",
+     "in_s": 3.96,
+     "out_s": 6.08,
+     "style": "Tile name: Bebas Neue 36px, paper colour"
+    },
+    {
+     "text": "5 · The emotional ending",
+     "in_s": 3.96,
+     "out_s": 6.08,
+     "style": "Tile name: Bebas Neue 36px, paper colour"
+    },
+    {
+     "text": "6 · The teased reveal",
+     "in_s": 3.96,
+     "out_s": 6.08,
+     "style": "Tile name: Bebas Neue 36px, paper colour"
+    },
+    {
+     "text": "7 · One problem solved, a new one opens",
+     "in_s": 3.96,
+     "out_s": 6.08,
+     "style": "Tile name: Bebas Neue 30px (two lines), paper colour"
+    },
+    {
+     "text": "8 · The dilemma",
+     "in_s": 3.96,
+     "out_s": 6.08,
+     "style": "Tile name: Bebas Neue 36px, paper colour"
+    },
+    {
+     "text": "9 · The refusal",
+     "in_s": 3.96,
+     "out_s": 6.08,
+     "style": "Tile name: Bebas Neue 36px, paper colour"
+    },
+    {
+     "text": "10 · The hidden card",
+     "in_s": 3.96,
+     "out_s": 6.08,
+     "style": "Tile name: Bebas Neue 36px, paper colour"
+    }
+   ]
+  },
+  {
+   "start_s": 6.08,
+   "end_s": 9.016,
+   "visual": "Same grid with names. Tiles 3, 8 and 9 lift forward in the accent colour; the other seven dim to 35% (names still legible).",
+   "layout": "Grid centred at y 300-772; lifted tiles scaled 1.12x in place.",
+   "motion": "Hard cut to a slight push (1.03 to 1.06x). On 'three up close' (≈96.8 s) tiles 3, 8, 9 go lit and scale to 1.12x with a 0.1 s stagger; the others dim over 0.3 s. In the last 0.3 s the camera starts zooming into tile 3 (carried into scene 7).",
+   "on_screen_text": [
+    {
+     "text": "1 · The sudden twist",
+     "in_s": 6.08,
+     "out_s": 9.02,
+     "style": "Tile name: Bebas Neue 36px, paper colour (dimmed from 96.8 s)"
+    },
+    {
+     "text": "2 · The unanswered question",
+     "in_s": 6.08,
+     "out_s": 9.02,
+     "style": "Tile name: Bebas Neue 36px, paper colour (dimmed from 96.8 s)"
+    },
+    {
+     "text": "3 · Half a secret",
+     "in_s": 6.08,
+     "out_s": 9.02,
+     "style": "Tile name: Bebas Neue 36px, paper colour on accent from 96.8 s"
+    },
+    {
+     "text": "4 · Life or death",
+     "in_s": 6.08,
+     "out_s": 9.02,
+     "style": "Tile name: Bebas Neue 36px, paper colour (dimmed from 96.8 s)"
+    },
+    {
+     "text": "5 · The emotional ending",
+     "in_s": 6.08,
+     "out_s": 9.02,
+     "style": "Tile name: Bebas Neue 36px, paper colour (dimmed from 96.8 s)"
+    },
+    {
+     "text": "6 · The teased reveal",
+     "in_s": 6.08,
+     "out_s": 9.02,
+     "style": "Tile name: Bebas Neue 36px, paper colour (dimmed from 96.8 s)"
+    },
+    {
+     "text": "7 · One problem solved, a new one opens",
+     "in_s": 6.08,
+     "out_s": 9.02,
+     "style": "Tile name: Bebas Neue 30px (two lines), paper colour (dimmed from 96.8 s)"
+    },
+    {
+     "text": "8 · The dilemma",
+     "in_s": 6.08,
+     "out_s": 9.02,
+     "style": "Tile name: Bebas Neue 36px, paper colour on accent from 96.8 s"
+    },
+    {
+     "text": "9 · The refusal",
+     "in_s": 6.08,
+     "out_s": 9.02,
+     "style": "Tile name: Bebas Neue 36px, paper colour on accent from 96.8 s"
+    },
+    {
+     "text": "10 · The hidden card",
+     "in_s": 6.08,
+     "out_s": 9.02,
+     "style": "Tile name: Bebas Neue 36px, paper colour (dimmed from 96.8 s)"
+    }
+   ]
+  }
+ ],
+ "vo": [
+  {
+   "line": "That's one kind of ending: the unanswered question.",
+   "start_s": 0.25,
+   "end_s": 3.706
+  },
+  {
+   "line": "Ten kinds keep turning up in our biggest hits.",
+   "start_s": 3.956,
+   "end_s": 6.644
+  },
+  {
+   "line": "Here are three up close.",
+   "start_s": 6.894,
+   "end_s": 8.766
+  }
+ ],
+ "bgm": [
+  {
+   "at_s": 0.0,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Steady pulse bed."
+  }
+ ],
+ "sfx": [
+  {
+   "at_s": 0.15,
+   "sound": "Soft paper-slide whoosh, dry, 400 ms (same file as the scene 2 grid)",
+   "level_db": -20,
+   "note": "As the grid reassembles around the incoming thumbnail."
+  }
+ ],
+ "duration_s": 9.016,
+ "start_s_abs": 87.65,
+ "end_s_abs": 96.666
+}

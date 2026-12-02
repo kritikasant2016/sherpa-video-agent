@@ -1,0 +1,13 @@
+{
+  "name": "sherpa-video-agent",
+  "private": true,
+  "description": "Stage 2 render toolchain (HyperFrames) for the Sherpa video agent",
+  "license": "UNLICENSED",
+  "engines": { "node": ">=22.19.0" },
+  "scripts": {
+    "hf": "hyperframes"
+  },
+  "devDependencies": {
+    "hyperframes": "0.10.7"
+  }
+}

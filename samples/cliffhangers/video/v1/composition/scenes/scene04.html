@@ -1,0 +1,163 @@
+<template>
+  <!-- Scene 4 · 1/10 The sudden twist (27.220–43.484 s abs, 16.264 s local).
+       ITEM-CARD TEMPLATE (reuse for items 2-10): numeral right-aligned in the left third (280px accent),
+       "·" at x662, icon 200px above the name at x760 (top 290), name 110px at x760 (top 510, ~52% height),
+       optional subtitle Inter 44px stone at x760 (top 640), progress tag top-right (stone on dark pill).
+       Entrance: numeral slides in from the left, title blurs in, icon pops, all at the name's in_s. -->
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #s04-stage { position: absolute; inset: 0; background: var(--charcoal); }
+    #s04-stage .shot { position: absolute; inset: 0; opacity: 0; }
+
+    /* ---- item card template ---- */
+    #s04-stage .ic-title { position: absolute; inset: 0; z-index: 2; }
+    #s04-stage .ic-num { position: absolute; left: 0; top: 398px; width: 610px; text-align: right; font-size: 280px; }
+    #s04-stage .ic-dot { position: absolute; left: 662px; top: 510px; font-family: var(--display); font-size: 110px; line-height: .92; color: var(--paper); }
+    #s04-stage .ic-name { position: absolute; left: 760px; top: 510px; width: 1090px; font-size: 110px; text-transform: none; }
+    #s04-stage .ic-icon { position: absolute; left: 760px; top: 290px; width: 200px; height: 200px; z-index: 2; }
+    #s04-stage .ic-sub { position: absolute; left: 764px; top: 640px; font-family: var(--body); font-weight: 500; font-size: 44px;
+      line-height: 1.2; color: var(--stone); z-index: 2; }
+    #s04-prog { font-size: 32px; color: var(--stone); background: rgba(30,27,26,.85); z-index: 6; }
+
+    /* ---- shot 2: courtyard ---- */
+    #s04-court { position: absolute; inset: 0; transform-origin: 50% 60%; }
+    #s04-floor { position: absolute; left: 0; right: 0; top: 860px; bottom: 0; background: #E3D7C3; }
+    #s04-cols { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    #s04-jacob { position: absolute; left: 380px; top: 270px; width: 300px; height: 600px; }
+    #s04-elder { position: absolute; left: 1240px; top: 270px; width: 300px; height: 600px; }
+    #s04-bigbox { position: absolute; left: 860px; top: 90px; width: 200px; height: 200px; }
+
+    /* ---- shots 3-4: quote card ---- */
+    #s04-qwrap, #s04-crop { position: absolute; inset: 0; transform-origin: 50% 50%; }
+    #s04-clause { position: relative; }
+    #s04-clause-hi { position: absolute; left: 0; top: 0; width: 100%; color: var(--accent); }
+  </style>
+
+  <div id="root" data-composition-id="s04" data-width="1920" data-height="1080">
+    <div id="s04-stage">
+
+      <!-- SHOT 1 · 0.000–4.930 · item card -->
+      <div id="s04-shot1" class="shot sk-charcoal sk-grain">
+        <svg id="s04-icon" class="sk-icon accent ic-icon" viewBox="0 0 100 100">
+          <g id="s04-icon-box"><rect x="30" y="44" width="40" height="40" rx="3"/><path d="M44 44 V38 H56 V44"/><path d="M30 56 H70"/></g>
+          <path d="M22 34 A30 30 0 0 1 74 22"/><path d="M66 12 L76 22 L64 30"/>
+        </svg>
+        <div id="s04-title" class="ic-title">
+          <div id="s04-num" class="sk-item-num ic-num">1</div>
+          <div id="s04-dot" class="ic-dot">·</div>
+          <div id="s04-name" class="sk-item-name ic-name">The sudden twist</div>
+        </div>
+        <div id="s04-sub" class="ic-sub">A new fact flips everything</div>
+      </div>
+
+      <!-- SHOT 2 · 4.930–9.030 · courtyard -->
+      <div id="s04-shot2" class="shot sk-paper sk-grain">
+        <div id="s04-court">
+          <div id="s04-floor"></div>
+          <svg id="s04-cols" viewBox="0 0 1920 1080">
+            <g fill="#C9B89E">
+              <rect x="0" y="250" width="1920" height="34"/>
+              <rect x="110" y="284" width="64" height="576"/><rect x="330" y="284" width="64" height="576" opacity=".6"/>
+              <rect x="1526" y="284" width="64" height="576" opacity=".6"/><rect x="1746" y="284" width="64" height="576"/>
+            </g>
+            <path d="M700 860 V560 A260 260 0 0 1 1220 560 V860" fill="none" stroke="#C9B89E" stroke-width="26" opacity=".7"/>
+          </svg>
+          <!-- Jacob: generic young man with a backpack, facing right -->
+          <svg id="s04-jacob" class="sk-figure" viewBox="0 0 100 200">
+            <rect x="8" y="70" width="26" height="62" rx="9" fill="#8C8279"/>
+            <g style="color:#4F6D8A"><use href="assets/kit/icons.svg#fig-person"/></g>
+            <path d="M30 68 L40 120" stroke="#8C8279" stroke-width="5" stroke-linecap="round"/>
+          </svg>
+          <!-- elder in a robe, one arm raises toward Jacob -->
+          <svg id="s04-elder" class="sk-figure" viewBox="0 0 100 200">
+            <circle cx="50" cy="28" r="18" fill="#C9A88E"/>
+            <path d="M34 34 Q50 70 66 34 Q60 56 50 60 Q40 56 34 34 Z" fill="#F2EBDD"/>
+            <path d="M24 60 Q50 46 76 60 L92 198 H8 Z" fill="#8C8279"/>
+            <path d="M44 56 L50 198 L56 56" fill="#1E1B1A" opacity=".25"/>
+            <g id="s04-elder-arm"><rect x="20" y="62" width="15" height="66" rx="7" fill="#8C8279" stroke="#1E1B1A" stroke-opacity=".25" stroke-width="2"/><circle cx="27.5" cy="130" r="8" fill="#C9A88E"/></g>
+          </svg>
+          <svg id="s04-bigbox" class="sk-icon accent" viewBox="0 0 100 100">
+            <g id="s04-bigbox-g"><rect x="20" y="20" width="60" height="60" rx="4"/><path d="M40 20 V12 H60 V20"/><path d="M20 38 H80"/></g>
+          </svg>
+        </div>
+        <div id="s04-lt" class="sk-lower-third">MY DRAGON PRINCESS · EP 9 · FANTASY</div>
+      </div>
+
+      <!-- SHOT 3 · 9.030–13.310 · quote card -->
+      <div id="s04-shot3" class="shot sk-charcoal sk-grain">
+        <div id="s04-qwrap">
+          <div id="s04-qcard" class="sk-quote">
+            <div id="s04-q3-text" class="sk-quote-text">"From now on, you are not only a student of the university but also the dragon king's son-in-law."</div>
+            <div class="sk-quote-rule"></div>
+            <div id="s04-q3-attr" class="sk-quote-attr">MY DRAGON PRINCESS · EP 9 · FANTASY</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SHOT 4 · 13.310–16.264 · emphasis crop -->
+      <div id="s04-shot4" class="shot sk-charcoal sk-grain">
+        <div id="s04-crop">
+          <div class="sk-quote">
+            <div id="s04-clause" data-layout-allow-overlap>
+              <div id="s04-clause-base" class="sk-quote-text">but also the dragon king's son-in-law."</div>
+              <div id="s04-clause-hi" class="sk-quote-text" aria-hidden="true">but also the dragon king's son-in-law."</div>
+            </div>
+            <div class="sk-quote-rule"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- persistent progress tag -->
+      <div id="s04-prog" class="sk-progress">1/10</div>
+
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const $ = (id) => document.getElementById(id);
+      const tl = gsap.timeline({ paused: true });
+      const S2 = 4.93, S3 = 9.03, S4 = 13.31, END = 16.264;
+
+      SK.transitionIn(tl, $("s04-stage"), "push-left", 0.4);
+
+      SK.shotWindow(tl, $("s04-shot1"), 0, S2);
+      SK.shotWindow(tl, $("s04-shot2"), S2, S3);
+      SK.shotWindow(tl, $("s04-shot3"), S3, S4);
+      SK.shotWindow(tl, $("s04-shot4"), S4, END + 0.4); // last shot holds under the next scene's push
+
+      // progress tag (persists across shots)
+      SK.fadeIn(tl, $("s04-prog"), 0.15, 0.25);
+
+      // ---- shot 1: item-card entrance (template)
+      const IN = 0.15;
+      SK.textWindow(tl, $("s04-title"), IN, S2);
+      SK.slideIn(tl, $("s04-num"), IN, "left", 0.4, 80);
+      SK.pop(tl, $("s04-icon"), IN + 0.15, 0.3, 0.6);
+      // box in the icon flips 180deg once
+      tl.fromTo($("s04-icon-box"), { rotation: 0, svgOrigin: "50 64" }, { rotation: 180, svgOrigin: "50 64", duration: 0.4, ease: "power2.inOut" }, 1.3);
+      // subtitle fades up
+      SK.slideUp(tl, $("s04-sub"), 2.88, 0.25, 30);
+      SK.fadeOut(tl, $("s04-sub"), S2 - 0.18 - 1 / 30, 0.18);
+
+      // ---- shot 2: slow push, elder raises a hand, big box flips, lower third
+      SK.push(tl, $("s04-court"), S2, S3 - S2, 1.0, 1.05);
+      tl.fromTo($("s04-elder-arm"), { rotation: 0, svgOrigin: "27.5 66" }, { rotation: 140, svgOrigin: "27.5 66", duration: 0.4, ease: "power2.out" }, 6.24);
+      tl.fromTo($("s04-bigbox-g"), { rotation: 0, svgOrigin: "50 50" }, { rotation: 180, svgOrigin: "50 50", duration: 0.4, ease: "power2.inOut" }, 8.04);
+      SK.slideIn(tl, $("s04-lt"), 6.94, "left", 0.3, 60);
+      SK.fadeOut(tl, $("s04-lt"), S3 - 0.18 - 1 / 30, 0.18);
+
+      // ---- shot 3: card snaps on, quote appears all at once, slow drift
+      SK.snapOn(tl, $("s04-qcard"), S3);
+      SK.snapOn(tl, $("s04-q3-text"), 9.13);
+      SK.snapOn(tl, $("s04-q3-attr"), 9.13);
+      SK.push(tl, $("s04-qwrap"), S3, S4 - S3, 1.0, 1.02);
+
+      // ---- shot 4: crop at 1.25x pushing to 1.3x, clause wipes charcoal -> accent left to right
+      SK.push(tl, $("s04-crop"), S4, END - S4, 1.25, 1.3);
+      tl.fromTo($("s04-clause-hi"), { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.6, ease: "power1.inOut" }, 13.73);
+
+      window.__timelines["s04"] = tl;
+    })();
+  </script>
+</template>

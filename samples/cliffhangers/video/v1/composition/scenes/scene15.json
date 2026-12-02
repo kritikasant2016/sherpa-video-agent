@@ -1,0 +1,145 @@
+{
+ "scene": 15,
+ "name": "Recap: all ten endings",
+ "transition_in": {
+  "type": "wipe",
+  "duration_s": 0.4,
+  "note": "Left-to-right wipe with a 6px accent leading edge."
+ },
+ "shots": [
+  {
+   "start_s": 0.0,
+   "end_s": 6.894,
+   "visual": "The recap grid: the same 5 by 2 grid of ten item cards from the promise (numeral plus icon on charcoal tiles). The top-row cards (1-5) show their names. The bottom-row cards (6-10) show only numeral and icon for now. Each card highlights in accent as its name is spoken.",
+   "layout": "Grid centred, cards 340x250 with 28px gutters. Names in the lower third of each card. Static frame at 1.0x.",
+   "motion": "Cards slide up 40px and fade in, staggered 0.04 s, from 212.2 to 212.7 s. Highlights (card fill turns accent, text turns paper, scale 1.06x for 0.5 s, then settles to an accent outline): card 1 at 212.45 s, 2 at 212.85 s, 3 at 213.25 s, 4 at 214.45 s, 5 at 215.65 s.",
+   "on_screen_text": [
+    {
+     "text": "The sudden twist",
+     "in_s": 0.334,
+     "out_s": 6.894,
+     "style": "Card name: Bebas Neue 40px, paper colour (charcoal on accent while highlighted)"
+    },
+    {
+     "text": "The unanswered question",
+     "in_s": 0.334,
+     "out_s": 6.894,
+     "style": "Card name: Bebas Neue 40px, paper colour"
+    },
+    {
+     "text": "Half a secret",
+     "in_s": 0.334,
+     "out_s": 6.894,
+     "style": "Card name: Bebas Neue 40px, paper colour"
+    },
+    {
+     "text": "Life or death",
+     "in_s": 0.334,
+     "out_s": 6.894,
+     "style": "Card name: Bebas Neue 40px, paper colour"
+    },
+    {
+     "text": "The emotional ending",
+     "in_s": 0.334,
+     "out_s": 6.894,
+     "style": "Card name: Bebas Neue 40px, paper colour"
+    }
+   ]
+  },
+  {
+   "start_s": 6.894,
+   "end_s": 13.796,
+   "visual": "The same grid. The bottom-row names flip on, and cards 6-10 highlight in accent as they are spoken, until all ten cards carry an accent outline.",
+   "layout": "Grid centred, cards 340x250, the same positions as the previous shot.",
+   "motion": "Hard cut, with a slow push from 1.0 to 1.05x across the shot. Bottom-row name labels flip on at 216.7 s (0.05 s stagger). Highlights: card 6 at 216.7 s, 7 at 217.25 s, 8 at 219.25 s, 9 at 219.65 s, 10 at 220.05 s. At 220.9 s all ten outlines pulse once together.",
+   "on_screen_text": [
+    {
+     "text": "The sudden twist",
+     "in_s": 6.894,
+     "out_s": 13.794,
+     "style": "Card name: Bebas Neue 40px, paper colour"
+    },
+    {
+     "text": "The unanswered question",
+     "in_s": 6.894,
+     "out_s": 13.794,
+     "style": "Card name: Bebas Neue 40px, paper colour"
+    },
+    {
+     "text": "Half a secret",
+     "in_s": 6.894,
+     "out_s": 13.794,
+     "style": "Card name: Bebas Neue 40px, paper colour"
+    },
+    {
+     "text": "Life or death",
+     "in_s": 6.894,
+     "out_s": 13.794,
+     "style": "Card name: Bebas Neue 40px, paper colour"
+    },
+    {
+     "text": "The emotional ending",
+     "in_s": 6.894,
+     "out_s": 13.794,
+     "style": "Card name: Bebas Neue 40px, paper colour"
+    },
+    {
+     "text": "The teased reveal",
+     "in_s": 6.974,
+     "out_s": 13.794,
+     "style": "Card name: Bebas Neue 40px, paper colour (charcoal on accent while highlighted)"
+    },
+    {
+     "text": "One problem solved, a new one opens",
+     "in_s": 6.974,
+     "out_s": 13.794,
+     "style": "Card name: Bebas Neue 34px (two lines), paper colour"
+    },
+    {
+     "text": "The dilemma",
+     "in_s": 6.974,
+     "out_s": 13.794,
+     "style": "Card name: Bebas Neue 40px, paper colour"
+    },
+    {
+     "text": "The refusal",
+     "in_s": 6.974,
+     "out_s": 13.794,
+     "style": "Card name: Bebas Neue 40px, paper colour"
+    },
+    {
+     "text": "The hidden card",
+     "in_s": 6.974,
+     "out_s": 13.794,
+     "style": "Card name: Bebas Neue 40px, paper colour"
+    }
+   ]
+  }
+ ],
+ "vo": [
+  {
+   "line": "Twist. Question. Half a secret. Life or death. Emotional ending. Teased reveal. Problem solved, new one opens. Dilemma. Refusal. Hidden card.",
+   "start_s": 0.25,
+   "end_s": 13.546
+  }
+ ],
+ "bgm": [
+  {
+   "at_s": 0.004,
+   "action": "change",
+   "level_db": -24,
+   "note": "The single track change: cut on the wipe to the brighter variation of the same theme (glockenspiel plus lifted pad), which runs to the end."
+  }
+ ],
+ "sfx": [
+  {
+   "at_s": 0.104,
+   "sound": "Soft paper slide (a single longer slide, 500 ms, slightly brighter than the item whoosh)",
+   "level_db": -20,
+   "note": "As the full grid assembles."
+  }
+ ],
+ "duration_s": 13.796,
+ "start_s_abs": 211.296,
+ "end_s_abs": 225.092
+}

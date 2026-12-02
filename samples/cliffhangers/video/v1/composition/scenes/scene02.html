@@ -1,0 +1,113 @@
+<template>
+  <!-- Scene 2 · Promise: ten endings (10.264–16.582 s abs, 6.318 s local). Match cut from scene 1's play triangle. -->
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #s02-stage { position: absolute; inset: 0; background: var(--charcoal); }
+    #s02-stage .shot { position: absolute; inset: 0; opacity: 0; }
+
+    /* shot 1 text */
+    #s02-t1 { top: 736px; font-size: 84px; white-space: nowrap; }
+
+    /* shot 2: title + 5x2 grid (cards 300x220, 32px gutters, grid 1628x472 at x146 y390) */
+    #s02-t2 { top: 120px; white-space: nowrap; }
+    #s02-grid { position: absolute; left: 146px; top: 390px; width: 1628px; height: 472px; transform-origin: 50% 50%; }
+    #s02-stage .card { position: absolute; width: 300px; height: 220px; border-radius: 18px; background: #2B2725;
+      border: 2px solid rgba(140,130,121,.45); z-index: 2; }
+    #s02-stage .card .num { position: absolute; left: 22px; top: 16px; font-family: var(--display); font-size: 56px;
+      line-height: 1; color: var(--paper); }
+    #s02-stage .card .ico { position: absolute; left: 95px; top: 55px; width: 110px; height: 110px; }
+    #s02-stage .card .ico.sk-icon { stroke-width: 6; }
+
+    /* persistent danger tile: lives outside the shot layers so it can travel across the cut */
+    #s02-tile { position: absolute; left: 780px; top: 274px; width: 360px; height: 360px; border-radius: 36px;
+      background: #2B2725; border: 2px solid rgba(140,130,121,.45); opacity: 0; z-index: 3; }
+    #s02-tile-tri { position: absolute; left: 50%; top: 50%; width: 216px; height: 216px; margin: -108px 0 0 -108px; }
+
+    /* match-cut replica of scene 1's play triangle (64px at 928,508, rotated 90deg) */
+    #s02-play { position: absolute; left: 928px; top: 508px; width: 64px; height: 64px; z-index: 4; }
+  </style>
+
+  <div id="root" data-composition-id="s02" data-width="1920" data-height="1080">
+    <div id="s02-stage">
+
+      <!-- SHOT 1 · 0.000–3.536 -->
+      <div id="s02-shot1" class="shot sk-charcoal sk-grain">
+        <div id="s02-t1" class="sk-h1 sk-center">Danger is only one option</div>
+      </div>
+
+      <!-- SHOT 2 · 3.536–6.318 -->
+      <div id="s02-shot2" class="shot sk-charcoal sk-grain">
+        <div id="s02-t2" class="sk-h2 sk-center"><span class="sk-accent">10</span> endings from our biggest hits</div>
+        <div id="s02-grid">
+          <div id="s02-c1" class="card" style="left:0px;top:0px"><div class="num">1</div><svg class="sk-icon ico" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#flip-box"/></svg></div>
+          <div id="s02-c2" class="card" style="left:332px;top:0px"><div class="num">2</div><svg class="sk-icon ico" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#question-bubble"/></svg></div>
+          <div id="s02-c3" class="card" style="left:664px;top:0px"><div class="num">3</div><svg class="sk-icon ico" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#torn-page"/></svg></div>
+          <div id="s02-c4" class="card" style="left:996px;top:0px;opacity:0">
+            <div id="s02-c4-num" class="num">4</div>
+            <svg id="s02-c4-tri" class="ico" viewBox="0 0 100 100"><path d="M50 12 L92 86 H8 Z" fill="#E8472B"/><rect x="45" y="36" width="10" height="28" rx="5" fill="#F2EBDD"/><circle cx="50" cy="74" r="5.5" fill="#F2EBDD"/></svg>
+            <svg id="s02-c4-hb" class="sk-icon accent ico" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#heartbeat"/></svg>
+          </div>
+          <div id="s02-c5" class="card" style="left:1328px;top:0px"><div class="num">5</div><svg class="sk-icon ico" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#meter"/></svg></div>
+          <div id="s02-c6" class="card" style="left:0px;top:252px"><div class="num">6</div><svg class="sk-icon ico" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#curtain"/></svg></div>
+          <div id="s02-c7" class="card" style="left:332px;top:252px"><div class="num">7</div><svg class="sk-icon ico" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#tick-open-box"/></svg></div>
+          <div id="s02-c8" class="card" style="left:664px;top:252px"><div class="num">8</div><svg class="sk-icon ico" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#fork"/></svg></div>
+          <div id="s02-c9" class="card" style="left:996px;top:252px"><div class="num">9</div><svg class="sk-icon ico" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#hand-stop"/></svg></div>
+          <div id="s02-c10" class="card" style="left:1328px;top:252px"><div class="num">10</div><svg class="sk-icon ico" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#card-down"/></svg></div>
+        </div>
+      </div>
+
+      <!-- persistent: the danger tile (becomes card 4) and the match-cut triangle -->
+      <div id="s02-tile">
+        <svg id="s02-tile-tri" viewBox="0 0 100 100"><path d="M50 12 L92 86 H8 Z" fill="#E8472B"/><rect x="45" y="36" width="10" height="28" rx="5" fill="#F2EBDD"/><circle cx="50" cy="74" r="5.5" fill="#F2EBDD"/></svg>
+        <div id="s02-tile-num" style="position:absolute;left:22px;top:16px;font-family:var(--display);font-size:56px;line-height:1;color:var(--paper);opacity:0">4</div>
+      </div>
+      <svg id="s02-play" class="sk-icon accent" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#play"/></svg>
+
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const $ = (id) => document.getElementById(id);
+      const tl = gsap.timeline({ paused: true });
+      const S2 = 3.536, END = 6.318;
+
+      SK.transitionIn(tl, $("s02-stage"), "match-cut", 0.3);
+
+      SK.shotWindow(tl, $("s02-shot1"), 0, S2);
+      SK.shotWindow(tl, $("s02-shot2"), S2, END + 0.4); // last shot holds through the outgoing overlap
+
+      // match cut: scene 1's play triangle keeps rotating, grows and fills into the warning triangle (0-0.3 s)
+      tl.fromTo($("s02-play"), { rotation: 90, x: 0, y: 0, scale: 1, opacity: 1 },
+        { rotation: 270, x: 0, y: -86, scale: 3.4, duration: 0.3, ease: "power2.inOut" }, 0);
+      tl.fromTo($("s02-play"), { opacity: 1 }, { opacity: 0, duration: 0.1, ease: "power1.in", immediateRender: false }, 0.22);
+      tl.fromTo($("s02-tile"), { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.2, ease: "power3.out" }, 0.1);
+      tl.fromTo($("s02-tile-tri"), { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.15, ease: "power2.out" }, 0.15);
+
+      // shot 1 text: slides up 30px, 0.25 s
+      SK.slideUp(tl, $("s02-t1"), 0.246, 0.25, 30);
+      SK.fadeOut(tl, $("s02-t1"), S2 - 0.18 - 1 / 30, 0.18);
+
+      // tile shrinks toward slot 4 from 2.936 and lands at 3.736 (grid slot 4: x1142 y390, 300x220)
+      tl.fromTo($("s02-tile"), { left: 780, top: 274, width: 360, height: 360, borderRadius: 36 },
+        { left: 1142, top: 390, width: 300, height: 220, borderRadius: 18, duration: 0.8, ease: "power2.inOut" }, 2.936);
+      tl.fromTo($("s02-tile-tri"), { width: 216, height: 216, marginLeft: -108, marginTop: -108 },
+        { width: 110, height: 110, marginLeft: -55, marginTop: -55, duration: 0.8, ease: "power2.inOut" }, 2.936);
+      tl.fromTo($("s02-tile-num"), { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power1.out" }, 3.5);
+      // hand-off: the in-grid card 4 replaces the travelling tile (identical state), so the grid can drift
+      tl.set($("s02-c4"), { opacity: 1 }, 3.736);
+      tl.set($("s02-tile"), { opacity: 0 }, 3.736);
+      // card 4 icon cross-fades from warning triangle to heartbeat
+      tl.fromTo($("s02-c4-tri"), { opacity: 1 }, { opacity: 0, duration: 0.3, ease: "power1.inOut" }, 3.76);
+      tl.fromTo($("s02-c4-hb"), { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power1.inOut" }, 3.76);
+
+      // shot 2: title, then the other nine cards flip in, reading order, 0.08 s stagger
+      SK.textWindow(tl, $("s02-t2"), 3.586, 6.316);
+      SK.flipIn(tl, ["#s02-c1", "#s02-c2", "#s02-c3", "#s02-c5", "#s02-c6", "#s02-c7", "#s02-c8", "#s02-c9", "#s02-c10"].map((s) => document.querySelector(s)), 3.636, 0.25, 0.08);
+      // grid holds with a gentle drift
+      SK.push(tl, $("s02-grid"), 4.636, END - 4.636, 1.0, 1.03);
+
+      window.__timelines["s02"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,152 @@
+<template>
+  <!-- Scene 5 · 2/10 The unanswered question (43.484–57.132 s abs, 13.648 s local). Item-card template as scene 4. -->
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #s05-stage { position: absolute; inset: 0; background: var(--charcoal); }
+    #s05-stage .shot { position: absolute; inset: 0; opacity: 0; }
+
+    /* ---- item card template (same geometry as scene 4) ---- */
+    #s05-stage .ic-title { position: absolute; inset: 0; z-index: 2; }
+    #s05-stage .ic-num { position: absolute; left: 0; top: 398px; width: 610px; text-align: right; font-size: 280px; }
+    #s05-stage .ic-dot { position: absolute; left: 662px; top: 510px; font-family: var(--display); font-size: 110px; line-height: .92; color: var(--paper); }
+    #s05-stage .ic-name { position: absolute; left: 760px; top: 510px; width: 1090px; font-size: 110px; text-transform: none; }
+    #s05-stage .ic-icon { position: absolute; left: 760px; top: 290px; width: 200px; height: 200px; z-index: 2; }
+    #s05-prog { font-size: 32px; color: var(--stone); background: rgba(30,27,26,.85); z-index: 6; }
+
+    /* ---- shot 2: question / empty reply diagram ---- */
+    #s05-fig { position: absolute; left: 220px; top: 380px; width: 240px; height: 480px; }
+    #s05-qbub { position: absolute; left: 470px; top: 330px; width: 360px; height: 300px; transform-origin: 10% 60%; }
+    #s05-reply { position: absolute; left: 1100px; top: 340px; width: 600px; height: 300px; }
+    #s05-cur2 { position: absolute; left: 1180px; top: 435px; width: 10px; height: 110px; background: var(--charcoal); }
+    #s05-track { position: absolute; left: 160px; top: 892px; width: 1600px; height: 12px; border-radius: 6px; background: rgba(140,130,121,.35); }
+    #s05-fill { position: absolute; left: 160px; top: 892px; width: 1600px; height: 12px; border-radius: 6px; background: var(--accent); transform-origin: 0% 50%; }
+    #s05-notch { position: absolute; left: 1754px; top: 874px; width: 10px; height: 48px; border-radius: 3px; background: var(--charcoal); transform-origin: 50% 50%; }
+
+    /* ---- shot 3: callback to the hook ---- */
+    #s05-hall { position: absolute; inset: 0; transform-origin: 1440px 250px; }
+    #s05-floor { position: absolute; left: 0; right: 0; bottom: 0; height: 330px; background: #E3D7C3; }
+    #s05-arch { position: absolute; left: 560px; top: 150px; width: 400px; height: 600px; }
+    #s05-suit { position: absolute; left: 1340px; top: 330px; width: 300px; height: 600px; }
+    #s05-bub3 { position: absolute; left: 1180px; top: 150px; width: 520px; height: 210px; }
+    #s05-cur3 { position: absolute; left: 1250px; top: 195px; width: 10px; height: 90px; background: var(--charcoal); }
+    #s05-hand { position: absolute; left: 0; top: 560px; width: 820px; height: 520px; }
+    #s05-t3 { top: 800px; white-space: nowrap; }
+  </style>
+
+  <div id="root" data-composition-id="s05" data-width="1920" data-height="1080">
+    <div id="s05-stage">
+
+      <!-- SHOT 1 · 0.000–4.906 · item card -->
+      <div id="s05-shot1" class="shot sk-charcoal sk-grain">
+        <svg id="s05-icon" class="sk-icon accent ic-icon" viewBox="0 0 100 100">
+          <path d="M10 18 H62 V54 H34 L20 66 V54 H10 Z"/><path d="M30 30 Q36 24 42 30 Q44 36 36 40 V44"/><path d="M36 49 V50"/>
+          <path id="s05-icon-reply" d="M70 46 H90 V74 H82 V84 L72 74 H70" stroke-dasharray="6 7"/>
+        </svg>
+        <div id="s05-title" class="ic-title">
+          <div id="s05-num" class="sk-item-num ic-num">2</div>
+          <div id="s05-dot" class="ic-dot">·</div>
+          <div id="s05-name" class="sk-item-name ic-name">The unanswered question</div>
+        </div>
+      </div>
+
+      <!-- SHOT 2 · 4.906–8.676 · diagram -->
+      <div id="s05-shot2" class="shot sk-paper sk-grain">
+        <svg id="s05-fig" class="sk-figure" viewBox="0 0 100 200" style="color:#4F6D8A"><use href="assets/kit/icons.svg#fig-person"/></svg>
+        <svg id="s05-qbub" viewBox="0 0 360 300">
+          <path d="M80 10 H310 A40 40 0 0 1 350 50 V210 A40 40 0 0 1 310 250 H80 A40 40 0 0 1 40 210 V196 L4 206 L40 160 V50 A40 40 0 0 1 80 10 Z" fill="#F2EBDD" stroke="#1E1B1A" stroke-width="6" stroke-linejoin="round"/>
+          <g transform="translate(196 130) scale(1.2)">
+            <path d="M-28 -36 Q-28 -66 2 -66 Q32 -66 32 -38 Q32 -16 2 -2 V18" fill="none" stroke="#E8472B" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="2" cy="48" r="10" fill="#E8472B"/>
+          </g>
+        </svg>
+        <svg id="s05-reply" viewBox="0 0 600 300">
+          <path d="M50 10 H550 A40 40 0 0 1 590 50 V210 A40 40 0 0 1 550 250 H500 L540 292 L460 250 H50 A40 40 0 0 1 10 210 V50 A40 40 0 0 1 50 10 Z" fill="none" stroke="#8C8279" stroke-width="6" stroke-linejoin="round"/>
+        </svg>
+        <div id="s05-cur2"></div>
+        <div id="s05-track"></div>
+        <div id="s05-fill"></div>
+        <div id="s05-notch"></div>
+      </div>
+
+      <!-- SHOT 3 · 8.676–13.648 · callback: Hazel's hand, the uncle, an empty bubble -->
+      <div id="s05-shot3" class="shot sk-paper sk-grain">
+        <div id="s05-hall">
+          <div id="s05-floor"></div>
+          <svg id="s05-arch" viewBox="0 0 400 600">
+            <path d="M40 600 V230 A160 160 0 0 1 360 230 V600" fill="none" stroke="#C9B89E" stroke-width="34"/>
+            <g fill="#E8472B" opacity=".85">
+              <circle cx="60" cy="220" r="22"/><circle cx="110" cy="120" r="20"/><circle cx="200" cy="78" r="24"/>
+              <circle cx="290" cy="120" r="20"/><circle cx="340" cy="220" r="22"/>
+            </g>
+            <g fill="#8C8279"><circle cx="85" cy="168" r="14"/><circle cx="155" cy="92" r="13"/><circle cx="245" cy="92" r="13"/><circle cx="315" cy="168" r="14"/></g>
+          </svg>
+          <svg id="s05-suit" class="sk-figure" viewBox="0 0 100 200"><use href="assets/kit/icons.svg#fig-suit"/></svg>
+          <svg id="s05-bub3" viewBox="0 0 520 210">
+            <path d="M40 6 H480 A34 34 0 0 1 514 40 V140 A34 34 0 0 1 480 174 H300 L290 204 L262 174 H40 A34 34 0 0 1 6 140 V40 A34 34 0 0 1 40 6 Z" fill="#FFFFFF" stroke="#1E1B1A" stroke-width="6" stroke-linejoin="round"/>
+          </svg>
+          <div id="s05-cur3"></div>
+          <!-- the bride's outstretched hand, foreground lower left -->
+          <svg id="s05-hand" viewBox="0 0 820 520">
+            <path d="M-60 560 L600 190" stroke="#C9B89E" stroke-width="104" stroke-linecap="round"/>
+            <path d="M-60 560 L600 190" stroke="#FFFFFF" stroke-width="92" stroke-linecap="round"/>
+            <g transform="rotate(-29 680 150)">
+              <rect x="610" y="114" width="150" height="72" rx="36" fill="#C9A88E"/>
+              <rect x="640" y="80" width="70" height="40" rx="20" fill="#C9A88E"/>
+            </g>
+          </svg>
+        </div>
+        <div id="s05-t3" class="sk-h2 sk-ink sk-center">Waiting for one word</div>
+      </div>
+
+      <!-- persistent progress tag -->
+      <div id="s05-prog" class="sk-progress">2/10</div>
+
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const $ = (id) => document.getElementById(id);
+      const tl = gsap.timeline({ paused: true });
+      const S2 = 4.906, S3 = 8.676, END = 13.648;
+
+      SK.transitionIn(tl, $("s05-stage"), "push-left", 0.4);
+
+      SK.shotWindow(tl, $("s05-shot1"), 0, S2);
+      SK.shotWindow(tl, $("s05-shot2"), S2, S3);
+      SK.shotWindow(tl, $("s05-shot3"), S3, END + 0.4); // last shot holds under the next scene's push
+
+      // deterministic cursor blink: on 0.25 s, off 0.25 s (one blink every 0.5 s)
+      const blink = (el, from, to) => {
+        tl.set(el, { opacity: 1 }, 0);
+        for (let t = from, k = 0; t < to - 0.01; t += 0.25, k++) tl.set(el, { opacity: k % 2 ? 0 : 1 }, +t.toFixed(3));
+      };
+
+      // progress tag (persists across shots)
+      SK.fadeIn(tl, $("s05-prog"), 0.146, 0.25);
+
+      // ---- shot 1: item-card entrance (template), reply bubble in the icon blinks twice
+      const IN = 0.146;
+      SK.textWindow(tl, $("s05-title"), IN, S2);
+      SK.slideIn(tl, $("s05-num"), IN, "left", 0.4, 80);
+      SK.pop(tl, $("s05-icon"), IN + 0.15, 0.3, 0.6);
+      [1.5, 2.1].forEach((t) => {
+        tl.fromTo($("s05-icon-reply"), { opacity: 1 }, { opacity: 0.1, duration: 0.12, ease: "power1.inOut", yoyo: true, repeat: 1, immediateRender: false }, t);
+      });
+
+      // ---- shot 2: question bubble pops, cursor blinks, progress bar runs out with the reply still empty
+      tl.fromTo($("s05-qbub"), { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(1.4)" }, 5.06);
+      blink($("s05-cur2"), S2, S3);
+      tl.fromTo($("s05-fill"), { scaleX: 0 }, { scaleX: 1, duration: 3.0, ease: "none" }, 5.2);
+      tl.fromTo($("s05-notch"), { scaleY: 0 }, { scaleY: 1, duration: 0.18, ease: "back.out(2)" }, 8.2);
+
+      // ---- shot 3: slow push toward the empty bubble, cursor blinks the whole shot, text fades up
+      SK.push(tl, $("s05-hall"), S3, END - S3, 1.0, 1.06);
+      blink($("s05-cur3"), S3, END + 0.4);
+      SK.slideUp(tl, $("s05-t3"), 9.456, 0.35, 30);
+      SK.fadeOut(tl, $("s05-t3"), 13.646 - 0.18 - 1 / 30, 0.18);
+
+      window.__timelines["s05"] = tl;
+    })();
+  </script>
+</template>

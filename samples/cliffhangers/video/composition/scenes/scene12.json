@@ -1,0 +1,147 @@
+{
+ "scene": 12,
+ "name": "Recap: the four steps and the ten-ending grid",
+ "transition_in": {
+  "type": "wipe",
+  "duration_s": 0.4,
+  "note": "Left-to-right wipe with a 6px accent leading edge."
+ },
+ "shots": [
+  {
+   "start_s": 0.0,
+   "end_s": 3.482,
+   "visual": "One recap screen on charcoal: the four step cards (paper, accent numeral, step icon, step name) in a row across the top; the 5 by 2 grid of ten item tiles (icons only, dim) below. Step cards light as they are named.",
+   "layout": "Step row: four 400x200 paper cards, 32px gutters, centred at y 90-290, names on up to two lines inside. Grid: ten 260x150 tiles, 24px gutters, centred at y 380-704. Grid line (shot 3) centred at y 800.",
+   "motion": "Cards and tiles slide up 40px and fade in, staggered 0.04 s, over the first 0.5 s. Step card 1 lights (accent outline, scale 1.06 then settle) on 'name the question' (≈211.7 s); card 2 on 'Let something change' (≈212.9 s).",
+   "on_screen_text": [
+    {
+     "text": "1 Name the question",
+     "in_s": 0.152,
+     "out_s": 3.482,
+     "style": "Step card: Bebas Neue 44px charcoal on paper, numeral in accent"
+    },
+    {
+     "text": "2 Let something change",
+     "in_s": 0.152,
+     "out_s": 3.482,
+     "style": "Step card: Bebas Neue 44px charcoal on paper, numeral in accent"
+    },
+    {
+     "text": "3 Cut before anyone answers",
+     "in_s": 0.152,
+     "out_s": 3.482,
+     "style": "Step card: Bebas Neue 44px charcoal on paper, numeral in accent"
+    },
+    {
+     "text": "4 Start the next episode on the answer",
+     "in_s": 0.152,
+     "out_s": 3.482,
+     "style": "Step card: Bebas Neue 40px (two lines) charcoal on paper, numeral in accent"
+    }
+   ]
+  },
+  {
+   "start_s": 3.482,
+   "end_s": 8.872,
+   "visual": "Same recap screen; step cards 3 and 4 light in turn.",
+   "layout": "As the previous shot, with a slow push from 1.0 to 1.04x.",
+   "motion": "Hard cut. Card 3 lights on 'Cut before anyone answers' (≈214.1 s); card 4 on 'Start the next episode' (≈215.7 s). All four hold lit.",
+   "on_screen_text": [
+    {
+     "text": "1 Name the question",
+     "in_s": 3.482,
+     "out_s": 8.872,
+     "style": "Step card: Bebas Neue 44px charcoal on paper, numeral in accent"
+    },
+    {
+     "text": "2 Let something change",
+     "in_s": 3.482,
+     "out_s": 8.872,
+     "style": "Step card: Bebas Neue 44px charcoal on paper, numeral in accent"
+    },
+    {
+     "text": "3 Cut before anyone answers",
+     "in_s": 3.482,
+     "out_s": 8.872,
+     "style": "Step card: Bebas Neue 44px charcoal on paper, numeral in accent"
+    },
+    {
+     "text": "4 Start the next episode on the answer",
+     "in_s": 3.482,
+     "out_s": 8.872,
+     "style": "Step card: Bebas Neue 40px (two lines) charcoal on paper, numeral in accent"
+    }
+   ]
+  },
+  {
+   "start_s": 8.872,
+   "end_s": 11.55,
+   "visual": "Same recap screen; all ten grid tiles light together, and the grid's line appears beneath it.",
+   "layout": "As above; grid line centred at y 800.",
+   "motion": "Hard cut. Grid line fades up at its in-time. All ten tiles go lit together on 'the ten' (≈219.95 s), then ripple accent left-to-right once on 'rotate' (≈221.15 s), 0.03 s stagger.",
+   "on_screen_text": [
+    {
+     "text": "1 Name the question",
+     "in_s": 8.872,
+     "out_s": 11.552,
+     "style": "Step card: Bebas Neue 44px charcoal on paper, numeral in accent"
+    },
+    {
+     "text": "2 Let something change",
+     "in_s": 8.872,
+     "out_s": 11.552,
+     "style": "Step card: Bebas Neue 44px charcoal on paper, numeral in accent"
+    },
+    {
+     "text": "3 Cut before anyone answers",
+     "in_s": 8.872,
+     "out_s": 11.552,
+     "style": "Step card: Bebas Neue 44px charcoal on paper, numeral in accent"
+    },
+    {
+     "text": "4 Start the next episode on the answer",
+     "in_s": 8.872,
+     "out_s": 11.552,
+     "style": "Step card: Bebas Neue 40px (two lines) charcoal on paper, numeral in accent"
+    },
+    {
+     "text": "10 endings · rotate them",
+     "in_s": 8.972,
+     "out_s": 11.552,
+     "style": "H2 Bebas Neue 64px, paper colour, '10' in accent"
+    }
+   ]
+  }
+ ],
+ "vo": [
+  {
+   "line": "So: name the question. Let something change. Cut before anyone answers. Start the next episode on the answer.",
+   "start_s": 0.25,
+   "end_s": 8.722
+  },
+  {
+   "line": "Then pick from the ten, and rotate.",
+   "start_s": 8.972,
+   "end_s": 11.3
+  }
+ ],
+ "bgm": [
+  {
+   "at_s": 0.002,
+   "action": "change",
+   "level_db": -24,
+   "note": "The single track change: cut on the wipe to the brighter variation of the same theme (glockenspiel plus lifted pad), which runs to the end."
+  }
+ ],
+ "sfx": [
+  {
+   "at_s": 0.152,
+   "sound": "Soft paper slide, a single longer slide, 500 ms, slightly brighter than the item whoosh",
+   "level_db": -20,
+   "note": "As the full recap screen assembles."
+  }
+ ],
+ "duration_s": 11.55,
+ "start_s_abs": 209.018,
+ "end_s_abs": 220.568
+}

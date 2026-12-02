@@ -328,3 +328,5 @@ S324 · [Mistakes to avoid] · item · Answer the question soon, or give the lis
 S325 · [Mistakes to avoid] · item · Quinn waits several episodes to learn what he was granted, but he gets new eyesight in the very next one.
 S326 · [Try it on your next episode] · heading · Try it on your next episode
 S327 · [Try it on your next episode] · closing · Find the question, find the line where the answer lands, and cut just before it.
+S328 · [Try it on your next episode] · cta · Open your draft in Sherpa
+S329 · [Try it on your next episode] · cta · Pick an ending type

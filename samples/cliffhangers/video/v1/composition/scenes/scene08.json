@@ -1,0 +1,168 @@
+{
+ "scene": 8,
+ "name": "5/10 The emotional ending",
+ "transition_in": {
+  "type": "push-left",
+  "duration_s": 0.4,
+  "note": "Item-card entrance."
+ },
+ "shots": [
+  {
+   "start_s": 0.0,
+   "end_s": 4.448,
+   "visual": "Item card (template): numeral '5', icon of a rising feeling meter at its top mark.",
+   "layout": "Item card template, with the progress tag top-right.",
+   "motion": "Template entrance at 88.5 s. The meter in the icon fills to the top mark from 89.6 to 90.2 s.",
+   "on_screen_text": [
+    {
+     "text": "5 · The emotional ending",
+     "in_s": 0.148,
+     "out_s": 4.448,
+     "style": "Item name: Bebas Neue 110px, paper colour, with the numeral '5' as a 280px accent glyph"
+    },
+    {
+     "text": "5/10",
+     "in_s": 0.148,
+     "out_s": 4.448,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 4.448,
+   "end_s": 8.368,
+   "visual": "A tall, rounded feeling meter on paper, with tick marks and a top mark. It fills from the bottom in accent and stops exactly at the top mark, which glints.",
+   "layout": "Meter 160x700 centred at x 640. Label in the right half, left-aligned at x 900, vertically centred. Progress tag top-right.",
+   "motion": "Fill rises from 92.4 to 93.9 s (ease-out). Top-mark glint at 93.95 s (a 0.2 s sparkle). Label fades up at 92.4 s. Hold.",
+   "on_screen_text": [
+    {
+     "text": "A feeling at its peak",
+     "in_s": 4.528,
+     "out_s": 8.368,
+     "style": "H2 Bebas Neue 72px, charcoal on paper, with 'peak' in accent"
+    },
+    {
+     "text": "5/10",
+     "in_s": 4.448,
+     "out_s": 8.368,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 8.368,
+   "end_s": 12.718,
+   "visual": "Flat illustration, dimmed behind a quote card: a small boy walks down stone temple steps, head high, with a tiny grey cloud floating by his hand. The quote card carries the episode's last line and the show name.",
+   "layout": "Illustration full frame, dimmed 40%. Quote card 1200x460 centred in the upper 55%. The boy is visible below the card on the steps, centre. Progress tag top-right.",
+   "motion": "The illustration fades up dimmed at 96.6 s and the boy takes two slow steps down. The quote card snaps on at 96.7 s, and the quote appears at 96.8 s. Card holds.",
+   "on_screen_text": [
+    {
+     "text": "He wouldn't give these brats the pleasure of seeing him cry.",
+     "in_s": 8.568,
+     "out_s": 12.718,
+     "style": "Quote card: Courier Prime 56px charcoal on paper"
+    },
+    {
+     "text": "WEAKEST BEAST TAMER · EP 1 · FANTASY",
+     "in_s": 8.568,
+     "out_s": 12.718,
+     "style": "Quote attribution: Inter SemiBold small caps 26px, accent"
+    },
+    {
+     "text": "5/10",
+     "in_s": 8.368,
+     "out_s": 12.718,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 12.718,
+   "end_s": 15.558,
+   "visual": "The same illustration at full brightness: the boy continues down the temple steps, head high, and the little grey cloud drifts beside his hand.",
+   "layout": "Boy centre, lower half. Steps diagonal from upper left to lower right. Cloud at hand height, right of the boy. Progress tag top-right.",
+   "motion": "The quote card lifts off upward from 101.0 to 101.3 s (ease-in). The camera tracks down the steps with the boy (vertical pan of 120px). The cloud bobs gently.",
+   "on_screen_text": [
+    {
+     "text": "5/10",
+     "in_s": 12.718,
+     "out_s": 15.558,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 15.558,
+   "end_s": 18.146,
+   "visual": "Medium close-up of the boy in profile, chin up, eyes glossy but no tear falling. A warm accent rim light grows on the side facing the viewer. The last line sits as a small caption.",
+   "layout": "Boy's profile in the right half facing left. Caption bar across the bottom 15%. Progress tag top-right.",
+   "motion": "Hard cut. The rim light fades up from 105.5 to 106.5 s ('puts you on his side'). Slow push from 1.0 to 1.04x. Caption fades in at 104.4 s.",
+   "on_screen_text": [
+    {
+     "text": "He wouldn't give these brats the pleasure of seeing him cry.",
+     "in_s": 15.638,
+     "out_s": 18.148,
+     "style": "Caption: Inter Italic 36px, paper colour on 60% charcoal bar"
+    },
+    {
+     "text": "5/10",
+     "in_s": 15.558,
+     "out_s": 18.148,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  }
+ ],
+ "vo": [
+  {
+   "line": "Five. The emotional ending.",
+   "start_s": 0.25,
+   "end_s": 2.818
+  },
+  {
+   "line": "The episode stops on a feeling at its peak.",
+   "start_s": 3.068,
+   "end_s": 5.996
+  },
+  {
+   "line": "Weakest Beast Tamer's first episode ends: \"He wouldn't give these brats the pleasure of seeing him cry.\"",
+   "start_s": 6.246,
+   "end_s": 12.966
+  },
+  {
+   "line": "Nothing is unresolved in the plot. That last line puts you on his side.",
+   "start_s": 13.216,
+   "end_s": 17.896
+  }
+ ],
+ "bgm": [
+  {
+   "at_s": -0.002,
+   "action": "continue",
+   "level_db": -26,
+   "note": "Bed softens for this item: drum stem muted, piano and pad only."
+  },
+  {
+   "at_s": 8.468,
+   "action": "duck",
+   "level_db": -60,
+   "note": "Fully ducked under the quoted line."
+  },
+  {
+   "at_s": 12.968,
+   "action": "continue",
+   "level_db": -26,
+   "note": "Soft bed returns (0.3 s fade). Drums come back in at the scene change."
+  }
+ ],
+ "sfx": [
+  {
+   "at_s": -0.002,
+   "sound": "ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms (same file)",
+   "level_db": -18
+  }
+ ],
+ "duration_s": 18.146,
+ "start_s_abs": 88.772,
+ "end_s_abs": 106.918
+}

@@ -14,5 +14,19 @@ frames/
 runs/
 # raw third-party comment text stays local (decision D12); labels are committed
 stage0_output/comments/
+node_modules/
+# Stage 2 intermediates (regenerable): per-line TTS, stitched VO, mixes, silent render, HyperFrames cache, raw snapshots
+samples/*/video/vo/
+samples/*/video/audio/
+samples/*/video/render/
+samples/*/video/voice_samples/
+samples/*/video/**/.hyperframes/
+samples/*/video/qc/snap_*/
+samples/*/video/qc/check.json
+# keep the QC frames and contact sheets that qc_report.md refers to (our own renders)
+!samples/*/video/qc/frames/*.jpg
+!samples/*/video/qc/contact_*.jpg
+# our own synthesized, CC0 sound effects (D37) are committed; licensed music is not
+!assets/sfx/*.wav
 __pycache__/
 .venv/

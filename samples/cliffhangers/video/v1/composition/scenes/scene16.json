@@ -1,0 +1,84 @@
+{
+ "scene": 16,
+ "name": "Call to action: try it on your next episode",
+ "transition_in": {
+  "type": "push-left",
+  "duration_s": 0.4
+ },
+ "shots": [
+  {
+   "start_s": 0.0,
+   "end_s": 2.458,
+   "visual": "Full-screen text card on charcoal with paper grain, with an accent underline beneath the line.",
+   "layout": "Text centred at 48% height. Underline (8px, accent) 40px beneath it, spanning 'next episode'.",
+   "motion": "Text slides up 40px and fades in at 221.3 s (0.3 s, ease-out). The underline draws left to right from 221.8 to 222.3 s.",
+   "on_screen_text": [
+    {
+     "text": "Try it on your next episode",
+     "in_s": 0.198,
+     "out_s": 2.458,
+     "style": "H1 Bebas Neue 120px, paper colour"
+    }
+   ]
+  },
+  {
+   "start_s": 2.458,
+   "end_s": 5.158,
+   "visual": "Flat illustration: a generic, gender-neutral writer at a laptop, seen over the shoulder. On screen is a script page of grey text-bars. An accent question-mark marker pops into the margin, the page scrolls, and a highlighter sweeps one line.",
+   "layout": "Writer's shoulder and head in the left foreground. The laptop screen fills the centre-right 60%. The question marker in the left margin of the page.",
+   "motion": "The question marker pops in at 224.3 s ('Find the question'). The page scrolls up 3 lines from 224.8 to 225.6 s. The highlighter (accent at 50% opacity) sweeps one line left to right from 226.0 to 226.6 s ('the line where the answer lands').",
+   "on_screen_text": []
+  },
+  {
+   "start_s": 5.158,
+   "end_s": 7.926,
+   "visual": "Close on the script page: flat scissors snip a horizontal cut just above the highlighted line, and the part of the page above lifts away. The closing line sits above. Then everything fades to black.",
+   "layout": "Page fills the lower 65%, with the highlighted line at 70% height. Scissors entering from the left at the cut line. Text centred in the top 25%.",
+   "motion": "Hard cut. Text fades in at 227.3 s. The scissors travel across from 227.9 to 228.6 s and snip at 228.5 s ('cut just before it'), and the upper page lifts 20px. Final fade to black from 229.65 to 230.25 s (all elements).",
+   "on_screen_text": [
+    {
+     "text": "Find the question. Cut before the answer.",
+     "in_s": 5.288,
+     "out_s": 7.928,
+     "style": "H2 Bebas Neue 80px, paper colour on charcoal band, with 'Cut' in accent"
+    }
+   ]
+  }
+ ],
+ "vo": [
+  {
+   "line": "Try it on your next episode.",
+   "start_s": 0.25,
+   "end_s": 2.122
+  },
+  {
+   "line": "Find the question, find the line where the answer lands, and cut just before it.",
+   "start_s": 2.372,
+   "end_s": 7.676
+  }
+ ],
+ "bgm": [
+  {
+   "at_s": -0.002,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Bright bed continues under the call to action."
+  },
+  {
+   "at_s": 6.708,
+   "action": "hit",
+   "level_db": -22,
+   "note": "Bed resolves on its final chord (track ending, not an SFX), ringing out under the last words."
+  },
+  {
+   "at_s": 7.928,
+   "action": "stop",
+   "level_db": -60,
+   "note": "Ring-out fades with the picture from 229.65 s, silent at 230.25 s."
+  }
+ ],
+ "sfx": [],
+ "duration_s": 7.926,
+ "start_s_abs": 225.092,
+ "end_s_abs": 233.018
+}

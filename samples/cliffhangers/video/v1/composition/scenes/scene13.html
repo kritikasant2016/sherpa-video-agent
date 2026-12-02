@@ -1,0 +1,285 @@
+<template>
+  <!-- Scene 13 · 10/10 The hidden card (local 0–21.554 s; clip runs +0.4 s under the next scene's push).
+       Shots 4 and 6 show the same dinner table, so it is one layer shown in both windows (1.0x, then 0.7x and dimmed). -->
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #s13-stage { position: absolute; inset: 0; background: var(--charcoal); }
+    #s13-stage .shot { position: absolute; inset: 0; opacity: 0; }
+
+    /* item-card template (matches scene04): numeral right-aligned in the left third, "·" at x662, icon above the name at x760 */
+    #s13-title { position: absolute; inset: 0; z-index: 2; }
+    #s13-num { position: absolute; left: 0; top: 430px; width: 610px; text-align: right; font-size: 240px; }
+    #s13-dot { position: absolute; left: 662px; top: 510px; font-family: var(--display); font-size: 110px; line-height: .92; color: var(--paper); }
+    #s13-name { position: absolute; left: 760px; top: 510px; width: 1090px; font-size: 110px; text-transform: none; }
+    #s13-icon { position: absolute; left: 760px; top: 290px; width: 200px; height: 200px; z-index: 2; }
+    #s13-progress { font-size: 32px; color: var(--stone); background: rgba(30,27,26,.85); z-index: 6; text-transform: none; }
+    .s13-floor { position: absolute; left: -700px; right: -700px; bottom: -400px; height: 700px; background: #DDD1BC; }
+
+    /* shot 2: looked down on */
+    #s13-push2 { position: absolute; inset: 0; z-index: 2; }
+    .s13-tall { position: absolute; width: 200px; height: 600px; overflow: visible; }
+    #s13-small { position: absolute; left: 885px; top: 560px; width: 150px; height: 300px; color: var(--charcoal); }
+    #s13-card2 { position: absolute; left: 1000px; top: 690px; width: 64px; height: 90px; overflow: visible; }
+
+    /* shot 3: close on the hand and card */
+    #s13-blurbg { position: absolute; inset: 0; filter: blur(16px); }
+    #s13-cardC { position: absolute; left: 770px; top: 180px; width: 380px; height: 520px; overflow: visible; z-index: 2; }
+
+    /* shots 4 and 6: the dinner table */
+    #s13-tcam { position: absolute; inset: 0; z-index: 2; }
+    #s13-table { position: absolute; left: 300px; top: 530px; width: 1500px; height: 230px; background: var(--paper);
+      border: 12px solid #9C6B45; border-radius: 16px; transform: rotate(-16deg); }
+    .s13-inlaw { position: absolute; width: 130px; height: 190px; overflow: visible; }
+    #s13-plates { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; }
+    #s13-kevin { position: absolute; left: 150px; top: 560px; width: 200px; height: 320px; overflow: visible; }
+    #s13-dim6 { position: absolute; inset: 0; background: var(--charcoal); opacity: 0; z-index: 3; }
+    #s13-lt { z-index: 4; text-transform: none; }
+
+    /* shot 5: hallway call */
+    #s13-door { position: absolute; left: 1480px; top: 250px; width: 330px; height: 580px; background: #CFC5B6; border: 22px solid var(--slate);
+      overflow: hidden; }
+    #s13-doorscene { position: absolute; inset: 0; filter: blur(5px); }
+    #s13-walk { position: absolute; left: 160px; top: 320px; width: 520px; height: 760px; z-index: 2; }
+    #s13-kev5 { width: 100%; height: 100%; overflow: visible; }
+    #s13-bubble { position: absolute; left: 1060px; top: 224px; width: 460px; height: 250px; overflow: visible; z-index: 3; }
+    #s13-coins { position: absolute; left: 600px; top: 250px; width: 100px; height: 100px; overflow: visible; z-index: 3; }
+
+    /* shot 6: the card turns to us */
+    #s13-c6 { position: absolute; left: 1150px; top: 300px; width: 360px; height: 500px; z-index: 4; }
+    #s13-c6back, #s13-c6front { position: absolute; inset: 0; width: 360px; height: 500px; }
+    #s13-secret { top: 100px; white-space: nowrap; z-index: 4; }
+  </style>
+
+  <div id="root" data-composition-id="s13" data-width="1920" data-height="1080">
+    <div id="s13-stage">
+      <svg width="0" height="0" style="position:absolute">
+        <defs>
+          <!-- face-down card back: accent with a paper lattice -->
+          <clipPath id="s13-cardclip"><rect x="0" y="0" width="360" height="500" rx="22"/></clipPath>
+          <g id="s13-cardback">
+            <rect x="0" y="0" width="360" height="500" rx="22" fill="#E8472B"/>
+            <g clip-path="url(#s13-cardclip)" stroke="#F2EBDD" stroke-width="6" opacity=".35">
+              <path d="M-100 0 L400 500 M-20 -80 L480 420 M60 -160 L560 340 M-180 80 L320 580 M-260 160 L240 660"/>
+              <path d="M460 0 L-40 500 M380 -80 L-120 420 M300 -160 L-200 340 M540 80 L40 580 M620 160 L120 660"/>
+            </g>
+            <rect x="22" y="22" width="316" height="456" rx="12" fill="none" stroke="#F2EBDD" stroke-width="8"/>
+          </g>
+          <!-- tall onlooker, arms crossed -->
+          <g id="s13-tallbody">
+            <path d="M40 170 Q100 140 160 170 L174 430 H26 Z"/>
+            <rect x="48" y="420" width="42" height="178" rx="12"/><rect x="110" y="420" width="42" height="178" rx="12"/>
+          </g>
+        </defs>
+      </svg>
+
+      <!-- SHOT 1 · 0.000–3.908 · item card -->
+      <div id="s13-shot1" class="shot sk-charcoal sk-grain">
+        <div id="s13-title"><div id="s13-num" class="sk-item-num">10</div> <div id="s13-dot">·</div> <div id="s13-name" class="sk-item-name">The hidden card</div></div>
+        <svg id="s13-icon" class="sk-icon accent" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#card-down"/></svg>
+      </div>
+
+      <!-- SHOT 2 · 3.908–6.908 · everyone looks down on him; the card slides into his hand -->
+      <div id="s13-shot2" class="shot sk-paper sk-grain">
+        <div id="s13-push2">
+          <div class="s13-floor"></div>
+          <svg class="s13-tall" viewBox="0 0 200 600" style="left:180px;top:280px">
+            <use href="#s13-tallbody" fill="#4F6D8A"/><rect x="34" y="226" width="132" height="46" rx="23" fill="#3D566E"/>
+            <circle id="s13-h1" cx="100" cy="92" r="52" fill="#4F6D8A"/></svg>
+          <svg class="s13-tall" viewBox="0 0 200 600" style="left:520px;top:220px">
+            <use href="#s13-tallbody" fill="#8C8279"/><rect x="34" y="226" width="132" height="46" rx="23" fill="#6F665E"/>
+            <circle id="s13-h2" cx="100" cy="92" r="52" fill="#8C8279"/></svg>
+          <svg class="s13-tall" viewBox="0 0 200 600" style="left:1200px;top:220px">
+            <use href="#s13-tallbody" fill="#8C8279"/><rect x="34" y="226" width="132" height="46" rx="23" fill="#6F665E"/>
+            <circle id="s13-h3" cx="100" cy="92" r="52" fill="#8C8279"/></svg>
+          <svg class="s13-tall" viewBox="0 0 200 600" style="left:1540px;top:280px">
+            <use href="#s13-tallbody" fill="#4F6D8A"/><rect x="34" y="226" width="132" height="46" rx="23" fill="#3D566E"/>
+            <circle id="s13-h4" cx="100" cy="92" r="52" fill="#4F6D8A"/></svg>
+          <svg id="s13-card2" viewBox="0 0 360 500"><g transform="rotate(14 180 250)"><use href="#s13-cardback"/></g></svg>
+          <svg id="s13-small" class="sk-figure" viewBox="0 0 100 200"><use href="assets/kit/icons.svg#fig-person"/></svg>
+        </div>
+      </div>
+
+      <!-- SHOT 3 · 6.908–9.868 · thumb lifts the card's corner, glow leaks out -->
+      <div id="s13-shot3" class="shot sk-paper sk-grain">
+        <div id="s13-blurbg">
+          <div class="s13-floor"></div>
+          <svg viewBox="0 0 1920 1080" style="position:absolute;inset:0;width:1920px;height:1080px">
+            <g fill="#4F6D8A"><circle cx="230" cy="250" r="120"/><path d="M60 420 Q230 340 400 420 L440 1080 H20 Z"/></g>
+            <g fill="#8C8279"><circle cx="1700" cy="220" r="120"/><path d="M1530 400 Q1700 320 1870 400 L1910 1080 H1490 Z"/></g>
+          </svg>
+        </div>
+        <svg id="s13-cardC" viewBox="0 0 380 520">
+          <ellipse id="s13-glow" cx="300" cy="80" rx="120" ry="110" fill="#E8472B" opacity="0" style="filter: blur(18px)"/>
+          <g transform="translate(10 10)"><use href="#s13-cardback"/></g>
+          <!-- lifted corner: glow underneath, paper underside folding up -->
+          <g id="s13-ear" opacity="0">
+            <path d="M250 10 L370 10 L370 130 Z" fill="#FF9A7A"/>
+            <path d="M250 10 L370 130 L262 118 Z" fill="#F2EBDD"/>
+          </g>
+          <ellipse id="s13-thumb" cx="296" cy="108" rx="30" ry="44" fill="#B48C70" transform="rotate(-35 296 108)"/>
+          <!-- fingers curl over the bottom edge, palm below -->
+          <rect x="70" y="470" width="250" height="90" rx="40" fill="#A47C62"/>
+          <g fill="#B48C70"><rect x="80" y="410" width="52" height="96" rx="26"/><rect x="138" y="400" width="52" height="106" rx="26"/>
+            <rect x="196" y="404" width="52" height="102" rx="26"/><rect x="254" y="418" width="48" height="88" rx="24"/></g>
+        </svg>
+      </div>
+
+      <!-- SHOTS 4 + 6 · dinner table (9.868–13.588 at 1.0x; 17.498–end at 0.7x, dimmed) -->
+      <div id="s13-shot4" class="shot sk-paper sk-grain">
+        <div id="s13-tcam">
+          <div class="s13-floor" style="height:640px"></div>
+          <svg id="s13-in1" class="s13-inlaw" viewBox="0 0 130 190" style="left:617px;top:491px;color:#1E1B1A"><path class="bd" d="M15 190 L22 100 Q65 78 108 100 L115 190 Z" fill="currentColor"/><circle class="hd" cx="65" cy="50" r="32" fill="currentColor"/></svg>
+          <svg id="s13-in2" class="s13-inlaw" viewBox="0 0 130 190" style="left:857px;top:422px;color:#4F6D8A"><path class="bd" d="M15 190 L22 100 Q65 78 108 100 L115 190 Z" fill="currentColor"/><circle class="hd" cx="65" cy="50" r="32" fill="currentColor"/></svg>
+          <svg id="s13-in3" class="s13-inlaw" viewBox="0 0 130 190" style="left:1097px;top:353px;color:#1E1B1A"><path class="bd" d="M15 190 L22 100 Q65 78 108 100 L115 190 Z" fill="currentColor"/><circle class="hd" cx="65" cy="50" r="32" fill="currentColor"/></svg>
+          <svg id="s13-in4" class="s13-inlaw" viewBox="0 0 130 190" style="left:1337px;top:284px;color:#4F6D8A"><path class="bd" d="M15 190 L22 100 Q65 78 108 100 L115 190 Z" fill="currentColor"/><circle class="hd" cx="65" cy="50" r="32" fill="currentColor"/></svg>
+          <svg id="s13-in5" class="s13-inlaw" viewBox="0 0 130 190" style="left:1578px;top:215px;color:#1E1B1A"><path class="bd" d="M15 190 L22 100 Q65 78 108 100 L115 190 Z" fill="currentColor"/><circle class="hd" cx="65" cy="50" r="32" fill="currentColor"/></svg>
+          <div id="s13-table"></div>
+          <svg id="s13-plates" viewBox="0 0 1920 1080">
+            <g fill="#FFFFFF" stroke="#CFC5B6" stroke-width="4">
+              <ellipse cx="700" cy="690" rx="44" ry="22"/><ellipse cx="940" cy="621" rx="44" ry="22"/><ellipse cx="1180" cy="552" rx="44" ry="22"/>
+              <ellipse cx="1420" cy="483" rx="44" ry="22"/><ellipse cx="1660" cy="414" rx="44" ry="22"/>
+              <ellipse cx="440" cy="800" rx="56" ry="28"/>
+            </g>
+            <g fill="#E8472B"><circle cx="694" cy="688" r="12"/><circle cx="946" cy="618" r="12"/><circle cx="1176" cy="550" r="12"/><circle cx="1424" cy="481" r="12"/><circle cx="1656" cy="412" r="12"/></g>
+            <g fill="#8C8279"><circle cx="712" cy="694" r="8"/><circle cx="930" cy="624" r="8"/><circle cx="1192" cy="556" r="8"/><circle cx="1410" cy="487" r="8"/><circle cx="1670" cy="418" r="8"/></g>
+          </svg>
+          <svg id="s13-kevin" viewBox="0 0 200 320">
+            <path d="M30 320 L40 150 Q100 122 160 150 L172 320 Z" fill="#8C8279"/>
+            <path d="M88 132 L100 160 L112 132 Z" fill="#F2EBDD"/>
+            <circle id="s13-khead" cx="100" cy="80" r="44" fill="#1E1B1A"/>
+          </svg>
+        </div>
+        <div id="s13-dim6"></div>
+        <div id="s13-lt" class="sk-lower-third">INSTA EMPIRE · EP 3 · DRAMA</div>
+      </div>
+
+      <!-- SHOT 5 · 13.588–17.498 · the hallway call -->
+      <div id="s13-shot5" class="shot sk-paper sk-grain">
+        <div class="s13-floor" style="height:660px"></div>
+        <div id="s13-door">
+          <div id="s13-doorscene">
+            <div style="position:absolute;left:-40px;top:300px;width:420px;height:70px;background:#F2EBDD;border:8px solid #9C6B45;transform:rotate(-16deg)"></div>
+            <div style="position:absolute;left:60px;top:250px;width:44px;height:44px;border-radius:50%;background:#1E1B1A"></div>
+            <div style="position:absolute;left:150px;top:222px;width:44px;height:44px;border-radius:50%;background:#4F6D8A"></div>
+            <div style="position:absolute;left:240px;top:196px;width:44px;height:44px;border-radius:50%;background:#1E1B1A"></div>
+          </div>
+        </div>
+        <div id="s13-walk">
+          <svg id="s13-kev5" viewBox="0 0 520 760">
+            <path d="M60 760 L82 440 Q260 370 438 440 L460 760 Z" fill="#8C8279"/>
+            <path d="M232 400 L260 470 L288 400 Z" fill="#F2EBDD"/>
+            <circle cx="250" cy="250" r="112" fill="#1E1B1A"/>
+            <path d="M410 470 Q480 360 400 286" fill="none" stroke="#8C8279" stroke-width="74" stroke-linecap="round"/>
+            <rect x="352" y="186" width="54" height="120" rx="12" fill="#4F6D8A" stroke="#F2EBDD" stroke-width="5"/>
+          </svg>
+        </div>
+        <svg id="s13-bubble" viewBox="0 0 460 250">
+          <path d="M60 0 H420 Q460 0 460 40 V160 Q460 200 420 200 H110 L40 250 L70 200 H60 Q20 200 20 160 V40 Q20 0 60 0 Z" fill="#F2EBDD" stroke="#1E1B1A" stroke-width="6"/>
+          <!-- generic elderly contact: head, stooped body, cane -->
+          <g fill="#4F6D8A"><circle cx="120" cy="58" r="24"/><path d="M84 176 L92 104 Q112 86 140 96 L156 176 Z"/></g>
+          <path d="M170 110 V178" stroke="#1E1B1A" stroke-width="7" stroke-linecap="round"/>
+          <path d="M162 110 Q170 98 178 110" fill="none" stroke="#1E1B1A" stroke-width="7" stroke-linecap="round"/>
+          <g fill="none" stroke="#E8472B" stroke-width="10" stroke-linecap="round">
+            <path id="s13-w1" d="M250 70 Q272 100 250 130"/>
+            <path id="s13-w2" d="M290 52 Q326 100 290 148"/>
+            <path id="s13-w3" d="M330 34 Q380 100 330 166"/>
+          </g>
+        </svg>
+        <svg id="s13-coins" viewBox="0 0 100 100">
+          <g fill="#E8472B" stroke="#F2EBDD" stroke-width="4">
+            <ellipse cx="50" cy="78" rx="38" ry="14"/><ellipse cx="50" cy="62" rx="38" ry="14"/><ellipse cx="50" cy="46" rx="38" ry="14"/><ellipse cx="50" cy="30" rx="38" ry="14"/>
+          </g>
+        </svg>
+      </div>
+
+      <!-- SHOT 6 overlays · 17.498–end · the card turns to face us -->
+      <div id="s13-shot6" class="shot">
+        <div id="s13-secret" class="sk-h2 sk-center">You're in on the <span class="sk-accent">secret</span></div>
+        <div id="s13-c6">
+          <svg id="s13-c6back" viewBox="0 0 360 500"><use href="#s13-cardback"/></svg>
+          <svg id="s13-c6front" viewBox="0 0 360 500">
+            <rect x="0" y="0" width="360" height="500" rx="22" fill="#E8472B"/>
+            <rect x="22" y="22" width="316" height="456" rx="12" fill="none" stroke="#F2EBDD" stroke-width="8"/>
+            <path d="M180 140 L208 214 L286 216 L224 264 L246 340 L180 296 L114 340 L136 264 L74 216 L152 214 Z" fill="#F2EBDD"/>
+          </svg>
+        </div>
+      </div>
+
+      <div id="s13-progress" class="sk-progress">10/10</div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const $ = (id) => document.getElementById(id);
+      const tl = gsap.timeline({ paused: true });
+      const DUR = 21.554, END = DUR + 0.4; // last shot stays up under the next scene's push
+      const S2 = 3.908, S3 = 6.908, S4 = 9.868, S5 = 13.588, S6 = 17.498;
+
+      SK.transitionIn(tl, $("s13-stage"), "push-left", 0.4);
+
+      SK.shotWindow(tl, $("s13-shot1"), 0, S2);
+      SK.shotWindow(tl, $("s13-shot2"), S2, S3);
+      SK.shotWindow(tl, $("s13-shot3"), S3, S4);
+      SK.shotWindow(tl, $("s13-shot5"), S5, S6);
+      SK.shotWindow(tl, $("s13-shot6"), S6, END);
+      // the dinner-table layer is on screen for shot 4 and again under shot 6
+      const t4 = $("s13-shot4");
+      tl.set(t4, { opacity: 0 }, 0);
+      tl.set(t4, { opacity: 1 }, S4);
+      tl.set(t4, { opacity: 0 }, S5);
+      tl.set(t4, { opacity: 1 }, S6);
+
+      // progress tag: one continuous window across all shots
+      SK.textWindow(tl, $("s13-progress"), 0.148, DUR);
+
+      // shot 1: item card entrance; the card's corner lifts 5 degrees and settles at 2.34 s
+      const IN = 0.148;
+      SK.slideIn(tl, $("s13-num"), IN, "left", 0.4, 80);
+      SK.textWindow(tl, $("s13-title"), IN, S2);
+      SK.pop(tl, $("s13-icon"), IN + 0.15, 0.3, 0.6);
+      tl.fromTo($("s13-icon"), { rotation: 0, transformOrigin: "30% 90%" }, { rotation: -5, transformOrigin: "30% 90%", duration: 0.2, ease: "power2.out", yoyo: true, repeat: 1 }, 2.338);
+
+      // shot 2: slow push; the tall figures tilt their heads down at 4.04 s; the card slides into his hand at 4.64 s
+      SK.push(tl, $("s13-push2"), S2, S3 - S2, 1.0, 1.05);
+      [["s13-h1", 10], ["s13-h2", 10], ["s13-h3", -10], ["s13-h4", -10]].forEach(([id, dx]) => {
+        tl.fromTo($(id), { x: 0, y: 0 }, { x: dx, y: 14, duration: 0.35, ease: "power2.out" }, 4.038);
+      });
+      tl.fromTo($("s13-card2"), { opacity: 0, x: -50 }, { opacity: 1, x: 0, duration: 0.3, ease: "power3.out" }, 4.638);
+
+      // shot 3: the thumb lifts the corner and the glow fades up (on "decide to use it"), then hold
+      tl.fromTo($("s13-ear"), { opacity: 0, scale: 0, svgOrigin: "370 10" }, { opacity: 1, scale: 1, svgOrigin: "370 10", duration: 0.3, ease: "power2.out" }, 8.7);
+      tl.fromTo($("s13-thumb"), { x: 0, y: 0 }, { x: -14, y: 14, duration: 0.3, ease: "power2.out" }, 8.7);
+      tl.fromTo($("s13-glow"), { opacity: 0 }, { opacity: 0.85, duration: 0.5, ease: "power1.out" }, 8.7);
+
+      // shot 4: in-laws turn their shoulders away (0.1 s stagger) at 11.54 s; Kevin's head lowers at 13.14 s
+      ["s13-in1", "s13-in2", "s13-in3", "s13-in4", "s13-in5"].forEach((id, i) => {
+        const el = $(id);
+        tl.fromTo(el.querySelector(".bd"), { scaleX: 1, svgOrigin: "65 190" }, { scaleX: 0.72, svgOrigin: "65 190", duration: 0.3, ease: "power2.inOut" }, 11.538 + i * 0.1);
+        tl.fromTo(el.querySelector(".hd"), { x: 0 }, { x: 14, duration: 0.3, ease: "power2.inOut" }, 11.538 + i * 0.1);
+      });
+      tl.fromTo($("s13-khead"), { y: 0, x: 0 }, { y: 10, x: 4, duration: 0.35, ease: "power2.out" }, 13.138);
+      SK.slideIn(tl, $("s13-lt"), 9.968, "left", 0.3, 60);
+      SK.fadeOut(tl, $("s13-lt"), S5 - 0.18 - 1 / 30, 0.18);
+
+      // shot 5: Kevin walks in and stops; the call bubble pops with pulsing call waves; coins rise toward it
+      tl.fromTo($("s13-walk"), { x: -760 }, { x: 0, duration: 0.8, ease: "power2.out" }, S5);
+      tl.fromTo($("s13-kev5"), { y: 0 }, { y: -10, duration: 0.2, ease: "sine.inOut", yoyo: true, repeat: 3 }, S5);
+      tl.fromTo($("s13-bubble"), { opacity: 0, scale: 0.5, transformOrigin: "10% 100%" }, { opacity: 1, scale: 1, transformOrigin: "10% 100%", duration: 0.3, ease: "back.out(1.6)" }, 14.8);
+      tl.fromTo([$("s13-w1"), $("s13-w2"), $("s13-w3")], { opacity: 0.25 }, { opacity: 1, duration: 0.25, ease: "sine.inOut", yoyo: true, repeat: 3, stagger: 0.15 }, 15.1);
+      tl.fromTo($("s13-coins"), { opacity: 0, x: 0, y: 0, scale: 0.6 }, { opacity: 1, x: 300, y: -20, scale: 1, duration: 0.8, ease: "power2.inOut" }, 16.4);
+
+      // shot 6 (hard cut): table at 0.7x, dimmed; text fades up; the card flips to face the camera at 20.54 s
+      const tcam = $("s13-tcam");
+      tl.set(tcam, { scale: 1 }, 0);
+      tl.set(tcam, { scale: 0.7 }, S6);
+      tl.set($("s13-dim6"), { opacity: 0 }, 0);
+      tl.set($("s13-dim6"), { opacity: 0.6 }, S6);
+      SK.textWindow(tl, $("s13-secret"), 17.818, DUR);
+      tl.fromTo($("s13-c6back"), { rotationY: 0, transformPerspective: 1000 }, { rotationY: 90, transformPerspective: 1000, duration: 0.15, ease: "power2.in" }, 20.538);
+      tl.fromTo($("s13-c6front"), { rotationY: -90, transformPerspective: 1000 }, { rotationY: 0, transformPerspective: 1000, duration: 0.15, ease: "power2.out" }, 20.688);
+
+      window.__timelines["s13"] = tl;
+    })();
+  </script>
+</template>

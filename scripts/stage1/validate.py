@@ -59,6 +59,58 @@ def schema_check(rep, obj, schema_name):
         rep.err(f"schema {'/'.join(map(str, e.path)) or '(root)'}: {e.message[:160]}")
 
 
+def length_targets(d, p):
+    """Seconds/words the run must hit: from length_plan.json (D49) if present, else the 3-4 min default."""
+    lp = load(d, "length_plan.json")
+    if lp:
+        return lp["target_words"], lp["target_seconds"], lp
+    return p["target_words"], p["target_seconds"], None
+
+
+def norm_words(t):
+    return re.sub(r"[^a-z0-9 ]", " ", t.lower().replace("’", "'").replace("'", "")).split()
+
+
+def check_coverage(rep, sp, tm, plan):
+    """D50: every article section and list item appears, in the article's order; list items get min VO time
+    and are named. Fails the run on anything missing, out of order, or rushed."""
+    part = sp.get("part")
+    units = [u for u in plan["units"] if part is None or u.get("part", 1) == part]
+    lines = []  # (position, sources, seconds, text)
+    for si, (sc, ts) in enumerate(zip(sp["scenes"], tm["scenes"])):
+        for li, (v, tv) in enumerate(zip(sc["vo"], ts["vo"])):
+            lines.append(((si, li), set(v["sources"]), tv["end_s"] - tv["start_s"], v["line"]))
+        for t in sc["on_screen_text"]:
+            lines.append(((si, 99), set(t["sources"]), 0.0, t["text"]))
+    first, missing = {}, []
+    for u in units:
+        ids = set(u["ids"])
+        hits = [ln for ln in lines if ln[1] & ids]
+        if not hits:
+            missing.append(u); continue
+        first[u["n"]] = min(h[0] for h in hits)
+        if u["kind"] == "list_item":
+            secs = sum(h[2] for h in hits if h[2] > 0)
+            if secs + 1e-6 < u["min_s"]:
+                rep.err(f"list item '{u['title']}' gets {secs:.1f} s of VO; minimum is {u['min_s']} s")
+            title = norm_words(re.sub(r"^\d+\.\s*", "", u["title"]))
+            if not any(" ".join(title) in " ".join(norm_words(h[3])) for h in hits):
+                rep.err(f"list item '{u['title']}' is never named (in VO or on screen)")
+        elif u["kind"] == "step" and u["min_s"]:
+            secs = sum(h[2] for h in hits if h[2] > 0)
+            if secs + 1e-6 < u["min_s"]:
+                rep.warn(f"step '{u['title']}' gets {secs:.1f} s of VO; aim for {u['min_s']} s")
+    for u in missing:
+        rep.err(f"coverage: unit {u['n']} '{u['title']}' ({u['kind']}) never appears - cite its sentences")
+    seq = [u for u in units if u["n"] in first]
+    for a, b in zip(seq, seq[1:]):
+        if first[b["n"]] < first[a["n"]]:
+            rep.err(f"order: '{b['title']}' first appears (scene {first[b['n']][0] + 1}) before "
+                    f"'{a['title']}' (scene {first[a['n']][0] + 1}); the article has it after")
+    print(f"   info   coverage: {len(first)}/{len(units)} units present"
+          + (f", plan '{plan['tier']}' part {part}" if part else f", plan '{plan['tier']}'"))
+
+
 def check_extraction(d):
     """Every quote must appear verbatim in the sentence it cites (brief: 'linking each to the exact sentence')."""
     rep = Report("extraction")
@@ -115,10 +167,11 @@ def check_screenplay(d):
             if bad:
                 rep.err(f"s{i}.txt{j}: unknown source ids {bad}")
     tm = compute(sp, p)
-    lo, hi = p["target_words"]
+    words_t, secs_t, plan = length_targets(d, p)
+    lo, hi = words_t
     if not lo <= tm["total_words"] <= hi:
         rep.err(f"spoken words {tm['total_words']} outside {lo}-{hi}")
-    slo, shi = p["target_seconds"]
+    slo, shi = secs_t
     if not slo <= tm["total_s"] <= shi:
         rep.err(f"estimated runtime {tm['total_s']} s outside {slo}-{shi} s (at {p['wpm']} wpm)")
     if sp["scenes"][0]["purpose"] != "hook":
@@ -127,7 +180,8 @@ def check_screenplay(d):
     if pt:
         if tm["scenes"][0]["end_s"] > pt["hook_max_s"]:
             rep.warn(f"hook runs {tm['scenes'][0]['end_s']} s; style guide max for {sp['article_type']} is {pt['hook_max_s']} s")
-        a, b = pt["scenes"]
+        scale = secs_t[1] / p["target_seconds"][1]  # longer videos get proportionally more scenes (D49)
+        a, b = round(pt["scenes"][0] * scale), round(pt["scenes"][1] * scale)
         if not a <= len(sp["scenes"]) <= b:
             rep.warn(f"{len(sp['scenes'])} scenes; style guide range for {sp['article_type']} is {a}-{b}")
         promise = [t for sc, t in zip(sp["scenes"], tm["scenes"]) if sc["purpose"] == "promise"]
@@ -135,6 +189,26 @@ def check_screenplay(d):
             rep.warn("no scene with purpose 'promise' - the style guide asks the viewer to be told what they'll get")
         elif "promise_by_s" in pt and promise[0]["end_s"] > pt["promise_by_s"]:
             rep.warn(f"promise lands at {promise[0]['end_s']} s; style guide wants it by {pt['promise_by_s']} s")
+    # viewer-and-goal brief (D47): the action must come from the article, ideally its own CTA/closing box
+    kinds = {s["id"]: s["kind"] for s in art["sentences"]}
+    b = sp.get("brief")
+    if b is None:
+        rep.warn("no viewer-and-goal brief (written before D47?)")
+    else:
+        for fld in ("goal_sources", "action_sources"):
+            bad = [x for x in b.get(fld, []) if x not in ids]
+            if bad:
+                rep.err(f"brief.{fld}: unknown ids {bad}")
+        if not any(kinds.get(x) in ("cta", "closing") for x in b.get("action_sources", [])):
+            rep.warn("brief.action does not cite the article's cta/closing sentences")
+        if "sherpa" in json.dumps(sp["scenes"]).lower() and not any(kinds.get(x) == "cta" for x in b.get("action_sources", []))                 and not any("sherpa" in s["text"].lower() for s in art["sentences"]):
+            rep.err("script mentions Sherpa but the article never does - an invented call to action")
+        if sp["scenes"][-1]["purpose"] != "cta":
+            rep.warn("last scene is not the call to action")
+    if plan:
+        check_coverage(rep, sp, tm, plan)
+    else:
+        rep.warn("no length_plan.json: run scripts/stage1/plan_length.py (coverage not checked)")
     bridges = sum(1 for sc in sp["scenes"] for v in sc["vo"] if v.get("bridge"))
     print(f"   info   {tm['total_words']} words, {tm['total_s']} s, {len(sp['scenes'])} scenes, {bridges} bridge lines")
     return rep
@@ -248,7 +322,8 @@ def check_storyboard(d):
             rep.err(f"scene {n}: no BGM cue (use 'continue' if unchanged)")
     if abs(prev_end - sb["total_s"]) > tol:
         rep.err(f"total_s {sb['total_s']} != last scene end {prev_end}")
-    slo, shi = p["target_seconds"]
+    _, (slo, shi), _ = length_targets(d, p)
+    shi += p.get("end_hold_s", 0)  # the end-card hold (D47) sits after the last line
     if not slo <= sb["total_s"] <= shi:
         rep.err(f"total {sb['total_s']} s outside {slo}-{shi} s")
     sp_lines = [norm(v["line"]) for sc in sp["scenes"] for v in sc["vo"]]

@@ -1,0 +1,85 @@
+{
+ "scene": 11,
+ "name": "Rotate your endings, and never close the night",
+ "transition_in": {
+  "type": "match-cut",
+  "duration_s": 0.4,
+  "note": "The ten grid icons from scene 10 fly into a wheel."
+ },
+ "shots": [
+  {
+   "start_s": 0.0,
+   "end_s": 3.924,
+   "visual": "The ten item icons arranged in a wheel on charcoal, title in the hub. The icon in the top slot is accent; the rest are paper colour. Adapted from v1 scene 14.",
+   "layout": "Wheel radius 320px centred at (960, 470), icons 100px at 36-degree spacing. Title centred in the hub, two lines.",
+   "motion": "Icons settle into the wheel during the match cut. Title fades in at its in-time. The wheel turns one notch (36 degrees, 0.3 s ease-in-out) every 0.6 s from 'endings' (≈200.3 s); each new top icon turns accent as it arrives.",
+   "on_screen_text": [
+    {
+     "text": "Rotate your endings",
+     "in_s": 0.254,
+     "out_s": 3.924,
+     "style": "H1 Bebas Neue 84px, paper colour, centred in the wheel hub"
+    }
+   ]
+  },
+  {
+   "start_s": 3.924,
+   "end_s": 7.774,
+   "visual": "A row of ten identical heartbeat-line icons (the item 4 icon), all accent, fading to grey one by one. Under them, a subtitle line.",
+   "layout": "Row of ten 120px icons across x 200-1720 at y 380. Subtitle centred at y 640.",
+   "motion": "Hard cut. Icons draw on left-to-right over 0.5 s from shot start. From 'listeners stop believing' (≈203.75 s) they desaturate accent to warm grey one after another, 0.2 s apart, their lines flattening slightly. Subtitle fades up at its in-time.",
+   "on_screen_text": [
+    {
+     "text": "A quiet ending is fine, if something is still open",
+     "in_s": 4.574,
+     "out_s": 7.774,
+     "style": "Subtitle: Inter SemiBold 44px, paper colour, 'still open' in accent"
+    }
+   ]
+  },
+  {
+   "start_s": 7.774,
+   "end_s": 11.032,
+   "visual": "Flat illustration of a bedroom at night: a window with a moon, a generic character climbing into bed and pulling up the blanket, lights going out. A large accent cross stamps over the scene.",
+   "layout": "Bed lower centre, window upper left. Cross 640px centred over the bed. Text centred on a 60% charcoal bar at y 740-860.",
+   "motion": "Hard cut. Text fades up at its in-time, on 'close' (≈207.6 s). Character climbs in on 'someone going to sleep' (≈209.2-210.4 s), blanket rises, lamp goes off (light dims 40%). Cross stamps on 'sleep' (≈210.4 s), scale 1.3 to 1.0, 0.15 s, with a slight frame shake.",
+   "on_screen_text": [
+    {
+     "text": "Don't close the night",
+     "in_s": 8.454,
+     "out_s": 11.034,
+     "style": "H2 Bebas Neue 72px, paper colour on a 60% charcoal bar"
+    }
+   ]
+  }
+ ],
+ "vo": [
+  {
+   "line": "Rotate your endings.",
+   "start_s": 0.25,
+   "end_s": 2.122
+  },
+  {
+   "line": "Ten life-or-death endings in a row, and listeners stop believing anyone is in danger.",
+   "start_s": 2.372,
+   "end_s": 7.628
+  },
+  {
+   "line": "And never close the night with someone going to sleep.",
+   "start_s": 7.878,
+   "end_s": 10.782
+  }
+ ],
+ "bgm": [
+  {
+   "at_s": 0.004,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Steady bed, hi-hat stem out again."
+  }
+ ],
+ "sfx": [],
+ "duration_s": 11.032,
+ "start_s_abs": 197.986,
+ "end_s_abs": 209.018
+}

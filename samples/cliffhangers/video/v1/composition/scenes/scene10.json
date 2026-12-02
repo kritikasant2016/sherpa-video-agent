@@ -1,0 +1,158 @@
+{
+ "scene": 10,
+ "name": "7/10 One problem solved, a new one opens",
+ "transition_in": {
+  "type": "push-left",
+  "duration_s": 0.4,
+  "note": "Item-card entrance."
+ },
+ "shots": [
+  {
+   "start_s": 0.0,
+   "end_s": 4.546,
+   "visual": "Item card (template): numeral '7', icon of one ticked box with a larger box opening beside it.",
+   "layout": "Item card template. The name wraps to two lines at 96px. Progress tag top-right.",
+   "motion": "Template entrance at 125.4 s. The tick draws in the small box at 126.6 s, then the larger box's lid opens at 127.6 s.",
+   "on_screen_text": [
+    {
+     "text": "7 · One problem solved, a new one opens",
+     "in_s": 0.146,
+     "out_s": 4.546,
+     "style": "Item name: Bebas Neue 96px (two lines), paper colour, with the numeral '7' as a 280px accent glyph"
+    },
+    {
+     "text": "7/10",
+     "in_s": 0.146,
+     "out_s": 4.546,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 4.546,
+   "end_s": 9.646,
+   "visual": "Top-down flat diagram: a wooden table (flat wood-grain texture). A contract page slides across it. The first clause is labelled, and an accent checkmark stamps over it.",
+   "layout": "Contract 760x960 centred, slightly rotated 3 degrees. First clause label at 30% page height. Attribution lower third at the bottom 12%. Progress tag top-right.",
+   "motion": "Contract slides in from the left from 129.5 to 130.0 s (ease-out). Clause label writes on at 130.0 s. Checkmark stamps at 132.9 s (scale 1.3 to 1.0, 0.15 s). Lower third slides in at 129.5 s.",
+   "on_screen_text": [
+    {
+     "text": "THE ROYAL ACCIDENT · EP 2 · ROMANCE",
+     "in_s": 4.656,
+     "out_s": 9.646,
+     "style": "Lower-third attribution: Inter SemiBold small caps 28px, paper on 60% charcoal strip"
+    },
+    {
+     "text": "18 years of financial support",
+     "in_s": 5.236,
+     "out_s": 9.646,
+     "style": "Contract clause label: Inter SemiBold 40px, charcoal on paper"
+    },
+    {
+     "text": "7/10",
+     "in_s": 4.546,
+     "out_s": 9.646,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 9.646,
+   "end_s": 12.496,
+   "visual": "The same contract: a second clause unfolds beneath the ticked first clause, drawn only as three grey, unlabelled text bars (no words).",
+   "layout": "Contract centred at 1.08x. Second clause at 60% page height. Adult and child icons (120px) to the right of the contract at x 1500. Progress tag top-right.",
+   "motion": "Hard cut in. Clause unfolds downward like a folded page from 133.80 to 134.40 s (ease-out); grey bars draw left-to-right, staggered 0.1 s; slow push 1.00x to 1.04x.",
+   "on_screen_text": [
+    {
+     "text": "18 years of financial support",
+     "in_s": 9.646,
+     "out_s": 12.496,
+     "style": "Contract clause label: Inter SemiBold 40px, charcoal on paper"
+    },
+    {
+     "text": "7/10",
+     "in_s": 9.646,
+     "out_s": 12.496,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 12.496,
+   "end_s": 15.236,
+   "visual": "Same contract, slightly closer on the second clause. Two small generic icons appear beside it: an adult and a child, flat cut-out style.",
+   "layout": "Contract centred at 1.12x; clause in the middle third; adult and child icons to its right at 60% height.",
+   "motion": "Hard cut to the 1.12x framing. Adult icon pops in at 137.77 s, child icon at 137.92 s (scale 0 to 1, 0.2 s, ease-out-back); both hold with a subtle 2-frame bob.",
+   "on_screen_text": [
+    {
+     "text": "18 years of financial support",
+     "in_s": 12.496,
+     "out_s": 15.236,
+     "style": "Contract clause label: Inter SemiBold 40px, charcoal on paper"
+    },
+    {
+     "text": "7/10",
+     "in_s": 12.496,
+     "out_s": 15.236,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 15.236,
+   "end_s": 18.04,
+   "visual": "Close on the second clause: an accent house-outline icon stamps onto it, and the adult and child icons slide into the house outline. Still no words on the clause.",
+   "layout": "Second clause centred at 1.3x, house icon 260px over its right half, first-clause label visible at the top edge. Progress tag top-right.",
+   "motion": "Hard cut. The house stamps at 140.6 s (scale 1.3 to 1.0 with a small bounce, 0.2 s), and the icons slide into it from 140.9 to 141.3 s. Hold.",
+   "on_screen_text": [
+    {
+     "text": "18 years of financial support",
+     "in_s": 15.236,
+     "out_s": 18.036,
+     "style": "Contract clause label: Inter SemiBold 40px, charcoal on paper (partly cropped at the top edge)"
+    },
+    {
+     "text": "7/10",
+     "in_s": 15.236,
+     "out_s": 18.036,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  }
+ ],
+ "vo": [
+  {
+   "line": "Seven. One problem solved, a new one opens.",
+   "start_s": 0.25,
+   "end_s": 3.946
+  },
+  {
+   "line": "In The Royal Accident, Amelia is offered eighteen years of financial support.",
+   "start_s": 4.196,
+   "end_s": 9.764
+  },
+  {
+   "line": "The catch: if the father wants to be present at any point in the next eighteen years, she and the child must live in his home.",
+   "start_s": 10.014,
+   "end_s": 17.79
+  }
+ ],
+ "bgm": [
+  {
+   "at_s": -0.004,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Steady bed."
+  }
+ ],
+ "sfx": [
+  {
+   "at_s": -0.004,
+   "sound": "ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms (same file)",
+   "level_db": -18,
+   "note": "Item-card entrance, same file as every item. The second clause stays wordless on screen; the VO carries the full condition, including the eighteen-year window (decision D30)."
+  }
+ ],
+ "duration_s": 18.04,
+ "start_s_abs": 123.864,
+ "end_s_abs": 141.904
+}

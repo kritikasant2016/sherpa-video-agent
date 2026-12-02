@@ -1,1011 +1,177 @@
 {
  "article_slug": "cliffhangers",
  "target": "screenplay",
- "pass": 2,
+ "pass": 1,
  "items": [
-  {
-   "ref": "s1.vo1",
-   "text": "In Signed & Bound, a jilted bride walks up to the groom's uncle.",
-   "verdict": "FAITHFUL_PARAPHRASE",
-   "evidence": [
-    "S058",
-    "S013",
-    "S025"
-   ],
-   "cited_ids_ok": true,
-   "note": "S058: jilted at her own wedding, walks up to the groom's uncle; S025 names the show."
-  },
-  {
-   "ref": "s1.vo2",
-   "text": "\"Sir, would you like to get married?\"",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S024",
-    "S025"
-   ],
-   "cited_ids_ok": true,
-   "note": "Exact match of the quoted dialogue in the excerpt."
-  },
-  {
-   "ref": "s1.vo3",
-   "text": "The episode ends there.",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S026"
-   ],
-   "cited_ids_ok": true,
-   "note": "Verbatim."
-  },
-  {
-   "ref": "s1.txt1",
-   "text": "\"Sir, would you like to get married?\"",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S024"
-   ],
-   "cited_ids_ok": true,
-   "note": "Exact quote."
-  },
-  {
-   "ref": "s1.txt2",
-   "text": "SIGNED & BOUND · EPISODE 1 · ROMANCE",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S025"
-   ],
-   "cited_ids_ok": true,
-   "note": "Matches attribution line."
-  },
-  {
-   "ref": "s2.vo1",
-   "text": "Danger is only one option.",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S005"
-   ],
-   "cited_ids_ok": true,
-   "note": "Verbatim."
-  },
-  {
-   "ref": "s2.vo2",
-   "text": "Here are ten endings from our biggest hits.",
-   "verdict": "FAITHFUL_PARAPHRASE",
-   "evidence": [
-    "S073",
-    "S074"
-   ],
-   "cited_ids_ok": true,
-   "note": "Compresses 'ten kinds of ending that keep turning up in our biggest hits'."
-  },
-  {
-   "ref": "s2.txt1",
-   "text": "Danger is only one option",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S005"
-   ],
-   "cited_ids_ok": true,
-   "note": "Verbatim."
-  },
-  {
-   "ref": "s2.txt2",
-   "text": "10 endings from our biggest hits",
-   "verdict": "FAITHFUL_PARAPHRASE",
-   "evidence": [
-    "S073"
-   ],
-   "cited_ids_ok": true,
-   "note": "Compression of S073."
-  },
-  {
-   "ref": "s3.vo1",
-   "text": "A cliffhanger puts a question in the listener's head and stops before the answer.",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S034"
-   ],
-   "cited_ids_ok": true,
-   "note": "Verbatim."
-  },
-  {
-   "ref": "s3.vo2",
-   "text": "On Pocket FM, a listener gets silence, then decides whether to tap.",
-   "verdict": "FAITHFUL_PARAPHRASE",
-   "evidence": [
-    "S036",
-    "S038",
-    "S040"
-   ],
-   "cited_ids_ok": true,
-   "note": "Combines S038 and S040 in the Pocket FM context of S036."
-  },
-  {
-   "ref": "s3.txt1",
-   "text": "Question in. Stop before the answer.",
-   "verdict": "FAITHFUL_PARAPHRASE",
-   "evidence": [
-    "S034"
-   ],
-   "cited_ids_ok": true,
-   "note": "Compression of S034."
-  },
-  {
-   "ref": "s3.txt2",
-   "text": "Silence. Then: tap or not?",
-   "verdict": "FAITHFUL_PARAPHRASE",
-   "evidence": [
-    "S038",
-    "S040"
-   ],
-   "cited_ids_ok": true,
-   "note": "Compression of S038/S040."
-  },
-  {
-   "ref": "s4.vo1",
-   "text": "One. The sudden twist.",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S074",
-    "S117"
-   ],
-   "cited_ids_ok": true,
-   "note": "Item 1 name."
-  },
-  {
-   "ref": "s4.vo2",
-   "text": "A new fact turns everything the listener believed upside down.",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S118"
-   ],
-   "cited_ids_ok": true,
-   "note": "Verbatim."
-  },
-  {
-   "ref": "s4.vo3",
-   "text": "In My Dragon Princess, Jacob hears, \"From now on, you are not only a student of the university but also the dragon king's son-in-law.\"",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S119",
-    "S121",
-    "S128",
-    "S130"
-   ],
-   "cited_ids_ok": true,
-   "note": "Quote matches S128 exactly; Elder Liam says it to Jacob."
-  },
-  {
-   "ref": "s4.txt1",
-   "text": "1 · The sudden twist",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S117"
-   ],
-   "cited_ids_ok": true,
-   "note": "Heading."
-  },
-  {
-   "ref": "s4.txt2",
-   "text": "A new fact flips everything",
-   "verdict": "FAITHFUL_PARAPHRASE",
-   "evidence": [
-    "S118"
-   ],
-   "cited_ids_ok": true,
-   "note": "Compression of S118."
-  },
-  {
-   "ref": "s4.txt3",
-   "text": "\"From now on, you are not only a student of the university but also the dragon king's son-in-law.\" MY DRAGON PRINCESS · EP 9 · FANTASY",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S128",
-    "S130"
-   ],
-   "cited_ids_ok": true,
-   "note": "Exact quote and attribution."
-  },
-  {
-   "ref": "s5.vo1",
-   "text": "Two. The unanswered question.",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S074",
-    "S139"
-   ],
-   "cited_ids_ok": true,
-   "note": "Item 2 name."
-  },
-  {
-   "ref": "s5.vo2",
-   "text": "Someone asks a question that matters, and the episode ends before the answer.",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S140"
-   ],
-   "cited_ids_ok": true,
-   "note": "Verbatim."
-  },
-  {
-   "ref": "s5.vo3",
-   "text": "That's Hazel's proposal. The listener is waiting for one word from Landon.",
-   "verdict": "FAITHFUL_PARAPHRASE",
-   "evidence": [
-    "S141",
-    "S143"
-   ],
-   "cited_ids_ok": true,
-   "note": "Compresses S141 and S143."
-  },
-  {
-   "ref": "s5.txt1",
-   "text": "2 · The unanswered question",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S139"
-   ],
-   "cited_ids_ok": true,
-   "note": "Heading."
-  },
-  {
-   "ref": "s5.txt2",
-   "text": "Waiting for one word",
-   "verdict": "FAITHFUL_PARAPHRASE",
-   "evidence": [
-    "S143"
-   ],
-   "cited_ids_ok": true,
-   "note": "Compression of S143."
-  },
-  {
-   "ref": "s6.vo1",
-   "text": "Three. Half a secret.",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S074",
-    "S144"
-   ],
-   "cited_ids_ok": true,
-   "note": "Item 3 name."
-  },
-  {
-   "ref": "s6.vo2",
-   "text": "The listener hears part of an answer, just enough to know it's big.",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S145"
-   ],
-   "cited_ids_ok": true,
-   "note": "Verbatim."
-  },
-  {
-   "ref": "s6.vo3",
-   "text": "In My Vampire System, Quinn passes out hearing only this: \"Congratulations you have been granted the Va....\"",
-   "verdict": "FAITHFUL_PARAPHRASE",
-   "evidence": [
-    "S146",
-    "S151",
-    "S152",
-    "S153",
-    "S154"
-   ],
-   "cited_ids_ok": true,
-   "note": "Message text matches S152; passing out before the final words per S151/S153."
-  },
-  {
-   "ref": "s6.txt1",
-   "text": "3 · Half a secret",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S144"
-   ],
-   "cited_ids_ok": true,
-   "note": "Heading."
-  },
-  {
-   "ref": "s6.txt2",
-   "text": "<Congratulations you have been granted the Va....> MY VAMPIRE SYSTEM · EP 1 · FANTASY",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S152",
-    "S154"
-   ],
-   "cited_ids_ok": true,
-   "note": "Exact quote and attribution."
-  },
-  {
-   "ref": "s7.vo1",
-   "text": "Four. Life or death.",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S074",
-    "S159"
-   ],
-   "cited_ids_ok": true,
-   "note": "Item 4 name."
-  },
-  {
-   "ref": "s7.vo2",
-   "text": "The ending leaves someone in real danger, and the danger can be as small as one sentence.",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S160",
-    "S161"
-   ],
-   "cited_ids_ok": true,
-   "note": "Joins two verbatim sentences; hedge 'can' kept."
-  },
-  {
-   "ref": "s7.vo3",
-   "text": "In The Duke's Masked Bride, the servant Rowan says, \"I remember these very words when I killed his first wife's father.\"",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S163",
-    "S174",
-    "S176",
-    "S178"
-   ],
-   "cited_ids_ok": true,
-   "note": "Rowan is William's servant (S163); quote matches S176, spoken by Rowan (S174-S177)."
-  },
-  {
-   "ref": "s7.txt1",
-   "text": "4 · Life or death",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S159"
-   ],
-   "cited_ids_ok": true,
-   "note": "Heading."
-  },
-  {
-   "ref": "s7.txt2",
-   "text": "Danger in one sentence",
-   "verdict": "FAITHFUL_PARAPHRASE",
-   "evidence": [
-    "S161"
-   ],
-   "cited_ids_ok": true,
-   "note": "Compression; drops 'can be as small as' but reads as a label, not an absolute."
-  },
-  {
-   "ref": "s7.txt3",
-   "text": "\"I remember these very words when I killed his first wife's father.\" THE DUKE'S MASKED BRIDE · EP 26 · ROMANCE",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S176",
-    "S178"
-   ],
-   "cited_ids_ok": true,
-   "note": "Exact quote and attribution."
-  },
-  {
-   "ref": "s8.vo1",
-   "text": "Five. The emotional ending.",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S074",
-    "S182"
-   ],
-   "cited_ids_ok": true,
-   "note": "Item 5 name."
-  },
-  {
-   "ref": "s8.vo2",
-   "text": "The episode stops on a feeling at its peak.",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S183"
-   ],
-   "cited_ids_ok": true,
-   "note": "Verbatim."
-  },
-  {
-   "ref": "s8.vo3",
-   "text": "Weakest Beast Tamer's first episode ends: \"He wouldn't give these brats the pleasure of seeing him cry.\"",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S200",
-    "S201",
-    "S205"
-   ],
-   "cited_ids_ok": true,
-   "note": "Exact excerpt text; S205 calls it 'that last line'; Episode 1 per S201."
-  },
-  {
-   "ref": "s8.vo4",
-   "text": "Nothing is unresolved in the plot. That last line puts you on his side.",
-   "verdict": "FAITHFUL_PARAPHRASE",
-   "evidence": [
-    "S202",
-    "S205"
-   ],
-   "cited_ids_ok": true,
-   "note": "S202 verbatim; S205 lightly trimmed ('firmly')."
-  },
-  {
-   "ref": "s8.txt1",
-   "text": "5 · The emotional ending",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S182"
-   ],
-   "cited_ids_ok": true,
-   "note": "Heading."
-  },
-  {
-   "ref": "s8.txt2",
-   "text": "A feeling at its peak",
-   "verdict": "FAITHFUL_PARAPHRASE",
-   "evidence": [
-    "S183"
-   ],
-   "cited_ids_ok": true,
-   "note": "Compression of S183."
-  },
-  {
-   "ref": "s8.txt3",
-   "text": "He wouldn't give these brats the pleasure of seeing him cry. WEAKEST BEAST TAMER · EP 1 · FANTASY",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S200",
-    "S201"
-   ],
-   "cited_ids_ok": true,
-   "note": "Exact excerpt and attribution."
-  },
-  {
-   "ref": "s9.vo1",
-   "text": "Six. The teased reveal.",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S074",
-    "S206"
-   ],
-   "cited_ids_ok": true,
-   "note": "Item 6 name."
-  },
-  {
-   "ref": "s9.vo2",
-   "text": "The episode hints at something coming and holds it back.",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S207"
-   ],
-   "cited_ids_ok": true,
-   "note": "Verbatim."
-  },
-  {
-   "ref": "s9.vo3",
-   "text": "In The Eclipse Princess, the narrator tells you Neveah is riding into her own death.",
-   "verdict": "FAITHFUL_PARAPHRASE",
-   "evidence": [
-    "S208",
-    "S214",
-    "S215"
-   ],
-   "cited_ids_ok": true,
-   "note": "Compresses S215."
-  },
-  {
-   "ref": "s9.vo4",
-   "text": "The hook is dread. You know something terrible is coming, and she doesn't.",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S216",
-    "S217"
-   ],
-   "cited_ids_ok": true,
-   "note": "Near-verbatim."
-  },
-  {
-   "ref": "s9.txt1",
-   "text": "6 · The teased reveal",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S206"
-   ],
-   "cited_ids_ok": true,
-   "note": "Heading."
-  },
-  {
-   "ref": "s9.txt2",
-   "text": "The hook is dread",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S216"
-   ],
-   "cited_ids_ok": true,
-   "note": "Near-verbatim."
-  },
-  {
-   "ref": "s9.txt3",
-   "text": "THE ECLIPSE PRINCESS · EP 1 · ROMANTASY",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S214"
-   ],
-   "cited_ids_ok": true,
-   "note": "Matches attribution."
-  },
-  {
-   "ref": "s10.vo1",
-   "text": "Seven. One problem solved, a new one opens.",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S074",
-    "S224"
-   ],
-   "cited_ids_ok": true,
-   "note": "Item 7 name."
-  },
-  {
-   "ref": "s10.vo2",
-   "text": "In The Royal Accident, Amelia is offered eighteen years of financial support.",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S226",
-    "S228"
-   ],
-   "cited_ids_ok": true,
-   "note": "S228 states the eighteen-year offer."
-  },
-  {
-   "ref": "s10.vo3",
-   "text": "The catch: if the father wants to be present at any point in the next eighteen years, she and the child must live in his home.",
-   "verdict": "FAITHFUL_PARAPHRASE",
-   "evidence": [
-    "S227",
-    "S230",
-    "S238"
-   ],
-   "cited_ids_ok": true,
-   "note": "Compresses S238's clause accurately; client = father per S227. Omits 'immediate shared custody' and shortens 'present in the child's life', but adds nothing."
-  },
-  {
-   "ref": "s10.txt1",
-   "text": "7 · One problem solved, a new one opens",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S224"
-   ],
-   "cited_ids_ok": true,
-   "note": "Heading."
-  },
-  {
-   "ref": "s10.txt2",
-   "text": "THE ROYAL ACCIDENT · EP 2 · ROMANCE",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S239"
-   ],
-   "cited_ids_ok": true,
-   "note": "Matches attribution."
-  },
-  {
-   "ref": "s11.vo1",
-   "text": "Eight. The dilemma.",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S074",
-    "S243"
-   ],
-   "cited_ids_ok": true,
-   "note": "Item 8 name."
-  },
-  {
-   "ref": "s11.vo2",
-   "text": "The lead faces two bad options, and the episode ends before they choose.",
-   "verdict": "FAITHFUL_PARAPHRASE",
-   "evidence": [
-    "S244"
-   ],
-   "cited_ids_ok": true,
-   "note": "'has to choose between' becomes 'faces'; same meaning."
-  },
-  {
-   "ref": "s11.vo3",
-   "text": "In Insta Empire, if Lily says no, her company falls. If she says yes, she takes on a deal that has already humiliated her family.",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S245",
-    "S256",
-    "S257"
-   ],
-   "cited_ids_ok": true,
-   "note": "S256 and S257 near-verbatim."
-  },
-  {
-   "ref": "s11.vo4",
-   "text": "\"What choice did Lily have?\"",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S254",
-    "S255"
-   ],
-   "cited_ids_ok": true,
-   "note": "Exact excerpt text (narration, not dialogue, but quoted correctly)."
-  },
-  {
-   "ref": "s11.txt1",
-   "text": "8 · The dilemma",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S243"
-   ],
-   "cited_ids_ok": true,
-   "note": "Heading."
-  },
-  {
-   "ref": "s11.txt2",
-   "text": "Both choices cost her",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S258"
-   ],
-   "cited_ids_ok": true,
-   "note": "Verbatim."
-  },
-  {
-   "ref": "s11.txt3",
-   "text": "What choice did Lily have? INSTA EMPIRE · EP 8 · DRAMA",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S254",
-    "S255"
-   ],
-   "cited_ids_ok": true,
-   "note": "Exact excerpt and attribution."
-  },
-  {
-   "ref": "s12.vo1",
-   "text": "Nine. The refusal.",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S074",
-    "S261"
-   ],
-   "cited_ids_ok": true,
-   "note": "Item 9 name."
-  },
-  {
-   "ref": "s12.vo2",
-   "text": "The lead flatly refuses the very thing the show promises.",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S262"
-   ],
-   "cited_ids_ok": true,
-   "note": "Verbatim."
-  },
-  {
-   "ref": "s12.vo3",
-   "text": "In The Alpha's Bride, the Elders want Damon married.",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S263",
-    "S270"
-   ],
-   "cited_ids_ok": true,
-   "note": "S263: the pack's Elders want him married."
-  },
-  {
-   "ref": "s12.vo4",
-   "text": "\"Watch me,\" Damon spat.",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S269",
-    "S270"
-   ],
-   "cited_ids_ok": true,
-   "note": "Exact excerpt."
-  },
-  {
-   "ref": "s12.vo5",
-   "text": "The show is called The Alpha's Bride, and its hero just refused to take one.",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S273"
-   ],
-   "cited_ids_ok": true,
-   "note": "Verbatim."
-  },
-  {
-   "ref": "s12.txt1",
-   "text": "9 · The refusal",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S261"
-   ],
-   "cited_ids_ok": true,
-   "note": "Heading."
-  },
-  {
-   "ref": "s12.txt2",
-   "text": "\"Watch me,\" Damon spat. THE ALPHA'S BRIDE · EP 1 · ROMANTASY",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S269",
-    "S270"
-   ],
-   "cited_ids_ok": true,
-   "note": "Exact excerpt and attribution."
-  },
-  {
-   "ref": "s13.vo1",
-   "text": "Ten. The hidden card.",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S074",
-    "S279"
-   ],
-   "cited_ids_ok": true,
-   "note": "Item 10 name."
-  },
-  {
-   "ref": "s13.vo2",
-   "text": "The lead everyone looks down on secretly holds real power, and the episode ends the moment they decide to use it.",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S280",
-    "S281"
-   ],
-   "cited_ids_ok": true,
-   "note": "Joins S280 and S281, trimmed."
-  },
-  {
-   "ref": "s13.vo3",
-   "text": "In Insta Empire, Kevin's in-laws treat him as a broke failure. He calls his grandfather and offers his money.",
-   "verdict": "FAITHFUL_PARAPHRASE",
-   "evidence": [
-    "S283",
-    "S287",
-    "S289",
-    "S291",
-    "S296"
-   ],
-   "cited_ids_ok": true,
-   "note": "S283 verbatim; call to 'Grandpa' offering money per S289/S291; conditions omitted, acceptable compression."
-  },
-  {
-   "ref": "s13.vo4",
-   "text": "Nobody in Kevin's life knows. You do.",
-   "verdict": "FAITHFUL_PARAPHRASE",
-   "evidence": [
-    "S297",
-    "S298"
-   ],
-   "cited_ids_ok": true,
-   "note": "Trims 'what just happened'."
-  },
-  {
-   "ref": "s13.txt1",
-   "text": "10 · The hidden card",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S279"
-   ],
-   "cited_ids_ok": true,
-   "note": "Heading."
-  },
-  {
-   "ref": "s13.txt2",
-   "text": "You're in on the secret",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S299"
-   ],
-   "cited_ids_ok": true,
-   "note": "S299: 'you're in on the secret'."
-  },
-  {
-   "ref": "s13.txt3",
-   "text": "INSTA EMPIRE · EP 3 · DRAMA",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S296"
-   ],
-   "cited_ids_ok": true,
-   "note": "Matches attribution."
-  },
-  {
-   "ref": "s14.vo1",
-   "text": "Rotate your endings.",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S009",
-    "S321"
-   ],
-   "cited_ids_ok": true,
-   "note": "S009 verbatim."
-  },
-  {
-   "ref": "s14.vo2",
-   "text": "Ten life-or-death endings in a row, and listeners stop believing anyone is in danger.",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S320"
-   ],
-   "cited_ids_ok": true,
-   "note": "Verbatim."
-  },
-  {
-   "ref": "s14.vo3",
-   "text": "And never close the story for the night.",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S009",
-    "S308"
-   ],
-   "cited_ids_ok": true,
-   "note": "S009 verbatim; 'never' is the article's own word."
-  },
-  {
-   "ref": "s14.txt1",
-   "text": "Rotate your endings",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S009"
-   ],
-   "cited_ids_ok": true,
-   "note": "Verbatim."
-  },
-  {
-   "ref": "s14.txt2",
-   "text": "Don't close the night",
-   "verdict": "FAITHFUL_PARAPHRASE",
-   "evidence": [
-    "S009",
-    "S308"
-   ],
-   "cited_ids_ok": true,
-   "note": "Compresses 'Closing the night' mistake."
-  },
-  {
-   "ref": "s15.vo1",
-   "text": "Twist. Question. Half a secret. Life or death. Emotional ending. Teased reveal. Problem solved, new one opens. Dilemma. Refusal. Hidden card.",
-   "verdict": "FAITHFUL_PARAPHRASE",
-   "evidence": [
-    "S074"
-   ],
-   "cited_ids_ok": true,
-   "note": "Shortened names of all ten, correct order."
-  },
-  {
-   "ref": "s15.txt1",
-   "text": "The sudden twist",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S074"
-   ],
-   "cited_ids_ok": true,
-   "note": "Item name."
-  },
-  {
-   "ref": "s15.txt2",
-   "text": "The unanswered question",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S074"
-   ],
-   "cited_ids_ok": true,
-   "note": "Item name."
-  },
-  {
-   "ref": "s15.txt3",
-   "text": "Half a secret",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S074"
-   ],
-   "cited_ids_ok": true,
-   "note": "Item name."
-  },
-  {
-   "ref": "s15.txt4",
-   "text": "Life or death",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S074"
-   ],
-   "cited_ids_ok": true,
-   "note": "Item name."
-  },
-  {
-   "ref": "s15.txt5",
-   "text": "The emotional ending",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S074"
-   ],
-   "cited_ids_ok": true,
-   "note": "Item name."
-  },
-  {
-   "ref": "s15.txt6",
-   "text": "The teased reveal",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S074"
-   ],
-   "cited_ids_ok": true,
-   "note": "Item name."
-  },
-  {
-   "ref": "s15.txt7",
-   "text": "One problem solved, a new one opens",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S074"
-   ],
-   "cited_ids_ok": true,
-   "note": "Item name."
-  },
-  {
-   "ref": "s15.txt8",
-   "text": "The dilemma",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S074"
-   ],
-   "cited_ids_ok": true,
-   "note": "Item name."
-  },
-  {
-   "ref": "s15.txt9",
-   "text": "The refusal",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S074"
-   ],
-   "cited_ids_ok": true,
-   "note": "Item name."
-  },
-  {
-   "ref": "s15.txt10",
-   "text": "The hidden card",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S074"
-   ],
-   "cited_ids_ok": true,
-   "note": "Item name."
-  },
-  {
-   "ref": "s16.vo1",
-   "text": "Try it on your next episode.",
-   "verdict": "NO_CLAIM",
-   "evidence": [],
-   "cited_ids_ok": true,
-   "note": "Call to action; matches heading S326."
-  },
-  {
-   "ref": "s16.vo2",
-   "text": "Find the question, find the line where the answer lands, and cut just before it.",
-   "verdict": "SUPPORTED",
-   "evidence": [
-    "S327"
-   ],
-   "cited_ids_ok": true,
-   "note": "Verbatim."
-  },
-  {
-   "ref": "s16.txt1",
-   "text": "Try it on your next episode",
-   "verdict": "NO_CLAIM",
-   "evidence": [],
-   "cited_ids_ok": true,
-   "note": "Call to action; matches heading S326."
-  },
-  {
-   "ref": "s16.txt2",
-   "text": "Find the question. Cut before the answer.",
-   "verdict": "FAITHFUL_PARAPHRASE",
-   "evidence": [
-    "S327"
-   ],
-   "cited_ids_ok": true,
-   "note": "Compression of S327."
-  }
+  {"ref": "s1.vo1", "text": "Your episode ends. Silence.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S038", "S039"], "cited_ids_ok": true, "note": "Compresses 'the last line is the last thing they hear' and 'a listener gets silence'."},
+  {"ref": "s1.vo2", "text": "In that silence, your listener decides whether to tap.", "verdict": "SUPPORTED", "evidence": ["S040"], "cited_ids_ok": true, "note": "Near-verbatim S040."},
+  {"ref": "s1.vo3", "text": "Your endings decide whether a stranger becomes a listener.", "verdict": "SUPPORTED", "evidence": ["S004"], "cited_ids_ok": true, "note": "First half of S004, verbatim."},
+  {"ref": "s1.txt1", "text": "Silence.", "verdict": "SUPPORTED", "evidence": ["S038"], "cited_ids_ok": true, "note": "From 'A listener gets silence.'"},
+  {"ref": "s1.txt2", "text": "Tap, or not?", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S040"], "cited_ids_ok": true, "note": "Restates the tap decision as a question."},
+
+  {"ref": "s2.vo1", "text": "A cliffhanger puts a question in the listener's head and stops before the answer.", "verdict": "SUPPORTED", "evidence": ["S034"], "cited_ids_ok": true, "note": "Verbatim S034."},
+  {"ref": "s2.vo2", "text": "On Pocket FM, the stop matters more than in a book.", "verdict": "SUPPORTED", "evidence": ["S036"], "cited_ids_ok": true, "note": "Near-verbatim S036."},
+  {"ref": "s2.vo3", "text": "A reader can glance ahead. A listener gets silence.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S037", "S038"], "cited_ids_ok": true, "note": "'glance at the next page' shortened to 'glance ahead'."},
+  {"ref": "s2.vo4", "text": "Past your free episodes, your ending is what they pay to resolve.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S041"], "cited_ids_ok": true, "note": "Compressed S041; condition kept."},
+  {"ref": "s2.vo5", "text": "Let's build one. Then, the kinds you can choose from.", "verdict": "NO_CLAIM", "evidence": [], "cited_ids_ok": true, "note": "Bridge line, no factual content."},
+  {"ref": "s2.txt1", "text": "Cliffhanger: a question, then stop before the answer", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S034"], "cited_ids_ok": true, "note": "Compressed definition."},
+  {"ref": "s2.txt2", "text": "Choose the question. Choose where to stop.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S035"], "cited_ids_ok": true, "note": "Compressed S035."},
+  {"ref": "s2.txt3", "text": "A reader can glance at the next page.", "verdict": "SUPPORTED", "evidence": ["S037"], "cited_ids_ok": true, "note": "Verbatim."},
+  {"ref": "s2.txt4", "text": "A listener gets silence.", "verdict": "SUPPORTED", "evidence": ["S038"], "cited_ids_ok": true, "note": "Verbatim."},
+  {"ref": "s2.txt5", "text": "What they pay to resolve", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S041"], "cited_ids_ok": true, "note": "Fragment of S041; VO supplies the free-episodes condition."},
+
+  {"ref": "s3.vo1", "text": "Here's how, in four steps.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S045"], "cited_ids_ok": true, "note": "From the heading 'How to build an ending, in four steps'."},
+  {"ref": "s3.vo2", "text": "Take Signed & Bound, a Pocket FM romance show.", "verdict": "SUPPORTED", "evidence": ["S025", "S073"], "cited_ids_ok": true, "note": "Genre Romance per S025; S073 frames examples as Pocket FM shows."},
+  {"ref": "s3.vo3", "text": "Hazel's wedding is called off. She proposes to the groom's uncle, Landon.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S011", "S013", "S024", "S058"], "cited_ids_ok": true, "note": "Groom's family called everything off; she proposes to uncle Landon."},
+  {"ref": "s3.vo4", "text": "Step one. Name the question.", "verdict": "SUPPORTED", "evidence": ["S050"], "cited_ids_ok": true, "note": "Step heading."},
+  {"ref": "s3.vo5", "text": "What does the listener want to know when the episode ends? Say it in one sentence.", "verdict": "SUPPORTED", "evidence": ["S051", "S052"], "cited_ids_ok": true, "note": "Verbatim."},
+  {"ref": "s3.vo6", "text": "For Hazel: will Landon say yes?", "verdict": "SUPPORTED", "evidence": ["S053"], "cited_ids_ok": true, "note": "Matches S053."},
+  {"ref": "s3.txt1", "text": "SIGNED & BOUND · ROMANCE", "verdict": "SUPPORTED", "evidence": ["S025"], "cited_ids_ok": true, "note": "Title and genre from attribution."},
+  {"ref": "s3.txt2", "text": "1 · Name the question", "verdict": "SUPPORTED", "evidence": ["S046", "S050"], "cited_ids_ok": true, "note": "Step 1 name."},
+  {"ref": "s3.txt3", "text": "Say it in one sentence", "verdict": "SUPPORTED", "evidence": ["S052"], "cited_ids_ok": true, "note": "Verbatim."},
+  {"ref": "s3.txt4", "text": "\"Will Landon say yes?\"", "verdict": "SUPPORTED", "evidence": ["S053"], "cited_ids_ok": true, "note": "Verbatim."},
+
+  {"ref": "s4.vo1", "text": "Step two. Let something change.", "verdict": "SUPPORTED", "evidence": ["S055"], "cited_ids_ok": true, "note": "Step heading."},
+  {"ref": "s4.vo2", "text": "Before you cut, something has to shift: a proposal, a reveal, a threat, a choice.", "verdict": "SUPPORTED", "evidence": ["S056"], "cited_ids_ok": true, "note": "Verbatim."},
+  {"ref": "s4.vo3", "text": "Jilted at her own wedding, Hazel proposes. That's the shift.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S058"], "cited_ids_ok": true, "note": "Compressed S058 in the step-2 context."},
+  {"ref": "s4.txt1", "text": "2 · Let something change", "verdict": "SUPPORTED", "evidence": ["S046", "S055"], "cited_ids_ok": true, "note": "Step 2 name."},
+  {"ref": "s4.txt2", "text": "No change, no question to leave open", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S057"], "cited_ids_ok": true, "note": "Compressed S057."},
+
+  {"ref": "s5.vo1", "text": "Step three. Cut before anyone answers.", "verdict": "SUPPORTED", "evidence": ["S060"], "cited_ids_ok": true, "note": "Step heading."},
+  {"ref": "s5.vo2", "text": "Find where the reply would land, and end on the line before it.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S061"], "cited_ids_ok": true, "note": "Drops 'or the result'; meaning intact."},
+  {"ref": "s5.vo3", "text": "\"Sir, would you like to get married?\"", "verdict": "SUPPORTED", "evidence": ["S024", "S062"], "cited_ids_ok": true, "note": "Matches excerpt dialogue exactly."},
+  {"ref": "s5.vo4", "text": "The episode ends. Landon doesn't get to speak.", "verdict": "SUPPORTED", "evidence": ["S063", "S064"], "cited_ids_ok": true, "note": "Verbatim."},
+  {"ref": "s5.txt1", "text": "3 · Cut before anyone answers", "verdict": "SUPPORTED", "evidence": ["S046", "S060"], "cited_ids_ok": true, "note": "Step 3 name."},
+  {"ref": "s5.txt2", "text": "\"Sir, would you like to get married?\" SIGNED & BOUND · EPISODE 1 · ROMANCE", "verdict": "SUPPORTED", "evidence": ["S024", "S025"], "cited_ids_ok": true, "note": "Quote, show, episode and genre all match."},
+  {"ref": "s5.txt3", "text": "The episode ends.", "verdict": "SUPPORTED", "evidence": ["S063"], "cited_ids_ok": true, "note": "Verbatim."},
+
+  {"ref": "s6.vo1", "text": "Step four. Start the next episode on the answer.", "verdict": "SUPPORTED", "evidence": ["S066"], "cited_ids_ok": true, "note": "Step heading."},
+  {"ref": "s6.vo2", "text": "Episode two opens: \"Miss Ellington, are you kidding me?\"", "verdict": "SUPPORTED", "evidence": ["S027", "S068"], "cited_ids_ok": true, "note": "Quote matches exactly."},
+  {"ref": "s6.vo3", "text": "Pay off the question first, then open a new one.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S067"], "cited_ids_ok": true, "note": "'in the first lines' compressed to 'first'."},
+  {"ref": "s6.vo4", "text": "Now you want to know why he'd agree.", "verdict": "SUPPORTED", "evidence": ["S069"], "cited_ids_ok": true, "note": "Verbatim."},
+  {"ref": "s6.txt1", "text": "4 · Start the next episode on the answer", "verdict": "SUPPORTED", "evidence": ["S046", "S066"], "cited_ids_ok": true, "note": "Step 4 name."},
+  {"ref": "s6.txt2", "text": "\"Miss Ellington, are you kidding me?\" SIGNED & BOUND · EPISODE 2", "verdict": "SUPPORTED", "evidence": ["S027", "S068"], "cited_ids_ok": true, "note": "Quote and episode match."},
+  {"ref": "s6.txt3", "text": "Pay off, then open a new question", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S067"], "cited_ids_ok": true, "note": "Compressed S067."},
+
+  {"ref": "s7.vo1", "text": "Ten kinds of ending keep turning up in our biggest hits.", "verdict": "SUPPORTED", "evidence": ["S073"], "cited_ids_ok": true, "note": "Near-verbatim S073; 'hits' applies to the set, not a single show."},
+  {"ref": "s7.txt1", "text": "10 endings, each with a real example from a Pocket FM show", "verdict": "SUPPORTED", "evidence": ["S073"], "cited_ids_ok": true, "note": "Matches S073."},
+
+  {"ref": "s8.vo1", "text": "Number one. The sudden twist.", "verdict": "SUPPORTED", "evidence": ["S074", "S117"], "cited_ids_ok": true, "note": "Item 1 name."},
+  {"ref": "s8.vo2", "text": "A new fact turns everything the listener believed upside down.", "verdict": "SUPPORTED", "evidence": ["S118"], "cited_ids_ok": true, "note": "Verbatim."},
+  {"ref": "s8.vo3", "text": "In My Dragon Princess, a Pocket FM fantasy show, an old man tells college student Jacob:", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S119", "S121", "S127", "S129", "S130"], "cited_ids_ok": true, "note": "Fantasy per S130; Elder Liam is 'a kind old man'; speaker implied by S129."},
+  {"ref": "s8.vo4", "text": "\"From now on, you are not only a student of the university but also the dragon king's son-in-law.\"", "verdict": "SUPPORTED", "evidence": ["S128", "S077"], "cited_ids_ok": true, "note": "Exact excerpt match."},
+  {"ref": "s8.txt1", "text": "1 · The sudden twist", "verdict": "SUPPORTED", "evidence": ["S074", "S117"], "cited_ids_ok": true, "note": "Item name."},
+  {"ref": "s8.txt2", "text": "A new fact flips what the listener believed", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S118"], "cited_ids_ok": true, "note": "Compressed S118."},
+  {"ref": "s8.txt3", "text": "MY DRAGON PRINCESS · FANTASY", "verdict": "SUPPORTED", "evidence": ["S130"], "cited_ids_ok": true, "note": "Title and genre."},
+  {"ref": "s8.txt4", "text": "\"From now on, you are not only a student of the university but also the dragon king's son-in-law.\" MY DRAGON PRINCESS · EPISODE 9 · FANTASY", "verdict": "SUPPORTED", "evidence": ["S128", "S130"], "cited_ids_ok": true, "note": "Quote, episode 9, genre match."},
+
+  {"ref": "s9.vo1", "text": "Number two. The unanswered question.", "verdict": "SUPPORTED", "evidence": ["S074", "S139"], "cited_ids_ok": true, "note": "Item 2 name."},
+  {"ref": "s9.vo2", "text": "Someone asks a question that matters, and the episode ends before the answer.", "verdict": "SUPPORTED", "evidence": ["S140"], "cited_ids_ok": true, "note": "Verbatim."},
+  {"ref": "s9.vo3", "text": "You've already seen the best version: Hazel's proposal.", "verdict": "SUPPORTED", "evidence": ["S141"], "cited_ids_ok": true, "note": "Article itself calls it 'the best version'."},
+  {"ref": "s9.vo4", "text": "It's asked out loud, by the lead, to the one person who can answer it.", "verdict": "SUPPORTED", "evidence": ["S142"], "cited_ids_ok": true, "note": "Near-verbatim."},
+  {"ref": "s9.txt1", "text": "2 · The unanswered question", "verdict": "SUPPORTED", "evidence": ["S074", "S139"], "cited_ids_ok": true, "note": "Item name."},
+  {"ref": "s9.txt2", "text": "\"Sir, would you like to get married?\" SIGNED & BOUND · EPISODE 1 · ROMANCE", "verdict": "SUPPORTED", "evidence": ["S081", "S082"], "cited_ids_ok": true, "note": "Matches."},
+  {"ref": "s9.txt3", "text": "Waiting for one word from Landon", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S143"], "cited_ids_ok": true, "note": "Compressed S143."},
+
+  {"ref": "s10.vo1", "text": "Number three. Half a secret.", "verdict": "SUPPORTED", "evidence": ["S074", "S144"], "cited_ids_ok": true, "note": "Item 3 name."},
+  {"ref": "s10.vo2", "text": "The listener hears part of an answer, just enough to know it's big.", "verdict": "SUPPORTED", "evidence": ["S145"], "cited_ids_ok": true, "note": "Verbatim."},
+  {"ref": "s10.vo3", "text": "In My Vampire System, a Pocket FM fantasy show, Quinn hears this just before he passes out:", "verdict": "SUPPORTED", "evidence": ["S146", "S151", "S154"], "cited_ids_ok": true, "note": "Fantasy per S154; S151 'just before he passed out'."},
+  {"ref": "s10.vo4", "text": "\"Congratulations you have been granted the Va....\"", "verdict": "SUPPORTED", "evidence": ["S152"], "cited_ids_ok": true, "note": "Same words; angle brackets rendered as quotes for VO."},
+  {"ref": "s10.txt1", "text": "3 · Half a secret", "verdict": "SUPPORTED", "evidence": ["S074", "S144"], "cited_ids_ok": true, "note": "Item name."},
+  {"ref": "s10.txt2", "text": "MY VAMPIRE SYSTEM · FANTASY", "verdict": "SUPPORTED", "evidence": ["S154"], "cited_ids_ok": true, "note": "Title and genre."},
+  {"ref": "s10.txt3", "text": "<Congratulations you have been granted the Va....> MY VAMPIRE SYSTEM · EPISODE 1 · FANTASY", "verdict": "SUPPORTED", "evidence": ["S152", "S154"], "cited_ids_ok": true, "note": "Exact excerpt and attribution."},
+  {"ref": "s10.txt4", "text": "One missing word carries the episode", "verdict": "SUPPORTED", "evidence": ["S155"], "cited_ids_ok": true, "note": "Verbatim."},
+
+  {"ref": "s11.vo1", "text": "Number four. Life or death.", "verdict": "SUPPORTED", "evidence": ["S074", "S159"], "cited_ids_ok": true, "note": "Item 4 name."},
+  {"ref": "s11.vo2", "text": "The ending leaves someone in real danger.", "verdict": "SUPPORTED", "evidence": ["S160"], "cited_ids_ok": true, "note": "Verbatim."},
+  {"ref": "s11.vo3", "text": "In The Duke's Masked Bride, a Pocket FM romance show, Desmond tells his future son-in-law's servant:", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S162", "S163", "S178"], "cited_ids_ok": true, "note": "William is to marry Desmond's daughter; Rowan is William's servant; Romance per S178."},
+  {"ref": "s11.vo4", "text": "\"I will be your master's father-in-law. You can never harm me.\"", "verdict": "SUPPORTED", "evidence": ["S172", "S173"], "cited_ids_ok": true, "note": "Dialogue matches excerpt exactly."},
+  {"ref": "s11.vo5", "text": "The servant replies: \"I remember these very words when I killed his first wife's father.\"", "verdict": "SUPPORTED", "evidence": ["S175", "S176"], "cited_ids_ok": true, "note": "Quoted portion exact; 'Is that so?' omitted, fine."},
+  {"ref": "s11.txt1", "text": "4 · Life or death", "verdict": "SUPPORTED", "evidence": ["S074", "S159"], "cited_ids_ok": true, "note": "Item name."},
+  {"ref": "s11.txt2", "text": "The danger can be as small as one sentence", "verdict": "SUPPORTED", "evidence": ["S161"], "cited_ids_ok": true, "note": "Verbatim."},
+  {"ref": "s11.txt3", "text": "THE DUKE'S MASKED BRIDE · ROMANCE", "verdict": "SUPPORTED", "evidence": ["S178"], "cited_ids_ok": true, "note": "Title and genre."},
+  {"ref": "s11.txt4", "text": "\"I remember these very words when I killed his first wife's father.\" THE DUKE'S MASKED BRIDE · EPISODE 26 · ROMANCE", "verdict": "SUPPORTED", "evidence": ["S176", "S178"], "cited_ids_ok": true, "note": "Quote, episode 26, genre match."},
+
+  {"ref": "s12.vo1", "text": "Number five. The emotional ending.", "verdict": "SUPPORTED", "evidence": ["S074", "S182"], "cited_ids_ok": true, "note": "Item 5 name."},
+  {"ref": "s12.vo2", "text": "The episode stops on a feeling at its peak.", "verdict": "SUPPORTED", "evidence": ["S183"], "cited_ids_ok": true, "note": "Verbatim."},
+  {"ref": "s12.vo3", "text": "In Weakest Beast Tamer, a Pocket FM fantasy show, Ren gets the weakest beast ever recorded, and the crowd laughs.", "verdict": "SUPPORTED", "evidence": ["S185", "S186", "S187", "S201"], "cited_ids_ok": true, "note": "All details stated; Fantasy per S201."},
+  {"ref": "s12.vo4", "text": "\"He wouldn't give these brats the pleasure of seeing him cry.\"", "verdict": "SUPPORTED", "evidence": ["S200"], "cited_ids_ok": true, "note": "Exact excerpt (narration)."},
+  {"ref": "s12.txt1", "text": "5 · The emotional ending", "verdict": "SUPPORTED", "evidence": ["S074", "S182"], "cited_ids_ok": true, "note": "Item name."},
+  {"ref": "s12.txt2", "text": "WEAKEST BEAST TAMER · FANTASY", "verdict": "SUPPORTED", "evidence": ["S201"], "cited_ids_ok": true, "note": "Title and genre."},
+  {"ref": "s12.txt3", "text": "\"He wouldn't give these brats the pleasure of seeing him cry.\" WEAKEST BEAST TAMER · EPISODE 1 · FANTASY", "verdict": "SUPPORTED", "evidence": ["S200", "S201"], "cited_ids_ok": true, "note": "Quote and attribution match."},
+  {"ref": "s12.txt4", "text": "You come back to see him prove them wrong", "verdict": "SUPPORTED", "evidence": ["S205"], "cited_ids_ok": true, "note": "From S205."},
+
+  {"ref": "s13.vo1", "text": "Number six. The teased reveal.", "verdict": "SUPPORTED", "evidence": ["S074", "S206"], "cited_ids_ok": true, "note": "Item 6 name."},
+  {"ref": "s13.vo2", "text": "The episode hints at something coming and holds it back.", "verdict": "SUPPORTED", "evidence": ["S207"], "cited_ids_ok": true, "note": "Verbatim."},
+  {"ref": "s13.vo3", "text": "In The Eclipse Princess, a Pocket FM romantasy show, the narrator says:", "verdict": "SUPPORTED", "evidence": ["S214", "S215"], "cited_ids_ok": true, "note": "Romantasy per S214; narrator per S215."},
+  {"ref": "s13.vo4", "text": "\"Had she known then that she would never see them again, that she would not return alive from this trip, perhaps Neveah never would have left.\"", "verdict": "SUPPORTED", "evidence": ["S213"], "cited_ids_ok": true, "note": "Exact excerpt."},
+  {"ref": "s13.txt1", "text": "6 · The teased reveal", "verdict": "SUPPORTED", "evidence": ["S074", "S206"], "cited_ids_ok": true, "note": "Item name."},
+  {"ref": "s13.txt2", "text": "THE ECLIPSE PRINCESS · ROMANTASY", "verdict": "SUPPORTED", "evidence": ["S214"], "cited_ids_ok": true, "note": "Title and genre."},
+  {"ref": "s13.txt3", "text": "\"...she would not return alive from this trip...\" THE ECLIPSE PRINCESS · EPISODE 1 · ROMANTASY", "verdict": "SUPPORTED", "evidence": ["S213", "S214"], "cited_ids_ok": true, "note": "Exact substring of excerpt, ellipses mark the cut."},
+  {"ref": "s13.txt4", "text": "You know something terrible is coming. She doesn't.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S217"], "cited_ids_ok": true, "note": "S217 split into two sentences."},
+
+  {"ref": "s14.vo1", "text": "Number seven. One problem solved, a new one opens.", "verdict": "SUPPORTED", "evidence": ["S074", "S224"], "cited_ids_ok": true, "note": "Item 7 name."},
+  {"ref": "s14.vo2", "text": "The episode closes one problem and opens a bigger one.", "verdict": "SUPPORTED", "evidence": ["S225"], "cited_ids_ok": true, "note": "S225 minus 'in the same breath'."},
+  {"ref": "s14.vo3", "text": "In The Royal Accident, a Pocket FM romance show, Amelia is offered eighteen years of financial support.", "verdict": "SUPPORTED", "evidence": ["S226", "S228", "S239"], "cited_ids_ok": true, "note": "Eighteen years matches; Romance per S239."},
+  {"ref": "s14.vo4", "text": "The catch: if the father wants in within those eighteen years,", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S227", "S230", "S238"], "cited_ids_ok": true, "note": "Paraphrases 'at any point in the next eighteen years... wants to be present'."},
+  {"ref": "s14.vo5", "text": "\"...you agree to grant him immediate shared custody and you, along with the child, must reside in my client's home.\"", "verdict": "SUPPORTED", "evidence": ["S102", "S238"], "cited_ids_ok": true, "note": "Exact excerpt substring."},
+  {"ref": "s14.txt1", "text": "7 · One problem solved, a new one opens", "verdict": "SUPPORTED", "evidence": ["S074", "S224"], "cited_ids_ok": true, "note": "Item name."},
+  {"ref": "s14.txt2", "text": "In the same breath", "verdict": "SUPPORTED", "evidence": ["S225"], "cited_ids_ok": true, "note": "Phrase from S225."},
+  {"ref": "s14.txt3", "text": "THE ROYAL ACCIDENT · ROMANCE", "verdict": "SUPPORTED", "evidence": ["S239"], "cited_ids_ok": true, "note": "Title and genre."},
+  {"ref": "s14.txt4", "text": "\"...you agree to grant him immediate shared custody and you, along with the child, must reside in my client's home.\" THE ROYAL ACCIDENT · EPISODE 2 · ROMANCE", "verdict": "SUPPORTED", "evidence": ["S102", "S103"], "cited_ids_ok": true, "note": "Quote and attribution match."},
+
+  {"ref": "s15.vo1", "text": "Number eight. The dilemma.", "verdict": "SUPPORTED", "evidence": ["S074", "S243"], "cited_ids_ok": true, "note": "Item 8 name."},
+  {"ref": "s15.vo2", "text": "The lead must choose between two bad options, and the episode ends before they choose.", "verdict": "SUPPORTED", "evidence": ["S244"], "cited_ids_ok": true, "note": "'has to' to 'must'; same meaning."},
+  {"ref": "s15.vo3", "text": "In Insta Empire, a Pocket FM drama show, Lily's company is millions short.", "verdict": "SUPPORTED", "evidence": ["S245", "S255"], "cited_ids_ok": true, "note": "Drama per S255; millions short per S245."},
+  {"ref": "s15.vo4", "text": "Say no, her company falls. Say yes, she takes on a deal that already humiliated her family.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S256", "S257"], "cited_ids_ok": true, "note": "Compressed S256-S257."},
+  {"ref": "s15.vo5", "text": "\"What choice did Lily have?\"", "verdict": "SUPPORTED", "evidence": ["S254"], "cited_ids_ok": true, "note": "Exact excerpt (narration)."},
+  {"ref": "s15.txt1", "text": "8 · The dilemma", "verdict": "SUPPORTED", "evidence": ["S074", "S243"], "cited_ids_ok": true, "note": "Item name."},
+  {"ref": "s15.txt2", "text": "INSTA EMPIRE · DRAMA", "verdict": "SUPPORTED", "evidence": ["S255"], "cited_ids_ok": true, "note": "Title and genre."},
+  {"ref": "s15.txt3", "text": "Both choices cost her", "verdict": "SUPPORTED", "evidence": ["S258"], "cited_ids_ok": true, "note": "Verbatim."},
+  {"ref": "s15.txt4", "text": "What choice did Lily have? INSTA EMPIRE · EPISODE 8 · DRAMA", "verdict": "SUPPORTED", "evidence": ["S254", "S255"], "cited_ids_ok": true, "note": "Quote and attribution match."},
+
+  {"ref": "s16.vo1", "text": "Number nine. The refusal.", "verdict": "SUPPORTED", "evidence": ["S074", "S261"], "cited_ids_ok": true, "note": "Item 9 name."},
+  {"ref": "s16.vo2", "text": "The lead flatly refuses the very thing the show promises.", "verdict": "SUPPORTED", "evidence": ["S262"], "cited_ids_ok": true, "note": "Verbatim."},
+  {"ref": "s16.vo3", "text": "In The Alpha's Bride, a Pocket FM romantasy show, the Elders want Damon married.", "verdict": "SUPPORTED", "evidence": ["S263", "S270"], "cited_ids_ok": true, "note": "Romantasy per S270."},
+  {"ref": "s16.vo4", "text": "His Beta warns, \"You can't avoid Elders, Damon.\" \"Watch me,\" Damon spat.", "verdict": "SUPPORTED", "evidence": ["S265", "S268", "S269"], "cited_ids_ok": true, "note": "Both quotes exact; Beta's warning per S265."},
+  {"ref": "s16.vo5", "text": "The show is called The Alpha's Bride, and its hero just refused to take one.", "verdict": "SUPPORTED", "evidence": ["S273"], "cited_ids_ok": true, "note": "Verbatim."},
+  {"ref": "s16.txt1", "text": "9 · The refusal", "verdict": "SUPPORTED", "evidence": ["S074", "S261"], "cited_ids_ok": true, "note": "Item name."},
+  {"ref": "s16.txt2", "text": "THE ALPHA'S BRIDE · ROMANTASY", "verdict": "SUPPORTED", "evidence": ["S270"], "cited_ids_ok": true, "note": "Title and genre."},
+  {"ref": "s16.txt3", "text": "\"Watch me,\" Damon spat. THE ALPHA'S BRIDE · EPISODE 1 · ROMANTASY", "verdict": "SUPPORTED", "evidence": ["S269", "S270"], "cited_ids_ok": true, "note": "Quote and attribution match."},
+  {"ref": "s16.txt4", "text": "How does he end up married?", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S274"], "cited_ids_ok": true, "note": "Part of the question in S274."},
+
+  {"ref": "s17.vo1", "text": "Number ten. The hidden card.", "verdict": "SUPPORTED", "evidence": ["S074", "S279"], "cited_ids_ok": true, "note": "Item 10 name."},
+  {"ref": "s17.vo2", "text": "The lead everyone looks down on secretly holds real power.", "verdict": "SUPPORTED", "evidence": ["S113", "S280"], "cited_ids_ok": true, "note": "Verbatim."},
+  {"ref": "s17.vo3", "text": "The episode ends the moment they decide to use it.", "verdict": "SUPPORTED", "evidence": ["S114", "S281"], "cited_ids_ok": true, "note": "Verbatim S114."},
+  {"ref": "s17.vo4", "text": "Back in Insta Empire, Kevin's in-laws treat him as a broke failure.", "verdict": "SUPPORTED", "evidence": ["S282", "S283"], "cited_ids_ok": true, "note": "Near-verbatim."},
+  {"ref": "s17.vo5", "text": "\"I'm calling to let you know that I can help solve the crisis of Williams Family with my money.\"", "verdict": "SUPPORTED", "evidence": ["S291", "S115"], "cited_ids_ok": true, "note": "Exact excerpt."},
+  {"ref": "s17.txt1", "text": "10 · The hidden card", "verdict": "SUPPORTED", "evidence": ["S074", "S279"], "cited_ids_ok": true, "note": "Item name."},
+  {"ref": "s17.txt2", "text": "Money, a title, a family name", "verdict": "SUPPORTED", "evidence": ["S280"], "cited_ids_ok": true, "note": "Verbatim list."},
+  {"ref": "s17.txt3", "text": "\"I'm calling to let you know that I can help solve the crisis of Williams Family with my money.\" INSTA EMPIRE · EPISODE 3 · DRAMA", "verdict": "SUPPORTED", "evidence": ["S291", "S296"], "cited_ids_ok": true, "note": "Quote and attribution match."},
+  {"ref": "s17.txt4", "text": "Nobody in his life knows. You do.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S297", "S298"], "cited_ids_ok": true, "note": "Compressed S297-S298."},
+
+  {"ref": "s18.vo1", "text": "Mistakes to avoid.", "verdict": "NO_CLAIM", "evidence": ["S307"], "cited_ids_ok": true, "note": "Section heading."},
+  {"ref": "s18.vo2", "text": "Closing the night: the fight's settled, someone goes to sleep. Move the cut.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S308", "S309", "S311"], "cited_ids_ok": true, "note": "Drops 'everyone's fine' and the bed/waking condition; advice intact."},
+  {"ref": "s18.vo3", "text": "The cheat: it was only a dream. Do it often, and listeners stop trusting your endings.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S312", "S313", "S314"], "cited_ids_ok": true, "note": "Drops 'or a misunderstanding' (on screen); hedge 'often' kept."},
+  {"ref": "s18.vo4", "text": "The shock from nowhere: let your ending grow out of the scene instead.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S315", "S317", "S318"], "cited_ids_ok": true, "note": "Compressed S318."},
+  {"ref": "s18.vo5", "text": "The same ending every week. Rotate types. A quiet ending is fine, if something is still open.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S319", "S321", "S322"], "cited_ids_ok": true, "note": "'as long as' to 'if'; same condition."},
+  {"ref": "s18.vo6", "text": "Holding the answer too long. Answer soon, or give them something else meanwhile.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S323", "S324"], "cited_ids_ok": true, "note": "Compressed S324."},
+  {"ref": "s18.txt1", "text": "Closing the night", "verdict": "SUPPORTED", "evidence": ["S308"], "cited_ids_ok": true, "note": "Mistake name."},
+  {"ref": "s18.txt2", "text": "The cheat: only a dream or a misunderstanding", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S312", "S313"], "cited_ids_ok": true, "note": "Compressed S313."},
+  {"ref": "s18.txt3", "text": "The shock from nowhere", "verdict": "SUPPORTED", "evidence": ["S315"], "cited_ids_ok": true, "note": "Mistake name."},
+  {"ref": "s18.txt4", "text": "The same ending every week", "verdict": "SUPPORTED", "evidence": ["S319"], "cited_ids_ok": true, "note": "Mistake name."},
+  {"ref": "s18.txt5", "text": "Holding the answer too long", "verdict": "SUPPORTED", "evidence": ["S323"], "cited_ids_ok": true, "note": "Mistake name."},
+
+  {"ref": "s19.vo1", "text": "Name the question, let something change, cut before anyone answers, start the next episode on the answer.", "verdict": "SUPPORTED", "evidence": ["S046"], "cited_ids_ok": true, "note": "The four steps as listed."},
+  {"ref": "s19.vo2", "text": "Then choose from the ten, and rotate.", "verdict": "FAITHFUL_PARAPHRASE", "evidence": ["S074", "S321"], "cited_ids_ok": true, "note": "Combines the ten-item list with 'Rotate types'."},
+  {"ref": "s19.txt1", "text": "1 Name the question · 2 Let something change · 3 Cut before anyone answers · 4 Start the next episode on the answer", "verdict": "SUPPORTED", "evidence": ["S046"], "cited_ids_ok": true, "note": "Matches S046."},
+  {"ref": "s19.txt2", "text": "1 The sudden twist · 2 The unanswered question · 3 Half a secret · 4 Life or death · 5 The emotional ending · 6 The teased reveal · 7 One problem solved, a new one opens · 8 The dilemma · 9 The refusal · 10 The hidden card", "verdict": "SUPPORTED", "evidence": ["S074"], "cited_ids_ok": true, "note": "Matches S074 in order."},
+  {"ref": "s19.txt3", "text": "Rotate types", "verdict": "SUPPORTED", "evidence": ["S321"], "cited_ids_ok": true, "note": "Verbatim."},
+
+  {"ref": "s20.vo1", "text": "Find the question, find the line where the answer lands, and cut just before it.", "verdict": "SUPPORTED", "evidence": ["S327"], "cited_ids_ok": true, "note": "Verbatim."},
+  {"ref": "s20.vo2", "text": "Open your draft in Sherpa, and pick an ending type.", "verdict": "SUPPORTED", "evidence": ["S328", "S329"], "cited_ids_ok": true, "note": "Exactly the two CTA labels; no feature behaviour claimed."},
+  {"ref": "s20.txt1", "text": "Try it on your next episode", "verdict": "SUPPORTED", "evidence": ["S326"], "cited_ids_ok": true, "note": "Section heading."},
+  {"ref": "s20.txt2", "text": "Open your draft in Sherpa", "verdict": "SUPPORTED", "evidence": ["S328"], "cited_ids_ok": true, "note": "Exact button label."},
+  {"ref": "s20.txt3", "text": "Pick an ending type", "verdict": "SUPPORTED", "evidence": ["S329"], "cited_ids_ok": true, "note": "Exact button label."}
  ]
 }

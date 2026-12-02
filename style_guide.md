@@ -35,6 +35,22 @@ The audio numbers are heuristics (decision D13). They show how much music and SF
 
 ---
 
+## 1b. Length follows content (D49)
+
+The original brief asked for 3–4 minutes, but dense articles came out rushed and incomplete in it. So before writing, `scripts/stage1/plan_length.py` estimates the article's content load and decides the length. It writes `length_plan.json` with a one-line reason.
+
+| Tier | When | Length | Words (at 150 wpm) |
+|---|---|---|---|
+| **default** | the content fits without rushing | 3–4 min (180–240 s) | 450–600 |
+| **extended** | dense: e.g. a list of more than 5 items, or a multi-step method plus examples | up to 7 min (target set from the estimate) | about 2.3 words per second of target |
+| **parts** | still won't fit in 7 min | a short series, each part 3–5 min | per part |
+
+- **Each part** is a complete video: it has its own hook (part 2 onwards: "Part 2: …"), its own recap and its own call to action.
+- **The estimate** uses one fixed allowance for hook, context, recap and call to action (60 s), about 20 s per list item, about 12 s per method step, and 10–25 s per other section, depending on its length.
+- **Minimum voiceover per list item: 15 s.** Each needs at least its name, a one-line definition and the article's example, so nothing is rushed.
+
+---
+
 ## 2. Rules for every video
 
 **Voice and script**
@@ -44,7 +60,7 @@ The audio numbers are heuristics (decision D13). They show how much music and SF
 - Structure: **hook → promise → body → recap → one call to action**. The call to action comes from the article's own closing box ("Try it on your next episode…").
 
 **Hook (scene 1)**
-- Open on the article's most concrete moment: a quoted line, a number, a situation or a frustration. Never open with "In this video…".
+- Open on **the writer's problem**: a frustration or a moment the viewer recognises from their own writing, in the article's terms (see §3). Never open with "In this video…", and never open *inside* a show the viewer hasn't been introduced to (D47).
 - Use the device that matches the type:
   - **R1, concept:** state the idea plainly in one sentence.
   - **R2, how-to:** voice the writer's pain in 2–3 blunt lines, then flip it.
@@ -70,63 +86,94 @@ The audio numbers are heuristics (decision D13). They show how much music and SF
 
 ---
 
-## 3. By article type
+## 3. Narrative structure, for every article type (D47)
+
+Added after reviewing the v1 Cliffhangers video as the target viewer. It had no context, rushed pacing and no call to action.
+
+**Who it's for.** A new or early Pocket FM writer, who may not know any Pocket FM show, the article's terms, or why they matter on Pocket FM.
+
+**The goal of every video.** After watching, the writer understands the idea and opens Sherpa to apply it.
+
+| Beat | Share of runtime | What it does | Rules |
+|---|---|---|---|
+| **1. Hook: the writer's problem** | ~5–8% | Names a problem the viewer has, in the article's terms ("your episode ends… and the listener doesn't press play") | No cold open inside a show. Ends by `hook_max_s` |
+| **2. Context** | ~10–15% | What this is, and **why it matters on Pocket FM** specifically (e.g. listeners hear silence and decide in it; endings are what they pay to resolve) | Only what the article says about Pocket FM. Includes the **promise** of what they'll learn, by `promise_by_s`, but **no preview**: don't list the steps or item names up front (D50) |
+| **3. The core method** | ~20–30% | The article's method or mechanism (its steps, rule or model), given room to land | Never squeezed. If the article has numbered steps, each gets a card |
+| **4. Examples** | ~30–40% | The method shown working in real shows | Introduce each show the first time as **"a Pocket FM <genre> show"** (genre from the excerpt attribution), e.g. "Signed & Bound, a Pocket FM romance show". Say "hit" only where the article calls that show a hit (D48). Then set up the moment, then the quote |
+| **5. Recap** | ~8–12% | Everything back on one screen | For list articles this is also where non-featured items are named (below) |
+| **6. Call to action: open Sherpa** | ~5–8% | The **one** action, from the article's own CTA or closing box, e.g. "Open your draft in Sherpa", "Pick an ending type" | Button labels quoted exactly and shown as a UI-style button. Never an invented feature or claim |
+
+**Complete coverage, in the article's order (D50).** This replaces D47's rule of "2–4 items in depth plus a fast recap".
+- Every section and every list item of the article appears, **in the article's order**: the units in `length_plan.json`.
+- **Each list item** gets its name, a one-line definition and its example from the article, with **at least 15 s** of voiceover. Items may differ in depth.
+- **Nothing is skipped, merged or reordered.** The validator fails the run otherwise.
+- **The method and each item are introduced when we reach them.** No up-front grid of all items. A recap grid is fine at the end.
+- **If that doesn't fit in 7 min,** split into parts (§1b) rather than cutting items short.
+
+**Signposting.** At each beat change, one short bridge line tells the viewer where they are, e.g. "Here's how to build one." or "Now watch it work." These lines carry no claims (`bridge: true`).
+
+---
+
+## 4. By article type
+
+The templates below fill in beats 3–5 of §3 for each type. Beats 1, 2 and 6 always follow §3.
 
 ### Concept explainer, "How does X work?" (reference R1)
 - **Scenes:** 7–11. **Hook ≤ 16 s, promise by 20 s.** Shots 3–5 s.
 - **Template:**
-  1. Hook: the concept in one plain sentence, plus why it matters to *your* story.
-  2. Promise.
+  1. Hook: the writer's problem the concept explains (§3).
+  2. Context and promise: the concept in one plain sentence, and why it matters on Pocket FM.
   3. A common misbelief, set against the reality (from the article).
   4. 2–4 mechanism scenes, one moving part each, each with one diagram.
   5. A concrete example from the article.
   6. What it means for you (the article's advice).
   7. Recap.
-  8. Call to action.
+  8. Call to action from the article (§3, beat 6).
 - **Visuals:** a recurring illustrated "writer" character who experiences the mechanism. Abstract parts are drawn as everyday props (R1 draws EQ as a magnifying glass on a heart). One diagram builds over the mechanism scenes.
 - **Sound:** a near-silent bed, 20 dB under, or none. Allow 0.5–1.5 SFX per minute and keep them gentle.
 
 ### How-to guide, "How do I…?" (reference R2)
 - **Scenes:** 8–12. **Hook ≤ 15 s, promise by 20 s.** Shots 4–6 s.
 - **Template:**
-  1. Hook: the writer's pain in 2–3 blunt lines, then the flip.
-  2. Promise: "N steps", with the step list flashed as cards.
+  1. Hook: the writer's pain in 2–3 blunt lines, then the flip (§3).
+  2. Context and promise: why this matters on Pocket FM, then "N steps", with the step list flashed as cards.
   3. One scene per step. Each opens on a full-screen **numbered step card** ("1. Name the question"), then an illustration or UI mock-up of the step being done.
   4. One "watch out" scene, if the article lists mistakes.
   5. Recap: all step cards on one screen.
-  6. Call to action.
+  6. Call to action from the article (§3, beat 6).
 - **Visuals:** numbered step cards are the spine, and their numbering matches the article. Product steps (e.g. Sherpa screens) are shown as clean, simplified UI mock-ups. Labels match the article's own wording exactly.
 - **Sound:** bed 15 dB under, 2–3.5 SFX per minute, most of them on step-card entrances (R2 lands 62% of its SFX on cuts).
 
 ### List article, "N types of…" (reference R3)
-- **Scenes:** 10–16. **Hook ≤ 12 s, promise by 18 s.** Shots 3–4.5 s.
-- **Template:**
-  1. Hook: the article's single best example of one item.
-  2. Promise: "N types", with a grid of N cards appearing.
-  3. Items, each with a card showing **number + name + a tiny diagram or icon**, then one line of definition and at most one example. Give each item about the same time (10–20 s), even if that means grouping two short items into one scene. If the scene name says it's merged, every item is still named.
-  4. A "how to choose or rotate" scene if the article has one.
-  5. Recap grid.
-  6. Call to action.
-- **Visuals:** a consistent card template for every item, so viewers feel the rhythm. Use a progress indicator (e.g. "4/10") in a corner. Show examples as quote cards.
+- **Scenes:** 8–14 at 4 min, scaling with length (the validator scales the range). **Hook ≤ 12 s, promise by 18 s.** Shots 3–4.5 s.
+- **Template** (follows §3; D47, revised by D50):
+  1. Hook: the writer's problem the list solves (§3), never a cold open inside a show.
+  2. Context and promise: what the thing is and why it matters on Pocket FM. Say *what kind* of thing they'll learn, without previewing the steps or items.
+  3. The method: if the article has one (e.g. "four steps to build an ending"), it gets its own scene, with one card per step, introduced as we reach each. It's never squeezed.
+  4. Every item, **in the article's order**. Each has an item card showing **number + name + a tiny diagram or icon**, then a one-line definition, then its example: introduce the show as a Pocket FM \<genre\> show, set up the moment, then the quote. At least 15 s each, about 20–30 s for richer examples.
+  5. Any later sections in the article's order (e.g. "Mistakes to avoid", "how to rotate").
+  6. Recap: the method and the full grid, now that every item has been seen.
+  7. Call to action from the article (§3, beat 6).
+- **Visuals:** a consistent card template for every item, with a progress indicator (e.g. "4/10") in a corner. Show examples as quote cards.
 - **Sound:** bed 15 dB under, 2.5–3.5 SFX per minute. Use the *same* entrance SFX for every item card, so it works as an audio bullet point.
 
 ### Case study, "Learn from the hits" (reference R4)
 - **Scenes:** 8–12. **Hook ≤ 12 s, promise by 25 s.** Shots 2.5–4 s.
 - **Template:**
-  1. Hook: the question this show answers for the writer.
-  2. Promise: name the show and the lesson(s).
+  1. Hook: the writer's problem this show answers (§3).
+  2. Context and promise: introduce the show as a Pocket FM show with its genre, and name the lesson(s).
   3. Setup: premise, lead and genre, in 2 lines, exactly as the article states them.
   4. 3–5 moments, each with **a structure diagram plus a marker** showing where in the story we are, set beside a quote card of the moment.
   5. The lesson(s) stated plainly.
   6. How to use it in your own story.
   7. Recap.
-  8. Call to action.
+  8. Call to action from the article (§3, beat 6).
 - **Visuals:** a persistent split screen, with the structure diagram on the left and the story moment (quote card or illustration) on the right. The marker moves between moments with a "click". Introduce the show with a title card (name, genre), not cover art.
 - **Sound:** bed 15 dB under, 2–3 SFX per minute: marker clicks plus a final hit on the lesson. R4 holds its densest SFX for the ending, and we do the same on the recap.
 
 ---
 
-## 4. What the storyboard must specify (checked by `validate.py`)
+## 5. What the storyboard must specify (checked by `validate.py`)
 - Exact scene and shot timecodes, contiguous, from `timing.py`.
 - For each shot: the visual, the layout, the motion, and the on-screen text with in and out times and a style.
 - The VO lines, verbatim from the screenplay.

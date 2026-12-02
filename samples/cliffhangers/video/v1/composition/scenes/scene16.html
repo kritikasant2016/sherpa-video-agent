@@ -1,0 +1,169 @@
+<template>
+  <!-- Scene 16 · Call to action (local 0–7.926 s). Last scene: fades to black over the final 0.6 s.
+       Beats follow the pauses in vo line s16_l02: "Find the question" ~2.6–3.5, "find the line where the answer lands" ~3.9–5.6,
+       "and cut just before it" ~5.9–7.3. -->
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #s16-stage { position: absolute; inset: 0; background: var(--charcoal); }
+    #s16-stage .shot { position: absolute; inset: 0; opacity: 0; }
+
+    /* shot 1: CTA card */
+    #s16-cta-wrap { position: absolute; left: 0; right: 0; top: 458px; display: flex; justify-content: center; }
+    #s16-cta { font-size: 120px; line-height: 1; text-align: center; white-space: nowrap; }
+    #s16-ne { position: relative; display: inline-block; }
+    #s16-uline { position: absolute; left: 0; right: 0; top: calc(100% + 26px); height: 8px; background: var(--accent); transform-origin: 0% 50%; }
+
+    /* shot 2: writer at a laptop, over the shoulder */
+    #s16-desk { position: absolute; inset: 0; }
+    #s16-screen { position: absolute; left: 672px; top: 142px; width: 1096px; height: 616px; overflow: hidden; background: var(--paper); }
+    #s16-page { position: absolute; left: 0; top: 0; width: 1096px; height: 900px; }
+    #s16-page .ln { position: absolute; height: 14px; border-radius: 7px; background: #B5ABA0; }
+    #s16-hl { position: absolute; left: 130px; top: 494px; width: 700px; height: 30px; border-radius: 4px; background: var(--accent);
+      opacity: .5; transform-origin: 0% 50%; }
+    #s16-marker { position: absolute; left: 34px; top: 235px; width: 76px; height: 76px; }
+    #s16-writer { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+
+    /* shot 3: page, scissors, closing line */
+    #s16-band { position: absolute; left: 0; right: 0; top: 0; height: 270px; background: var(--charcoal); z-index: 2;
+      display: flex; justify-content: center; align-items: center; }
+    #s16-close { font-size: 80px; text-align: center; white-space: nowrap; }
+    #s16-upper { position: absolute; left: 460px; top: 378px; width: 1000px; height: 348px; background: var(--paper); border-radius: 6px 6px 0 0; }
+    #s16-lower { position: absolute; left: 460px; top: 726px; width: 1000px; height: 400px; background: var(--paper); }
+    #s16-upper .ln, #s16-lower .ln { position: absolute; height: 14px; border-radius: 7px; background: #B5ABA0; }
+    #s16-hl3 { position: absolute; left: 70px; top: 15px; width: 640px; height: 30px; border-radius: 4px; background: var(--accent); opacity: .5; }
+    #s16-gap { position: absolute; left: 460px; top: 724px; width: 1000px; height: 4px; background: var(--charcoal); transform-origin: 0% 50%; }
+    #s16-scissors { position: absolute; left: 200px; top: 646px; width: 260px; height: 160px; overflow: visible; z-index: 3; }
+  </style>
+
+  <div id="root" data-composition-id="s16" data-width="1920" data-height="1080">
+    <div id="s16-stage">
+
+      <!-- SHOT 1 · 0.000–2.458 -->
+      <div id="s16-shot1" class="shot sk-charcoal sk-grain">
+        <div id="s16-cta-wrap"><div id="s16-cta" class="sk-h1">Try it on your <span id="s16-ne">next episode<span id="s16-uline"></span></span></div></div>
+      </div>
+
+      <!-- SHOT 2 · 2.458–5.158 -->
+      <div id="s16-shot2" class="shot sk-charcoal sk-grain">
+        <div id="s16-desk">
+          <svg style="position:absolute;left:0;top:0;width:1920px;height:1080px" viewBox="0 0 1920 1080">
+            <rect x="0" y="860" width="1920" height="220" fill="#8C8279" opacity=".55"/>
+            <rect x="640" y="110" width="1160" height="680" rx="22" fill="#2B2624"/>
+            <path d="M600 790 H1840 L1800 838 H640 Z" fill="#3A3431"/>
+          </svg>
+          <div id="s16-screen">
+            <div id="s16-page">
+              <div id="s16-hl"></div>
+              <div class="ln" style="left:160px;top:40px;width:860px"></div>
+              <div class="ln" style="left:160px;top:86px;width:780px"></div>
+              <div class="ln" style="left:470px;top:132px;width:170px"></div>
+              <div class="ln" style="left:300px;top:178px;width:560px"></div>
+              <div class="ln" style="left:300px;top:224px;width:480px"></div>
+              <div class="ln" style="left:160px;top:270px;width:880px"></div>
+              <div class="ln" style="left:160px;top:316px;width:620px"></div>
+              <div class="ln" style="left:470px;top:362px;width:150px"></div>
+              <div class="ln" style="left:300px;top:408px;width:590px"></div>
+              <div class="ln" style="left:300px;top:454px;width:520px"></div>
+              <div class="ln" style="left:160px;top:502px;width:640px"></div>
+              <div class="ln" style="left:160px;top:546px;width:820px"></div>
+              <div class="ln" style="left:470px;top:592px;width:180px"></div>
+              <div class="ln" style="left:300px;top:638px;width:540px"></div>
+              <div class="ln" style="left:300px;top:684px;width:600px"></div>
+              <div class="ln" style="left:160px;top:730px;width:840px"></div>
+              <div class="ln" style="left:160px;top:776px;width:700px"></div>
+              <div class="ln" style="left:470px;top:822px;width:160px"></div>
+              <svg id="s16-marker" viewBox="-38 -38 76 76">
+                <circle r="36" fill="#E8472B"/>
+                <path d="M-11 -9 Q-11 -22 0 -22 Q12 -22 12 -10 Q12 -2 0 3 V9" fill="none" stroke="#F2EBDD" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="0" cy="20" r="4.5" fill="#F2EBDD"/>
+              </svg>
+            </div>
+          </div>
+          <!-- writer: generic faceless silhouette, head and shoulder in the left foreground -->
+          <svg id="s16-writer" viewBox="0 0 1920 1080">
+            <path d="M-160 1080 Q-120 790 360 780 Q760 774 880 1080 Z" fill="#4F6D8A"/>
+            <rect x="330" y="690" width="110" height="120" rx="40" fill="#4F6D8A"/>
+            <circle cx="400" cy="590" r="150" fill="#4F6D8A"/>
+            <path d="M262 540 Q300 420 420 432 Q530 444 548 560 Q470 500 380 506 Q300 512 262 540 Z" fill="#1E1B1A" opacity=".55"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- SHOT 3 · 5.158–7.926 -->
+      <div id="s16-shot3" class="shot sk-charcoal sk-grain">
+        <div id="s16-lower">
+          <div id="s16-hl3"></div>
+          <div class="ln" style="left:90px;top:23px;width:600px"></div>
+          <div class="ln" style="left:90px;top:78px;width:780px"></div>
+          <div class="ln" style="left:400px;top:126px;width:160px"></div>
+          <div class="ln" style="left:230px;top:174px;width:520px"></div>
+          <div class="ln" style="left:230px;top:222px;width:460px"></div>
+          <div class="ln" style="left:90px;top:270px;width:820px"></div>
+          <div class="ln" style="left:90px;top:318px;width:700px"></div>
+        </div>
+        <div id="s16-upper">
+          <div class="ln" style="left:90px;top:40px;width:800px"></div>
+          <div class="ln" style="left:400px;top:88px;width:170px"></div>
+          <div class="ln" style="left:230px;top:136px;width:540px"></div>
+          <div class="ln" style="left:230px;top:184px;width:500px"></div>
+          <div class="ln" style="left:90px;top:232px;width:840px"></div>
+          <div class="ln" style="left:400px;top:280px;width:150px"></div>
+          <div class="ln" style="left:230px;top:322px;width:560px"></div>
+        </div>
+        <div id="s16-gap"></div>
+        <svg id="s16-scissors" viewBox="0 0 260 160">
+          <g id="s16-bladeA">
+            <path d="M120 80 L258 75 L246 86 Z" fill="#8C8279"/>
+            <path d="M120 80 L82 58" stroke="#E8472B" stroke-width="12" stroke-linecap="round"/>
+            <circle cx="62" cy="46" r="26" fill="none" stroke="#E8472B" stroke-width="12"/>
+          </g>
+          <g id="s16-bladeB">
+            <path d="M120 80 L258 85 L246 74 Z" fill="#6E655D"/>
+            <path d="M120 80 L82 102" stroke="#E8472B" stroke-width="12" stroke-linecap="round"/>
+            <circle cx="62" cy="114" r="26" fill="none" stroke="#E8472B" stroke-width="12"/>
+          </g>
+          <circle cx="120" cy="80" r="6" fill="#1E1B1A"/>
+        </svg>
+        <div id="s16-band"><div id="s16-close" class="sk-h2">Find the question. <span class="sk-accent">Cut</span> before the answer.</div></div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const $ = (id) => document.getElementById(id);
+      const tl = gsap.timeline({ paused: true });
+      const END = 7.926;
+
+      SK.transitionIn(tl, $("s16-stage"), "push-left", 0.4);
+
+      SK.shotWindow(tl, $("s16-shot1"), 0, 2.458);
+      SK.shotWindow(tl, $("s16-shot2"), 2.458, 5.158);
+      SK.shotWindow(tl, $("s16-shot3"), 5.158, END);
+
+      // shot 1: line slides up 40px and fades in (0.3 s), underline draws under "next episode"
+      tl.fromTo($("s16-cta"), { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 0.198);
+      SK.fadeOut(tl, $("s16-cta"), 2.458 - 0.18 - 1 / 30, 0.18);
+      tl.fromTo($("s16-uline"), { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power2.inOut" }, 0.7);
+
+      // shot 2: question marker pops ("Find the question"), page scrolls 3 lines, highlighter sweeps the answer line
+      SK.pop(tl, $("s16-marker"), 3.05, 0.25);
+      tl.fromTo($("s16-page"), { y: 0 }, { y: -138, duration: 0.75, ease: "power2.inOut" }, 3.55);
+      tl.fromTo($("s16-hl"), { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "power1.inOut" }, 4.4);
+
+      // shot 3: closing line, scissors cross the page and snip just above the highlighted line, upper page lifts
+      SK.textWindow(tl, $("s16-close"), 5.288, 7.928);
+      tl.fromTo($("s16-scissors"), { x: -500 }, { x: 1020, duration: 0.8, ease: "none" }, 5.9);
+      tl.fromTo($("s16-bladeA"), { rotation: -14, svgOrigin: "120 80" }, { rotation: 0, duration: 0.1, ease: "power1.inOut", yoyo: true, repeat: 6 }, 5.9);
+      tl.fromTo($("s16-bladeB"), { rotation: 14, svgOrigin: "120 80" }, { rotation: 0, duration: 0.1, ease: "power1.inOut", yoyo: true, repeat: 6 }, 5.9);
+      tl.fromTo($("s16-gap"), { scaleX: 0 }, { scaleX: 1, duration: 0.54, ease: "none" }, 6.16);
+      tl.fromTo($("s16-upper"), { y: 0, rotation: 0 }, { y: -20, rotation: -0.8, duration: 0.3, ease: "power2.out" }, 6.62);
+
+      // the video's final fade to black over the last 0.6 s
+      SK.fadeToBlack(tl, $("s16-stage"), END - 0.6, 0.6);
+
+      window.__timelines["s16"] = tl;
+    })();
+  </script>
+</template>

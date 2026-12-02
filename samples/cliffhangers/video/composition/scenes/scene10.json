@@ -1,0 +1,185 @@
+{
+ "scene": 10,
+ "name": "Fast recap of the other seven: 1, 2, 4, 5, 6, 7, 10",
+ "transition_in": {
+  "type": "push-left",
+  "duration_s": 0.4,
+  "note": "The bubble frame is carried off left; the grid slides in already full."
+ },
+ "shots": [
+  {
+   "start_s": 0.0,
+   "end_s": 2.248,
+   "visual": "The 5 by 2 grid (template) fills the upper frame on charcoal, icons only (no names). Tiles 3, 8 and 9 are in done state (accent outline and tick); the other seven are dim. An empty phrase band (charcoal, 2px warm-grey outline) waits below the grid.",
+   "layout": "Grid at y 140-612. Phrase band 1600x170 centred at y 690-860. No text.",
+   "motion": "Grid slides in with the push and settles at 1.0x; ticks on 3, 8, 9 pop in 0.05 s apart on 'The other seven' (168.85 s). A deliberately short beat: from here the grid carries the pace.",
+   "on_screen_text": []
+  },
+  {
+   "start_s": 2.248,
+   "end_s": 6.748,
+   "visual": "Same grid. Tile 1 (arrow flipping a box) lights and flips; its line appears in the phrase band.",
+   "layout": "Grid at y 140-612; lit tile scales 1.08x in place. Phrase centred in the band at y 775.",
+   "motion": "Hard cut (grid nudges 1.0 to 1.01x so the cut reads). Tile 1 flips on its Y axis (0.25 s) and goes lit on 'The sudden twist' (170.7 s); phrase slides up 20px and fades in at its in-time. The icon's box rotates 180 degrees on 'upside down' (≈173.9 s). At the shot end tile 1 settles to done state.",
+   "on_screen_text": [
+    {
+     "text": "1 · The sudden twist · a new fact flips everything",
+     "in_s": 2.368,
+     "out_s": 6.748,
+     "style": "Phrase band: Bebas Neue 64px, paper colour, item name in accent"
+    }
+   ]
+  },
+  {
+   "start_s": 6.748,
+   "end_s": 11.098,
+   "visual": "Same grid. Tile 2 (speech bubble with '?' and empty reply bubble) lights and flips; tile 1 stays done.",
+   "layout": "As above.",
+   "motion": "Hard cut. The previous phrase is replaced by a 0.15 s cross-fade (the band is never empty). Tile 2 lights on 'The unanswered question' (174.95 s); its empty reply bubble blinks on 'before the answer' (≈177.35 s), then the tile settles to done.",
+   "on_screen_text": [
+    {
+     "text": "2 · The unanswered question · ends before the answer",
+     "in_s": 6.868,
+     "out_s": 11.098,
+     "style": "Phrase band: Bebas Neue 64px, paper colour, item name in accent"
+    }
+   ]
+  },
+  {
+   "start_s": 11.098,
+   "end_s": 14.828,
+   "visual": "Same grid. Tile 4 (heartbeat line) lights and flips.",
+   "layout": "As above.",
+   "motion": "Hard cut, phrase cross-fade. Tile 4 lights on 'Life or death' (178.8 s); its heartbeat spikes once on 'real danger' (≈181.2 s), then the tile settles to done.",
+   "on_screen_text": [
+    {
+     "text": "4 · Life or death · someone in real danger",
+     "in_s": 11.228,
+     "out_s": 14.828,
+     "style": "Phrase band: Bebas Neue 64px, paper colour, item name in accent"
+    }
+   ]
+  },
+  {
+   "start_s": 14.828,
+   "end_s": 18.388,
+   "visual": "Same grid. Tile 5 (feeling meter) lights and flips.",
+   "layout": "As above.",
+   "motion": "Hard cut, phrase cross-fade. Tile 5 lights on 'The emotional ending' (182.25 s); its meter fills to the top mark on 'at its peak' (≈184.25 s), then the tile settles to done.",
+   "on_screen_text": [
+    {
+     "text": "5 · The emotional ending · a feeling at its peak",
+     "in_s": 14.958,
+     "out_s": 18.388,
+     "style": "Phrase band: Bebas Neue 64px, paper colour, item name in accent"
+    }
+   ]
+  },
+  {
+   "start_s": 18.388,
+   "end_s": 22.888,
+   "visual": "Same grid. Tile 6 (curtain held half closed) lights and flips.",
+   "layout": "As above.",
+   "motion": "Hard cut, phrase cross-fade. Tile 6 lights on 'The teased reveal' (185.7 s); its curtain twitches open 10% on 'hinted' (≈187.3 s) and closes again on 'held back' (≈188.5 s), then the tile settles to done.",
+   "on_screen_text": [
+    {
+     "text": "6 · The teased reveal · hinted, then held back",
+     "in_s": 18.518,
+     "out_s": 22.888,
+     "style": "Phrase band: Bebas Neue 64px, paper colour, item name in accent"
+    }
+   ]
+  },
+  {
+   "start_s": 22.888,
+   "end_s": 27.198,
+   "visual": "Same grid. Tile 7 (ticked box beside a larger box opening) lights and flips.",
+   "layout": "As above; the phrase wraps to two lines in the band at 56px.",
+   "motion": "Hard cut, phrase cross-fade. Tile 7 lights on 'One problem solved' (189.55 s); its tick draws on 'solved' (≈190.35 s) and the larger box's lid opens on 'a new one opens' (≈190.75-191.95 s), then the tile settles to done.",
+   "on_screen_text": [
+    {
+     "text": "7 · One problem solved, a new one opens · in the same breath",
+     "in_s": 23.018,
+     "out_s": 27.198,
+     "style": "Phrase band: Bebas Neue 56px (two lines), paper colour, item name in accent"
+    }
+   ]
+  },
+  {
+   "start_s": 27.198,
+   "end_s": 32.154,
+   "visual": "Same grid. Tile 10 (playing card face down) lights and flips; then all ten tiles sit in done state.",
+   "layout": "As above; the phrase wraps to two lines in the band at 56px.",
+   "motion": "Hard cut, phrase cross-fade. Tile 10 lights on 'the hidden card' (≈194.6 s); its card corner lifts 5 degrees with a thin accent glow on 'decides to use' (≈197.0 s). At the line's end (199.0 s) all ten outlines pulse once together. In the last 0.25 s the icons begin to lift off the tiles toward a ring (carried into scene 11), with the phrase still on.",
+   "on_screen_text": [
+    {
+     "text": "10 · The hidden card · the lead everyone looks down on holds real power",
+     "in_s": 27.318,
+     "out_s": 32.158,
+     "style": "Phrase band: Bebas Neue 56px (two lines), paper colour, item name in accent"
+    }
+   ]
+  }
+ ],
+ "vo": [
+  {
+   "line": "The other seven, fast.",
+   "start_s": 0.25,
+   "end_s": 2.122
+  },
+  {
+   "line": "The sudden twist: a new fact turns everything upside down.",
+   "start_s": 2.372,
+   "end_s": 6.62
+  },
+  {
+   "line": "The unanswered question: the episode ends before the answer.",
+   "start_s": 6.87,
+   "end_s": 10.974
+  },
+  {
+   "line": "Life or death: someone left in real danger.",
+   "start_s": 11.224,
+   "end_s": 14.704
+  },
+  {
+   "line": "The emotional ending: a feeling at its peak.",
+   "start_s": 14.954,
+   "end_s": 18.266
+  },
+  {
+   "line": "The teased reveal: something hinted at, then held back.",
+   "start_s": 18.516,
+   "end_s": 22.764
+  },
+  {
+   "line": "One problem solved, a new one opens, in the same breath.",
+   "start_s": 23.014,
+   "end_s": 27.07
+  },
+  {
+   "line": "And the hidden card: the underdog lead decides to use secret power.",
+   "start_s": 27.32,
+   "end_s": 31.904
+  }
+ ],
+ "bgm": [
+  {
+   "at_s": -0.002,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Same bed with a light hi-hat stem added for a slightly quicker feel through the run-through."
+  }
+ ],
+ "sfx": [
+  {
+   "at_s": 0.098,
+   "sound": "Soft paper-slide whoosh, dry, 400 ms (same file as the scene 2 grid)",
+   "level_db": -20,
+   "note": "One slide as the grid comes to full frame. No sound per tile."
+  }
+ ],
+ "duration_s": 32.154,
+ "start_s_abs": 165.832,
+ "end_s_abs": 197.986
+}

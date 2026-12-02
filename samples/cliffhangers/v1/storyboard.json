@@ -1,0 +1,2175 @@
+{
+ "article_slug": "cliffhangers",
+ "title": "Cliffhangers: 10 ways to end an episode",
+ "article_type": "list",
+ "format": {
+  "aspect": "16:9",
+  "resolution": "1920x1080",
+  "fps": 30
+ },
+ "total_s": 233.018,
+ "global": {
+  "palette": [
+   "#1E1B1A",
+   "#F2EBDD",
+   "#E8472B",
+   "#8C8279",
+   "#4F6D8A"
+  ],
+  "palette_roles": "#1E1B1A charcoal dark base (item cards, text cards); #F2EBDD warm paper light base (illustration grounds, quote-card pages); #E8472B Sherpa orange-red accent (numerals, highlights, strike-throughs, X marks, play triangle); #8C8279 warm grey neutral (progress tags, grey text-bars, faded icons); #4F6D8A slate blue neutral (night shadows, curtain, system-message glow). Paper grain / burlap texture overlay at 8% opacity on every full-frame background.",
+  "fonts": "Heading: Bebas Neue (bold condensed sans, OFL), used for item names, text cards, numerals. Body: Inter (OFL), Regular/SemiBold, used for subtitles, captions, progress tags, small-caps attributions (Inter SemiBold, letter-spacing +12%, uppercase). Quote cards: Courier Prime (OFL) 56px, set like a script dialogue block.",
+  "voice": "One narrator, gender-neutral, warm and mid-pace at 150 wpm, speaking directly to 'you' the writer; calm, curious, slightly conspiratorial on the examples. Quoted show lines are read word for word in the same voice, a touch lower and slower, with no character acting or accents. Respect the pauses from timing.json (0.25 s between lines, 0.5 s between scenes). Mix: VO at -16 LUFS integrated, peaks around -9 dBFS; all level_db values below are dBFS.",
+  "bgm_track": "One royalty-free track (library or commissioned, no copyrighted song): light cinematic lo-fi, 90-95 BPM, 4/4, minor-leaning key. Instrumentation: felt piano motif, soft plucked synth arpeggio, warm sub bass, muted kick and brushed snare that can be muted on stems, airy pad. Mood: curious, intriguing, page-turning, never tense or loud. Needs stems (drums / pulse / piano / pad) so the pulse can enter at 0:10.2, drums can drop for item 5, and a low pad note can be held under item 6. Second section (same theme, brighter variation: adds glockenspiel and lifted pad, major-leaning) for recap and call to action from 3:32.2, ending on a resolving final chord with a natural ring-out. Bed sits 15 dB under the voice (-24 dBFS under VO), is fully ducked (-60) under every quoted show line, and never exceeds -14.",
+  "templates": {
+   "item_card": "Full-frame charcoal #1E1B1A with paper grain. Numeral in Bebas Neue 280px accent #E8472B, left third, vertically centred (x 180-520). Line icon 160px, paper #F2EBDD, 4px stroke, placed above the item name at x 760, y 300. Item name 'N · Name' in Bebas Neue 110px paper colour, left-aligned at x 760, baseline at 52% height (wraps to two lines at 96px if longer than 22 characters). Optional subtitle Inter 44px warm grey #8C8279 under the name. Progress tag 'N/10' top-right (right margin 64px, top 56px), Inter SemiBold 32px warm grey, stays on screen for the whole item scene. Entrance: scene pushes in from the right (push-left 0.4 s); numeral scales 0.9 to 1.0 over 0.3 s ease-out; icon draws on (stroke reveal) over 0.6 s; name slides up 40px and fades in over 0.25 s, starting 0.1 s after the numeral. Same entrance SFX every time.",
+   "quote_card": "Paper #F2EBDD page 1440x780 with a soft drop shadow, centred on charcoal (or over a dimmed illustration where specified). Quote in Courier Prime 56px charcoal, in a centred 960px column, set like a script dialogue block. Under it, a thin 60px accent rule and the attribution in Inter SemiBold small caps 26px, tracking +12%, accent colour. Enters as a hard snap (2 frames, no tween). The whole quote appears at once, with no typewriter, except the My Vampire System system message. The emphasis crop is a hard cut to the same card at 1.25x, centred on the quote's last clause, which turns accent colour.",
+   "lower_third_attribution": "Charcoal strip at 60% opacity, bottom 12% of frame, left-aligned at x 96; show attribution in Inter SemiBold small caps 28px, paper colour, tracking +8%. Slides in from the left over 0.3 s ease-out and cuts out with its shot.",
+   "illustration": "Flat cut-out style on paper texture: generic characters with simple shapes, no real people, no Pocket FM cover art or logos. Characters are built as rigged cut-outs (head, torso, limbs) so they can be animated in 2D."
+  }
+ },
+ "scenes": [
+  {
+   "scene": 1,
+   "name": "Hook: Hazel's proposal",
+   "start_s": 0.0,
+   "end_s": 10.264,
+   "transition_in": {
+    "type": "fade-from-black",
+    "duration_s": 0.5,
+    "note": "Opening fade only."
+   },
+   "shots": [
+    {
+     "start_s": 0.0,
+     "end_s": 2.99,
+     "visual": "Flat cut-out illustration on paper texture: an empty wedding hall with rows of empty chairs, a floral arch and scattered petals. A generic bride in a white dress and veil walks from the left toward a tall, faceless figure in a dark suit standing at the right.",
+     "layout": "Wide shot. Arch centred in the background, bride in the lower-left third, suited figure in the right third, from floor to 70% height. Attribution lower third along the bottom 12%, left.",
+     "motion": "Fades from black over 0-0.5 s. Slow push-in from 1.00x to 1.06x across the shot. The bride walks left to right with a cut-out bob (2 steps/s), covering 35% of the frame width. Lower third slides in from the left at 0.5 s (0.3 s, ease-out).",
+     "on_screen_text": [
+      {
+       "text": "SIGNED & BOUND · EPISODE 1 · ROMANCE",
+       "in_s": 0.5,
+       "out_s": 2.99,
+       "style": "Lower-third attribution: Inter SemiBold small caps 28px, paper colour on 60% charcoal strip"
+      }
+     ]
+    },
+    {
+     "start_s": 2.99,
+     "end_s": 7.05,
+     "visual": "Medium two-shot: the bride stops in front of the tall suited figure (the groom's uncle) and holds her hand out, palm up. His head tilts down toward her. At 5.25 s a script-page quote card covers the frame and carries her line.",
+     "layout": "Bride on the left third, uncle on the right third, hand reaching into the centre. Quote card centred (1440x780 paper page), with the quote in a centred 960px column and the attribution beneath.",
+     "motion": "Hard cut in. The bride's arm extends from 3.6 to 4.4 s (ease-out), then holds. The uncle's head tilts 8 degrees at 4.6 s. At 5.25 s the quote card snaps on (2 frames, no tween), and the quote text appears all at once at 5.3 s. The card holds still.",
+     "on_screen_text": [
+      {
+       "text": "\"Sir, would you like to get married?\"",
+       "in_s": 5.28,
+       "out_s": 7.05,
+       "style": "Quote card: Courier Prime 56px charcoal on paper"
+      },
+      {
+       "text": "SIGNED & BOUND · EPISODE 1 · ROMANCE",
+       "in_s": 5.28,
+       "out_s": 7.05,
+       "style": "Quote attribution: Inter SemiBold small caps 26px, accent #E8472B, under a 60px accent rule"
+      }
+     ]
+    },
+    {
+     "start_s": 7.05,
+     "end_s": 10.264,
+     "visual": "Emphasis crop of the same quote card, centred on 'get married?'. At 8.35 s the card cuts to pure black, and a small accent play-button triangle (next-episode icon, outline only) appears and pulses once.",
+     "layout": "Card at 1.15x, with 'get married?' at frame centre. After the black cut, a 64px play triangle sits dead centre.",
+     "motion": "Hard cut to the 1.15x crop, with a slow push to 1.22x until 8.35 s. At 8.35 s it snaps to black (hard, synced with the low hit). The triangle fades in from 8.9 to 9.1 s, pulses 1.0 to 1.15 to 1.0x from 9.0 to 9.6 s, then holds. At 10.0 s it begins rotating 90 degrees for the match cut into scene 2.",
+     "on_screen_text": [
+      {
+       "text": "\"Sir, would you like to get married?\"",
+       "in_s": 7.05,
+       "out_s": 8.14,
+       "style": "Quote card: Courier Prime 56px charcoal on paper (cropped 1.15x)"
+      },
+      {
+       "text": "SIGNED & BOUND · EPISODE 1 · ROMANCE",
+       "in_s": 7.05,
+       "out_s": 8.14,
+       "style": "Quote attribution: Inter SemiBold small caps 26px, accent"
+      }
+     ]
+    }
+   ],
+   "vo": [
+    {
+     "line": "In Signed & Bound, a jilted bride walks up to the groom's uncle.",
+     "start_s": 0.25,
+     "end_s": 5.026
+    },
+    {
+     "line": "\"Sir, would you like to get married?\"",
+     "start_s": 5.276,
+     "end_s": 7.892
+    },
+    {
+     "line": "The episode ends there.",
+     "start_s": 8.142,
+     "end_s": 10.014
+    }
+   ],
+   "bgm": [
+    {
+     "at_s": 0.0,
+     "action": "start",
+     "level_db": -24,
+     "note": "Track intro (felt piano and pad only), fading in from -60 over 0.5 s with the picture. Low and warm, 15 dB under the voice."
+    },
+    {
+     "at_s": 5.18,
+     "action": "duck",
+     "level_db": -60,
+     "note": "Drops out completely under the quoted line (0.1 s fade)."
+    },
+    {
+     "at_s": 8.14,
+     "action": "continue",
+     "level_db": -24,
+     "note": "Returns on the cut to black, right after the low hit (0.3 s fade-up)."
+    }
+   ],
+   "sfx": [
+    {
+     "at_s": 8.14,
+     "sound": "Single low cinematic hit: deep felt-mallet boom with a soft sub tail, 600 ms decay, no riser",
+     "level_db": -14,
+     "note": "The hook's turn. The only hit in the video."
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "name": "Promise: ten endings",
+   "start_s": 10.264,
+   "end_s": 16.582,
+   "transition_in": {
+    "type": "match-cut",
+    "duration_s": 0.3,
+    "note": "The play triangle from scene 1 rotates, fills and grows into the danger warning triangle."
+   },
+   "shots": [
+    {
+     "start_s": 10.264,
+     "end_s": 13.8,
+     "visual": "Kinetic text: a single danger-warning tile (rounded charcoal square, with an accent triangle and a '!' inside) on a charcoal background, with the line set beneath it.",
+     "layout": "Tile 360x360 centred at 42% height. Text centred below it at 72% height.",
+     "motion": "The triangle morphs in from the match cut (0.3 s). Text slides up 30px and fades in at 10.45 s (0.25 s, ease-out). At 12.6 s the tile begins shrinking toward its grid slot (continues into the next shot).",
+     "on_screen_text": [
+      {
+       "text": "Danger is only one option",
+       "in_s": 10.51,
+       "out_s": 13.8,
+       "style": "H1 Bebas Neue 84px, paper colour"
+      }
+     ]
+    },
+    {
+     "start_s": 13.8,
+     "end_s": 16.582,
+     "visual": "A 5 by 2 grid of ten numbered cards (charcoal tiles with paper-colour numerals 1-10 and a small line icon each). The danger tile becomes card 4, and its icon cross-fades into the heartbeat line. Icons: 1 arrow flipping a box upside down, 2 speech bubble with '?' beside an empty reply bubble, 3 page torn in half, 4 heartbeat line, 5 feeling meter at its top mark, 6 curtain held half closed, 7 ticked box beside a larger box opening, 8 fork in a path with an X on each branch, 9 hand raised in a stop gesture, 10 playing card face down.",
+     "layout": "Grid centred in the lower 70% of the frame, cards 300x220 with 32px gutters. Line of text across the upper 20%, centred.",
+     "motion": "The tile lands in slot 4 by 13.4 s. The other nine cards flip in around it on a 3D Y-axis flip (0.25 s each), staggered 0.08 s in reading order from 13.3 s. Text fades in at 13.25 s. The grid holds from 14.3 s with a 1.0 to 1.03x drift.",
+     "on_screen_text": [
+      {
+       "text": "10 endings from our biggest hits",
+       "in_s": 13.85,
+       "out_s": 16.58,
+       "style": "H2 Bebas Neue 72px, paper colour, with '10' in accent"
+      }
+     ]
+    }
+   ],
+   "vo": [
+    {
+     "line": "Danger is only one option.",
+     "start_s": 10.514,
+     "end_s": 13.082
+    },
+    {
+     "line": "Here are ten endings from our biggest hits.",
+     "start_s": 13.332,
+     "end_s": 16.332
+    }
+   ],
+   "bgm": [
+    {
+     "at_s": 10.26,
+     "action": "continue",
+     "level_db": -24,
+     "note": "Pulse stem (plucked arpeggio, muted kick) enters, a slight lift in energy at the same level. This steady pulse carries the whole list."
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "scene": 3,
+   "name": "What a cliffhanger is, and why the stop matters on Pocket FM",
+   "start_s": 16.582,
+   "end_s": 27.22,
+   "transition_in": {
+    "type": "push-left",
+    "duration_s": 0.4
+   },
+   "shots": [
+    {
+     "start_s": 16.582,
+     "end_s": 19.85,
+     "visual": "Simple diagram on paper: a flat, gender-neutral listener figure in profile wearing headphones. A large accent question mark drops from the top of the frame into their head.",
+     "layout": "Listener centre-left (x 500-900), head at 40% height. Question mark starts above the frame, directly over the head.",
+     "motion": "The listener nods gently (a 2-degree loop). The question mark drops at 18.5 s (0.35 s, ease-in with a small bounce) and settles inside the head outline, which then glows accent for 0.3 s.",
+     "on_screen_text": []
+    },
+    {
+     "start_s": 19.85,
+     "end_s": 23.12,
+     "visual": "A horizontal strip of dialogue (grey text-shaped bars inside a long speech bubble) runs toward an outlined answer bubble on the right. A pair of flat scissors snips the strip just before the answer bubble. The answer bubble never fills, and it fades.",
+     "layout": "Strip across the centre from x 160 to x 1300. Answer bubble at x 1400-1760. Scissors above the cut point at x 1340. Text line across the top 20%, centred.",
+     "motion": "Text-bars write on left to right from 19.95 to 20.8 s. Scissors close at 20.9 s, and the right end of the strip falls 40px away. The empty answer bubble fades to 20% from 22.0 to 22.4 s. Text fades in at 20.0 s.",
+     "on_screen_text": [
+      {
+       "text": "Question in. Stop before the answer.",
+       "in_s": 19.93,
+       "out_s": 23.12,
+       "style": "H2 Bebas Neue 72px, charcoal on paper, with 'Stop' in accent"
+      }
+     ]
+    },
+    {
+     "start_s": 23.12,
+     "end_s": 27.22,
+     "visual": "Simple UI mock-up of a generic audio-app phone screen (no Pocket FM logo or cover art): a dark player with a flat waveform and a single next-episode button (a play triangle icon, no label). A flat finger hovers over the button.",
+     "layout": "Phone 520x1040 centred slightly left (x 620-1140). Waveform across the middle of the screen, button in the lower third of the screen, finger entering from the bottom right. Text in the right third, vertically centred, left-aligned at x 1240.",
+     "motion": "Waveform animates low and then flatlines at 24.9 s (synced with 'silence'). The finger rises into frame at 25.6 s and hovers 20px above the button with a slight tremble, never tapping. The button pulses 1.0 to 1.05x once at 26.3 s. Text fades in at 23.6 s.",
+     "on_screen_text": [
+      {
+       "text": "Silence. Then: tap or not?",
+       "in_s": 23.33,
+       "out_s": 27.22,
+       "style": "H2 Bebas Neue 72px, paper colour on charcoal, with 'tap or not?' in accent"
+      }
+     ]
+    }
+   ],
+   "vo": [
+    {
+     "line": "A cliffhanger puts a question in the listener's head and stops before the answer.",
+     "start_s": 16.832,
+     "end_s": 21.656
+    },
+    {
+     "line": "On Pocket FM, a listener gets silence, then decides whether to tap.",
+     "start_s": 21.906,
+     "end_s": 26.97
+    }
+   ],
+   "bgm": [
+    {
+     "at_s": 16.58,
+     "action": "continue",
+     "level_db": -24,
+     "note": "Steady bed under the voice."
+    },
+    {
+     "at_s": 24.75,
+     "action": "duck",
+     "level_db": -45,
+     "note": "About 1 s of near-silence right after the word 'silence', mirroring the idea (0.1 s fade-down)."
+    },
+    {
+     "at_s": 25.81,
+     "action": "continue",
+     "level_db": -24,
+     "note": "Bed resumes (0.3 s fade-up)."
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "scene": 4,
+   "name": "1/10 The sudden twist",
+   "start_s": 27.22,
+   "end_s": 43.484,
+   "transition_in": {
+    "type": "push-left",
+    "duration_s": 0.4,
+    "note": "Item-card entrance, the same for all ten items."
+   },
+   "shots": [
+    {
+     "start_s": 27.22,
+     "end_s": 32.15,
+     "visual": "Item card (template): numeral '1', icon of an arrow flipping a box upside down, item name, then a one-line subtitle.",
+     "layout": "Item card template: numeral left third, icon above the name at x 760, name at 52% height, subtitle beneath it, progress tag top-right.",
+     "motion": "Template entrance at 27.3 s. The icon's box rotates 180 degrees once at 28.6 s (0.4 s, ease-in-out). Subtitle fades up at 29.45 s (0.25 s).",
+     "on_screen_text": [
+      {
+       "text": "1 · The sudden twist",
+       "in_s": 27.37,
+       "out_s": 32.15,
+       "style": "Item name: Bebas Neue 110px, paper colour, with the numeral '1' as a 280px accent glyph"
+      },
+      {
+       "text": "A new fact flips everything",
+       "in_s": 30.1,
+       "out_s": 32.15,
+       "style": "Subtitle: Inter 44px, warm grey"
+      },
+      {
+       "text": "1/10",
+       "in_s": 27.37,
+       "out_s": 32.15,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 32.15,
+     "end_s": 36.25,
+     "visual": "Flat illustration on paper: a generic young man (Jacob) with a backpack faces a robed elder figure in an open courtyard. Above them, a large version of the item icon (a box) flips upside down.",
+     "layout": "Young man left third, elder right third, both from floor to 75% height. Flipping box icon (200px, accent stroke) top centre. Attribution lower third at the bottom 12%. Progress tag top-right.",
+     "motion": "Slow push from 1.0 to 1.05x. The elder raises one hand at 33.0 s. The box icon flips 180 degrees at 34.8 s (0.4 s). Lower third slides in at 33.7 s.",
+     "on_screen_text": [
+      {
+       "text": "MY DRAGON PRINCESS · EP 9 · FANTASY",
+       "in_s": 34.16,
+       "out_s": 36.25,
+       "style": "Lower-third attribution: Inter SemiBold small caps 28px, paper on 60% charcoal strip"
+      },
+      {
+       "text": "1/10",
+       "in_s": 32.15,
+       "out_s": 36.25,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 36.25,
+     "end_s": 40.53,
+     "visual": "Quote card (template) carrying the full line Jacob hears, with the show name in small caps underneath.",
+     "layout": "Quote card centred on charcoal. Quote in a centred 960px column (3 lines), attribution beneath. Progress tag top-right.",
+     "motion": "Hard snap-on at 35.9 s, and the quote appears all at once at 36.0 s. Card drifts 1.0 to 1.02x.",
+     "on_screen_text": [
+      {
+       "text": "\"From now on, you are not only a student of the university but also the dragon king's son-in-law.\"",
+       "in_s": 36.35,
+       "out_s": 40.53,
+       "style": "Quote card: Courier Prime 56px charcoal on paper"
+      },
+      {
+       "text": "MY DRAGON PRINCESS · EP 9 · FANTASY",
+       "in_s": 36.35,
+       "out_s": 40.53,
+       "style": "Quote attribution: Inter SemiBold small caps 26px, accent"
+      },
+      {
+       "text": "1/10",
+       "in_s": 36.25,
+       "out_s": 40.53,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 40.53,
+     "end_s": 43.484,
+     "visual": "Emphasis crop of the same quote card on its last clause, which turns accent colour.",
+     "layout": "Card at 1.25x, with 'but also the dragon king's son-in-law.' centred in frame. Progress tag top-right.",
+     "motion": "Hard cut to the crop. The clause colour wipes from charcoal to accent left to right from 40.6 to 41.2 s. Slow push from 1.25 to 1.3x.",
+     "on_screen_text": [
+      {
+       "text": "but also the dragon king's son-in-law.\"",
+       "in_s": 40.53,
+       "out_s": 43.48,
+       "style": "Quote card crop: Courier Prime 56px at 1.25x, clause in accent"
+      },
+      {
+       "text": "1/10",
+       "in_s": 40.53,
+       "out_s": 43.48,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    }
+   ],
+   "vo": [
+    {
+     "line": "One. The sudden twist.",
+     "start_s": 27.47,
+     "end_s": 29.798
+    },
+    {
+     "line": "A new fact turns everything the listener believed upside down.",
+     "start_s": 30.048,
+     "end_s": 33.864
+    },
+    {
+     "line": "In My Dragon Princess, Jacob hears, \"From now on, you are not only a student of the university but also the dragon king's son-in-law.\"",
+     "start_s": 34.114,
+     "end_s": 43.234
+    }
+   ],
+   "bgm": [
+    {
+     "at_s": 27.22,
+     "action": "continue",
+     "level_db": -24,
+     "note": "Steady list pulse."
+    },
+    {
+     "at_s": 36.25,
+     "action": "duck",
+     "level_db": -60,
+     "note": "Fully ducked under the quoted line (0.1 s fade)."
+    },
+    {
+     "at_s": 43.23,
+     "action": "continue",
+     "level_db": -24,
+     "note": "Back up as the quote ends (0.25 s fade)."
+    }
+   ],
+   "sfx": [
+    {
+     "at_s": 27.22,
+     "sound": "ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms, gentle high-end swish, no tonal content",
+     "level_db": -18,
+     "note": "The same file for all ten item cards (audio bullet point)."
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "name": "2/10 The unanswered question",
+   "start_s": 43.484,
+   "end_s": 57.132,
+   "transition_in": {
+    "type": "push-left",
+    "duration_s": 0.4,
+    "note": "Item-card entrance."
+   },
+   "shots": [
+    {
+     "start_s": 43.484,
+     "end_s": 48.39,
+     "visual": "Item card (template): numeral '2', icon of a speech bubble with a question mark beside an empty reply bubble.",
+     "layout": "Item card template, with the progress tag top-right.",
+     "motion": "Template entrance at 43.5 s. The empty reply bubble in the icon blinks its outline twice (45.0 s and 45.6 s).",
+     "on_screen_text": [
+      {
+       "text": "2 · The unanswered question",
+       "in_s": 43.63,
+       "out_s": 48.39,
+       "style": "Item name: Bebas Neue 110px, paper colour, with the numeral '2' as a 280px accent glyph"
+      },
+      {
+       "text": "2/10",
+       "in_s": 43.63,
+       "out_s": 48.39,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 48.39,
+     "end_s": 52.16,
+     "visual": "Diagram on paper: a flat figure on the left with a large speech bubble holding an accent question mark. On the right is an empty reply bubble outline with a blinking text cursor. Beneath runs a thin episode progress bar that fills to its end while the reply stays empty.",
+     "layout": "Figure and question bubble in the left 45%, reply bubble in the right 40%, both at 45% height. Progress bar full width from x 160 to x 1760 at 85% height. Progress tag top-right.",
+     "motion": "Question bubble pops in at 47.7 s (scale 0.8 to 1.0, 0.2 s). Cursor blinks every 0.5 s. Progress bar fills from 47.8 to 50.4 s and hits a small end notch at 50.4 s ('ends before the answer'). The reply bubble stays empty.",
+     "on_screen_text": [
+      {
+       "text": "2/10",
+       "in_s": 48.39,
+       "out_s": 52.16,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 52.16,
+     "end_s": 57.132,
+     "visual": "Callback to the hook illustration (same assets): the bride's outstretched hand in the foreground and the tall suited uncle on the right, with an empty speech bubble above him and a blinking cursor inside it.",
+     "layout": "Hand enters from the lower left, uncle in the right third, empty bubble above his head at 25% height. Text centred along the bottom 20%. Progress tag top-right.",
+     "motion": "Hard cut. Slow push from 1.0 to 1.06x toward the empty bubble. Cursor blinks every 0.5 s for the whole shot. Text fades up at 52.3 s.",
+     "on_screen_text": [
+      {
+       "text": "Waiting for one word",
+       "in_s": 52.94,
+       "out_s": 57.13,
+       "style": "H2 Bebas Neue 72px, charcoal on paper"
+      },
+      {
+       "text": "2/10",
+       "in_s": 52.16,
+       "out_s": 57.13,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    }
+   ],
+   "vo": [
+    {
+     "line": "Two. The unanswered question.",
+     "start_s": 43.734,
+     "end_s": 46.326
+    },
+    {
+     "line": "Someone asks a question that matters, and the episode ends before the answer.",
+     "start_s": 46.576,
+     "end_s": 51.304
+    },
+    {
+     "line": "That's Hazel's proposal. The listener is waiting for one word from Landon.",
+     "start_s": 51.554,
+     "end_s": 56.882
+    }
+   ],
+   "bgm": [
+    {
+     "at_s": 43.48,
+     "action": "continue",
+     "level_db": -24,
+     "note": "Steady bed."
+    }
+   ],
+   "sfx": [
+    {
+     "at_s": 43.48,
+     "sound": "ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms (same file as item 1)",
+     "level_db": -18
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "name": "3/10 Half a secret",
+   "start_s": 57.132,
+   "end_s": 71.62,
+   "transition_in": {
+    "type": "push-left",
+    "duration_s": 0.4,
+    "note": "Item-card entrance."
+   },
+   "shots": [
+    {
+     "start_s": 57.132,
+     "end_s": 61.18,
+     "visual": "Item card (template): numeral '3', icon of a page torn in half.",
+     "layout": "Item card template, with the progress tag top-right.",
+     "motion": "Template entrance at 56.1 s. The icon's two halves part by 12px at 57.4 s (0.3 s).",
+     "on_screen_text": [
+      {
+       "text": "3 · Half a secret",
+       "in_s": 57.28,
+       "out_s": 61.18,
+       "style": "Item name: Bebas Neue 110px, paper colour, with the numeral '3' as a 280px accent glyph"
+      },
+      {
+       "text": "3/10",
+       "in_s": 57.28,
+       "out_s": 61.18,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 61.18,
+     "end_s": 64.2,
+     "visual": "A single paper page with three grey text-bar lines and one bolder 'answer' line. The page tears vertically down the middle, and the right half falls away. The surviving left half of the answer line glows accent at its torn edge.",
+     "layout": "Page 700x900 centred on charcoal. Answer line at 60% page height. Progress tag top-right.",
+     "motion": "Page fades in at 60.1 s. It tears from 61.4 to 61.8 s with a jagged edge animation, and the right half drops out of frame (0.5 s, ease-in, 6-degree rotation). The torn edge glows accent from 62.6 to 63.4 s ('know it's big').",
+     "on_screen_text": [
+      {
+       "text": "3/10",
+       "in_s": 61.18,
+       "out_s": 64.2,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 64.2,
+     "end_s": 68.03,
+     "visual": "Flat illustration: a generic young man (Quinn) in a plain hoodie in a dim room slumps sideways to the floor with his eyes closing. A faint translucent slate-blue rectangular panel flickers in the air above him.",
+     "layout": "Figure centre-left, lower half. Panel 600x220 above him at 25% height, right of centre. Attribution lower third at the bottom 12%. Progress tag top-right.",
+     "motion": "The panel flickers (opacity 20% to 50%, irregular, 3 flickers). The figure slumps from 65.6 to 66.4 s ('passes out'), then the frame dims 30%. Lower third slides in at 64.0 s.",
+     "on_screen_text": [
+      {
+       "text": "MY VAMPIRE SYSTEM · EP 1 · FANTASY",
+       "in_s": 64.31,
+       "out_s": 68.03,
+       "style": "Lower-third attribution: Inter SemiBold small caps 28px, paper on 60% charcoal strip"
+      },
+      {
+       "text": "3/10",
+       "in_s": 64.2,
+       "out_s": 68.03,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 68.03,
+     "end_s": 71.62,
+     "visual": "Quote card variant, styled as a glowing system message: a slate-blue rectangular panel with a soft glow on black. The message types out and cuts off mid-word, with the show name in small caps underneath.",
+     "layout": "Panel 1300x360 centred. Message in a single line or two, with the attribution under the panel. Progress tag top-right.",
+     "motion": "Panel snaps on at 67.4 s. The message types character by character, synced to the VO, from 67.65 to 70.0 s, and the cursor stops after 'Va'. The trailing dots fade in at 70.0 s. The whole panel dims to black from 70.2 to 70.7 s.",
+     "on_screen_text": [
+      {
+       "text": "<Congratulations you have been granted the Va....>",
+       "in_s": 68.31,
+       "out_s": 71.62,
+       "style": "System message: Courier Prime 54px, #F2EBDD with slate-blue #4F6D8A outer glow, typewriter reveal"
+      },
+      {
+       "text": "MY VAMPIRE SYSTEM · EP 1 · FANTASY",
+       "in_s": 68.31,
+       "out_s": 71.62,
+       "style": "Quote attribution: Inter SemiBold small caps 26px, accent"
+      },
+      {
+       "text": "3/10",
+       "in_s": 68.03,
+       "out_s": 71.62,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    }
+   ],
+   "vo": [
+    {
+     "line": "Three. Half a secret.",
+     "start_s": 57.382,
+     "end_s": 59.494
+    },
+    {
+     "line": "The listener hears part of an answer, just enough to know it's big.",
+     "start_s": 59.744,
+     "end_s": 63.68
+    },
+    {
+     "line": "In My Vampire System, Quinn passes out hearing only this: \"Congratulations you have been granted the Va....\"",
+     "start_s": 63.93,
+     "end_s": 71.37
+    }
+   ],
+   "bgm": [
+    {
+     "at_s": 57.13,
+     "action": "continue",
+     "level_db": -24,
+     "note": "Steady bed."
+    },
+    {
+     "at_s": 68.14,
+     "action": "duck",
+     "level_db": -60,
+     "note": "Fully ducked under the quoted system message."
+    },
+    {
+     "at_s": 71.37,
+     "action": "continue",
+     "level_db": -24,
+     "note": "Back up as the message cuts off (0.25 s fade)."
+    }
+   ],
+   "sfx": [
+    {
+     "at_s": 57.13,
+     "sound": "ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms (same file)",
+     "level_db": -18
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "name": "4/10 Life or death",
+   "start_s": 71.62,
+   "end_s": 88.772,
+   "transition_in": {
+    "type": "push-left",
+    "duration_s": 0.4,
+    "note": "Item-card entrance."
+   },
+   "shots": [
+    {
+     "start_s": 71.62,
+     "end_s": 75.72,
+     "visual": "Item card (template): numeral '4', icon of a heartbeat line.",
+     "layout": "Item card template, with the progress tag top-right.",
+     "motion": "Template entrance at 70.7 s. The icon's heartbeat draws on left to right (0.6 s), then spikes once at 72.2 s.",
+     "on_screen_text": [
+      {
+       "text": "4 · Life or death",
+       "in_s": 71.77,
+       "out_s": 75.72,
+       "style": "Item name: Bebas Neue 110px, paper colour, with the numeral '4' as a 280px accent glyph"
+      },
+      {
+       "text": "4/10",
+       "in_s": 71.77,
+       "out_s": 75.72,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 75.72,
+     "end_s": 78.56,
+     "visual": "A large accent heartbeat line runs across a charcoal frame above a small, generic figure silhouette standing on a ledge.",
+     "layout": "Heartbeat line across the full width at 40% height. Figure (180px tall) centred at 75% height. Progress tag top-right.",
+     "motion": "The line scrolls right to left continuously. Spikes sharpen at 74.6 s ('real danger') and the figure wobbles once. The line's tempo eases from 76.4 s.",
+     "on_screen_text": [
+      {
+       "text": "4/10",
+       "in_s": 75.72,
+       "out_s": 78.56,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 78.56,
+     "end_s": 81.48,
+     "visual": "The heartbeat line straightens and compresses into a single sentence-bar (a row of grey text-shaped dashes) whose final dash glows accent, with the label above it.",
+     "layout": "Sentence-bar centred at 55% height, width 900px. Label centred at 35% height. Progress tag top-right.",
+     "motion": "The line morphs into the dash row from 77.3 to 77.8 s. Label fades up at 77.6 s. The final dash pulses accent at 79.2 s ('one sentence').",
+     "on_screen_text": [
+      {
+       "text": "Danger in one sentence",
+       "in_s": 78.82,
+       "out_s": 81.48,
+       "style": "H2 Bebas Neue 72px, paper colour, with 'one sentence' in accent"
+      },
+      {
+       "text": "4/10",
+       "in_s": 78.56,
+       "out_s": 81.48,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 81.48,
+     "end_s": 84.61,
+     "visual": "Flat silhouette of a carriage interior: a window with dark trees sliding past and two generic figures on facing benches, one in a plain servant's coat (Rowan). At 83.4 s the quote card snaps on over the scene.",
+     "layout": "Window centred in the upper half, figures left and right thirds facing each other. Attribution lower third at the bottom 12%. Quote card centred once on. Progress tag top-right.",
+     "motion": "Trees parallax-scroll past the window. The carriage sways 1 degree in a loop. Lower third slides in at 80.7 s. The quote card snaps on at 83.4 s (2 frames), and the quote appears all at once at 83.45 s.",
+     "on_screen_text": [
+      {
+       "text": "THE DUKE'S MASKED BRIDE · EP 26 · ROMANCE",
+       "in_s": 81.58,
+       "out_s": 84.06,
+       "style": "Lower-third attribution: Inter SemiBold small caps 28px, paper on 60% charcoal strip"
+      },
+      {
+       "text": "\"I remember these very words when I killed his first wife's father.\"",
+       "in_s": 84.11,
+       "out_s": 84.61,
+       "style": "Quote card: Courier Prime 56px charcoal on paper"
+      },
+      {
+       "text": "4/10",
+       "in_s": 81.48,
+       "out_s": 84.61,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 84.61,
+     "end_s": 88.772,
+     "visual": "The quote card, closer, with the show name in small caps. The last clause turns accent.",
+     "layout": "Card at 1.15x, centred, with the quote column (3 lines) and the attribution beneath. Progress tag top-right.",
+     "motion": "Hard cut to 1.15x. 'when I killed his first wife's father.' wipes to accent from 85.45 to 86.0 s. Slow push from 1.15 to 1.2x.",
+     "on_screen_text": [
+      {
+       "text": "\"I remember these very words when I killed his first wife's father.\"",
+       "in_s": 84.61,
+       "out_s": 88.77,
+       "style": "Quote card: Courier Prime 56px charcoal on paper, last clause in accent"
+      },
+      {
+       "text": "THE DUKE'S MASKED BRIDE · EP 26 · ROMANCE",
+       "in_s": 84.61,
+       "out_s": 88.77,
+       "style": "Quote attribution: Inter SemiBold small caps 26px, accent"
+      },
+      {
+       "text": "4/10",
+       "in_s": 84.61,
+       "out_s": 88.77,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    }
+   ],
+   "vo": [
+    {
+     "line": "Four. Life or death.",
+     "start_s": 71.87,
+     "end_s": 74.438
+    },
+    {
+     "line": "The ending leaves someone in real danger, and the danger can be as small as one sentence.",
+     "start_s": 74.688,
+     "end_s": 80.544
+    },
+    {
+     "line": "In The Duke's Masked Bride, the servant Rowan says, \"I remember these very words when I killed his first wife's father.\"",
+     "start_s": 80.794,
+     "end_s": 88.522
+    }
+   ],
+   "bgm": [
+    {
+     "at_s": 71.62,
+     "action": "continue",
+     "level_db": -24,
+     "note": "Steady bed, slightly darker tone: pad filtered (low-pass about 4 kHz) for this item."
+    },
+    {
+     "at_s": 84.01,
+     "action": "duck",
+     "level_db": -60,
+     "note": "Fully ducked under the quoted line."
+    },
+    {
+     "at_s": 88.52,
+     "action": "continue",
+     "level_db": -24,
+     "note": "Back up for the transition (0.25 s fade). Filter off."
+    }
+   ],
+   "sfx": [
+    {
+     "at_s": 71.62,
+     "sound": "ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms (same file)",
+     "level_db": -18
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "name": "5/10 The emotional ending",
+   "start_s": 88.772,
+   "end_s": 106.918,
+   "transition_in": {
+    "type": "push-left",
+    "duration_s": 0.4,
+    "note": "Item-card entrance."
+   },
+   "shots": [
+    {
+     "start_s": 88.772,
+     "end_s": 93.22,
+     "visual": "Item card (template): numeral '5', icon of a rising feeling meter at its top mark.",
+     "layout": "Item card template, with the progress tag top-right.",
+     "motion": "Template entrance at 88.5 s. The meter in the icon fills to the top mark from 89.6 to 90.2 s.",
+     "on_screen_text": [
+      {
+       "text": "5 · The emotional ending",
+       "in_s": 88.92,
+       "out_s": 93.22,
+       "style": "Item name: Bebas Neue 110px, paper colour, with the numeral '5' as a 280px accent glyph"
+      },
+      {
+       "text": "5/10",
+       "in_s": 88.92,
+       "out_s": 93.22,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 93.22,
+     "end_s": 97.14,
+     "visual": "A tall, rounded feeling meter on paper, with tick marks and a top mark. It fills from the bottom in accent and stops exactly at the top mark, which glints.",
+     "layout": "Meter 160x700 centred at x 640. Label in the right half, left-aligned at x 900, vertically centred. Progress tag top-right.",
+     "motion": "Fill rises from 92.4 to 93.9 s (ease-out). Top-mark glint at 93.95 s (a 0.2 s sparkle). Label fades up at 92.4 s. Hold.",
+     "on_screen_text": [
+      {
+       "text": "A feeling at its peak",
+       "in_s": 93.3,
+       "out_s": 97.14,
+       "style": "H2 Bebas Neue 72px, charcoal on paper, with 'peak' in accent"
+      },
+      {
+       "text": "5/10",
+       "in_s": 93.22,
+       "out_s": 97.14,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 97.14,
+     "end_s": 101.49,
+     "visual": "Flat illustration, dimmed behind a quote card: a small boy walks down stone temple steps, head high, with a tiny grey cloud floating by his hand. The quote card carries the episode's last line and the show name.",
+     "layout": "Illustration full frame, dimmed 40%. Quote card 1200x460 centred in the upper 55%. The boy is visible below the card on the steps, centre. Progress tag top-right.",
+     "motion": "The illustration fades up dimmed at 96.6 s and the boy takes two slow steps down. The quote card snaps on at 96.7 s, and the quote appears at 96.8 s. Card holds.",
+     "on_screen_text": [
+      {
+       "text": "He wouldn't give these brats the pleasure of seeing him cry.",
+       "in_s": 97.34,
+       "out_s": 101.49,
+       "style": "Quote card: Courier Prime 56px charcoal on paper"
+      },
+      {
+       "text": "WEAKEST BEAST TAMER · EP 1 · FANTASY",
+       "in_s": 97.34,
+       "out_s": 101.49,
+       "style": "Quote attribution: Inter SemiBold small caps 26px, accent"
+      },
+      {
+       "text": "5/10",
+       "in_s": 97.14,
+       "out_s": 101.49,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 101.49,
+     "end_s": 104.33,
+     "visual": "The same illustration at full brightness: the boy continues down the temple steps, head high, and the little grey cloud drifts beside his hand.",
+     "layout": "Boy centre, lower half. Steps diagonal from upper left to lower right. Cloud at hand height, right of the boy. Progress tag top-right.",
+     "motion": "The quote card lifts off upward from 101.0 to 101.3 s (ease-in). The camera tracks down the steps with the boy (vertical pan of 120px). The cloud bobs gently.",
+     "on_screen_text": [
+      {
+       "text": "5/10",
+       "in_s": 101.49,
+       "out_s": 104.33,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 104.33,
+     "end_s": 106.918,
+     "visual": "Medium close-up of the boy in profile, chin up, eyes glossy but no tear falling. A warm accent rim light grows on the side facing the viewer. The last line sits as a small caption.",
+     "layout": "Boy's profile in the right half facing left. Caption bar across the bottom 15%. Progress tag top-right.",
+     "motion": "Hard cut. The rim light fades up from 105.5 to 106.5 s ('puts you on his side'). Slow push from 1.0 to 1.04x. Caption fades in at 104.4 s.",
+     "on_screen_text": [
+      {
+       "text": "He wouldn't give these brats the pleasure of seeing him cry.",
+       "in_s": 104.41,
+       "out_s": 106.92,
+       "style": "Caption: Inter Italic 36px, paper colour on 60% charcoal bar"
+      },
+      {
+       "text": "5/10",
+       "in_s": 104.33,
+       "out_s": 106.92,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    }
+   ],
+   "vo": [
+    {
+     "line": "Five. The emotional ending.",
+     "start_s": 89.022,
+     "end_s": 91.59
+    },
+    {
+     "line": "The episode stops on a feeling at its peak.",
+     "start_s": 91.84,
+     "end_s": 94.768
+    },
+    {
+     "line": "Weakest Beast Tamer's first episode ends: \"He wouldn't give these brats the pleasure of seeing him cry.\"",
+     "start_s": 95.018,
+     "end_s": 101.738
+    },
+    {
+     "line": "Nothing is unresolved in the plot. That last line puts you on his side.",
+     "start_s": 101.988,
+     "end_s": 106.668
+    }
+   ],
+   "bgm": [
+    {
+     "at_s": 88.77,
+     "action": "continue",
+     "level_db": -26,
+     "note": "Bed softens for this item: drum stem muted, piano and pad only."
+    },
+    {
+     "at_s": 97.24,
+     "action": "duck",
+     "level_db": -60,
+     "note": "Fully ducked under the quoted line."
+    },
+    {
+     "at_s": 101.74,
+     "action": "continue",
+     "level_db": -26,
+     "note": "Soft bed returns (0.3 s fade). Drums come back in at the scene change."
+    }
+   ],
+   "sfx": [
+    {
+     "at_s": 88.77,
+     "sound": "ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms (same file)",
+     "level_db": -18
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "name": "6/10 The teased reveal",
+   "start_s": 106.918,
+   "end_s": 123.864,
+   "transition_in": {
+    "type": "push-left",
+    "duration_s": 0.4,
+    "note": "Item-card entrance."
+   },
+   "shots": [
+    {
+     "start_s": 106.918,
+     "end_s": 111.21,
+     "visual": "Item card (template): numeral '6', icon of a curtain held half closed.",
+     "layout": "Item card template, with the progress tag top-right.",
+     "motion": "Template entrance at 107.35 s. The icon's curtain twitches open 10% and back at 108.8 s.",
+     "on_screen_text": [
+      {
+       "text": "6 · The teased reveal",
+       "in_s": 107.07,
+       "out_s": 111.21,
+       "style": "Item name: Bebas Neue 110px, paper colour, with the numeral '6' as a 280px accent glyph"
+      },
+      {
+       "text": "6/10",
+       "in_s": 107.07,
+       "out_s": 111.21,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 111.21,
+     "end_s": 114.3,
+     "visual": "A flat slate-blue stage curtain fills the frame, held half closed by a cut-out hand. Warm light leaks through the gap, with the edge of an unidentifiable shape behind it.",
+     "layout": "Curtain full frame, with the gap at x 860-1060. Hand at the gap's edge, mid-height. Progress tag top-right.",
+     "motion": "The gap widens from 111.2 to 112.2 s (light grows), then the hand pulls it narrower again from 112.7 to 113.3 s ('holds it back'). Light flickers softly.",
+     "on_screen_text": [
+      {
+       "text": "6/10",
+       "in_s": 111.21,
+       "out_s": 114.3,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 114.3,
+     "end_s": 117.96,
+     "visual": "Flat illustration: a generic young woman (Neveah) in a riding cloak on horseback rides along a road that fades into deep shadow at the right of the frame.",
+     "layout": "Rider in the left third, mid-height. Road runs diagonally to the right, where a slate-blue to charcoal shadow covers the right 30%. Attribution lower third at the bottom 12%. Progress tag top-right.",
+     "motion": "The horse trots in place in a cut-out gait loop while the background scrolls left (the rider advances toward the shadow). Lower third slides in at 114.7 s.",
+     "on_screen_text": [
+      {
+       "text": "THE ECLIPSE PRINCESS · EP 1 · ROMANTASY",
+       "in_s": 114.39,
+       "out_s": 117.96,
+       "style": "Lower-third attribution: Inter SemiBold small caps 28px, paper on 60% charcoal strip"
+      },
+      {
+       "text": "6/10",
+       "in_s": 114.3,
+       "out_s": 117.96,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 117.96,
+     "end_s": 120.95,
+     "visual": "Split layout: on the left, the rider in light, calm and unaware. On the right, behind a thin vertical divider, the viewer's side shows the road vanishing into shadow with a darker, looming shape in it. The rider's eyeline never crosses the divider.",
+     "layout": "Left panel 60% (rider centred), right panel 40% (shadowed road). 4px paper-colour divider at x 1152. Text centred in the bottom 20% across both panels. Progress tag top-right.",
+     "motion": "Hard cut. The shadow shape in the right panel slowly grows by 10%. Text fades up at 119.95 s ('The hook is dread').",
+     "on_screen_text": [
+      {
+       "text": "The hook is dread",
+       "in_s": 119.22,
+       "out_s": 120.95,
+       "style": "H2 Bebas Neue 72px, paper colour, with 'dread' in accent"
+      },
+      {
+       "text": "6/10",
+       "in_s": 117.96,
+       "out_s": 120.95,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 120.95,
+     "end_s": 123.864,
+     "visual": "Close on the rider's face and shoulders, serene and unaware, as shadow creeps in from the right edge of the frame.",
+     "layout": "Rider's face in the left-centre, looking left (away from the shadow). Shadow gradient entering from the right edge. Progress tag top-right.",
+     "motion": "Slow push from 1.0 to 1.06x. The shadow advances from 0% to 30% of the frame width between 122.0 and 125.1 s ('and she doesn't'). Her expression does not change.",
+     "on_screen_text": [
+      {
+       "text": "6/10",
+       "in_s": 120.95,
+       "out_s": 123.86,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    }
+   ],
+   "vo": [
+    {
+     "line": "Six. The teased reveal.",
+     "start_s": 107.168,
+     "end_s": 109.688
+    },
+    {
+     "line": "The episode hints at something coming and holds it back.",
+     "start_s": 109.938,
+     "end_s": 113.226
+    },
+    {
+     "line": "In The Eclipse Princess, the narrator tells you Neveah is riding into her own death.",
+     "start_s": 113.476,
+     "end_s": 118.972
+    },
+    {
+     "line": "The hook is dread. You know something terrible is coming, and she doesn't.",
+     "start_s": 119.222,
+     "end_s": 123.614
+    }
+   ],
+   "bgm": [
+    {
+     "at_s": 106.92,
+     "action": "continue",
+     "level_db": -24,
+     "note": "Steady bed, drums back in."
+    },
+    {
+     "at_s": 119.22,
+     "action": "swell",
+     "level_db": -22,
+     "note": "Low sustained note under 'dread': the pad stem holds the tonic an octave down (or a low cello-like synth note) for about 5 s, then fades at 125.2."
+    }
+   ],
+   "sfx": [
+    {
+     "at_s": 106.92,
+     "sound": "ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms (same file)",
+     "level_db": -18
+    }
+   ]
+  },
+  {
+   "scene": 10,
+   "name": "7/10 One problem solved, a new one opens",
+   "start_s": 123.864,
+   "end_s": 141.904,
+   "transition_in": {
+    "type": "push-left",
+    "duration_s": 0.4,
+    "note": "Item-card entrance."
+   },
+   "shots": [
+    {
+     "start_s": 123.864,
+     "end_s": 128.41,
+     "visual": "Item card (template): numeral '7', icon of one ticked box with a larger box opening beside it.",
+     "layout": "Item card template. The name wraps to two lines at 96px. Progress tag top-right.",
+     "motion": "Template entrance at 125.4 s. The tick draws in the small box at 126.6 s, then the larger box's lid opens at 127.6 s.",
+     "on_screen_text": [
+      {
+       "text": "7 · One problem solved, a new one opens",
+       "in_s": 124.01,
+       "out_s": 128.41,
+       "style": "Item name: Bebas Neue 96px (two lines), paper colour, with the numeral '7' as a 280px accent glyph"
+      },
+      {
+       "text": "7/10",
+       "in_s": 124.01,
+       "out_s": 128.41,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 128.41,
+     "end_s": 133.51,
+     "visual": "Top-down flat diagram: a wooden table (flat wood-grain texture). A contract page slides across it. The first clause is labelled, and an accent checkmark stamps over it.",
+     "layout": "Contract 760x960 centred, slightly rotated 3 degrees. First clause label at 30% page height. Attribution lower third at the bottom 12%. Progress tag top-right.",
+     "motion": "Contract slides in from the left from 129.5 to 130.0 s (ease-out). Clause label writes on at 130.0 s. Checkmark stamps at 132.9 s (scale 1.3 to 1.0, 0.15 s). Lower third slides in at 129.5 s.",
+     "on_screen_text": [
+      {
+       "text": "THE ROYAL ACCIDENT · EP 2 · ROMANCE",
+       "in_s": 128.52,
+       "out_s": 133.51,
+       "style": "Lower-third attribution: Inter SemiBold small caps 28px, paper on 60% charcoal strip"
+      },
+      {
+       "text": "18 years of financial support",
+       "in_s": 129.1,
+       "out_s": 133.51,
+       "style": "Contract clause label: Inter SemiBold 40px, charcoal on paper"
+      },
+      {
+       "text": "7/10",
+       "in_s": 128.41,
+       "out_s": 133.51,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 133.51,
+     "end_s": 136.36,
+     "visual": "The same contract: a second clause unfolds beneath the ticked first clause, drawn only as three grey, unlabelled text bars (no words).",
+     "layout": "Contract centred at 1.08x. Second clause at 60% page height. Adult and child icons (120px) to the right of the contract at x 1500. Progress tag top-right.",
+     "motion": "Hard cut in. Clause unfolds downward like a folded page from 133.80 to 134.40 s (ease-out); grey bars draw left-to-right, staggered 0.1 s; slow push 1.00x to 1.04x.",
+     "on_screen_text": [
+      {
+       "text": "18 years of financial support",
+       "in_s": 133.51,
+       "out_s": 136.36,
+       "style": "Contract clause label: Inter SemiBold 40px, charcoal on paper"
+      },
+      {
+       "text": "7/10",
+       "in_s": 133.51,
+       "out_s": 136.36,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 136.36,
+     "end_s": 139.1,
+     "visual": "Same contract, slightly closer on the second clause. Two small generic icons appear beside it: an adult and a child, flat cut-out style.",
+     "layout": "Contract centred at 1.12x; clause in the middle third; adult and child icons to its right at 60% height.",
+     "motion": "Hard cut to the 1.12x framing. Adult icon pops in at 137.77 s, child icon at 137.92 s (scale 0 to 1, 0.2 s, ease-out-back); both hold with a subtle 2-frame bob.",
+     "on_screen_text": [
+      {
+       "text": "18 years of financial support",
+       "in_s": 136.36,
+       "out_s": 139.1,
+       "style": "Contract clause label: Inter SemiBold 40px, charcoal on paper"
+      },
+      {
+       "text": "7/10",
+       "in_s": 136.36,
+       "out_s": 139.1,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 139.1,
+     "end_s": 141.904,
+     "visual": "Close on the second clause: an accent house-outline icon stamps onto it, and the adult and child icons slide into the house outline. Still no words on the clause.",
+     "layout": "Second clause centred at 1.3x, house icon 260px over its right half, first-clause label visible at the top edge. Progress tag top-right.",
+     "motion": "Hard cut. The house stamps at 140.6 s (scale 1.3 to 1.0 with a small bounce, 0.2 s), and the icons slide into it from 140.9 to 141.3 s. Hold.",
+     "on_screen_text": [
+      {
+       "text": "18 years of financial support",
+       "in_s": 139.1,
+       "out_s": 141.9,
+       "style": "Contract clause label: Inter SemiBold 40px, charcoal on paper (partly cropped at the top edge)"
+      },
+      {
+       "text": "7/10",
+       "in_s": 139.1,
+       "out_s": 141.9,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    }
+   ],
+   "vo": [
+    {
+     "line": "Seven. One problem solved, a new one opens.",
+     "start_s": 124.114,
+     "end_s": 127.81
+    },
+    {
+     "line": "In The Royal Accident, Amelia is offered eighteen years of financial support.",
+     "start_s": 128.06,
+     "end_s": 133.628
+    },
+    {
+     "line": "The catch: if the father wants to be present at any point in the next eighteen years, she and the child must live in his home.",
+     "start_s": 133.878,
+     "end_s": 141.654
+    }
+   ],
+   "bgm": [
+    {
+     "at_s": 123.86,
+     "action": "continue",
+     "level_db": -24,
+     "note": "Steady bed."
+    }
+   ],
+   "sfx": [
+    {
+     "at_s": 123.86,
+     "sound": "ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms (same file)",
+     "level_db": -18,
+     "note": "Item-card entrance, same file as every item. The second clause stays wordless on screen; the VO carries the full condition, including the eighteen-year window (decision D30)."
+    }
+   ]
+  },
+  {
+   "scene": 11,
+   "name": "8/10 The dilemma",
+   "start_s": 141.904,
+   "end_s": 160.746,
+   "transition_in": {
+    "type": "push-left",
+    "duration_s": 0.4,
+    "note": "Item-card entrance."
+   },
+   "shots": [
+    {
+     "start_s": 141.904,
+     "end_s": 146.29,
+     "visual": "Item card (template): numeral '8', icon of a fork in a path with an X on each branch.",
+     "layout": "Item card template, with the progress tag top-right.",
+     "motion": "Template entrance at 142.0 s. The icon's two X marks draw on at 143.9 s and 144.2 s.",
+     "on_screen_text": [
+      {
+       "text": "8 · The dilemma",
+       "in_s": 142.05,
+       "out_s": 146.29,
+       "style": "Item name: Bebas Neue 110px, paper colour, with the numeral '8' as a 280px accent glyph"
+      },
+      {
+       "text": "8/10",
+       "in_s": 142.05,
+       "out_s": 146.29,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 146.29,
+     "end_s": 149.62,
+     "visual": "Diagram on paper: a path drawn from the bottom of the frame splits into two branches. A generic figure stands at the fork, and both branch ends carry an accent X.",
+     "layout": "Fork point at frame centre (960, 600). Branches go up-left and up-right to x 420 and x 1500 at 25% height. Figure (220px) at the fork. Progress tag top-right.",
+     "motion": "Path draws on from 146.0 to 146.6 s. The X marks stamp at 146.8 s and 147.1 s. The figure looks left, then right (147.6 s and 148.3 s), and does not move.",
+     "on_screen_text": [
+      {
+       "text": "8/10",
+       "in_s": 146.29,
+       "out_s": 149.62,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 149.62,
+     "end_s": 152.73,
+     "visual": "Two boxes and an arrow, building on the fork. The left branch is labelled 'No', and an arrow from it leads to a box holding an office-building icon that tilts and falls.",
+     "layout": "Same fork, figure at centre. Left branch box (320x260) at x 260-580, y 180-440, with the 'No' label on the branch. Right branch greyed. Attribution lower third at the bottom 12%. Progress tag top-right.",
+     "motion": "The 'No' label pops in at 149.9 s. The arrow draws to the box from 150.2 to 150.6 s. The building icon tilts 20 degrees and drops 60px at 151.9 s ('her company falls'). Lower third slides in at 149.65 s.",
+     "on_screen_text": [
+      {
+       "text": "INSTA EMPIRE · EP 8 · DRAMA",
+       "in_s": 149.66,
+       "out_s": 152.73,
+       "style": "Lower-third attribution: Inter SemiBold small caps 28px, paper on 60% charcoal strip"
+      },
+      {
+       "text": "No",
+       "in_s": 149.89,
+       "out_s": 152.73,
+       "style": "Branch label: Bebas Neue 56px, accent"
+      },
+      {
+       "text": "8/10",
+       "in_s": 149.62,
+       "out_s": 152.73,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 152.73,
+     "end_s": 156.75,
+     "visual": "The right branch lights up, labelled 'Yes', and an arrow leads to a box holding a deal-folder icon. A small cracked picture-frame icon (family) pins to the folder. The left branch stays visible with its fallen building.",
+     "layout": "Both branch boxes visible. The right box (320x260) at x 1340-1660, y 180-440. The label line centred in the bottom 18%. Progress tag top-right.",
+     "motion": "The 'Yes' label pops in at 153.0 s. The arrow draws from 153.3 to 153.7 s, and the folder slides in at 153.8 s. Label line fades up at 154.8 s. The cracked frame pins to the folder at 156.9 s with a small shake.",
+     "on_screen_text": [
+      {
+       "text": "No",
+       "in_s": 152.73,
+       "out_s": 156.75,
+       "style": "Branch label: Bebas Neue 56px, accent"
+      },
+      {
+       "text": "Yes",
+       "in_s": 152.73,
+       "out_s": 156.75,
+       "style": "Branch label: Bebas Neue 56px, accent"
+      },
+      {
+       "text": "Both choices cost her",
+       "in_s": 154.37,
+       "out_s": 156.75,
+       "style": "H2 Bebas Neue 72px, charcoal on paper"
+      },
+      {
+       "text": "8/10",
+       "in_s": 152.73,
+       "out_s": 156.75,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 156.75,
+     "end_s": 160.746,
+     "visual": "Wide shot of the whole diagram with the figure at the fork. The frame dims and a quote card lands over it, with the show name underneath.",
+     "layout": "Full diagram at 0.9x. Quote card 1200x420 centred once on. Progress tag top-right.",
+     "motion": "Hard cut to the wide. The figure's shoulders drop at 158.2 s. The diagram dims 50% at 159.2 s. The quote card snaps on at 159.3 s, and the quote appears at 159.35 s.",
+     "on_screen_text": [
+      {
+       "text": "No",
+       "in_s": 156.75,
+       "out_s": 158.5,
+       "style": "Branch label: Bebas Neue 56px, accent"
+      },
+      {
+       "text": "Yes",
+       "in_s": 156.75,
+       "out_s": 158.5,
+       "style": "Branch label: Bebas Neue 56px, accent"
+      },
+      {
+       "text": "What choice did Lily have?",
+       "in_s": 158.55,
+       "out_s": 160.75,
+       "style": "Quote card: Courier Prime 56px charcoal on paper"
+      },
+      {
+       "text": "INSTA EMPIRE · EP 8 · DRAMA",
+       "in_s": 158.55,
+       "out_s": 160.75,
+       "style": "Quote attribution: Inter SemiBold small caps 26px, accent"
+      },
+      {
+       "text": "8/10",
+       "in_s": 156.75,
+       "out_s": 160.75,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    }
+   ],
+   "vo": [
+    {
+     "line": "Eight. The dilemma.",
+     "start_s": 142.154,
+     "end_s": 143.93
+    },
+    {
+     "line": "The lead faces two bad options, and the episode ends before they choose.",
+     "start_s": 144.18,
+     "end_s": 148.956
+    },
+    {
+     "line": "In Insta Empire, if Lily says no, her company falls. If she says yes, she takes on a deal that has already humiliated her family.",
+     "start_s": 149.206,
+     "end_s": 158.35
+    },
+    {
+     "line": "\"What choice did Lily have?\"",
+     "start_s": 158.6,
+     "end_s": 160.496
+    }
+   ],
+   "bgm": [
+    {
+     "at_s": 141.9,
+     "action": "continue",
+     "level_db": -24,
+     "note": "Steady bed."
+    },
+    {
+     "at_s": 158.5,
+     "action": "duck",
+     "level_db": -60,
+     "note": "Fully ducked under the quoted line."
+    },
+    {
+     "at_s": 160.5,
+     "action": "continue",
+     "level_db": -24,
+     "note": "Back up into the transition (0.2 s fade)."
+    }
+   ],
+   "sfx": [
+    {
+     "at_s": 141.9,
+     "sound": "ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms (same file)",
+     "level_db": -18
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "name": "9/10 The refusal",
+   "start_s": 160.746,
+   "end_s": 179.262,
+   "transition_in": {
+    "type": "push-left",
+    "duration_s": 0.4,
+    "note": "Item-card entrance."
+   },
+   "shots": [
+    {
+     "start_s": 160.746,
+     "end_s": 164.96,
+     "visual": "Item card (template): numeral '9', icon of a hand raised in a stop gesture.",
+     "layout": "Item card template, with the progress tag top-right.",
+     "motion": "Template entrance at 161.65 s. The icon's hand pushes forward 8px at 163.8 s.",
+     "on_screen_text": [
+      {
+       "text": "9 · The refusal",
+       "in_s": 160.9,
+       "out_s": 164.96,
+       "style": "Item name: Bebas Neue 110px, paper colour, with the numeral '9' as a 280px accent glyph"
+      },
+      {
+       "text": "9/10",
+       "in_s": 160.9,
+       "out_s": 164.96,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 164.96,
+     "end_s": 168.2,
+     "visual": "A large cut-out hand raised in a stop gesture. A plain accent ring outline (standing for the promised marriage) floats toward it and halts in mid-air.",
+     "layout": "Hand (500px) in the right half, palm facing left. Ring (160px) entering from the left at mid-height. Charcoal background. Progress tag top-right.",
+     "motion": "The ring drifts in from the left from 165.1 to 166.4 s and stops dead 80px short of the palm at 166.5 s ('refuses'), wobbling once. Hold.",
+     "on_screen_text": [
+      {
+       "text": "9/10",
+       "in_s": 164.96,
+       "out_s": 168.2,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 168.2,
+     "end_s": 171.2,
+     "visual": "Flat illustration: a semicircle of five generic robed elder silhouettes faces a lone tall figure in a dark coat (Damon). The accent ring floats from the elders toward him.",
+     "layout": "Elders in an arc across the left 60%, Damon standing in the right third, facing them. Ring between them at 40% height. Attribution lower third at the bottom 12%. Progress tag top-right.",
+     "motion": "The elders lean forward 4 degrees at 169.6 s ('the Elders'). The ring floats toward Damon from 170.4 to 171.2 s ('want Damon married'). Lower third slides in at 168.4 s.",
+     "on_screen_text": [
+      {
+       "text": "THE ALPHA'S BRIDE · EP 1 · ROMANTASY",
+       "in_s": 168.3,
+       "out_s": 171.2,
+       "style": "Lower-third attribution: Inter SemiBold small caps 28px, paper on 60% charcoal strip"
+      },
+      {
+       "text": "9/10",
+       "in_s": 168.2,
+       "out_s": 171.2,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 171.2,
+     "end_s": 175.43,
+     "visual": "Quote card with Damon's line and the show name in small caps. Then the attribution's show name lifts off the card and grows into a full-screen show-name title card (plain text, not cover art).",
+     "layout": "Quote card centred. After 173.3 s the title text is centred full frame on charcoal. Progress tag top-right.",
+     "motion": "Hard snap-on at 171.3 s, with the quote appearing at once. At 173.3 s the card falls away (0.25 s, ease-in), and the show name scales from 26px to 160px and recentres over 0.4 s (ease-in-out). Hold.",
+     "on_screen_text": [
+      {
+       "text": "\"Watch me,\" Damon spat.",
+       "in_s": 171.2,
+       "out_s": 173.9,
+       "style": "Quote card: Courier Prime 64px charcoal on paper"
+      },
+      {
+       "text": "THE ALPHA'S BRIDE · EP 1 · ROMANTASY",
+       "in_s": 171.2,
+       "out_s": 173.9,
+       "style": "Quote attribution: Inter SemiBold small caps 26px, accent"
+      },
+      {
+       "text": "THE ALPHA'S BRIDE",
+       "in_s": 173.9,
+       "out_s": 175.43,
+       "style": "Title card: Bebas Neue 160px, paper colour on charcoal"
+      },
+      {
+       "text": "9/10",
+       "in_s": 171.2,
+       "out_s": 175.43,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 175.43,
+     "end_s": 179.262,
+     "visual": "The show-name title card, closer. A red accent strike-through draws across the word 'BRIDE'.",
+     "layout": "Title at 1.1x, centred. Strike line 12px thick across 'BRIDE' only, at the word's x-height midpoint. Progress tag top-right.",
+     "motion": "Hard cut to 1.1x, with a slow push to 1.15x. The strike-through draws left to right from 178.5 to 178.85 s ('refused to take one'). Hold.",
+     "on_screen_text": [
+      {
+       "text": "THE ALPHA'S BRIDE",
+       "in_s": 175.43,
+       "out_s": 179.26,
+       "style": "Title card: Bebas Neue 176px, paper colour on charcoal, accent strike-through on 'BRIDE' from 178.5 s"
+      },
+      {
+       "text": "9/10",
+       "in_s": 175.43,
+       "out_s": 179.26,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    }
+   ],
+   "vo": [
+    {
+     "line": "Nine. The refusal.",
+     "start_s": 160.996,
+     "end_s": 163.108
+    },
+    {
+     "line": "The lead flatly refuses the very thing the show promises.",
+     "start_s": 163.358,
+     "end_s": 167.246
+    },
+    {
+     "line": "In The Alpha's Bride, the Elders want Damon married.",
+     "start_s": 167.496,
+     "end_s": 171.096
+    },
+    {
+     "line": "\"Watch me,\" Damon spat.",
+     "start_s": 171.346,
+     "end_s": 173.65
+    },
+    {
+     "line": "The show is called The Alpha's Bride, and its hero just refused to take one.",
+     "start_s": 173.9,
+     "end_s": 179.012
+    }
+   ],
+   "bgm": [
+    {
+     "at_s": 160.75,
+     "action": "continue",
+     "level_db": -24,
+     "note": "Steady bed."
+    },
+    {
+     "at_s": 171.2,
+     "action": "duck",
+     "level_db": -60,
+     "note": "Fully ducked under the quoted line."
+    },
+    {
+     "at_s": 173.7,
+     "action": "continue",
+     "level_db": -24,
+     "note": "Back up for the title-card line (0.2 s fade)."
+    }
+   ],
+   "sfx": [
+    {
+     "at_s": 160.75,
+     "sound": "ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms (same file)",
+     "level_db": -18
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "name": "10/10 The hidden card",
+   "start_s": 179.262,
+   "end_s": 200.816,
+   "transition_in": {
+    "type": "push-left",
+    "duration_s": 0.4,
+    "note": "Item-card entrance."
+   },
+   "shots": [
+    {
+     "start_s": 179.262,
+     "end_s": 183.17,
+     "visual": "Item card (template): numeral '10', icon of a playing card held face down.",
+     "layout": "Item card template (numeral '10' at 240px to fit the left third), with the progress tag top-right.",
+     "motion": "Template entrance at 179.55 s. The icon's card corner lifts 5 degrees and settles at 181.6 s.",
+     "on_screen_text": [
+      {
+       "text": "10 · The hidden card",
+       "in_s": 179.41,
+       "out_s": 183.17,
+       "style": "Item name: Bebas Neue 110px, paper colour, with the numeral '10' as a 240px accent glyph"
+      },
+      {
+       "text": "10/10",
+       "in_s": 179.41,
+       "out_s": 183.17,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 183.17,
+     "end_s": 186.17,
+     "visual": "Flat illustration: a small, plainly dressed figure in the centre, surrounded by taller generic figures looking down at him with arms crossed. Behind his back he holds a face-down playing card (accent back pattern) that only the viewer can see.",
+     "layout": "Small figure centred (300px), four tall figures (600px) in an arc around him. The card is visible behind his back, at waist height, facing the camera. Progress tag top-right.",
+     "motion": "The tall figures tilt their heads down at 183.3 s. The card slides into his hand behind his back at 183.9 s ('secretly holds real power'). Slow push from 1.0 to 1.05x.",
+     "on_screen_text": [
+      {
+       "text": "10/10",
+       "in_s": 183.17,
+       "out_s": 186.17,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 186.17,
+     "end_s": 189.13,
+     "visual": "Close-up of his hand behind his back. His thumb lifts the corner of the face-down card, and a thin accent glow leaks from underneath.",
+     "layout": "Hand and card centred, filling 50% of the frame. Blurred tall figures in the background. Progress tag top-right.",
+     "motion": "Hard cut. The thumb lifts the corner 12 degrees at 189.0 s ('decide to use it') and the glow fades up from 189.0 to 189.5 s. Hold.",
+     "on_screen_text": [
+      {
+       "text": "10/10",
+       "in_s": 186.17,
+       "out_s": 189.13,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 189.13,
+     "end_s": 192.85,
+     "visual": "Flat illustration: a family dinner table. Five generic figures (Kevin's in-laws) sit turned away from a man in a plain shirt (Kevin) at the end of the table, who has an empty plate in front of him.",
+     "layout": "Table running diagonally across the frame. Kevin at the near left end, in-laws along the far side with backs or shoulders turned to him. Attribution lower third at the bottom 12%. Progress tag top-right.",
+     "motion": "The in-laws turn their shoulders away in sequence (0.1 s stagger) at 190.8 s. Kevin's head lowers slightly at 192.4 s ('broke failure'). Lower third slides in at 190.4 s.",
+     "on_screen_text": [
+      {
+       "text": "INSTA EMPIRE · EP 3 · DRAMA",
+       "in_s": 189.23,
+       "out_s": 192.85,
+       "style": "Lower-third attribution: Inter SemiBold small caps 28px, paper on 60% charcoal strip"
+      },
+      {
+       "text": "10/10",
+       "in_s": 189.13,
+       "out_s": 192.85,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 192.85,
+     "end_s": 196.76,
+     "visual": "Kevin steps aside into a hallway with a phone to his ear. A simple outgoing-call bubble shows a generic elderly-figure contact icon (no name label). A small stack-of-coins icon floats out from the phone.",
+     "layout": "Kevin in the left third, mid-shot. Call bubble (420x200) in the upper right at 30% height. Coins icon between the phone and the bubble. Dinner table blurred in the far background. Progress tag top-right.",
+     "motion": "Kevin walks in from the left and stops at 194.6 s. The call bubble pops in at 195.0 s with three call-wave arcs pulsing. The coins icon rises from the phone toward the bubble from 196.8 to 197.6 s ('offers his money').",
+     "on_screen_text": [
+      {
+       "text": "10/10",
+       "in_s": 192.85,
+       "out_s": 196.76,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    },
+    {
+     "start_s": 196.76,
+     "end_s": 200.816,
+     "visual": "Back to the dinner table, wide. The face-down card hovers in the foreground and flips to face the camera only, showing a plain accent face with a single star glyph. The figures at the table stay turned away.",
+     "layout": "Table in the background at 70% scale. Card (360x500) in the foreground, centre-right. Text centred in the top 18%. Progress tag top-right.",
+     "motion": "Hard cut. The card flips on its Y axis toward the camera at 199.8 s ('You do.', 0.3 s). The table figures do not move. Text fades up at 198.2 s.",
+     "on_screen_text": [
+      {
+       "text": "You're in on the secret",
+       "in_s": 197.08,
+       "out_s": 200.82,
+       "style": "H2 Bebas Neue 72px, paper colour, with 'secret' in accent"
+      },
+      {
+       "text": "10/10",
+       "in_s": 196.76,
+       "out_s": 200.82,
+       "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+      }
+     ]
+    }
+   ],
+   "vo": [
+    {
+     "line": "Ten. The hidden card.",
+     "start_s": 179.512,
+     "end_s": 181.624
+    },
+    {
+     "line": "The lead everyone looks down on secretly holds real power, and the episode ends the moment they decide to use it.",
+     "start_s": 181.874,
+     "end_s": 188.882
+    },
+    {
+     "line": "In Insta Empire, Kevin's in-laws treat him as a broke failure. He calls his grandfather and offers his money.",
+     "start_s": 189.132,
+     "end_s": 196.764
+    },
+    {
+     "line": "Nobody in Kevin's life knows. You do.",
+     "start_s": 197.014,
+     "end_s": 200.566
+    }
+   ],
+   "bgm": [
+    {
+     "at_s": 179.26,
+     "action": "continue",
+     "level_db": -24,
+     "note": "Steady bed."
+    },
+    {
+     "at_s": 199.04,
+     "action": "swell",
+     "level_db": -21,
+     "note": "Small lift on 'You do.' (piano motif up an octave for one bar), then settles back to -24 by 201.2."
+    }
+   ],
+   "sfx": [
+    {
+     "at_s": 179.26,
+     "sound": "ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms (same file)",
+     "level_db": -18
+    }
+   ]
+  },
+  {
+   "scene": 14,
+   "name": "Rotate your endings",
+   "start_s": 200.816,
+   "end_s": 211.296,
+   "transition_in": {
+    "type": "match-cut",
+    "duration_s": 0.4,
+    "note": "The face-up card from scene 13 shrinks into slot 10 of the icon wheel."
+   },
+   "shots": [
+    {
+     "start_s": 200.816,
+     "end_s": 204.41,
+     "visual": "The ten item icons (the same line icons as the item cards) arranged in a wheel on charcoal, with the title in the hub. The icon in the top slot is accent, and the rest are paper colour.",
+     "layout": "Wheel radius 340px centred, icons 110px each at 36-degree spacing. Title centred in the hub, in two lines.",
+     "motion": "The wheel turns one notch (36 degrees, 0.3 s, ease-in-out) every 0.6 s from 201.5 s. Each new top icon turns accent as it arrives. Title fades in at 201.4 s.",
+     "on_screen_text": [
+      {
+       "text": "Rotate your endings",
+       "in_s": 201.02,
+       "out_s": 204.41,
+       "style": "H1 Bebas Neue 84px, paper colour, centred in the wheel hub"
+      }
+     ]
+    },
+    {
+     "start_s": 204.41,
+     "end_s": 208.35,
+     "visual": "A row of ten identical heartbeat-line icons (the item 4 icon), all accent at first, fading to grey one by one.",
+     "layout": "Row of ten 120px icons across the centre, x 200-1720, at 50% height, on charcoal.",
+     "motion": "Icons pop in left to right from 204.3 to 205.2 s (0.09 s stagger). From 205.9 to 208.1 s they desaturate from accent to warm grey one after another, and their lines flatten slightly ('stop believing').",
+     "on_screen_text": []
+    },
+    {
+     "start_s": 208.35,
+     "end_s": 211.296,
+     "visual": "Flat illustration of a bedroom at night: a window with a moon, and a generic character climbing into bed and pulling up the blanket. A large accent cross stamps over the scene.",
+     "layout": "Bed in the lower centre, window upper left. Cross (700px) centred over the bed. Text in the bottom 18%, centred.",
+     "motion": "The character climbs in from 208.5 to 209.6 s and the blanket rises. Text fades up at 208.8 s. The cross stamps at 211.0 s (scale 1.3 to 1.0, 0.15 s, with a slight frame shake).",
+     "on_screen_text": [
+      {
+       "text": "Don't close the night",
+       "in_s": 208.73,
+       "out_s": 211.3,
+       "style": "H2 Bebas Neue 72px, paper colour on a 60% charcoal bar"
+      }
+     ]
+    }
+   ],
+   "vo": [
+    {
+     "line": "Rotate your endings.",
+     "start_s": 201.066,
+     "end_s": 202.938
+    },
+    {
+     "line": "Ten life-or-death endings in a row, and listeners stop believing anyone is in danger.",
+     "start_s": 203.188,
+     "end_s": 208.444
+    },
+    {
+     "line": "And never close the story for the night.",
+     "start_s": 208.694,
+     "end_s": 211.046
+    }
+   ],
+   "bgm": [
+    {
+     "at_s": 200.82,
+     "action": "continue",
+     "level_db": -24,
+     "note": "Steady bed, no change."
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "scene": 15,
+   "name": "Recap: all ten endings",
+   "start_s": 211.296,
+   "end_s": 225.092,
+   "transition_in": {
+    "type": "wipe",
+    "duration_s": 0.4,
+    "note": "Left-to-right wipe with a 6px accent leading edge."
+   },
+   "shots": [
+    {
+     "start_s": 211.296,
+     "end_s": 218.19,
+     "visual": "The recap grid: the same 5 by 2 grid of ten item cards from the promise (numeral plus icon on charcoal tiles). The top-row cards (1-5) show their names. The bottom-row cards (6-10) show only numeral and icon for now. Each card highlights in accent as its name is spoken.",
+     "layout": "Grid centred, cards 340x250 with 28px gutters. Names in the lower third of each card. Static frame at 1.0x.",
+     "motion": "Cards slide up 40px and fade in, staggered 0.04 s, from 212.2 to 212.7 s. Highlights (card fill turns accent, text turns paper, scale 1.06x for 0.5 s, then settles to an accent outline): card 1 at 212.45 s, 2 at 212.85 s, 3 at 213.25 s, 4 at 214.45 s, 5 at 215.65 s.",
+     "on_screen_text": [
+      {
+       "text": "The sudden twist",
+       "in_s": 211.63,
+       "out_s": 218.19,
+       "style": "Card name: Bebas Neue 40px, paper colour (charcoal on accent while highlighted)"
+      },
+      {
+       "text": "The unanswered question",
+       "in_s": 211.63,
+       "out_s": 218.19,
+       "style": "Card name: Bebas Neue 40px, paper colour"
+      },
+      {
+       "text": "Half a secret",
+       "in_s": 211.63,
+       "out_s": 218.19,
+       "style": "Card name: Bebas Neue 40px, paper colour"
+      },
+      {
+       "text": "Life or death",
+       "in_s": 211.63,
+       "out_s": 218.19,
+       "style": "Card name: Bebas Neue 40px, paper colour"
+      },
+      {
+       "text": "The emotional ending",
+       "in_s": 211.63,
+       "out_s": 218.19,
+       "style": "Card name: Bebas Neue 40px, paper colour"
+      }
+     ]
+    },
+    {
+     "start_s": 218.19,
+     "end_s": 225.092,
+     "visual": "The same grid. The bottom-row names flip on, and cards 6-10 highlight in accent as they are spoken, until all ten cards carry an accent outline.",
+     "layout": "Grid centred, cards 340x250, the same positions as the previous shot.",
+     "motion": "Hard cut, with a slow push from 1.0 to 1.05x across the shot. Bottom-row name labels flip on at 216.7 s (0.05 s stagger). Highlights: card 6 at 216.7 s, 7 at 217.25 s, 8 at 219.25 s, 9 at 219.65 s, 10 at 220.05 s. At 220.9 s all ten outlines pulse once together.",
+     "on_screen_text": [
+      {
+       "text": "The sudden twist",
+       "in_s": 218.19,
+       "out_s": 225.09,
+       "style": "Card name: Bebas Neue 40px, paper colour"
+      },
+      {
+       "text": "The unanswered question",
+       "in_s": 218.19,
+       "out_s": 225.09,
+       "style": "Card name: Bebas Neue 40px, paper colour"
+      },
+      {
+       "text": "Half a secret",
+       "in_s": 218.19,
+       "out_s": 225.09,
+       "style": "Card name: Bebas Neue 40px, paper colour"
+      },
+      {
+       "text": "Life or death",
+       "in_s": 218.19,
+       "out_s": 225.09,
+       "style": "Card name: Bebas Neue 40px, paper colour"
+      },
+      {
+       "text": "The emotional ending",
+       "in_s": 218.19,
+       "out_s": 225.09,
+       "style": "Card name: Bebas Neue 40px, paper colour"
+      },
+      {
+       "text": "The teased reveal",
+       "in_s": 218.27,
+       "out_s": 225.09,
+       "style": "Card name: Bebas Neue 40px, paper colour (charcoal on accent while highlighted)"
+      },
+      {
+       "text": "One problem solved, a new one opens",
+       "in_s": 218.27,
+       "out_s": 225.09,
+       "style": "Card name: Bebas Neue 34px (two lines), paper colour"
+      },
+      {
+       "text": "The dilemma",
+       "in_s": 218.27,
+       "out_s": 225.09,
+       "style": "Card name: Bebas Neue 40px, paper colour"
+      },
+      {
+       "text": "The refusal",
+       "in_s": 218.27,
+       "out_s": 225.09,
+       "style": "Card name: Bebas Neue 40px, paper colour"
+      },
+      {
+       "text": "The hidden card",
+       "in_s": 218.27,
+       "out_s": 225.09,
+       "style": "Card name: Bebas Neue 40px, paper colour"
+      }
+     ]
+    }
+   ],
+   "vo": [
+    {
+     "line": "Twist. Question. Half a secret. Life or death. Emotional ending. Teased reveal. Problem solved, new one opens. Dilemma. Refusal. Hidden card.",
+     "start_s": 211.546,
+     "end_s": 224.842
+    }
+   ],
+   "bgm": [
+    {
+     "at_s": 211.3,
+     "action": "change",
+     "level_db": -24,
+     "note": "The single track change: cut on the wipe to the brighter variation of the same theme (glockenspiel plus lifted pad), which runs to the end."
+    }
+   ],
+   "sfx": [
+    {
+     "at_s": 211.4,
+     "sound": "Soft paper slide (a single longer slide, 500 ms, slightly brighter than the item whoosh)",
+     "level_db": -20,
+     "note": "As the full grid assembles."
+    }
+   ]
+  },
+  {
+   "scene": 16,
+   "name": "Call to action: try it on your next episode",
+   "start_s": 225.092,
+   "end_s": 233.018,
+   "transition_in": {
+    "type": "push-left",
+    "duration_s": 0.4
+   },
+   "shots": [
+    {
+     "start_s": 225.092,
+     "end_s": 227.55,
+     "visual": "Full-screen text card on charcoal with paper grain, with an accent underline beneath the line.",
+     "layout": "Text centred at 48% height. Underline (8px, accent) 40px beneath it, spanning 'next episode'.",
+     "motion": "Text slides up 40px and fades in at 221.3 s (0.3 s, ease-out). The underline draws left to right from 221.8 to 222.3 s.",
+     "on_screen_text": [
+      {
+       "text": "Try it on your next episode",
+       "in_s": 225.29,
+       "out_s": 227.55,
+       "style": "H1 Bebas Neue 120px, paper colour"
+      }
+     ]
+    },
+    {
+     "start_s": 227.55,
+     "end_s": 230.25,
+     "visual": "Flat illustration: a generic, gender-neutral writer at a laptop, seen over the shoulder. On screen is a script page of grey text-bars. An accent question-mark marker pops into the margin, the page scrolls, and a highlighter sweeps one line.",
+     "layout": "Writer's shoulder and head in the left foreground. The laptop screen fills the centre-right 60%. The question marker in the left margin of the page.",
+     "motion": "The question marker pops in at 224.3 s ('Find the question'). The page scrolls up 3 lines from 224.8 to 225.6 s. The highlighter (accent at 50% opacity) sweeps one line left to right from 226.0 to 226.6 s ('the line where the answer lands').",
+     "on_screen_text": []
+    },
+    {
+     "start_s": 230.25,
+     "end_s": 233.018,
+     "visual": "Close on the script page: flat scissors snip a horizontal cut just above the highlighted line, and the part of the page above lifts away. The closing line sits above. Then everything fades to black.",
+     "layout": "Page fills the lower 65%, with the highlighted line at 70% height. Scissors entering from the left at the cut line. Text centred in the top 25%.",
+     "motion": "Hard cut. Text fades in at 227.3 s. The scissors travel across from 227.9 to 228.6 s and snip at 228.5 s ('cut just before it'), and the upper page lifts 20px. Final fade to black from 229.65 to 230.25 s (all elements).",
+     "on_screen_text": [
+      {
+       "text": "Find the question. Cut before the answer.",
+       "in_s": 230.38,
+       "out_s": 233.02,
+       "style": "H2 Bebas Neue 80px, paper colour on charcoal band, with 'Cut' in accent"
+      }
+     ]
+    }
+   ],
+   "vo": [
+    {
+     "line": "Try it on your next episode.",
+     "start_s": 225.342,
+     "end_s": 227.214
+    },
+    {
+     "line": "Find the question, find the line where the answer lands, and cut just before it.",
+     "start_s": 227.464,
+     "end_s": 232.768
+    }
+   ],
+   "bgm": [
+    {
+     "at_s": 225.09,
+     "action": "continue",
+     "level_db": -24,
+     "note": "Bright bed continues under the call to action."
+    },
+    {
+     "at_s": 231.8,
+     "action": "hit",
+     "level_db": -22,
+     "note": "Bed resolves on its final chord (track ending, not an SFX), ringing out under the last words."
+    },
+    {
+     "at_s": 233.02,
+     "action": "stop",
+     "level_db": -60,
+     "note": "Ring-out fades with the picture from 229.65 s, silent at 230.25 s."
+    }
+   ],
+   "sfx": []
+  }
+ ]
+}

@@ -18,7 +18,7 @@ Follow `schemas/storyboard.schema.json`.
 **Top level**
 - `format`: 16:9, 1920×1080, 30 fps.
 - `global`: a palette of 4–6 hex colours, fonts (heading and body), voice direction (gender-neutral by default, pace, tone) and the BGM track brief (genre, tempo, instrumentation, mood). Brief a royalty-free track; don't name a copyrighted song.
-- `total_s`: equals the end of the last scene.
+- `total_s`: equals the end of the last scene. The length comes from the screenplay and `length_plan.json` (3–4 min default, up to 7 min, or per part), never a fixed 3–4 min (D49).
 
 **Per scene**
 - `start_s` and `end_s` exactly as in `timing.json`. Scenes are contiguous.
@@ -33,6 +33,7 @@ Follow `schemas/storyboard.schema.json`.
 - `sfx`: each sound with `at_s`, `level_db` and a description precise enough to source from a library (e.g. "soft paper whoosh, 300 ms").
 
 ## Rules
+0. **No previews (D50).** Don't flash the full list or every method step before you reach them. Each item gets its full card and example when the VO reaches it. A recap grid comes only at the end.
 1. Never change, add or drop VO words. The validator compares them with the screenplay.
 2. Visuals must be makeable by an AI/motion-graphics pipeline: kinetic type, flat illustration, icons, diagrams, simple UI mock-ups, abstract audio waveforms. No presenter on camera, no stock footage of real people, and no Pocket FM show cover art or logos unless the article itself shows them (in which case, note "use official asset").
 3. Show quotes from Pocket FM titles are shown as stylised text cards with the show name as attribution.

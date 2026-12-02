@@ -5,7 +5,7 @@ Output: <out>/<slug>/article.json      {url, slug, module, title, subtitle, word
         <out>/<slug>/article_numbered.md   one line per sentence: "S014 · [section] · kind · text"
 
 Each sentence: {"id": "S014", "section": "10 endings we like > 3. Half a secret",
-                "kind": "heading|para|item|excerpt|summary|closing|ui|subtitle", "text": "..."}
+                "kind": "heading|para|item|excerpt|summary|closing|cta|ui|subtitle", "text": "..."}
 'excerpt' marks quoted lines from Pocket FM shows (script cards / blockquotes), so writers and
 checkers know those are story quotes, not the article's own claims.
 
@@ -25,8 +25,10 @@ from bs4 import BeautifulSoup, NavigableString, Tag
 
 ROOT = Path(__file__).resolve().parents[2]
 TEXT_BLOCKS = {"p", "li", "h1", "h2", "h3", "h4", "blockquote", "figcaption", "td", "th", "dt", "dd"}
-# Site chrome inside the article body: the closing box's sample-episode editor mock-up and its CTA buttons.
-SKIP_CLASS_PARTS = ("__visual", "editor-sample", "__actions")
+# Site chrome inside the article body: the closing box's sample-episode editor mock-up.
+# The closing box's CTA buttons ("__actions") are KEPT as kind "cta" (decision D47): they are the article's own
+# call to action, which the video's call to action must come from.
+SKIP_CLASS_PARTS = ("__visual", "editor-sample")
 CONTAINERS = {"div", "section", "figure", "ul", "ol", "table", "tbody", "thead", "tr", "dl", "aside", "header", "footer"}
 # Sentence split: end punctuation, optional closing quote/bracket, whitespace, then an uppercase/quote/digit start.
 SPLIT = re.compile(r'(?<=[.!?…])(?:["”’)\]]+)?\s+(?=["“‘(\[]?[A-Z0-9])')
@@ -51,6 +53,8 @@ def kind_for(el, ancestors_classes):
         return "heading"
     if "script-card" in cls or el.name == "blockquote" or "blockquote" in cls:
         return "excerpt"
+    if "__actions" in cls:
+        return "cta"  # button labels in the article's closing box, e.g. "Open your draft in Sherpa"
     if "closing" in cls:
         return "closing"
     if "screens" in cls:
@@ -67,6 +71,11 @@ def has_block_child(el):
 def walk(el, ancestors, emit):
     """Emit leaf text blocks in document order."""
     cls_chain = ancestors + [" ".join(el.get("class", []))]
+    if "__actions" in cls_chain[-1]:  # CTA buttons: one block per button label, never merged (D47)
+        for a in el.find_all("a"):
+            if a.get_text(strip=True):
+                emit(a, cls_chain)
+        return
     if el.name in TEXT_BLOCKS and not any(isinstance(d, Tag) and d.name in TEXT_BLOCKS for d in el.descendants):
         emit(el, cls_chain)
         return

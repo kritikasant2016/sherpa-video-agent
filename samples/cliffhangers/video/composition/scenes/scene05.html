@@ -1,0 +1,259 @@
+<template>
+  <!-- Scene 5 · The method, steps 3-4 (61.856–87.650 s abs, 25.794 s local; clip holds +0.4 s under scene 6).
+       Uses the STEP-CARD TEMPLATE documented in scene04.html (two-line variant: 96px name, top 470, icon top 250). -->
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #s05-stage { position: absolute; inset: 0; background: var(--charcoal); }
+    #s05-stage .shot { position: absolute; inset: 0; opacity: 0; }
+
+    /* ---- step card template (two-line variant) ---- */
+    #s05-stage .sc-title { position: absolute; inset: 0; z-index: 2; }
+    #s05-stage .sc-num { position: absolute; left: 0; top: 398px; width: 610px; text-align: right; font-size: 280px; }
+    #s05-stage .sc-dot { position: absolute; left: 662px; top: 470px; font-family: var(--display); font-size: 96px; line-height: .92; color: var(--charcoal); }
+    #s05-stage .sc-name { position: absolute; left: 760px; top: 470px; width: 1090px; font-size: 96px; text-transform: none; color: var(--charcoal); }
+    #s05-stage .sc-icon { position: absolute; left: 760px; top: 250px; width: 200px; height: 200px; z-index: 2; }
+    #s05-stage .tag { font-size: 32px; color: var(--stone); border: 2px solid rgba(140,130,121,.35); z-index: 6; opacity: 0; }
+
+    /* ---- shot 2: script page ---- */
+    #s05-page { position: absolute; left: 510px; top: 40px; width: 900px; height: 860px; overflow: hidden; z-index: 2; }
+    #s05-scroll { position: absolute; left: 0; top: 0; width: 900px; height: 1040px; }
+    #s05-up, #s05-low { position: absolute; left: 0; width: 900px; background: #FBF8F1; }
+    #s05-up { top: 0; height: 640px; border-radius: 6px 6px 0 0; }
+    #s05-low { top: 640px; height: 400px; }
+    #s05-up svg, #s05-low svg { position: absolute; left: 0; top: 0; width: 900px; }
+    #s05-hi { position: absolute; left: 60px; top: 590px; width: 720px; height: 48px; background: var(--accent); opacity: .35; transform-origin: 0% 50%; }
+    #s05-sciss { position: absolute; left: -220px; top: 432px; width: 160px; height: 160px; color: #4F6D8A; z-index: 3; }
+
+    /* ---- shot 3 / 6: quote cards ---- */
+    #s05-qwrap, #s05-pwrap { position: absolute; inset: 0; transform-origin: 50% 0%; } /* drift grows down, clear of the tag */
+    #s05-p2 { justify-content: center; }
+    #s05-p2-head { position: absolute; left: 0; right: 0; top: 70px; }
+    #s05-p2-head .sk-quote-rule { margin: 18px auto 0; }
+
+    /* ---- shot 4: black ---- */
+    #s05-black { position: absolute; inset: 0; background: #000; }
+    #s05-ends { top: 457px; font-size: 80px; white-space: nowrap; text-transform: none; color: var(--paper); }
+
+    /* ---- shot 7: payoff thumbnail + new question ---- */
+    #s05-thumb { position: absolute; left: 240px; top: 110px; width: 1440px; height: 760px; border-radius: 6px; background: #FBF8F1;
+      box-shadow: 0 24px 60px rgba(30,27,26,.22); z-index: 2; }
+    #s05-thumb .hd { position: absolute; left: 50%; top: 13%; width: 16%; height: 4%; margin-left: -8%; border-radius: 6px; background: var(--accent); }
+    #s05-thumb .b1 { position: absolute; left: 15%; top: 44%; width: 70%; height: 6%; border-radius: 999px; background: #C9BFB2; }
+    #s05-thumb .b2 { position: absolute; left: 27%; top: 58%; width: 46%; height: 6%; border-radius: 999px; background: #C9BFB2; }
+    #s05-tick { position: absolute; left: 1280px; top: 222px; width: 96px; height: 96px; z-index: 3; stroke-width: 10; }
+    #s05-qb7 { position: absolute; left: 850px; top: 470px; width: 220px; height: 160px; z-index: 2; }
+    #s05-pay { top: 724px; font-size: 72px; white-space: nowrap; text-transform: none; color: var(--charcoal); }
+
+    /* ---- shot 8: close on the bubble ---- */
+    #s05-frame8 { position: absolute; inset: 0; transform-origin: 50% 50%; }
+    #s05-push8 { position: absolute; inset: 0; transform-origin: 50% 40%; }
+    #s05-uncle8 { position: absolute; left: 1330px; top: 560px; width: 220px; height: 440px; opacity: .3; }
+    #s05-qb8 { position: absolute; left: 750px; top: 260px; width: 420px; height: 300px; z-index: 2; }
+  </style>
+
+  <div id="root" data-composition-id="s05" data-width="1920" data-height="1080">
+    <div id="s05-stage">
+
+      <!-- SHOT 1 · 0.000–3.884 · STEP CARD 3 -->
+      <div id="s05-shot1" class="shot sk-paper sk-grain">
+        <svg id="s05-icon3" class="sk-icon ink sc-icon" viewBox="0 0 100 100">
+          <g id="s05-bladeA"><circle cx="20" cy="32" r="11"/><path d="M30 38 L88 66"/></g>
+          <g id="s05-bladeB"><circle cx="20" cy="68" r="11"/><path d="M30 62 L88 34" stroke="#E8472B"/></g>
+        </svg>
+        <div id="s05-title3" class="sc-title">
+          <div id="s05-num3" class="sk-item-num sc-num">3</div>
+          <div class="sc-dot">·</div>
+          <div class="sk-item-name sc-name">Cut before<br>anyone answers</div>
+        </div>
+      </div>
+
+      <!-- SHOT 2 · 3.884–6.724 · script page, highlight, snip -->
+      <div id="s05-shot2" class="shot sk-charcoal sk-grain">
+        <div id="s05-page">
+          <div id="s05-scroll">
+            <div id="s05-up">
+              <svg viewBox="0 0 900 640" height="640">
+                <g fill="#C9BFB2">
+                  <rect x="300" y="45" width="300" height="18" rx="9"/><rect x="70" y="101" width="740" height="18" rx="9"/><rect x="70" y="157" width="620" height="18" rx="9"/>
+                  <rect x="340" y="213" width="220" height="18" rx="9"/><rect x="170" y="269" width="560" height="18" rx="9"/><rect x="170" y="325" width="480" height="18" rx="9"/>
+                  <rect x="70" y="381" width="760" height="18" rx="9"/><rect x="70" y="437" width="540" height="18" rx="9"/><rect x="340" y="493" width="220" height="18" rx="9"/>
+                  <rect x="70" y="549" width="300" height="18" rx="9"/>
+                </g>
+                <rect x="170" y="605" width="600" height="18" rx="9" fill="#8C8279"/>
+              </svg>
+              <div id="s05-hi"></div>
+            </div>
+            <div id="s05-low">
+              <svg viewBox="0 0 900 400" height="400">
+                <g fill="#C9BFB2">
+                  <rect x="340" y="21" width="220" height="18" rx="9"/><rect x="170" y="77" width="520" height="18" rx="9"/><rect x="170" y="133" width="380" height="18" rx="9"/>
+                  <rect x="70" y="189" width="720" height="18" rx="9"/><rect x="70" y="245" width="600" height="18" rx="9"/><rect x="70" y="301" width="680" height="18" rx="9"/>
+                  <rect x="340" y="357" width="220" height="18" rx="9"/>
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <svg id="s05-sciss" class="sk-icon" viewBox="0 0 100 100">
+          <g id="s05-sA"><circle cx="20" cy="32" r="11"/><path d="M30 38 L88 66"/></g>
+          <g id="s05-sB"><circle cx="20" cy="68" r="11"/><path d="M30 62 L88 34"/></g>
+        </svg>
+      </div>
+
+      <!-- SHOT 3 · 6.724–9.544 · quote card (Hazel) -->
+      <div id="s05-shot3" class="shot sk-charcoal sk-grain">
+        <div id="s05-qwrap">
+          <div id="s05-qcard" class="sk-quote">
+            <div id="s05-q3-text" class="sk-quote-text">"Sir, would you like to get married?"</div>
+            <div class="sk-quote-rule"></div>
+            <div id="s05-q3-attr" class="sk-quote-attr">SIGNED &amp; BOUND · EPISODE 1 · ROMANCE</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SHOT 4 · 9.544–11.734 · snap to black -->
+      <div id="s05-shot4" class="shot">
+        <div id="s05-black"></div>
+        <div id="s05-ends" class="sk-h2 sk-center">The episode ends.</div>
+      </div>
+
+      <!-- SHOT 5 · 11.734–15.584 · STEP CARD 4 (slides over the black) -->
+      <div id="s05-shot5" class="shot sk-paper sk-grain">
+        <svg id="s05-icon4" class="sk-icon ink sc-icon" viewBox="0 0 100 100">
+          <path d="M16 18 L58 46 L16 74 Z"/>
+          <path id="s05-tick4" d="M58 72 L70 84 L90 58" stroke="#E8472B" pathLength="1" stroke-dasharray="1"/>
+        </svg>
+        <div id="s05-title4" class="sc-title">
+          <div id="s05-num4" class="sk-item-num sc-num">4</div>
+          <div class="sc-dot">·</div>
+          <div class="sk-item-name sc-name">Start the next episode<br>on the answer</div>
+        </div>
+      </div>
+
+      <!-- SHOT 6 · 15.584–20.154 · episode 2 page turns over, Landon's reply lands -->
+      <div id="s05-shot6" class="shot sk-charcoal sk-grain">
+        <div id="s05-pwrap">
+          <div id="s05-p2" class="sk-quote">
+            <div id="s05-p2-head">
+              <div id="s05-p2-attr" class="sk-quote-attr">SIGNED &amp; BOUND · EPISODE 2</div>
+              <div class="sk-quote-rule"></div>
+            </div>
+            <div id="s05-p2-text" class="sk-quote-text">"Miss Ellington, are you kidding me?"</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SHOT 7 · 20.154–23.334 · pay off, then a new question -->
+      <div id="s05-shot7" class="shot sk-paper sk-grain">
+        <div id="s05-thumb"><div class="hd"></div><div class="b1"></div><div class="b2"></div></div>
+        <svg id="s05-tick" class="sk-icon accent" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#check"/></svg>
+        <svg id="s05-qb7" viewBox="0 0 220 160">
+          <path d="M20 6 H200 Q214 6 214 20 V104 Q214 118 200 118 H96 L64 152 L70 118 H20 Q6 118 6 104 V20 Q6 6 20 6 Z" fill="none" stroke="#E8472B" stroke-width="8" stroke-linejoin="round"/>
+          <path d="M94 42 Q96 26 110 26 Q126 28 124 42 Q122 52 110 56 V70" fill="none" stroke="#E8472B" stroke-width="9" stroke-linecap="round"/>
+          <path d="M110 90 V91" fill="none" stroke="#E8472B" stroke-width="11" stroke-linecap="round"/>
+        </svg>
+        <div id="s05-pay" class="sk-h2 sk-center">Pay off, then open a <span class="sk-accent">new question</span></div>
+      </div>
+
+      <!-- SHOT 8 · 23.334–25.794 · close on the new question (frame shrinks into scene 6) -->
+      <div id="s05-shot8" class="shot">
+        <div id="s05-frame8" class="sk-paper sk-grain">
+          <div id="s05-push8">
+            <svg id="s05-uncle8" class="sk-figure" viewBox="0 0 100 200"><use href="assets/kit/icons.svg#fig-suit"/></svg>
+            <svg id="s05-qb8" viewBox="0 0 220 160">
+              <path id="s05-qb8-fill" d="M20 6 H200 Q214 6 214 20 V104 Q214 118 200 118 H96 L64 152 L70 118 H20 Q6 118 6 104 V20 Q6 6 20 6 Z" fill="#E8472B"/>
+              <path d="M20 6 H200 Q214 6 214 20 V104 Q214 118 200 118 H96 L64 152 L70 118 H20 Q6 118 6 104 V20 Q6 6 20 6 Z" fill="none" stroke="#E8472B" stroke-width="8" stroke-linejoin="round"/>
+              <g id="s05-qmA" fill="none" stroke="#E8472B" stroke-linecap="round"><path d="M94 42 Q96 26 110 26 Q126 28 124 42 Q122 52 110 56 V70" stroke-width="9"/><path d="M110 90 V91" stroke-width="11"/></g>
+              <g id="s05-qmP" fill="none" stroke="#F2EBDD" stroke-linecap="round"><path d="M94 42 Q96 26 110 26 Q126 28 124 42 Q122 52 110 56 V70" stroke-width="9"/><path d="M110 90 V91" stroke-width="11"/></g>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- persistent step tags -->
+      <div id="s05-tag3" class="sk-progress on-paper tag">STEP 3/4</div>
+      <div id="s05-tag4" class="sk-progress on-paper tag">STEP 4/4</div>
+
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const $ = (id) => document.getElementById(id);
+      const tl = gsap.timeline({ paused: true });
+      const S2 = 3.884, S3 = 6.724, S4 = 9.544, S5 = 11.734, S6 = 15.584, S7 = 20.154, S8 = 23.334, END = 25.794;
+      const PUSH = 0.4;
+
+      SK.transitionIn(tl, $("s05-stage"), "push-left", 0.4);
+
+      SK.shotWindow(tl, $("s05-shot1"), 0, S2);
+      SK.shotWindow(tl, $("s05-shot2"), S2, S3);
+      SK.shotWindow(tl, $("s05-shot3"), S3, S4);          // quote card cuts out with its text, no tween
+      SK.shotWindow(tl, $("s05-shot4"), S4, S5 + PUSH);   // black holds still under the step-4 card
+      SK.shotWindow(tl, $("s05-shot5"), S5, S6);
+      SK.shotWindow(tl, $("s05-shot6"), S6, S7);
+      SK.shotWindow(tl, $("s05-shot7"), S7, S8);
+      SK.shotWindow(tl, $("s05-shot8"), S8, END + 0.4);   // shrinking frame carried under scene 6's match cut
+
+      function stepIn(title, num, icon, inAt, outAt) {
+        SK.textWindow(tl, title, inAt, outAt);
+        SK.slideIn(tl, num, inAt, "left", 0.4, 80);
+        SK.pop(tl, icon, inAt + 0.15, 0.3, 0.6);
+      }
+
+      // ---- shot 1: STEP CARD 3 (entrance = the scene push), scissors snap shut once on "Cut"
+      stepIn($("s05-title3"), $("s05-num3"), $("s05-icon3"), 0.324, S2);
+      tl.fromTo($("s05-bladeA"), { rotation: 0, svgOrigin: "55 50" }, { rotation: -20, svgOrigin: "55 50", duration: 0.075, ease: "power2.in", yoyo: true, repeat: 1 }, 1.6);
+      tl.fromTo($("s05-bladeB"), { rotation: 0, svgOrigin: "55 50" }, { rotation: 20, svgOrigin: "55 50", duration: 0.075, ease: "power2.in", yoyo: true, repeat: 1 }, 1.6);
+      SK.textWindow(tl, $("s05-tag3"), 0.324, S4);
+
+      // ---- shot 2: page scrolls up 3 lines, highlighter on "the line", scissors snip on "before the reply"
+      tl.fromTo($("s05-scroll"), { y: 0 }, { y: -168, duration: 0.6, ease: "power2.inOut" }, S2);
+      tl.fromTo($("s05-hi"), { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power1.inOut" }, 4.4);
+      tl.fromTo($("s05-sciss"), { x: 0 }, { x: 720, duration: 0.4, ease: "power2.out" }, 4.6);
+      tl.fromTo($("s05-sA"), { rotation: 0, svgOrigin: "55 50" }, { rotation: -20, svgOrigin: "55 50", duration: 0.08, ease: "power2.in", yoyo: true, repeat: 1 }, 5.0);
+      tl.fromTo($("s05-sB"), { rotation: 0, svgOrigin: "55 50" }, { rotation: 20, svgOrigin: "55 50", duration: 0.08, ease: "power2.in", yoyo: true, repeat: 1 }, 5.0);
+      tl.fromTo($("s05-low"), { y: 0, opacity: 1 }, { y: 300, opacity: 0, duration: 0.5, ease: "power3.in" }, 5.16);
+
+      // ---- shot 3: card + quote snap on, slow drift
+      SK.snapOn(tl, $("s05-qcard"), S3);
+      SK.snapOn(tl, $("s05-q3-text"), 6.774);
+      SK.snapOn(tl, $("s05-q3-attr"), 6.774);
+      SK.push(tl, $("s05-qwrap"), S3, S4 - S3, 1.0, 1.02);
+
+      // ---- shot 4: hard black, line fades in 0.2 s and holds
+      tl.fromTo($("s05-ends"), { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power1.out" }, 9.644);
+      SK.fadeOut(tl, $("s05-ends"), S5 - 0.12 - 1 / 30, 0.12);
+
+      // ---- shot 5: STEP CARD 4 slides in over the black, tick draws on "on the answer"
+      tl.fromTo($("s05-shot5"), { xPercent: 100 }, { xPercent: 0, duration: PUSH, ease: "power3.inOut" }, S5);
+      stepIn($("s05-title4"), $("s05-num4"), $("s05-icon4"), 11.834, S6);
+      SK.drawOn(tl, $("s05-tick4"), 14.3, 0.3);
+      SK.textWindow(tl, $("s05-tag4"), 11.834, END);
+
+      // ---- shot 6: page turns over (right-to-left), label at its head, reply snaps on
+      tl.fromTo($("s05-p2"), { rotationY: -90, transformPerspective: 2200, transformOrigin: "0% 50%" },
+        { rotationY: 0, transformPerspective: 2200, transformOrigin: "0% 50%", duration: 0.35, ease: "power2.out" }, S6);
+      tl.fromTo($("s05-p2-head"), { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, 15.804);
+      SK.snapOn(tl, $("s05-p2-text"), 17.144);
+      SK.push(tl, $("s05-pwrap"), S6 + 0.35, S7 - S6 - 0.35, 1.0, 1.02);
+
+      // ---- shot 7: page shrinks to a thumbnail (bars stay visible), tick stamps on "off", bubble pops on "a new question"
+      tl.fromTo($("s05-thumb"), { left: 240, top: 110, width: 1440, height: 760 },
+        { left: 580, top: 120, width: 760, height: 300, duration: 0.4, ease: "power2.inOut" }, S7);
+      tl.fromTo($("s05-pay"), { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, 20.344);
+      SK.fadeOut(tl, $("s05-pay"), S8 - 0.18 - 1 / 30, 0.18);
+      tl.fromTo($("s05-tick"), { opacity: 0, scale: 1.3 }, { opacity: 1, scale: 1, duration: 0.15, ease: "power3.out" }, 20.94);
+      SK.pop(tl, $("s05-qb7"), 21.9, 0.2, 0.6);
+
+      // ---- shot 8: bubble fills accent and pulses once on "why he'd agree", slow push, then the frame shrinks into scene 6
+      SK.push(tl, $("s05-push8"), S8, END - S8, 1.0, 1.05);
+      tl.fromTo($("s05-qb8-fill"), { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power1.out" }, 24.75);
+      tl.fromTo($("s05-qmP"), { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power1.out" }, 24.75);
+      SK.pulse(tl, $("s05-qb8"), 24.75, 1.1, 0.5);
+      tl.fromTo($("s05-frame8"), { scale: 1 }, { scale: 0.3, duration: 0.7, ease: "none" }, 25.494); // 0.7x at scene 6 start
+
+      window.__timelines["s05"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,150 @@
+{
+ "scene": 9,
+ "name": "6/10 The teased reveal",
+ "transition_in": {
+  "type": "push-left",
+  "duration_s": 0.4,
+  "note": "Item-card entrance."
+ },
+ "shots": [
+  {
+   "start_s": 0.0,
+   "end_s": 4.292,
+   "visual": "Item card (template): numeral '6', icon of a curtain held half closed.",
+   "layout": "Item card template, with the progress tag top-right.",
+   "motion": "Template entrance at 107.35 s. The icon's curtain twitches open 10% and back at 108.8 s.",
+   "on_screen_text": [
+    {
+     "text": "6 · The teased reveal",
+     "in_s": 0.152,
+     "out_s": 4.292,
+     "style": "Item name: Bebas Neue 110px, paper colour, with the numeral '6' as a 280px accent glyph"
+    },
+    {
+     "text": "6/10",
+     "in_s": 0.152,
+     "out_s": 4.292,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 4.292,
+   "end_s": 7.382,
+   "visual": "A flat slate-blue stage curtain fills the frame, held half closed by a cut-out hand. Warm light leaks through the gap, with the edge of an unidentifiable shape behind it.",
+   "layout": "Curtain full frame, with the gap at x 860-1060. Hand at the gap's edge, mid-height. Progress tag top-right.",
+   "motion": "The gap widens from 111.2 to 112.2 s (light grows), then the hand pulls it narrower again from 112.7 to 113.3 s ('holds it back'). Light flickers softly.",
+   "on_screen_text": [
+    {
+     "text": "6/10",
+     "in_s": 4.292,
+     "out_s": 7.382,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 7.382,
+   "end_s": 11.042,
+   "visual": "Flat illustration: a generic young woman (Neveah) in a riding cloak on horseback rides along a road that fades into deep shadow at the right of the frame.",
+   "layout": "Rider in the left third, mid-height. Road runs diagonally to the right, where a slate-blue to charcoal shadow covers the right 30%. Attribution lower third at the bottom 12%. Progress tag top-right.",
+   "motion": "The horse trots in place in a cut-out gait loop while the background scrolls left (the rider advances toward the shadow). Lower third slides in at 114.7 s.",
+   "on_screen_text": [
+    {
+     "text": "THE ECLIPSE PRINCESS · EP 1 · ROMANTASY",
+     "in_s": 7.472,
+     "out_s": 11.042,
+     "style": "Lower-third attribution: Inter SemiBold small caps 28px, paper on 60% charcoal strip"
+    },
+    {
+     "text": "6/10",
+     "in_s": 7.382,
+     "out_s": 11.042,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 11.042,
+   "end_s": 14.032,
+   "visual": "Split layout: on the left, the rider in light, calm and unaware. On the right, behind a thin vertical divider, the viewer's side shows the road vanishing into shadow with a darker, looming shape in it. The rider's eyeline never crosses the divider.",
+   "layout": "Left panel 60% (rider centred), right panel 40% (shadowed road). 4px paper-colour divider at x 1152. Text centred in the bottom 20% across both panels. Progress tag top-right.",
+   "motion": "Hard cut. The shadow shape in the right panel slowly grows by 10%. Text fades up at 119.95 s ('The hook is dread').",
+   "on_screen_text": [
+    {
+     "text": "The hook is dread",
+     "in_s": 12.302,
+     "out_s": 14.032,
+     "style": "H2 Bebas Neue 72px, paper colour, with 'dread' in accent"
+    },
+    {
+     "text": "6/10",
+     "in_s": 11.042,
+     "out_s": 14.032,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 14.032,
+   "end_s": 16.946,
+   "visual": "Close on the rider's face and shoulders, serene and unaware, as shadow creeps in from the right edge of the frame.",
+   "layout": "Rider's face in the left-centre, looking left (away from the shadow). Shadow gradient entering from the right edge. Progress tag top-right.",
+   "motion": "Slow push from 1.0 to 1.06x. The shadow advances from 0% to 30% of the frame width between 122.0 and 125.1 s ('and she doesn't'). Her expression does not change.",
+   "on_screen_text": [
+    {
+     "text": "6/10",
+     "in_s": 14.032,
+     "out_s": 16.942,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  }
+ ],
+ "vo": [
+  {
+   "line": "Six. The teased reveal.",
+   "start_s": 0.25,
+   "end_s": 2.77
+  },
+  {
+   "line": "The episode hints at something coming and holds it back.",
+   "start_s": 3.02,
+   "end_s": 6.308
+  },
+  {
+   "line": "In The Eclipse Princess, the narrator tells you Neveah is riding into her own death.",
+   "start_s": 6.558,
+   "end_s": 12.054
+  },
+  {
+   "line": "The hook is dread. You know something terrible is coming, and she doesn't.",
+   "start_s": 12.304,
+   "end_s": 16.696
+  }
+ ],
+ "bgm": [
+  {
+   "at_s": 0.002,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Steady bed, drums back in."
+  },
+  {
+   "at_s": 12.302,
+   "action": "swell",
+   "level_db": -22,
+   "note": "Low sustained note under 'dread': the pad stem holds the tonic an octave down (or a low cello-like synth note) for about 5 s, then fades at 125.2."
+  }
+ ],
+ "sfx": [
+  {
+   "at_s": 0.002,
+   "sound": "ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms (same file)",
+   "level_db": -18
+  }
+ ],
+ "duration_s": 16.946,
+ "start_s_abs": 106.918,
+ "end_s_abs": 123.864
+}

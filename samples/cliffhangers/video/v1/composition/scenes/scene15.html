@@ -1,0 +1,99 @@
+<template>
+  <!-- Scene 15 · Recap: all ten endings (local 0–13.796 s; clip holds to 14.196 under the next push).
+       Highlight times come from the pauses in vo line s15_l01 (silencedetect), not the stale planned absolute times. -->
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #s15-stage { position: absolute; inset: 0; background: var(--charcoal); }
+    #s15-stage .shot { position: absolute; inset: 0; opacity: 0; }
+    #s15-edge { position: absolute; left: 0; top: 0; width: 6px; height: 1080px; background: var(--accent); z-index: 5; }
+
+    /* grid: 5 x 2 cards 340x250, 28px gutters, centred at y 470 (bottom 734, clear of the caption band) */
+    #s15-grid { position: absolute; left: 54px; top: 206px; width: 1812px; height: 528px; transform-origin: 50% 50%; z-index: 2; }
+    #s15-grid .cell { position: absolute; width: 340px; height: 250px; }
+    #s15-grid .card { position: absolute; inset: 0; border-radius: 18px; background-color: #2B2624; }
+    #s15-grid .ring { position: absolute; inset: 0; border-radius: 18px; border: 5px solid var(--accent); opacity: 0; }
+    #s15-grid .num { position: absolute; left: 22px; top: 16px; font-family: var(--display); font-size: 60px; line-height: 1; color: var(--accent); }
+    #s15-grid .ic { position: absolute; left: 125px; top: 28px; width: 90px; height: 90px; color: var(--paper); }
+    #s15-grid .name { position: absolute; left: 14px; right: 14px; bottom: 22px; font-family: var(--display); font-size: 40px;
+      line-height: 1; text-align: center; color: var(--paper); text-transform: uppercase; }
+    #s15-grid .name.two { font-size: 34px; bottom: 16px; }
+  </style>
+
+  <div id="root" data-composition-id="s15" data-width="1920" data-height="1080">
+    <div id="s15-stage">
+
+      <!-- SHOT 1 · 0.000–6.894 (ground) -->
+      <div id="s15-shot1" class="shot sk-charcoal sk-grain"></div>
+      <!-- SHOT 2 · 6.894–13.796 (ground; same grid, slow push) -->
+      <div id="s15-shot2" class="shot sk-charcoal sk-grain"></div>
+
+      <!-- the grid persists across both shots -->
+      <div id="s15-grid">
+        <div id="s15-c1" class="cell" style="left:0px;top:0px"><div id="s15-k1" class="card"><div id="s15-r1" class="ring"></div><div id="s15-n1" class="num">1</div><svg id="s15-i1" class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#flip-box"/></svg><div id="s15-t1" class="name">The sudden twist</div></div></div>
+        <div id="s15-c2" class="cell" style="left:368px;top:0px"><div id="s15-k2" class="card"><div id="s15-r2" class="ring"></div><div id="s15-n2" class="num">2</div><svg id="s15-i2" class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#question-bubble"/></svg><div id="s15-t2" class="name">The unanswered question</div></div></div>
+        <div id="s15-c3" class="cell" style="left:736px;top:0px"><div id="s15-k3" class="card"><div id="s15-r3" class="ring"></div><div id="s15-n3" class="num">3</div><svg id="s15-i3" class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#torn-page"/></svg><div id="s15-t3" class="name">Half a secret</div></div></div>
+        <div id="s15-c4" class="cell" style="left:1104px;top:0px"><div id="s15-k4" class="card"><div id="s15-r4" class="ring"></div><div id="s15-n4" class="num">4</div><svg id="s15-i4" class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#heartbeat"/></svg><div id="s15-t4" class="name">Life or death</div></div></div>
+        <div id="s15-c5" class="cell" style="left:1472px;top:0px"><div id="s15-k5" class="card"><div id="s15-r5" class="ring"></div><div id="s15-n5" class="num">5</div><svg id="s15-i5" class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#meter"/></svg><div id="s15-t5" class="name">The emotional ending</div></div></div>
+        <div id="s15-c6" class="cell" style="left:0px;top:278px"><div id="s15-k6" class="card"><div id="s15-r6" class="ring"></div><div id="s15-n6" class="num">6</div><svg id="s15-i6" class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#curtain"/></svg><div id="s15-t6" class="name">The teased reveal</div></div></div>
+        <div id="s15-c7" class="cell" style="left:368px;top:278px"><div id="s15-k7" class="card"><div id="s15-r7" class="ring"></div><div id="s15-n7" class="num">7</div><svg id="s15-i7" class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#tick-open-box"/></svg><div id="s15-t7" class="name two">One problem solved, a new one opens</div></div></div>
+        <div id="s15-c8" class="cell" style="left:736px;top:278px"><div id="s15-k8" class="card"><div id="s15-r8" class="ring"></div><div id="s15-n8" class="num">8</div><svg id="s15-i8" class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#fork"/></svg><div id="s15-t8" class="name">The dilemma</div></div></div>
+        <div id="s15-c9" class="cell" style="left:1104px;top:278px"><div id="s15-k9" class="card"><div id="s15-r9" class="ring"></div><div id="s15-n9" class="num">9</div><svg id="s15-i9" class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#hand-stop"/></svg><div id="s15-t9" class="name">The refusal</div></div></div>
+        <div id="s15-c10" class="cell" style="left:1472px;top:278px"><div id="s15-k10" class="card"><div id="s15-r10" class="ring"></div><div id="s15-n10" class="num">10</div><svg id="s15-i10" class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#card-down"/></svg><div id="s15-t10" class="name">The hidden card</div></div></div>
+      </div>
+
+    </div>
+    <div id="s15-edge"></div>
+  </div>
+
+  <script>
+    (function () {
+      const $ = (id) => document.getElementById(id);
+      const tl = gsap.timeline({ paused: true });
+      const css = getComputedStyle(document.documentElement);
+      const pick = (v, d) => ((css.getPropertyValue(v) || "").trim() || d);
+      const ACCENT = pick("--accent", "#E8472B"), PAPER = pick("--paper", "#F2EBDD"), INK = pick("--charcoal", "#1E1B1A");
+      const TILE = "#2B2624";
+      const END = 14.196; // clip end (scene 16 pushes in over the last 0.4 s)
+
+      // wipe left to right with a 6px accent leading edge
+      SK.transitionIn(tl, $("s15-stage"), "wipe", 0.4);
+      tl.fromTo($("s15-edge"), { x: -6 }, { x: 1926, duration: 0.4, ease: "power2.inOut" }, 0);
+
+      SK.shotWindow(tl, $("s15-shot1"), 0, 6.894);
+      SK.shotWindow(tl, $("s15-shot2"), 6.894, END);
+
+      // cards slide up 40px and fade in, 0.04 s stagger, as the wipe lands
+      const cells = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((i) => $("s15-c" + i));
+      tl.fromTo(cells, { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.35, ease: "expo.out", stagger: 0.04 }, 0.05);
+
+      // names: top row from 0.334 (both shots, continuous), bottom row flips on at 6.974
+      const top = [1, 2, 3, 4, 5].map((i) => $("s15-t" + i));
+      const bottom = [6, 7, 8, 9, 10].map((i) => $("s15-t" + i));
+      tl.fromTo(top, { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power4.out" }, 0.334);
+      tl.fromTo(bottom, { opacity: 0, rotationX: -90, transformPerspective: 600 },
+        { opacity: 1, rotationX: 0, duration: 0.22, ease: "power3.out", stagger: 0.05 }, 6.974);
+      tl.fromTo(top.concat(bottom), { opacity: 1 }, { opacity: 0, duration: 0.15, ease: "power3.in", immediateRender: false }, 13.794 - 0.15 - 1 / 30);
+
+      // highlights timed to each spoken item (vo onsets, local s)
+      const HI = [0.40, 1.34, 2.32, 3.60, 5.26, 6.98, 8.08, 10.34, 11.31, 12.47];
+      HI.forEach((t, j) => {
+        const i = j + 1, k = $("s15-k" + i), num = $("s15-n" + i), txt = [$("s15-t" + i), $("s15-i" + i)];
+        // fill turns accent, text and icon turn charcoal, card scales 1.06x for 0.5 s, then settles to an accent outline
+        tl.fromTo(k, { backgroundColor: TILE, scale: 1 }, { backgroundColor: ACCENT, scale: 1.06, duration: 0.15, ease: "power3.out" }, t);
+        tl.fromTo(num, { color: ACCENT }, { color: INK, duration: 0.15, ease: "power3.out" }, t);
+        tl.fromTo(txt, { color: PAPER }, { color: INK, duration: 0.15, ease: "power3.out" }, t);
+        tl.fromTo(k, { backgroundColor: ACCENT, scale: 1.06 }, { backgroundColor: TILE, scale: 1, duration: 0.25, ease: "power2.inOut", immediateRender: false }, t + 0.5);
+        tl.fromTo(num, { color: INK }, { color: ACCENT, duration: 0.25, ease: "power2.inOut", immediateRender: false }, t + 0.5);
+        tl.fromTo(txt, { color: INK }, { color: PAPER, duration: 0.25, ease: "power2.inOut", immediateRender: false }, t + 0.5);
+        tl.fromTo($("s15-r" + i), { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power1.out" }, t + 0.5);
+      });
+
+      // shot 2: slow push 1.0 -> 1.05; all ten outlines pulse once together
+      SK.push(tl, $("s15-grid"), 6.894, 13.796 - 6.894, 1.0, 1.05);
+      const rings = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((i) => $("s15-r" + i));
+      tl.fromTo(rings, { scale: 1 }, { scale: 1.05, duration: 0.2, ease: "power2.out", yoyo: true, repeat: 1 }, 13.05);
+
+      window.__timelines["s15"] = tl;
+    })();
+  </script>
+</template>

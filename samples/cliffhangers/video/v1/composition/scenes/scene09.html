@@ -1,0 +1,231 @@
+<template>
+  <!-- Scene 9 · 6/10 The teased reveal (local 0–16.946 s; clip runs +0.4 s under the next scene's push). -->
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #s09-stage { position: absolute; inset: 0; background: var(--charcoal); }
+    #s09-stage .shot { position: absolute; inset: 0; opacity: 0; }
+
+    /* item-card template */
+    #s09-title { position: absolute; inset: 0; z-index: 2; }
+    #s09-num { position: absolute; left: 0; top: 398px; width: 610px; text-align: right; font-size: 280px; }
+    #s09-dot { position: absolute; left: 662px; top: 510px; font-family: var(--display); font-size: 110px; line-height: .92; color: var(--paper); }
+    #s09-name { position: absolute; left: 760px; top: 510px; width: 1090px; font-size: 110px; text-transform: none; }
+    #s09-icon { position: absolute; left: 760px; top: 290px; width: 200px; height: 200px; z-index: 2; }
+    #s09-progress { font-size: 32px; color: var(--stone); background: rgba(30,27,26,.85); z-index: 6; text-transform: none; }
+    /* shot 2: the curtain */
+    #s09-back { position: absolute; inset: 0; background: #2B2522; }
+    #s09-light { position: absolute; left: 700px; top: -40px; width: 520px; height: 1160px; background: var(--paper);
+      box-shadow: 0 0 120px 40px rgba(232,71,43,.45); }
+    #s09-shape { position: absolute; left: 990px; top: 300px; width: 460px; height: 520px; border-radius: 48% 52% 40% 60%; background: #2B2522; }
+    #s09-curL { position: absolute; left: -40px; top: 0; width: 900px; height: 1080px; }
+    #s09-curR { position: absolute; left: 1060px; top: 0; width: 900px; height: 1080px; }
+    #s09-stage .drape { position: absolute; inset: 0; width: 100%; height: 100%; }
+    #s09-hand { position: absolute; left: 836px; top: 470px; width: 90px; height: 120px; }
+    #s09-rail { position: absolute; left: 0; top: 0; width: 1920px; height: 36px; background: #1E1B1A; }
+
+    /* shot 3: riding toward the shadow */
+    #s09-land3 { position: absolute; inset: 0; }
+    #s09-strip3 { position: absolute; left: 0; top: 0; width: 3840px; height: 1080px; }
+    #s09-rider3 { position: absolute; left: 300px; top: 340px; width: 400px; height: 360px; overflow: visible; }
+    #s09-sh3a { position: absolute; left: 1244px; top: 0; width: 200px; height: 1080px; background: linear-gradient(90deg, rgba(79,109,138,0), #4F6D8A); }
+    #s09-sh3b { position: absolute; left: 1444px; top: 0; width: 476px; height: 1080px; background: linear-gradient(90deg, #4F6D8A, #1E1B1A); }
+    #s09-lt { z-index: 4; text-transform: none; }
+
+    /* shot 4: split */
+    #s09-left4 { position: absolute; left: 0; top: 0; width: 1152px; height: 1080px; overflow: hidden; }
+    #s09-right4 { position: absolute; left: 1152px; top: 0; width: 768px; height: 1080px; overflow: hidden; background: linear-gradient(180deg, #4F6D8A, #1E1B1A); }
+    #s09-rider4 { position: absolute; left: 376px; top: 330px; width: 400px; height: 360px; overflow: visible; }
+    #s09-loom { position: absolute; left: 260px; top: 230px; width: 380px; height: 520px; transform-origin: 50% 100%; }
+    #s09-div { position: absolute; left: 1150px; top: 0; width: 4px; height: 1080px; background: var(--paper); z-index: 2; }
+    #s09-strip4 { position: absolute; left: 0; right: 0; top: 770px; height: 130px; background: rgba(30,27,26,.6); z-index: 3; }
+    #s09-dread { position: absolute; left: 0; width: 1920px; top: 799px; text-align: center; text-transform: none; z-index: 4; }
+
+    /* shot 5: close on the rider */
+    #s09-cu { position: absolute; inset: 0; transform-origin: 35% 50%; }
+    #s09-face { position: absolute; left: 420px; top: 150px; width: 600px; height: 800px; overflow: visible; }
+    #s09-shadow5 { position: absolute; right: 0; top: 0; width: 576px; height: 1080px; transform-origin: 100% 50%;
+      background: linear-gradient(90deg, rgba(30,27,26,0), #1E1B1A); z-index: 3; }
+  </style>
+
+  <div id="root" data-composition-id="s09" data-width="1920" data-height="1080">
+    <div id="s09-stage">
+
+      <!-- SHOT 1 · 0.000–4.292 · item card -->
+      <div id="s09-shot1" class="shot sk-charcoal sk-grain">
+        <div id="s09-title">
+          <div id="s09-num" class="sk-item-num">6</div>
+          <div id="s09-dot">·</div>
+          <div id="s09-name" class="sk-item-name">The teased reveal</div>
+        </div>
+        <!-- curtain icon inlined from the kit sprite so the right drape can twitch -->
+        <svg id="s09-icon" class="sk-icon accent" viewBox="0 0 100 100">
+          <path d="M10 12 H90"/>
+          <path d="M14 12 Q22 50 14 88 H46 Q40 50 46 12"/>
+          <path id="s09-ic-drape" d="M86 12 Q80 50 86 88 H70 Q76 50 70 12" stroke-dasharray="5 6"/>
+        </svg>
+      </div>
+
+      <!-- SHOT 2 · 4.292–7.382 · curtain held half closed -->
+      <div id="s09-shot2" class="shot">
+        <div id="s09-back"></div>
+        <div id="s09-light"></div>
+        <div id="s09-shape"></div>
+        <div id="s09-curR">
+          <svg class="drape" viewBox="0 0 900 1080" preserveAspectRatio="none"><rect width="900" height="1080" fill="#4F6D8A"/>
+            <g fill="#3F5A73"><rect x="40" width="46" height="1080"/><rect x="200" width="46" height="1080"/><rect x="360" width="46" height="1080"/><rect x="520" width="46" height="1080"/><rect x="680" width="46" height="1080"/><rect x="840" width="46" height="1080"/></g>
+            <rect width="10" height="1080" fill="#6A87A3"/></svg>
+        </div>
+        <div id="s09-curL">
+          <svg class="drape" viewBox="0 0 900 1080" preserveAspectRatio="none"><rect width="900" height="1080" fill="#4F6D8A"/>
+            <g fill="#3F5A73"><rect x="60" width="46" height="1080"/><rect x="220" width="46" height="1080"/><rect x="380" width="46" height="1080"/><rect x="540" width="46" height="1080"/><rect x="700" width="46" height="1080"/></g>
+            <rect x="890" width="10" height="1080" fill="#6A87A3"/></svg>
+          <svg id="s09-hand" viewBox="0 0 90 120">
+            <g fill="#C9A88E"><rect x="0" y="30" width="62" height="78" rx="22"/>
+              <rect x="44" y="14" width="40" height="18" rx="9"/><rect x="46" y="36" width="42" height="18" rx="9"/><rect x="46" y="58" width="40" height="18" rx="9"/><rect x="42" y="80" width="34" height="17" rx="8"/></g>
+          </svg>
+        </div>
+        <div id="s09-rail"></div>
+      </div>
+
+      <!-- SHOT 3 · 7.382–11.042 · riding into the shadow -->
+      <div id="s09-shot3" class="shot sk-paper sk-grain">
+        <div id="s09-land3">
+          <svg id="s09-strip3" viewBox="0 0 3840 1080">
+            <rect width="3840" height="1080" fill="#E3D7C3"/>
+            <rect y="600" width="3840" height="480" fill="#C9B89E"/>
+            <g fill="#A89880"><path d="M120 610 L180 420 L240 610 Z"/><path d="M520 600 L600 380 L680 600 Z"/><path d="M980 590 L1040 440 L1100 590 Z"/><path d="M1400 580 L1480 360 L1560 580 Z"/><path d="M1860 570 L1920 430 L1980 570 Z"/><path d="M2300 560 L2380 380 L2460 560 Z"/><path d="M2760 560 L2820 440 L2880 560 Z"/><path d="M3180 550 L3260 370 L3340 550 Z"/><path d="M3620 550 L3680 430 L3740 550 Z"/></g>
+          </svg>
+          <svg style="position:absolute;inset:0;width:1920px;height:1080px" viewBox="0 0 1920 1080"><path d="M0 700 L1920 520 V600 L0 860 Z" fill="#EFE6D6"/></svg>
+          <div id="s09-rider3"></div>
+        </div>
+        <div id="s09-sh3a"></div>
+        <div id="s09-sh3b"></div>
+        <div id="s09-lt" class="sk-lower-third">THE ECLIPSE PRINCESS · EP 1 · ROMANTASY</div>
+      </div>
+
+      <!-- SHOT 4 · 11.042–14.032 · split: she rides in light, the viewer sees the shadow -->
+      <div id="s09-shot4" class="shot sk-paper sk-grain">
+        <div id="s09-left4">
+          <svg style="position:absolute;inset:0;width:1152px;height:1080px" viewBox="0 0 1152 1080">
+            <rect width="1152" height="1080" fill="#EFE6D6"/><rect y="640" width="1152" height="440" fill="#C9B89E"/>
+            <path d="M0 720 L1152 620 V700 L0 860 Z" fill="#F7F2EA"/>
+          </svg>
+          <div id="s09-rider4"></div>
+        </div>
+        <div id="s09-right4">
+          <svg style="position:absolute;inset:0;width:768px;height:1080px" viewBox="0 0 768 1080">
+            <rect y="640" width="768" height="440" fill="#171413"/>
+            <path d="M0 620 L768 580 V610 L0 700 Z" fill="#2E3B48"/>
+          </svg>
+          <svg id="s09-loom" viewBox="0 0 380 520"><path fill="#0F0D0C" d="M30 520 Q0 300 90 160 Q150 40 230 70 Q330 110 350 300 Q370 420 350 520 Z"/></svg>
+        </div>
+        <div id="s09-div"></div>
+        <div id="s09-strip4"></div>
+        <div id="s09-dread" class="sk-h2">The hook is <span class="sk-accent">dread</span></div>
+      </div>
+
+      <!-- SHOT 5 · 14.032–16.946 · close on the rider as shadow creeps in -->
+      <div id="s09-shot5" class="shot sk-paper sk-grain">
+        <div id="s09-cu">
+          <svg id="s09-face" viewBox="0 0 600 800">
+            <path fill="#3E5770" d="M300 112 Q458 104 476 300 Q488 500 440 640 L392 600 Q430 420 420 250 Q400 150 300 112 Z"/>
+            <path fill="#C9A88E" d="M270 560 L262 492 Q212 474 192 446 L176 402 L184 388 L174 374 L182 360 L148 340 L176 294 Q172 200 232 160 Q332 108 402 190 Q442 282 402 402 Q388 470 382 560 Q522 590 562 800 H42 Q92 600 270 560 Z"/>
+            <path fill="#4A3C35" d="M176 252 Q182 140 262 122 Q392 100 420 230 Q440 360 432 520 Q426 580 450 620 L384 610 Q390 470 398 384 Q368 302 334 262 Q262 232 176 252 Z"/>
+            <path fill="#4F6D8A" d="M42 800 Q92 620 250 590 L300 632 L392 590 Q522 622 562 800 Z"/>
+            <path d="M206 294 Q216 299 226 294" fill="none" stroke="#1E1B1A" stroke-width="4" stroke-linecap="round"/>
+            <path d="M178 388 Q186 392 192 388" fill="none" stroke="#A9806A" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div id="s09-shadow5"></div>
+      </div>
+
+      <div id="s09-progress" class="sk-progress">6/10</div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const $ = (id) => document.getElementById(id);
+      const tl = gsap.timeline({ paused: true });
+      const DUR = 16.946, END = DUR + 0.4; // last shot stays up under the next scene's push
+
+      // flat cut-out horse and rider, built per instance so each gait loop has its own ids
+      function rider(p) {
+        const leg = (n, x) => `<g id="${p}-leg${n}"><rect x="${x}" y="196" width="22" height="124" rx="9" fill="#3A2F2A"/></g>`;
+        return `<svg viewBox="0 0 400 360" style="width:100%;height:100%;overflow:visible">
+          ${leg(1, 112)}${leg(3, 262)}
+          <g id="${p}-body">
+            <path d="M84 150 Q38 176 52 246 Q70 196 94 172 Z" fill="#3A2F2A"/>
+            <ellipse cx="200" cy="172" rx="122" ry="56" fill="#4A3C35"/>
+            <path d="M286 150 L330 58 L368 70 L334 186 Z" fill="#4A3C35"/>
+            <path d="M328 52 L398 84 L388 112 L322 88 Z" fill="#4A3C35"/>
+            <path d="M330 54 L346 30 L352 60 Z" fill="#3A2F2A"/>
+            <path d="M194 116 L246 116 L262 178 L182 178 Z" fill="#4F6D8A"/>
+            <path d="M196 118 Q150 146 134 196 L188 176 Z" fill="#3E5770"/>
+            <rect x="214" y="160" width="22" height="64" rx="9" fill="#3E5770"/>
+            <circle cx="222" cy="94" r="22" fill="#C9A88E"/>
+            <path d="M200 94 Q202 64 226 66 Q246 70 244 92 Q236 80 222 80 Q208 82 200 94 Z" fill="#3E5770"/>
+          </g>
+          ${leg(2, 150)}${leg(4, 296)}
+        </svg>`;
+      }
+      $("s09-rider3").innerHTML = rider("s09-r3");
+      $("s09-rider4").innerHTML = rider("s09-r4");
+      function gait(p, at, dur) {
+        const n = Math.max(1, Math.floor(dur / 0.25) - 1);
+        [[1, 4, 18], [2, 3, -18]].forEach(([a, b, deg]) => {
+          [a, b].forEach((k) => {
+            const g = $(`${p}-leg${k}`), ox = { 1: 123, 2: 161, 3: 273, 4: 307 }[k];
+            tl.fromTo(g, { rotation: -deg, svgOrigin: `${ox} 200` }, { rotation: deg, svgOrigin: `${ox} 200`, duration: 0.25, ease: "sine.inOut", yoyo: true, repeat: n }, at);
+          });
+        });
+        tl.fromTo($(`${p}-body`), { y: 0 }, { y: -6, duration: 0.125, ease: "sine.inOut", yoyo: true, repeat: n * 2 + 1 }, at);
+      }
+
+      SK.transitionIn(tl, $("s09-stage"), "push-left", 0.4);
+
+      SK.shotWindow(tl, $("s09-shot1"), 0, 4.292);
+      SK.shotWindow(tl, $("s09-shot2"), 4.292, 7.382);
+      SK.shotWindow(tl, $("s09-shot3"), 7.382, 11.042);
+      SK.shotWindow(tl, $("s09-shot4"), 11.042, 14.032);
+      SK.shotWindow(tl, $("s09-shot5"), 14.032, END);
+
+      SK.textWindow(tl, $("s09-progress"), 0.152, DUR);
+
+      // shot 1: item card entrance; the drape twitches open 10% and back at 1.45
+      SK.slideIn(tl, $("s09-num"), 0.152, "left", 0.4, 80);
+      SK.blurIn(tl, $("s09-name"), 0.152, 0.22);
+      SK.blurIn(tl, $("s09-dot"), 0.152, 0.22);
+      SK.fadeOut(tl, $("s09-title"), 4.292 - 0.18 - 1 / 30, 0.18);
+      SK.pop(tl, $("s09-icon"), 0.3, 0.3, 0.6); // icon pops at in_s + 0.15
+      tl.fromTo($("s09-ic-drape"), { x: 0 }, { x: 5, duration: 0.15, ease: "power2.out", yoyo: true, repeat: 1 }, 1.45);
+
+      // shot 2: gap widens 4.6–5.6, the hand pulls it narrower 6.1–6.7, light flickers softly
+      tl.fromTo($("s09-curL"), { x: 0 }, { x: -110, duration: 1.0, ease: "power2.inOut" }, 4.6);
+      tl.fromTo($("s09-curR"), { x: 0 }, { x: 110, duration: 1.0, ease: "power2.inOut" }, 4.6);
+      tl.fromTo($("s09-curL"), { x: -110 }, { x: 40, duration: 0.6, ease: "power3.inOut", immediateRender: false }, 6.1);
+      tl.fromTo($("s09-curR"), { x: 110 }, { x: -20, duration: 0.6, ease: "power3.inOut", immediateRender: false }, 6.1);
+      [[4.4, .85], [4.9, 1], [5.5, .9], [5.9, 1], [6.5, .8], [6.9, .95]].forEach(([t, o], i, a) => {
+        tl.fromTo($("s09-light"), { opacity: i === 0 ? 1 : a[i - 1][1] }, { opacity: o, duration: 0.18, ease: "sine.inOut", immediateRender: false }, t);
+      });
+
+      // shot 3: trotting gait in place, background scrolls left, lower third at 7.472
+      gait("s09-r3", 7.382, 11.042 - 7.382);
+      tl.fromTo($("s09-strip3"), { x: 0 }, { x: -1100, duration: 11.042 - 7.382, ease: "none" }, 7.382);
+      SK.slideIn(tl, $("s09-lt"), 7.472, "left", 0.3, 60);
+      SK.fadeOut(tl, $("s09-lt"), 11.042 - 0.18 - 1 / 30, 0.18);
+
+      // shot 4: hard cut; the looming shape grows 10%; text up at 12.302
+      gait("s09-r4", 11.042, 14.032 - 11.042);
+      tl.fromTo($("s09-loom"), { scale: 1 }, { scale: 1.1, duration: 14.032 - 11.042, ease: "none" }, 11.042);
+      SK.fadeIn(tl, $("s09-strip4"), 12.2, 0.2);
+      SK.textWindow(tl, $("s09-dread"), 12.302, 14.032, "slide");
+
+      // shot 5: slow push 1.0–1.06; shadow advances 0–30% between 14.3 and 16.8
+      SK.push(tl, $("s09-cu"), 14.032, END - 14.032, 1.0, 1.06);
+      tl.fromTo($("s09-shadow5"), { scaleX: 0 }, { scaleX: 1, duration: 2.5, ease: "power1.inOut" }, 14.3);
+
+      window.__timelines["s09"] = tl;
+    })();
+  </script>
+</template>

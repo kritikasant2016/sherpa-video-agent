@@ -1,0 +1,210 @@
+{
+ "scene": 7,
+ "name": "In depth 1 of 3: item 3, Half a secret (My Vampire System)",
+ "transition_in": {
+  "type": "zoom-through",
+  "duration_s": 0.4,
+  "note": "Zoom through lit tile 3 into the full-frame item card; the tile's icon becomes the card's icon."
+ },
+ "shots": [
+  {
+   "start_s": 0.0,
+   "end_s": 3.774,
+   "visual": "Item card (template): numeral '3', icon of a page torn in half, name 'Half a secret'. Adapted from v1 scene 6.",
+   "layout": "Item card template, progress tag top-right.",
+   "motion": "Template entrance timings (numeral, icon draw-on, name slide-up) start as the zoom-through lands, with 'Number three' (98.5 s). The icon's two halves part by 12px on 'hears part' (≈101.55 s), 0.3 s.",
+   "on_screen_text": [
+    {
+     "text": "3 · Half a secret",
+     "in_s": 0.254,
+     "out_s": 3.774,
+     "style": "Item name: Bebas Neue 110px, paper colour, with the numeral '3' as a 280px accent glyph"
+    },
+    {
+     "text": "3/10",
+     "in_s": 0.254,
+     "out_s": 3.774,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 3.774,
+   "end_s": 6.984,
+   "visual": "A single paper page with three grey text-bar lines and one bolder 'answer' line. The page tears vertically down the middle; the right half falls away still carrying its half of the lines. The surviving left half of the answer line glows accent at its torn edge.",
+   "layout": "Page 600x760 at x 280-880, y 100-860, on charcoal; answer line at 60% page height. Text left-aligned at x 1040, vertically centred at y 440, three lines. Progress tag top-right.",
+   "motion": "Hard cut. Text fades up at its in-time. Page tears over 0.4 s on 'just enough' (≈103.55 s) and the right half drops out of frame (0.5 s ease-in, 6-degree rotation). Torn edge glows accent on 'know it's big' (≈104.35 s), 0.6 s.",
+   "on_screen_text": [
+    {
+     "text": "Part of an answer, just enough to know it's big",
+     "in_s": 4.074,
+     "out_s": 6.984,
+     "style": "Subtitle: Inter SemiBold 52px, paper colour, three lines, 'it's big' in accent"
+    },
+    {
+     "text": "3/10",
+     "in_s": 3.774,
+     "out_s": 6.984,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 6.984,
+   "end_s": 10.614,
+   "visual": "Show title card (template): show name and genre on charcoal, no cover art.",
+   "layout": "Title line centred at 46% height, accent rule beneath. Progress tag top-right.",
+   "motion": "Hard cut. Text fades up 0.25 s on 'My Vampire System' (≈106.6 s); rule draws on 0.3 s after. Slow push 1.0 to 1.04x.",
+   "on_screen_text": [
+    {
+     "text": "MY VAMPIRE SYSTEM · FANTASY",
+     "in_s": 7.484,
+     "out_s": 10.614,
+     "style": "Show title card: Bebas Neue 140px, show name paper colour, '· FANTASY' in accent"
+    },
+    {
+     "text": "3/10",
+     "in_s": 6.984,
+     "out_s": 10.614,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 10.614,
+   "end_s": 14.484,
+   "visual": "Flat illustration (from v1 scene 6): a generic young man (Quinn) in a plain hoodie in a dim room slumps sideways to the floor, eyes closing, his vision blurring at the frame edges. A faint translucent slate-blue rectangular panel flickers in the air above him.",
+   "layout": "Figure centre-left, lower half. Panel 600x220 above him at 25% height, right of centre. Progress tag top-right.",
+   "motion": "Hard cut on 'Quinn' (≈109.8 s). Panel flickers (opacity 20% to 50%, 3 irregular flickers) on 'one message' (≈110.6 s). Figure slumps on 'passes out' (≈112.6 s), 0.8 s, and an edge vignette blur closes in 30%.",
+   "on_screen_text": [
+    {
+     "text": "3/10",
+     "in_s": 10.614,
+     "out_s": 14.484,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 14.484,
+   "end_s": 18.174,
+   "visual": "Quote card variant, styled as a glowing system message: a slate-blue rectangular panel with a soft glow on black. The message types out and cuts off mid-word; the show attribution sits under the panel.",
+   "layout": "Panel 1300x300 centred at y 300-600. Message on one or two lines inside. Attribution at y 660. Progress tag top-right.",
+   "motion": "Panel snaps on (2 frames) at shot start. Message types character by character, synced to the VO, from the first quoted word (113.65 s); the cursor stops after 'Va' as the VO stops, and the trailing dots fade in at the line's end (≈116.45 s). Attribution appears with the message. The panel then dims 40% (its text stays legible) to the cut. The word is never completed.",
+   "on_screen_text": [
+    {
+     "text": "<Congratulations you have been granted the Va....>",
+     "in_s": 14.584,
+     "out_s": 18.174,
+     "style": "System message: Courier Prime 54px, #F2EBDD with slate-blue #4F6D8A outer glow, typewriter reveal"
+    },
+    {
+     "text": "MY VAMPIRE SYSTEM · EPISODE 1 · FANTASY",
+     "in_s": 14.584,
+     "out_s": 18.174,
+     "style": "Quote attribution: Inter SemiBold small caps 26px, accent"
+    },
+    {
+     "text": "3/10",
+     "in_s": 14.484,
+     "out_s": 18.174,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 18.174,
+   "end_s": 19.844,
+   "visual": "Close on the end of the message panel: the letters 'Va' followed by an empty accent underline slot where the rest of the word would be, with a blinking cursor. No letters ever appear in the slot.",
+   "layout": "Crop of the panel at 2x, 'Va' and the empty slot centred at y 360. Text centred at y 620. Progress tag top-right.",
+   "motion": "Hard cut to the 2x crop (the panel is the same asset, so 'Va' stays in place). Cursor blinks every 0.5 s. Text fades up at its in-time. Underline pulses accent once on 'guess it' (≈117.9 s).",
+   "on_screen_text": [
+    {
+     "text": "One missing word carries the episode",
+     "in_s": 18.234,
+     "out_s": 19.844,
+     "style": "H2 Bebas Neue 72px, paper colour, 'missing word' in accent"
+    },
+    {
+     "text": "3/10",
+     "in_s": 18.174,
+     "out_s": 19.844,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 19.844,
+   "end_s": 21.468,
+   "visual": "Back to Quinn on the floor (same asset), the faint panel above him; an outlined accent question-mark bubble rises beside his head.",
+   "layout": "Figure lower centre-left. Bubble 200x160 at x 1000, y 300. Progress tag top-right.",
+   "motion": "Hard cut on 'hear' (≈119.9 s). Bubble rises 50px and fades in on 'what it means' (≈120.3 s), 0.3 s ease-out, then bobs gently; it fills accent on 'Quinn' (≈121.9 s). Slow push 1.0 to 1.04x.",
+   "on_screen_text": [
+    {
+     "text": "3/10",
+     "in_s": 19.844,
+     "out_s": 21.464,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  }
+ ],
+ "vo": [
+  {
+   "line": "Number three. Half a secret.",
+   "start_s": 0.25,
+   "end_s": 2.65
+  },
+  {
+   "line": "The listener hears part of an answer, just enough to know it's big.",
+   "start_s": 2.9,
+   "end_s": 6.836
+  },
+  {
+   "line": "In My Vampire System, a Pocket FM fantasy show, Quinn hears one message just before he passes out.",
+   "start_s": 7.086,
+   "end_s": 14.334
+  },
+  {
+   "line": "\"Congratulations you have been granted the Va....\"",
+   "start_s": 14.584,
+   "end_s": 17.752
+  },
+  {
+   "line": "Even if you guess it, you want to hear what it means for Quinn.",
+   "start_s": 18.002,
+   "end_s": 21.218
+  }
+ ],
+ "bgm": [
+  {
+   "at_s": 0.004,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Steady pulse bed."
+  },
+  {
+   "at_s": 14.484,
+   "action": "duck",
+   "level_db": -60,
+   "note": "Fully ducked under the quoted system message (0.1 s fade)."
+  },
+  {
+   "at_s": 17.804,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Back up as the message cuts off (0.25 s fade)."
+  }
+ ],
+ "sfx": [
+  {
+   "at_s": 0.004,
+   "sound": "ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms, gentle high-end swish, no tonal content",
+   "level_db": -18,
+   "note": "The same file for all three item cards (audio bullet point)."
+  }
+ ],
+ "duration_s": 21.468,
+ "start_s_abs": 96.666,
+ "end_s_abs": 118.134
+}

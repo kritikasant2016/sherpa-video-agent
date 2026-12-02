@@ -1,0 +1,172 @@
+<template>
+  <!-- Scene 11 · Rotate your endings, and never close the night (local 0–11.032 s; clip holds the last shot to 11.432 under the next wipe).
+       Adapted from v1 scene 14. Beats from the pauses in vo lines s11_l01..l03 (silencedetect). -->
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #s11-stage { position: absolute; inset: 0; background: var(--charcoal); }
+    #s11-stage .shot { position: absolute; inset: 0; opacity: 0; }
+
+    /* shot 1: icon wheel, radius 320 centred at (960, 470), 100px icons */
+    #s11-wheel { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 960px 470px; z-index: 2; }
+    #s11-ring { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    #s11-wheel .slot { position: absolute; width: 100px; height: 100px; }
+    #s11-wheel .slot svg { width: 100px; height: 100px; display: block; color: var(--paper); }
+    #s11-title-wrap { position: absolute; left: 0; right: 0; top: 470px; height: 0; display: flex; justify-content: center; align-items: center; z-index: 2; }
+    #s11-title { width: 420px; font-size: 84px; text-align: center; }
+
+    /* shot 2: heartbeat row, ten 120px icons across x 200-1720 at y 380 */
+    #s11-row .beat { position: absolute; top: 320px; width: 120px; height: 120px; color: var(--accent); z-index: 2; }
+    #s11-sub-wrap { position: absolute; left: 0; right: 0; top: 640px; height: 0; display: flex; justify-content: center; align-items: center; z-index: 2; }
+    #s11-sub { font-family: var(--body); font-weight: 600; font-size: 44px; line-height: 1.2; color: var(--paper); text-align: center; white-space: nowrap; }
+
+    /* shot 3: bedroom at night */
+    #s11-room { position: absolute; inset: 0; z-index: 2; }
+    #s11-room-svg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    #s11-sleeper { position: absolute; left: 1500px; top: 440px; width: 140px; height: 280px; color: var(--stone); }
+    #s11-blanket { position: absolute; left: 830px; top: 560px; width: 490px; height: 90px; border-radius: 18px 18px 6px 6px;
+      background: var(--slate); transform-origin: 100% 50%; }
+    #s11-dim { position: absolute; inset: 0; background: var(--charcoal); opacity: 0; }
+    #s11-cross { position: absolute; left: 660px; top: 290px; width: 640px; height: 640px; opacity: 0; stroke-width: 7; }
+    #s11-bar-wrap { position: absolute; left: 0; right: 0; top: 740px; height: 120px; display: flex; justify-content: center; z-index: 3; }
+    #s11-bar { height: 120px; padding: 0 44px; display: flex; align-items: center; background: rgba(30,27,26,.6); }
+  </style>
+
+  <div id="root" data-composition-id="s11" data-width="1920" data-height="1080">
+    <div id="s11-stage">
+
+      <!-- SHOT 1 · 0.000–3.924 -->
+      <div id="s11-shot1" class="shot sk-charcoal sk-grain">
+        <div id="s11-wheel">
+          <svg id="s11-ring" viewBox="0 0 1920 1080"><circle cx="960" cy="470" r="320" fill="none" stroke="#8C8279" stroke-opacity=".35" stroke-width="3"/></svg>
+          <!-- item i sits at (i mod 10) x 36 degrees clockwise from the top -->
+          <div id="s11-slot10" class="slot" style="left:910px;top:100px"><svg id="s11-ic10" class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#card-down"/></svg></div>
+          <div id="s11-slot1" class="slot" style="left:1098.1px;top:161.1px"><svg id="s11-ic1" class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#flip-box"/></svg></div>
+          <div id="s11-slot2" class="slot" style="left:1214.4px;top:321.1px"><svg id="s11-ic2" class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#question-bubble"/></svg></div>
+          <div id="s11-slot3" class="slot" style="left:1214.4px;top:518.9px"><svg id="s11-ic3" class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#torn-page"/></svg></div>
+          <div id="s11-slot4" class="slot" style="left:1098.1px;top:678.9px"><svg id="s11-ic4" class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#heartbeat"/></svg></div>
+          <div id="s11-slot5" class="slot" style="left:910px;top:740px"><svg id="s11-ic5" class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#meter"/></svg></div>
+          <div id="s11-slot6" class="slot" style="left:721.9px;top:678.9px"><svg id="s11-ic6" class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#curtain"/></svg></div>
+          <div id="s11-slot7" class="slot" style="left:605.6px;top:518.9px"><svg id="s11-ic7" class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#tick-open-box"/></svg></div>
+          <div id="s11-slot8" class="slot" style="left:605.6px;top:321.1px"><svg id="s11-ic8" class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#fork"/></svg></div>
+          <div id="s11-slot9" class="slot" style="left:721.9px;top:161.1px"><svg id="s11-ic9" class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#hand-stop"/></svg></div>
+        </div>
+        <div id="s11-title-wrap"><div id="s11-title" class="sk-h1">Rotate your endings</div></div>
+      </div>
+
+      <!-- SHOT 2 · 3.924–7.774 -->
+      <div id="s11-shot2" class="shot sk-charcoal sk-grain">
+        <div id="s11-row">
+          <svg id="s11-b0" class="sk-icon beat" style="left:200px" viewBox="0 0 100 100"><path id="s11-h0" d="M6 54 H30 L38 34 L50 74 L60 22 L68 54 H94" pathLength="1" stroke-dasharray="1"/></svg>
+          <svg id="s11-b1" class="sk-icon beat" style="left:355.56px" viewBox="0 0 100 100"><path id="s11-h1" d="M6 54 H30 L38 34 L50 74 L60 22 L68 54 H94" pathLength="1" stroke-dasharray="1"/></svg>
+          <svg id="s11-b2" class="sk-icon beat" style="left:511.11px" viewBox="0 0 100 100"><path id="s11-h2" d="M6 54 H30 L38 34 L50 74 L60 22 L68 54 H94" pathLength="1" stroke-dasharray="1"/></svg>
+          <svg id="s11-b3" class="sk-icon beat" style="left:666.67px" viewBox="0 0 100 100"><path id="s11-h3" d="M6 54 H30 L38 34 L50 74 L60 22 L68 54 H94" pathLength="1" stroke-dasharray="1"/></svg>
+          <svg id="s11-b4" class="sk-icon beat" style="left:822.22px" viewBox="0 0 100 100"><path id="s11-h4" d="M6 54 H30 L38 34 L50 74 L60 22 L68 54 H94" pathLength="1" stroke-dasharray="1"/></svg>
+          <svg id="s11-b5" class="sk-icon beat" style="left:977.78px" viewBox="0 0 100 100"><path id="s11-h5" d="M6 54 H30 L38 34 L50 74 L60 22 L68 54 H94" pathLength="1" stroke-dasharray="1"/></svg>
+          <svg id="s11-b6" class="sk-icon beat" style="left:1133.33px" viewBox="0 0 100 100"><path id="s11-h6" d="M6 54 H30 L38 34 L50 74 L60 22 L68 54 H94" pathLength="1" stroke-dasharray="1"/></svg>
+          <svg id="s11-b7" class="sk-icon beat" style="left:1288.89px" viewBox="0 0 100 100"><path id="s11-h7" d="M6 54 H30 L38 34 L50 74 L60 22 L68 54 H94" pathLength="1" stroke-dasharray="1"/></svg>
+          <svg id="s11-b8" class="sk-icon beat" style="left:1444.44px" viewBox="0 0 100 100"><path id="s11-h8" d="M6 54 H30 L38 34 L50 74 L60 22 L68 54 H94" pathLength="1" stroke-dasharray="1"/></svg>
+          <svg id="s11-b9" class="sk-icon beat" style="left:1600px" viewBox="0 0 100 100"><path id="s11-h9" d="M6 54 H30 L38 34 L50 74 L60 22 L68 54 H94" pathLength="1" stroke-dasharray="1"/></svg>
+        </div>
+        <div id="s11-sub-wrap"><div id="s11-sub">A quiet ending is fine, if something is <span class="sk-accent">still open</span></div></div>
+      </div>
+
+      <!-- SHOT 3 · 7.774–11.032 (held to clip end 11.432) -->
+      <div id="s11-shot3" class="shot sk-charcoal sk-grain">
+        <div id="s11-room">
+          <svg id="s11-room-svg" viewBox="0 0 1920 1080">
+            <rect x="0" y="0" width="1920" height="1080" fill="#1E1B1A"/>
+            <rect x="0" y="720" width="1920" height="360" fill="#8C8279" opacity=".22"/>
+            <!-- window with moon, upper left -->
+            <rect x="160" y="120" width="320" height="300" rx="8" fill="#4F6D8A"/>
+            <circle cx="400" cy="210" r="52" fill="#F2EBDD"/>
+            <circle cx="425" cy="194" r="46" fill="#4F6D8A"/>
+            <circle cx="240" cy="350" r="4" fill="#F2EBDD"/><circle cx="220" cy="190" r="3" fill="#F2EBDD"/><circle cx="330" cy="290" r="3" fill="#F2EBDD"/>
+            <path d="M320 120 V420 M160 270 H480" stroke="#1E1B1A" stroke-width="12"/>
+            <rect x="150" y="110" width="340" height="320" rx="10" fill="none" stroke="#8C8279" stroke-width="10"/>
+            <!-- lamp glow, bedside table and lamp -->
+            <circle id="s11-glow" cx="530" cy="545" r="170" fill="#F2EBDD" opacity=".14"/>
+            <rect x="470" y="630" width="120" height="90" rx="6" fill="#8C8279" opacity=".7"/>
+            <rect x="525" y="565" width="10" height="65" fill="#8C8279"/>
+            <path id="s11-shade" d="M500 510 H560 L578 568 H482 Z" fill="#F2EBDD"/>
+            <!-- bed -->
+            <rect x="612" y="500" width="36" height="220" rx="8" fill="#8C8279" opacity=".75"/>
+            <rect x="1300" y="600" width="30" height="120" rx="8" fill="#8C8279" opacity=".75"/>
+            <rect x="630" y="640" width="690" height="60" rx="10" fill="#F2EBDD"/>
+            <rect x="630" y="700" width="690" height="18" fill="#8C8279" opacity=".75"/>
+            <rect x="680" y="600" width="140" height="44" rx="20" fill="#F2EBDD" stroke="#8C8279" stroke-width="4"/>
+          </svg>
+          <svg id="s11-sleeper" class="sk-figure" viewBox="0 0 100 200"><use href="assets/kit/icons.svg#fig-person"/></svg>
+          <div id="s11-blanket"></div>
+          <div id="s11-dim"></div>
+          <svg id="s11-cross" class="sk-icon accent" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#cross"/></svg>
+        </div>
+        <div id="s11-bar-wrap"><div id="s11-bar" class="sk-h2">Don't close the night</div></div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const $ = (id) => document.getElementById(id);
+      const tl = gsap.timeline({ paused: true });
+      const css = getComputedStyle(document.documentElement);
+      const pick = (v, d) => ((css.getPropertyValue(v) || "").trim() || d);
+      const ACCENT = pick("--accent", "#E8472B"), PAPER = pick("--paper", "#F2EBDD"), STONE = pick("--stone", "#8C8279");
+      const END = 11.432; // clip end (scene 12 wipes in over the last 0.4 s)
+
+      // match cut: the ten grid icons of scene 10 fly into the wheel
+      SK.transitionIn(tl, $("s11-stage"), "match-cut", 0.4);
+
+      SK.shotWindow(tl, $("s11-shot1"), 0, 3.924);
+      SK.shotWindow(tl, $("s11-shot2"), 3.924, 7.774);
+      SK.shotWindow(tl, $("s11-shot3"), 7.774, END);
+
+      // ---- shot 1: icons settle from where scene 10 left them (40% of the way from tile to slot)
+      const ids = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+      ids.forEach((i) => {
+        const c = (i - 1) % 5, r = Math.floor((i - 1) / 5);
+        const tx = 146 + c * 332 + 150, ty = 140 + r * 252 + 110;
+        const th = ((i % 10) * 36) * Math.PI / 180;
+        const wx = 960 + 320 * Math.sin(th), wy = 470 - 320 * Math.cos(th);
+        tl.fromTo($("s11-ic" + i), { x: 0.6 * (tx - wx), y: 0.6 * (ty - wy) }, { x: 0, y: 0, duration: 0.4, ease: "power3.out" }, 0);
+      });
+      tl.set(ids.map((i) => $("s11-ic" + i)), { color: PAPER }, 0);
+      tl.set($("s11-ic10"), { color: ACCENT }, 0);
+      const slots = ids.map((i) => $("s11-slot" + i));
+      tl.set($("s11-wheel"), { rotation: 0 }, 0);
+      tl.set(slots, { rotation: 0 }, 0);
+      SK.textWindow(tl, $("s11-title"), 0.254, 3.924);
+      // one 36-degree notch (0.3 s) every 0.6 s from "endings"; each new top icon turns accent
+      const order = [10, 1, 2, 3, 4, 5];
+      for (let k = 0; k < 5; k++) {
+        const at = 1.15 + k * 0.6;
+        tl.fromTo($("s11-wheel"), { rotation: -36 * k }, { rotation: -36 * (k + 1), duration: 0.3, ease: "power2.inOut", immediateRender: false }, at);
+        tl.fromTo(slots, { rotation: 36 * k }, { rotation: 36 * (k + 1), duration: 0.3, ease: "power2.inOut", immediateRender: false }, at);
+        tl.fromTo($("s11-ic" + order[k]), { color: ACCENT }, { color: PAPER, duration: 0.2, ease: "power1.out", immediateRender: false }, at);
+        tl.fromTo($("s11-ic" + order[k + 1]), { color: PAPER }, { color: ACCENT, duration: 0.2, ease: "power1.out", immediateRender: false }, at + 0.15);
+      }
+
+      // ---- shot 2: ten heartbeats draw on left to right, then grey out and flatten one after another from "listeners"
+      for (let j = 0; j < 10; j++) {
+        tl.fromTo($("s11-h" + j), { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.24, ease: "power2.out" }, 3.924 + j * 0.028);
+        tl.fromTo($("s11-b" + j), { color: ACCENT }, { color: STONE, duration: 0.35, ease: "power2.inOut", immediateRender: false }, 4.97 + j * 0.2);
+        tl.fromTo($("s11-h" + j), { scaleY: 1, svgOrigin: "50 54" }, { scaleY: 0.55, svgOrigin: "50 54", duration: 0.35, ease: "power2.inOut", immediateRender: false }, 4.97 + j * 0.2);
+      }
+      SK.textWindow(tl, $("s11-sub"), 4.574, 7.774, "slide");
+
+      // ---- shot 3: climb into bed on "someone going to sleep", blanket up, lamp off, cross stamps on "sleep"
+      SK.textWindow(tl, $("s11-bar"), 8.454, 11.034, "slide");
+      tl.fromTo($("s11-sleeper"), { x: 0, y: 0, rotation: 0 }, { x: -330, y: 0, rotation: 0, duration: 0.4, ease: "power2.inOut" }, 9.2);
+      tl.fromTo($("s11-sleeper"), { x: -330, y: 0, rotation: 0 }, { x: -670, y: 12, rotation: -90, duration: 0.5, ease: "power2.inOut", immediateRender: false }, 9.6);
+      tl.fromTo($("s11-blanket"), { scaleX: 0.12 }, { scaleX: 1, duration: 0.4, ease: "power2.out" }, 9.95);
+      tl.fromTo($("s11-glow"), { opacity: 0.14 }, { opacity: 0, duration: 0.15, ease: "power2.in" }, 10.05);
+      tl.fromTo($("s11-shade"), { fill: PAPER }, { fill: STONE, duration: 0.15, ease: "power2.in" }, 10.05);
+      tl.fromTo($("s11-dim"), { opacity: 0 }, { opacity: 0.4, duration: 0.15, ease: "power2.in" }, 10.05);
+      tl.fromTo($("s11-cross"), { opacity: 0, scale: 1.3 }, { opacity: 1, scale: 1, duration: 0.15, ease: "power3.out" }, 10.2);
+      tl.fromTo($("s11-room"), { x: 0 }, { x: 10, duration: 0.035, ease: "none", yoyo: true, repeat: 3 }, 10.35);
+
+      window.__timelines["s11"] = tl;
+    })();
+  </script>
+</template>

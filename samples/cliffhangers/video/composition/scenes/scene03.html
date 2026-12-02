@@ -1,0 +1,269 @@
+<template>
+  <!-- Scene 3 · Why the ending matters more on Pocket FM (18.862–31.766 s abs, 12.904 s local; holds 0.4 s under scene 4's push). -->
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #s03-stage { position: absolute; inset: 0; background: var(--charcoal); }
+    #s03-stage .shot { position: absolute; inset: 0; opacity: 0; }
+    #s03-stage .floor { position: absolute; left: 0; right: 0; bottom: 0; height: 150px; background: #E3D7C3; }
+
+    /* shot 1 (left panel): reader in an armchair */
+    #s03-readerwide { position: absolute; left: 95px; top: 333px; width: 770px; height: 627px; z-index: 2; overflow: visible; }
+
+    /* persistent right panel (shot 1, carried off in shot 2): listener with the playing phone */
+    #s03-right { position: absolute; left: 960px; top: 0; width: 960px; height: 1080px; background: var(--paper); opacity: 0; z-index: 5; overflow: hidden; }
+    #s03-right .floor { z-index: 0; }
+    #s03-divider { position: absolute; left: 0; top: 0; width: 4px; height: 1080px; background: var(--charcoal); z-index: 3; }
+    #s03-lwrap { position: absolute; left: 95px; top: 333px; width: 770px; height: 627px; z-index: 2; }
+    #s03-listenerwide { width: 100%; height: 100%; overflow: visible; }
+
+    /* shot 2: close on the reader and the book */
+    #s03-close { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; z-index: 2; }
+    #s03-t2 { position: absolute; left: 1180px; top: 368px; width: 660px; font-size: 72px; }
+
+    /* shot 3: close on the listener, flat line */
+    #s03-bg3 { position: absolute; inset: 0; background: #F2EBDD; }
+    #s03-lclose { position: absolute; left: 0; top: 0; width: 1100px; height: 1080px; z-index: 2; }
+    #s03-t3 { position: absolute; left: 1100px; top: 400px; width: 780px; font-size: 80px; }
+
+    /* shot 4: phone screen, episode strip, coin */
+    #s03-phone { position: absolute; left: 560px; top: -80px; width: 800px; height: 820px; z-index: 2; }
+    #s03-track { position: absolute; left: 600px; top: 494px; width: 720px; height: 132px; z-index: 3; }
+    #s03-tiles { position: absolute; left: 610px; top: 494px; width: 700px; height: 132px; overflow: hidden; z-index: 4; }
+    #s03-stage .ep { position: absolute; top: 16px; width: 100px; height: 100px; border-radius: 14px; background: #2B2725; border: 2px solid rgba(140,130,121,.5); }
+    #s03-stage .ep .sk-icon { position: absolute; left: 25px; top: 25px; width: 50px; height: 50px; stroke-width: 8; opacity: .75; }
+    #s03-btn { position: absolute; left: 860px; top: 260px; width: 200px; height: 200px; z-index: 3; }
+    #s03-coin { position: absolute; left: 990px; top: 216px; width: 104px; height: 104px; z-index: 5; }
+    #s03-t4 { position: absolute; left: 0; top: 780px; width: 1920px; text-align: center; font-size: 80px; white-space: nowrap; }
+  </style>
+
+  <div id="root" data-composition-id="s03" data-width="1920" data-height="1080">
+    <div id="s03-stage">
+
+      <!-- SHOT 1 · 0.000–2.918 (left panel; the right panel is the persistent layer below) -->
+      <div id="s03-shot1" class="shot sk-paper sk-grain">
+        <div class="floor"></div>
+        <svg id="s03-readerwide" viewBox="0 -120 700 570">
+          <!-- armchair -->
+          <rect x="110" y="-40" width="400" height="370" rx="80" fill="#D8C9B0"/>
+          <rect x="80" y="170" width="100" height="230" rx="44" fill="#C9B89E"/>
+          <rect x="470" y="170" width="100" height="230" rx="44" fill="#C9B89E"/>
+          <rect x="100" y="270" width="460" height="130" rx="30" fill="#C9B89E"/>
+          <rect x="130" y="400" width="26" height="50" rx="6" fill="#8C8279"/>
+          <rect x="504" y="400" width="26" height="50" rx="6" fill="#8C8279"/>
+          <!-- reader (profile, facing right) -->
+          <circle cx="258" cy="-62" r="24" fill="#1E1B1A"/>
+          <g fill="#8C8279">
+            <rect x="250" y="230" width="250" height="70" rx="34"/>
+            <rect x="450" y="250" width="60" height="190" rx="26"/>
+            <path d="M250 60 Q310 30 370 60 L380 280 H240 Z"/>
+            <rect x="292" y="-4" width="34" height="56" rx="12"/>
+            <circle cx="310" cy="-50" r="62"/>
+            <path d="M368 -62 L392 -34 L366 -28 Z"/>
+          </g>
+          <path d="M256 -70 A62 62 0 0 1 362 -82 Q310 -96 256 -70 Z" fill="#1E1B1A"/>
+          <path d="M330 80 L362 190 L438 128" fill="none" stroke="#7D746B" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- open book -->
+          <path d="M420 74 L470 96 L470 152 L420 130 Z" fill="#FBF7EF" stroke="#1E1B1A" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M470 96 L520 74 L520 130 L470 152 Z" fill="#FBF7EF" stroke="#1E1B1A" stroke-width="4" stroke-linejoin="round"/>
+          <circle cx="440" cy="132" r="18" fill="#C9A88E"/>
+        </svg>
+      </div>
+
+      <!-- SHOT 2 · 2.918–6.458 (carried off left by shot 3's push until 6.808) -->
+      <div id="s03-shot2" class="shot sk-paper sk-grain">
+        <svg id="s03-close" viewBox="0 0 1920 1080">
+          <rect x="360" y="110" width="680" height="1040" rx="120" fill="#D8C9B0"/>
+          <circle cx="700" cy="190" r="44" fill="#1E1B1A"/>
+          <rect x="668" y="430" width="64" height="90" rx="20" fill="#8C8279"/>
+          <path d="M380 1080 L410 580 Q700 480 990 580 L1020 1080 Z" fill="#8C8279"/>
+          <circle cx="700" cy="330" r="130" fill="#8C8279"/>
+          <path d="M572 312 A130 130 0 0 1 828 312 Q700 240 572 312 Z" fill="#1E1B1A"/>
+          <g id="s03-eyes" fill="#1E1B1A">
+            <circle cx="652" cy="372" r="12"/><circle cx="748" cy="372" r="12"/>
+          </g>
+          <!-- open book -->
+          <rect x="314" y="574" width="772" height="322" rx="10" fill="#2B2725"/>
+          <rect x="330" y="590" width="370" height="290" fill="#FBF7EF" stroke="#1E1B1A" stroke-width="4"/>
+          <path d="M700 590 H1070 V760 L950 880 H700 Z" fill="#FBF7EF" stroke="#1E1B1A" stroke-width="4" stroke-linejoin="round"/>
+          <g fill="#8C8279">
+            <rect x="370" y="626" width="280" height="16" rx="8"/><rect x="370" y="664" width="250" height="16" rx="8"/>
+            <rect x="370" y="702" width="290" height="16" rx="8"/><rect x="370" y="740" width="210" height="16" rx="8"/>
+            <rect x="370" y="778" width="270" height="16" rx="8"/><rect x="370" y="816" width="180" height="16" rx="8"/>
+            <rect x="740" y="626" width="290" height="16" rx="8"/><rect x="740" y="664" width="260" height="16" rx="8"/>
+            <rect x="740" y="702" width="290" height="16" rx="8"/><rect x="740" y="740" width="230" height="16" rx="8"/>
+            <rect x="740" y="778" width="200" height="16" rx="8"/>
+          </g>
+          <!-- next page under the corner, with its first text-bars -->
+          <path d="M950 880 L1070 760 V880 Z" fill="#E9E1D3"/>
+          <g fill="#8C8279"><rect x="1008" y="838" width="56" height="12" rx="6"/><rect x="1036" y="812" width="28" height="12" rx="6"/></g>
+          <polygon id="s03-flap" points="950,880 1070,760 1070,880" fill="#FBF7EF" stroke="#1E1B1A" stroke-width="4" stroke-linejoin="round" style="stroke-opacity:0"/>
+          <polyline points="1070,760 1070,880 950,880" fill="none" stroke="#1E1B1A" stroke-width="4" stroke-linejoin="round"/>
+          <line x1="700" y1="590" x2="700" y2="880" stroke="#1E1B1A" stroke-width="4"/>
+          <circle cx="330" cy="740" r="36" fill="#C9A88E"/>
+          <circle cx="1070" cy="672" r="36" fill="#C9A88E"/>
+        </svg>
+        <div id="s03-t2" class="sk-h2 sk-ink">A reader can glance at the next page.</div>
+      </div>
+
+      <!-- SHOT 3 · 6.458–9.658 -->
+      <div id="s03-shot3" class="shot sk-grain">
+        <div id="s03-bg3"></div>
+        <svg id="s03-lclose" viewBox="66.667 -180 488.889 480">
+          <g id="s03-room">
+            <rect x="90" y="0" width="430" height="330" rx="48" fill="#B8A88F"/>
+            <rect x="80" y="270" width="450" height="130" rx="30" fill="#C9B89E"/>
+          </g>
+          <g fill="#4F6D8A">
+            <rect x="250" y="230" width="250" height="70" rx="34"/>
+            <path d="M250 60 Q310 30 370 60 L380 280 H240 Z"/>
+            <rect x="292" y="-4" width="34" height="56" rx="12"/>
+            <circle cx="310" cy="-50" r="62"/>
+            <path d="M368 -62 L392 -34 L366 -28 Z"/>
+          </g>
+          <path d="M250 -56 A64 64 0 0 1 368 -74" fill="none" stroke="#1E1B1A" stroke-width="15" stroke-linecap="round"/>
+          <rect x="270" y="-72" width="38" height="58" rx="15" fill="#1E1B1A"/>
+          <path d="M330 80 L362 190 L440 150" fill="none" stroke="#43607C" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- phone at chest height, screen to camera, flat slate line -->
+          <rect x="412" y="64" width="72" height="124" rx="10" fill="#1E1B1A"/>
+          <rect x="418" y="74" width="60" height="104" rx="6" fill="#141211"/>
+          <rect x="424" y="124" width="48" height="3" rx="1.5" fill="#4F6D8A"/>
+          <circle cx="434" cy="172" r="20" fill="#C9A88E"/>
+        </svg>
+        <div id="s03-t3" class="sk-h2 sk-ink">A listener gets <span style="color: var(--slate)">silence.</span></div>
+      </div>
+
+      <!-- SHOT 4 · 9.658–12.904 (holds to 13.304 while scene 4 pushes it off) -->
+      <div id="s03-shot4" class="shot sk-paper sk-grain">
+        <svg id="s03-phone" viewBox="0 0 800 820">
+          <rect x="4" y="4" width="792" height="812" rx="70" fill="#2B2725" stroke="#8C8279" stroke-width="6"/>
+          <rect x="34" y="34" width="732" height="752" rx="46" fill="#141211"/>
+          <rect x="90" y="140" width="620" height="6" rx="3" fill="#4F6D8A"/>
+        </svg>
+        <svg id="s03-track" viewBox="0 0 720 132">
+          <rect x="4" y="4" width="712" height="124" rx="22" fill="none" stroke="#8C8279" stroke-width="3" stroke-dasharray="10 10" opacity=".6"/>
+        </svg>
+        <div id="s03-tiles">
+          <div id="s03-ep1" class="ep" style="left:10px"><svg class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#play"/></svg></div>
+          <div id="s03-ep2" class="ep" style="left:126px"><svg class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#play"/></svg></div>
+          <div id="s03-ep3" class="ep" style="left:242px"><svg class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#play"/></svg></div>
+          <div id="s03-ep4" class="ep" style="left:358px"><svg class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#play"/></svg></div>
+          <div id="s03-ep5" class="ep" style="left:474px"><svg class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#play"/></svg></div>
+          <div id="s03-ep6" class="ep" style="left:590px"><svg class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#play"/></svg></div>
+        </div>
+        <svg id="s03-btn" viewBox="0 0 200 200">
+          <circle cx="100" cy="100" r="92" fill="#2B2725"/>
+          <circle id="s03-ring" cx="100" cy="100" r="92" fill="none" style="stroke:#8C8279" stroke-width="10"/>
+          <path d="M80 62 L140 100 L80 138 Z" fill="#F2EBDD"/>
+        </svg>
+        <svg id="s03-coin" viewBox="0 0 104 104">
+          <circle cx="52" cy="52" r="50" fill="#E8472B"/>
+          <circle cx="52" cy="52" r="34" fill="none" stroke="#F2EBDD" stroke-width="5" opacity=".8"/>
+        </svg>
+        <div id="s03-t4" class="sk-h2 sk-ink">What they <span class="sk-accent">pay</span> to resolve</div>
+      </div>
+
+      <!-- persistent right panel: listener + playing phone (shot 1), carried off right as shot 2 widens -->
+      <div id="s03-right">
+        <div class="floor"></div>
+        <div id="s03-divider"></div>
+        <div id="s03-lwrap">
+          <svg id="s03-listenerwide" viewBox="0 -120 700 570">
+            <rect x="50" y="0" width="560" height="330" rx="48" fill="#B8A88F"/>
+            <rect x="0" y="170" width="100" height="230" rx="44" fill="#C9B89E"/>
+            <rect x="580" y="170" width="100" height="230" rx="44" fill="#C9B89E"/>
+            <rect x="40" y="270" width="600" height="130" rx="30" fill="#C9B89E"/>
+            <rect x="80" y="400" width="26" height="50" rx="6" fill="#8C8279"/>
+            <rect x="574" y="400" width="26" height="50" rx="6" fill="#8C8279"/>
+            <g fill="#4F6D8A">
+              <rect x="250" y="230" width="250" height="70" rx="34"/>
+              <rect x="450" y="250" width="60" height="190" rx="26"/>
+              <path d="M250 60 Q310 30 370 60 L380 280 H240 Z"/>
+              <rect x="292" y="-4" width="34" height="56" rx="12"/>
+              <circle cx="310" cy="-50" r="62"/>
+              <path d="M368 -62 L392 -34 L366 -28 Z"/>
+            </g>
+            <rect x="450" y="420" width="100" height="30" rx="14" fill="#1E1B1A"/>
+            <path d="M250 -56 A64 64 0 0 1 368 -74" fill="none" stroke="#1E1B1A" stroke-width="15" stroke-linecap="round"/>
+            <rect x="270" y="-72" width="38" height="58" rx="15" fill="#1E1B1A"/>
+            <path d="M330 80 L362 190 L440 150" fill="none" stroke="#43607C" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+            <g transform="rotate(8 460 120)">
+              <rect x="424" y="58" width="72" height="124" rx="10" fill="#1E1B1A"/>
+              <rect id="s03-screen" x="430" y="68" width="60" height="104" rx="6" style="fill:#141211"/>
+              <g fill="#E8472B">
+                <rect id="s03-wb0" x="436" y="102" width="6" height="36" rx="3"/>
+                <rect id="s03-wb1" x="446" y="102" width="6" height="36" rx="3"/>
+                <rect id="s03-wb2" x="456" y="102" width="6" height="36" rx="3"/>
+                <rect id="s03-wb3" x="466" y="102" width="6" height="36" rx="3"/>
+                <rect id="s03-wb4" x="476" y="102" width="6" height="36" rx="3"/>
+              </g>
+            </g>
+            <circle cx="446" cy="170" r="20" fill="#C9A88E"/>
+          </svg>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const $ = (id) => document.getElementById(id);
+      const tl = gsap.timeline({ paused: true });
+      const S2 = 2.918, S3 = 6.458, S4 = 9.658, END = 12.904, TAIL = 0.4; // scene 4 pushes in over our last 0.4 s
+      const WIDEN = 0.35, PUSH = 0.35;
+
+      SK.transitionIn(tl, $("s03-stage"), "push-left", 0.4);
+
+      SK.shotWindow(tl, $("s03-shot1"), 0, S2);
+      SK.shotWindow(tl, $("s03-shot2"), S2, S3 + PUSH); // carried off left under shot 3's push
+      SK.shotWindow(tl, $("s03-shot3"), S3, S4);
+      SK.shotWindow(tl, $("s03-shot4"), S4, END + TAIL);
+      SK.shotWindow(tl, $("s03-right"), 0, S2 + WIDEN);
+
+      // ---- shot 1: divider draws top-to-bottom, reader in from the left, listener from the right
+      tl.fromTo($("s03-divider"), { scaleY: 0, transformOrigin: "50% 0%" }, { scaleY: 1, transformOrigin: "50% 0%", duration: 0.3, ease: "power2.inOut" }, 0);
+      tl.fromTo($("s03-readerwide"), { x: -260, opacity: 0 }, { x: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, 0.15);
+      tl.fromTo($("s03-lwrap"), { x: 260, opacity: 0 }, { x: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, 0.15);
+      // waveform plays on the phone, then freezes mid-bounce on "stop"
+      const FREEZE = 1.8;
+      [0.5, 0.85, 0.4, 0.95, 0.6].forEach((h, i) => {
+        const lo = Math.max(0.2, h - 0.35), d = 0.13 + 0.025 * i;
+        const n = Math.floor((FREEZE - 0.3) / d); // half-cycles that fit before the freeze; odd n stops on `lo`
+        tl.fromTo($("s03-wb" + i), { scaleY: h, transformOrigin: "50% 50%" },
+          { scaleY: lo, transformOrigin: "50% 50%", duration: d, ease: "sine.inOut", yoyo: true, repeat: n - 1 }, 0.3);
+      });
+      // on "Pocket FM": the right panel brightens ~10% and the phone screen lights
+      tl.fromTo($("s03-right"), { backgroundColor: "#F2EBDD" }, { backgroundColor: "#FAF7F0", duration: 0.3, ease: "power1.out" }, 0.75);
+      tl.fromTo($("s03-screen"), { fill: "#141211" }, { fill: "#33475A", duration: 0.3, ease: "power1.out" }, 0.75);
+
+      // ---- shot 2: the left panel widens (divider + right panel carried off right), close on the reader
+      tl.fromTo($("s03-right"), { x: 0 }, { x: 960, duration: WIDEN, ease: "power2.inOut", immediateRender: false }, S2);
+      SK.textWindow(tl, $("s03-t2"), 3.448, 6.458, "slide");
+      // eyes flick right on "glance"; page corner lifts on "ahead"
+      tl.fromTo($("s03-eyes"), { x: 0 }, { x: 24, duration: 0.12, ease: "power3.out" }, 5.15);
+      tl.fromTo($("s03-flap"), { attr: { points: "950,880 1070,760 1070,880" }, fill: "#FBF7EF", strokeOpacity: 0 },
+        { attr: { points: "950,880 1070,760 1004,826" }, fill: "#E3D7C3", strokeOpacity: 1, duration: 0.3, ease: "power2.out" }, 5.6);
+
+      // ---- shot 3: push-left from the reader; text; the room desaturates on "silence", then dead still
+      tl.fromTo($("s03-shot2"), { x: 0 }, { x: -1920, duration: PUSH, ease: "power3.inOut", immediateRender: false }, S3);
+      tl.fromTo($("s03-shot3"), { x: 1920 }, { x: 0, duration: PUSH, ease: "power3.inOut" }, S3);
+      SK.textWindow(tl, $("s03-t3"), 6.558, 9.658, "slide");
+      tl.fromTo($("s03-bg3"), { backgroundColor: "#F2EBDD" }, { backgroundColor: "#EDEBE7", duration: 0.5, ease: "power1.inOut" }, 7.2);
+      tl.fromTo($("s03-room"), { opacity: 1 }, { opacity: 0.45, duration: 0.5, ease: "power1.inOut" }, 7.2);
+
+      // ---- shot 4: episode tiles run out one by one, text, coin drops on "pay", button outline turns accent
+      tl.fromTo(["s03-ep1", "s03-ep2", "s03-ep3", "s03-ep4", "s03-ep5", "s03-ep6"].map($), { x: 0, opacity: 1 },
+        { x: -140, opacity: 0, duration: 0.3, ease: "power3.in", stagger: 0.12 }, S4 + 0.1);
+      SK.textWindow(tl, $("s03-t4"), 10.898, END, "slide"); // out_s 12.908 is clamped to the scene end
+      const PAY = 11.25;
+      tl.fromTo($("s03-coin"), { y: -420, opacity: 1 }, { y: 0, duration: 0.3, ease: "power2.in" }, PAY);
+      tl.fromTo($("s03-coin"), { y: 0 }, { y: -6, duration: 0.07, ease: "power2.out", immediateRender: false }, PAY + 0.3);
+      tl.fromTo($("s03-coin"), { y: -6 }, { y: 0, duration: 0.07, ease: "power2.in", immediateRender: false }, PAY + 0.37);
+      tl.fromTo($("s03-ring"), { stroke: "#8C8279" }, { stroke: "#E8472B", duration: 0.15, ease: "power1.out" }, PAY + 0.3);
+      // true push: the outgoing frame is carried off left, in step with scene 4's push-left
+      tl.fromTo($("s03-stage"), { xPercent: 0 }, { xPercent: -100, duration: TAIL, ease: "power3.inOut", immediateRender: false }, END);
+
+      window.__timelines["s03"] = tl;
+    })();
+  </script>
+</template>

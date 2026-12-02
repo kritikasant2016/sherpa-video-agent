@@ -1,0 +1,172 @@
+<template>
+  <!-- Scene 6 · 3/10 Half a secret (local 0–14.488 s; clip runs +0.4 s under the next scene's push). -->
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #s06-stage { position: absolute; inset: 0; background: var(--charcoal); }
+    #s06-stage .shot { position: absolute; inset: 0; opacity: 0; }
+
+    /* item-card template */
+    #s06-title { position: absolute; inset: 0; z-index: 2; }
+    #s06-num { position: absolute; left: 0; top: 398px; width: 610px; text-align: right; font-size: 280px; }
+    #s06-dot { position: absolute; left: 662px; top: 510px; font-family: var(--display); font-size: 110px; line-height: .92; color: var(--paper); }
+    #s06-name { position: absolute; left: 760px; top: 510px; width: 1090px; font-size: 110px; text-transform: none; }
+    #s06-icon { position: absolute; left: 760px; top: 290px; width: 200px; height: 200px; z-index: 2; }
+    #s06-progress { font-size: 32px; color: var(--stone); background: rgba(30,27,26,.85); z-index: 6; text-transform: none; }
+    /* shot 2: torn page */
+    #s06-page { position: absolute; left: 610px; top: 40px; width: 700px; height: 900px; overflow: visible; z-index: 2; }
+    #s06-glow { position: absolute; left: 862px; top: 571px; width: 84px; height: 30px; border-radius: 6px; background: var(--accent);
+      box-shadow: 0 0 28px 8px rgba(232,71,43,.75); opacity: 0; z-index: 3; }
+
+    /* shot 3: dim room */
+    #s06-wall { position: absolute; inset: 0; background: #2A2624; }
+    #s06-floor { position: absolute; left: 0; right: 0; bottom: 0; height: 250px; background: #171413; }
+    #s06-quinn { position: absolute; left: 600px; top: 430px; width: 200px; height: 400px; color: var(--stone); transform-origin: 50% 100%; }
+    #s06-panel3 { position: absolute; left: 1000px; top: 160px; width: 600px; height: 220px; border-radius: 10px;
+      background: rgba(79,109,138,.55); border: 3px solid #7F9BB6; box-shadow: 0 0 40px rgba(79,109,138,.8); opacity: .2; }
+    #s06-panel3 i { position: absolute; left: 50px; height: 14px; border-radius: 7px; background: rgba(242,235,221,.35); }
+    #s06-dim3 { position: absolute; inset: 0; background: #000; opacity: 0; z-index: 3; }
+    #s06-lt { z-index: 4; text-transform: none; }
+
+    /* shot 4: system message */
+    #s06-sys { position: absolute; left: 310px; top: 230px; width: 1300px; height: 360px; border-radius: 14px;
+      background: #24384C; border: 3px solid var(--slate); box-shadow: 0 0 70px 10px rgba(79,109,138,.7);
+      display: flex; align-items: center; justify-content: center; padding: 0 70px; }
+    #s06-msg { font-family: var(--script); font-size: 54px; line-height: 1.3; color: var(--paper); text-align: center;
+      text-shadow: 0 0 18px #4F6D8A, 0 0 6px #4F6D8A; }
+    #s06-attr4 { position: absolute; left: 310px; top: 640px; width: 1300px; text-transform: none; }
+    #s06-dim4 { position: absolute; inset: 0; background: #000; opacity: 0; z-index: 3; }
+  </style>
+
+  <div id="root" data-composition-id="s06" data-width="1920" data-height="1080">
+    <div id="s06-stage">
+
+      <!-- SHOT 1 · 0.000–4.048 · item card -->
+      <div id="s06-shot1" class="shot sk-charcoal sk-grain">
+        <div id="s06-title">
+          <div id="s06-num" class="sk-item-num">3</div>
+          <div id="s06-dot">·</div>
+          <div id="s06-name" class="sk-item-name">Half a secret</div>
+        </div>
+        <!-- torn-page icon inlined from the kit sprite so the halves can part -->
+        <svg id="s06-icon" class="sk-icon accent" viewBox="0 0 100 100">
+          <path id="s06-ic-top" d="M22 10 H62 L78 26 V48 L68 54 L58 46 L48 56 L38 48 L22 56 Z"/>
+          <path id="s06-ic-bot" d="M22 66 L38 58 L48 68 L58 58 L68 66 L78 60 V90 H22 Z"/>
+        </svg>
+      </div>
+
+      <!-- SHOT 2 · 4.048–7.068 · the page tears -->
+      <div id="s06-shot2" class="shot sk-charcoal sk-grain">
+        <svg id="s06-page" viewBox="0 0 700 900">
+          <defs>
+            <clipPath id="s06-clipL"><polygon points="0,0 350,0 338,60 362,120 340,180 360,240 336,300 364,360 340,420 358,480 336,540 362,600 340,660 360,720 338,780 362,840 350,900 0,900"/></clipPath>
+            <clipPath id="s06-clipR"><polygon points="700,0 350,0 338,60 362,120 340,180 360,240 336,300 364,360 340,420 358,480 336,540 362,600 340,660 360,720 338,780 362,840 350,900 700,900"/></clipPath>
+          </defs>
+          <g id="s06-halfL">
+            <g clip-path="url(#s06-clipL)">
+              <rect width="700" height="900" rx="6" fill="#F2EBDD"/>
+              <g fill="#B9AFA4"><rect x="70" y="150" width="560" height="22" rx="11"/><rect x="70" y="250" width="500" height="22" rx="11"/><rect x="70" y="350" width="540" height="22" rx="11"/></g>
+              <rect x="70" y="531" width="560" height="30" rx="8" fill="#1E1B1A"/>
+              <g fill="#D8CFC2"><rect x="70" y="680" width="420" height="16" rx="8"/><rect x="70" y="740" width="360" height="16" rx="8"/></g>
+            </g>
+          </g>
+          <g id="s06-halfR">
+            <g clip-path="url(#s06-clipR)">
+              <rect width="700" height="900" rx="6" fill="#F2EBDD"/>
+              <g fill="#B9AFA4"><rect x="70" y="150" width="560" height="22" rx="11"/><rect x="70" y="250" width="500" height="22" rx="11"/><rect x="70" y="350" width="540" height="22" rx="11"/></g>
+              <rect x="70" y="531" width="560" height="30" rx="8" fill="#1E1B1A"/>
+              <g fill="#D8CFC2"><rect x="70" y="680" width="420" height="16" rx="8"/><rect x="70" y="740" width="360" height="16" rx="8"/></g>
+            </g>
+          </g>
+          <polyline id="s06-tear" points="350,0 338,60 362,120 340,180 360,240 336,300 364,360 340,420 358,480 336,540 362,600 340,660 360,720 338,780 362,840 350,900"
+            fill="none" stroke="#8C8279" stroke-width="4" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+        </svg>
+        <div id="s06-glow"></div>
+      </div>
+
+      <!-- SHOT 3 · 7.068–10.898 · Quinn passes out -->
+      <div id="s06-shot3" class="shot sk-charcoal">
+        <div id="s06-wall"></div>
+        <div id="s06-floor"></div>
+        <div id="s06-panel3"><i style="top:60px;width:420px"></i><i style="top:103px;width:500px"></i><i style="top:146px;width:300px"></i></div>
+        <svg id="s06-quinn" class="sk-figure" viewBox="0 0 100 200"><use href="assets/kit/icons.svg#fig-person"/></svg>
+        <div id="s06-dim3"></div>
+        <div id="s06-lt" class="sk-lower-third">MY VAMPIRE SYSTEM · EP 1 · FANTASY</div>
+      </div>
+
+      <!-- SHOT 4 · 10.898–14.488 · the system message cuts off -->
+      <div id="s06-shot4" class="shot" style="background:#000">
+        <div id="s06-sys"><div id="s06-msg">&lt;Congratulations you have been granted the Va....&gt;</div></div>
+        <div id="s06-attr4" class="sk-quote-attr">MY VAMPIRE SYSTEM · EP 1 · FANTASY</div>
+        <div id="s06-dim4"></div>
+      </div>
+
+      <div id="s06-progress" class="sk-progress">3/10</div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const $ = (id) => document.getElementById(id);
+      const tl = gsap.timeline({ paused: true });
+      const DUR = 14.488, END = DUR + 0.4; // last shot stays up under the next scene's push
+
+      SK.transitionIn(tl, $("s06-stage"), "push-left", 0.4);
+
+      SK.shotWindow(tl, $("s06-shot1"), 0, 4.048);
+      SK.shotWindow(tl, $("s06-shot2"), 4.048, 7.068);
+      SK.shotWindow(tl, $("s06-shot3"), 7.068, 10.898);
+      SK.shotWindow(tl, $("s06-shot4"), 10.898, END);
+
+      // progress tag: one continuous window across all shots
+      SK.textWindow(tl, $("s06-progress"), 0.148, DUR);
+
+      // shot 1: item card entrance, icon halves part 12px at 1.3 s
+      SK.slideIn(tl, $("s06-num"), 0.148, "left", 0.4, 80);
+      SK.blurIn(tl, $("s06-name"), 0.148, 0.22);
+      SK.blurIn(tl, $("s06-dot"), 0.148, 0.22);
+      SK.fadeOut(tl, $("s06-title"), 4.048 - 0.18 - 1 / 30, 0.18);
+      SK.pop(tl, $("s06-icon"), 0.3, 0.3, 0.6); // icon pops at in_s + 0.15
+      tl.fromTo($("s06-ic-top"), { y: 0 }, { y: -3.3, duration: 0.3, ease: "power2.out" }, 1.3);
+      tl.fromTo($("s06-ic-bot"), { y: 0 }, { y: 3.3, duration: 0.3, ease: "power2.out" }, 1.3);
+
+      // shot 2: page fades in, tear draws down 5.3–5.7, right half drops 5.7–6.2, torn edge glows 6.5
+      SK.fadeIn(tl, $("s06-page"), 4.048, 0.35);
+      SK.drawOn(tl, $("s06-tear"), 5.3, 0.4);
+      tl.fromTo($("s06-halfR"), { y: 0, rotation: 0, svgOrigin: "350 900" },
+        { y: 1100, rotation: 6, svgOrigin: "350 900", duration: 0.5, ease: "power2.in" }, 5.7);
+      tl.fromTo($("s06-tear"), { opacity: 1 }, { opacity: 0, duration: 0.1, ease: "none" }, 5.7);
+      tl.fromTo($("s06-glow"), { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, 6.5);
+
+      // shot 3: panel flickers 3 times, figure slumps 9.5–10.3, frame dims 30%
+      [[7.2, .5], [7.32, .2], [7.9, .5], [8.0, .25], [8.7, .5], [8.86, .2]].forEach(([t, o], i, a) => {
+        const prev = i === 0 ? .2 : a[i - 1][1];
+        tl.fromTo($("s06-panel3"), { opacity: prev }, { opacity: o, duration: 0.06, ease: "none", immediateRender: false }, t);
+      });
+      tl.fromTo($("s06-quinn"), { rotation: 0, y: 0 }, { rotation: -84, y: 10, duration: 0.8, ease: "power2.in" }, 9.5);
+      tl.fromTo($("s06-dim3"), { opacity: 0 }, { opacity: 0.3, duration: 0.35, ease: "power1.out" }, 10.35);
+      SK.slideIn(tl, $("s06-lt"), 7.178, "left", 0.3, 60);
+      SK.fadeOut(tl, $("s06-lt"), 10.898 - 0.18 - 1 / 30, 0.18);
+
+      // shot 4: panel snaps on, message types out to "Va", the dots arrive, then it dims to black
+      SK.snapOn(tl, $("s06-sys"), 10.898);
+      const msg = $("s06-msg");
+      const full = msg.textContent;
+      msg.textContent = "";
+      const spans = [];
+      for (const ch of full) { const s = document.createElement("span"); s.textContent = ch; msg.appendChild(s); spans.push(s); }
+      const cut = full.indexOf("Va") + 2;            // typed characters: "<Congratulations ... Va"
+      const t0 = 11.178, t1 = 13.6, step = (t1 - t0) / cut;
+      spans.forEach((s, i) => {
+        const at = i < cut ? t0 + i * step : 13.9;   // trailing "....>" fades in together
+        tl.set(s, { opacity: 0 }, 0);
+        if (i < cut) tl.set(s, { opacity: 1 }, at);
+        else tl.fromTo(s, { opacity: 0 }, { opacity: 1, duration: 0.15, ease: "power1.out" }, at);
+      });
+      SK.fadeOut(tl, msg, DUR - 0.18 - 1 / 30, 0.18);
+      SK.textWindow(tl, $("s06-attr4"), 11.178, DUR);
+      tl.fromTo($("s06-dim4"), { opacity: 0 }, { opacity: 1, duration: 0.35, ease: "power1.in" }, 14.1);
+
+      window.__timelines["s06"] = tl;
+    })();
+  </script>
+</template>

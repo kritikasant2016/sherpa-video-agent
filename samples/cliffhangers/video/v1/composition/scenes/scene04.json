@@ -1,0 +1,155 @@
+{
+ "scene": 4,
+ "name": "1/10 The sudden twist",
+ "transition_in": {
+  "type": "push-left",
+  "duration_s": 0.4,
+  "note": "Item-card entrance, the same for all ten items."
+ },
+ "shots": [
+  {
+   "start_s": 0.0,
+   "end_s": 4.93,
+   "visual": "Item card (template): numeral '1', icon of an arrow flipping a box upside down, item name, then a one-line subtitle.",
+   "layout": "Item card template: numeral left third, icon above the name at x 760, name at 52% height, subtitle beneath it, progress tag top-right.",
+   "motion": "Template entrance at 27.3 s. The icon's box rotates 180 degrees once at 28.6 s (0.4 s, ease-in-out). Subtitle fades up at 29.45 s (0.25 s).",
+   "on_screen_text": [
+    {
+     "text": "1 · The sudden twist",
+     "in_s": 0.15,
+     "out_s": 4.93,
+     "style": "Item name: Bebas Neue 110px, paper colour, with the numeral '1' as a 280px accent glyph"
+    },
+    {
+     "text": "A new fact flips everything",
+     "in_s": 2.88,
+     "out_s": 4.93,
+     "style": "Subtitle: Inter 44px, warm grey"
+    },
+    {
+     "text": "1/10",
+     "in_s": 0.15,
+     "out_s": 4.93,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 4.93,
+   "end_s": 9.03,
+   "visual": "Flat illustration on paper: a generic young man (Jacob) with a backpack faces a robed elder figure in an open courtyard. Above them, a large version of the item icon (a box) flips upside down.",
+   "layout": "Young man left third, elder right third, both from floor to 75% height. Flipping box icon (200px, accent stroke) top centre. Attribution lower third at the bottom 12%. Progress tag top-right.",
+   "motion": "Slow push from 1.0 to 1.05x. The elder raises one hand at 33.0 s. The box icon flips 180 degrees at 34.8 s (0.4 s). Lower third slides in at 33.7 s.",
+   "on_screen_text": [
+    {
+     "text": "MY DRAGON PRINCESS · EP 9 · FANTASY",
+     "in_s": 6.94,
+     "out_s": 9.03,
+     "style": "Lower-third attribution: Inter SemiBold small caps 28px, paper on 60% charcoal strip"
+    },
+    {
+     "text": "1/10",
+     "in_s": 4.93,
+     "out_s": 9.03,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 9.03,
+   "end_s": 13.31,
+   "visual": "Quote card (template) carrying the full line Jacob hears, with the show name in small caps underneath.",
+   "layout": "Quote card centred on charcoal. Quote in a centred 960px column (3 lines), attribution beneath. Progress tag top-right.",
+   "motion": "Hard snap-on at 35.9 s, and the quote appears all at once at 36.0 s. Card drifts 1.0 to 1.02x.",
+   "on_screen_text": [
+    {
+     "text": "\"From now on, you are not only a student of the university but also the dragon king's son-in-law.\"",
+     "in_s": 9.13,
+     "out_s": 13.31,
+     "style": "Quote card: Courier Prime 56px charcoal on paper"
+    },
+    {
+     "text": "MY DRAGON PRINCESS · EP 9 · FANTASY",
+     "in_s": 9.13,
+     "out_s": 13.31,
+     "style": "Quote attribution: Inter SemiBold small caps 26px, accent"
+    },
+    {
+     "text": "1/10",
+     "in_s": 9.03,
+     "out_s": 13.31,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 13.31,
+   "end_s": 16.264,
+   "visual": "Emphasis crop of the same quote card on its last clause, which turns accent colour.",
+   "layout": "Card at 1.25x, with 'but also the dragon king's son-in-law.' centred in frame. Progress tag top-right.",
+   "motion": "Hard cut to the crop. The clause colour wipes from charcoal to accent left to right from 40.6 to 41.2 s. Slow push from 1.25 to 1.3x.",
+   "on_screen_text": [
+    {
+     "text": "but also the dragon king's son-in-law.\"",
+     "in_s": 13.31,
+     "out_s": 16.26,
+     "style": "Quote card crop: Courier Prime 56px at 1.25x, clause in accent"
+    },
+    {
+     "text": "1/10",
+     "in_s": 13.31,
+     "out_s": 16.26,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  }
+ ],
+ "vo": [
+  {
+   "line": "One. The sudden twist.",
+   "start_s": 0.25,
+   "end_s": 2.578
+  },
+  {
+   "line": "A new fact turns everything the listener believed upside down.",
+   "start_s": 2.828,
+   "end_s": 6.644
+  },
+  {
+   "line": "In My Dragon Princess, Jacob hears, \"From now on, you are not only a student of the university but also the dragon king's son-in-law.\"",
+   "start_s": 6.894,
+   "end_s": 16.014
+  }
+ ],
+ "bgm": [
+  {
+   "at_s": 0.0,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Steady list pulse."
+  },
+  {
+   "at_s": 9.03,
+   "action": "duck",
+   "level_db": -60,
+   "note": "Fully ducked under the quoted line (0.1 s fade)."
+  },
+  {
+   "at_s": 16.01,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Back up as the quote ends (0.25 s fade)."
+  }
+ ],
+ "sfx": [
+  {
+   "at_s": 0.0,
+   "sound": "ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms, gentle high-end swish, no tonal content",
+   "level_db": -18,
+   "note": "The same file for all ten item cards (audio bullet point)."
+  }
+ ],
+ "duration_s": 16.264,
+ "start_s_abs": 27.22,
+ "end_s_abs": 43.484
+}

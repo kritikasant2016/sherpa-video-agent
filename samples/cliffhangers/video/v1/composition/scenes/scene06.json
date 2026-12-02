@@ -1,0 +1,142 @@
+{
+ "scene": 6,
+ "name": "3/10 Half a secret",
+ "transition_in": {
+  "type": "push-left",
+  "duration_s": 0.4,
+  "note": "Item-card entrance."
+ },
+ "shots": [
+  {
+   "start_s": 0.0,
+   "end_s": 4.048,
+   "visual": "Item card (template): numeral '3', icon of a page torn in half.",
+   "layout": "Item card template, with the progress tag top-right.",
+   "motion": "Template entrance at 56.1 s. The icon's two halves part by 12px at 57.4 s (0.3 s).",
+   "on_screen_text": [
+    {
+     "text": "3 · Half a secret",
+     "in_s": 0.148,
+     "out_s": 4.048,
+     "style": "Item name: Bebas Neue 110px, paper colour, with the numeral '3' as a 280px accent glyph"
+    },
+    {
+     "text": "3/10",
+     "in_s": 0.148,
+     "out_s": 4.048,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 4.048,
+   "end_s": 7.068,
+   "visual": "A single paper page with three grey text-bar lines and one bolder 'answer' line. The page tears vertically down the middle, and the right half falls away. The surviving left half of the answer line glows accent at its torn edge.",
+   "layout": "Page 700x900 centred on charcoal. Answer line at 60% page height. Progress tag top-right.",
+   "motion": "Page fades in at 60.1 s. It tears from 61.4 to 61.8 s with a jagged edge animation, and the right half drops out of frame (0.5 s, ease-in, 6-degree rotation). The torn edge glows accent from 62.6 to 63.4 s ('know it's big').",
+   "on_screen_text": [
+    {
+     "text": "3/10",
+     "in_s": 4.048,
+     "out_s": 7.068,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 7.068,
+   "end_s": 10.898,
+   "visual": "Flat illustration: a generic young man (Quinn) in a plain hoodie in a dim room slumps sideways to the floor with his eyes closing. A faint translucent slate-blue rectangular panel flickers in the air above him.",
+   "layout": "Figure centre-left, lower half. Panel 600x220 above him at 25% height, right of centre. Attribution lower third at the bottom 12%. Progress tag top-right.",
+   "motion": "The panel flickers (opacity 20% to 50%, irregular, 3 flickers). The figure slumps from 65.6 to 66.4 s ('passes out'), then the frame dims 30%. Lower third slides in at 64.0 s.",
+   "on_screen_text": [
+    {
+     "text": "MY VAMPIRE SYSTEM · EP 1 · FANTASY",
+     "in_s": 7.178,
+     "out_s": 10.898,
+     "style": "Lower-third attribution: Inter SemiBold small caps 28px, paper on 60% charcoal strip"
+    },
+    {
+     "text": "3/10",
+     "in_s": 7.068,
+     "out_s": 10.898,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 10.898,
+   "end_s": 14.488,
+   "visual": "Quote card variant, styled as a glowing system message: a slate-blue rectangular panel with a soft glow on black. The message types out and cuts off mid-word, with the show name in small caps underneath.",
+   "layout": "Panel 1300x360 centred. Message in a single line or two, with the attribution under the panel. Progress tag top-right.",
+   "motion": "Panel snaps on at 67.4 s. The message types character by character, synced to the VO, from 67.65 to 70.0 s, and the cursor stops after 'Va'. The trailing dots fade in at 70.0 s. The whole panel dims to black from 70.2 to 70.7 s.",
+   "on_screen_text": [
+    {
+     "text": "<Congratulations you have been granted the Va....>",
+     "in_s": 11.178,
+     "out_s": 14.488,
+     "style": "System message: Courier Prime 54px, #F2EBDD with slate-blue #4F6D8A outer glow, typewriter reveal"
+    },
+    {
+     "text": "MY VAMPIRE SYSTEM · EP 1 · FANTASY",
+     "in_s": 11.178,
+     "out_s": 14.488,
+     "style": "Quote attribution: Inter SemiBold small caps 26px, accent"
+    },
+    {
+     "text": "3/10",
+     "in_s": 10.898,
+     "out_s": 14.488,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  }
+ ],
+ "vo": [
+  {
+   "line": "Three. Half a secret.",
+   "start_s": 0.25,
+   "end_s": 2.362
+  },
+  {
+   "line": "The listener hears part of an answer, just enough to know it's big.",
+   "start_s": 2.612,
+   "end_s": 6.548
+  },
+  {
+   "line": "In My Vampire System, Quinn passes out hearing only this: \"Congratulations you have been granted the Va....\"",
+   "start_s": 6.798,
+   "end_s": 14.238
+  }
+ ],
+ "bgm": [
+  {
+   "at_s": -0.002,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Steady bed."
+  },
+  {
+   "at_s": 11.008,
+   "action": "duck",
+   "level_db": -60,
+   "note": "Fully ducked under the quoted system message."
+  },
+  {
+   "at_s": 14.238,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Back up as the message cuts off (0.25 s fade)."
+  }
+ ],
+ "sfx": [
+  {
+   "at_s": -0.002,
+   "sound": "ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms (same file)",
+   "level_db": -18
+  }
+ ],
+ "duration_s": 14.488,
+ "start_s_abs": 57.132,
+ "end_s_abs": 71.62
+}

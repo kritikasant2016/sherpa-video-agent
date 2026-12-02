@@ -1,0 +1,179 @@
+{
+ "scene": 12,
+ "name": "9/10 The refusal",
+ "transition_in": {
+  "type": "push-left",
+  "duration_s": 0.4,
+  "note": "Item-card entrance."
+ },
+ "shots": [
+  {
+   "start_s": 0.0,
+   "end_s": 4.214,
+   "visual": "Item card (template): numeral '9', icon of a hand raised in a stop gesture.",
+   "layout": "Item card template, with the progress tag top-right.",
+   "motion": "Template entrance at 161.65 s. The icon's hand pushes forward 8px at 163.8 s.",
+   "on_screen_text": [
+    {
+     "text": "9 · The refusal",
+     "in_s": 0.154,
+     "out_s": 4.214,
+     "style": "Item name: Bebas Neue 110px, paper colour, with the numeral '9' as a 280px accent glyph"
+    },
+    {
+     "text": "9/10",
+     "in_s": 0.154,
+     "out_s": 4.214,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 4.214,
+   "end_s": 7.454,
+   "visual": "A large cut-out hand raised in a stop gesture. A plain accent ring outline (standing for the promised marriage) floats toward it and halts in mid-air.",
+   "layout": "Hand (500px) in the right half, palm facing left. Ring (160px) entering from the left at mid-height. Charcoal background. Progress tag top-right.",
+   "motion": "The ring drifts in from the left from 165.1 to 166.4 s and stops dead 80px short of the palm at 166.5 s ('refuses'), wobbling once. Hold.",
+   "on_screen_text": [
+    {
+     "text": "9/10",
+     "in_s": 4.214,
+     "out_s": 7.454,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 7.454,
+   "end_s": 10.454,
+   "visual": "Flat illustration: a semicircle of five generic robed elder silhouettes faces a lone tall figure in a dark coat (Damon). The accent ring floats from the elders toward him.",
+   "layout": "Elders in an arc across the left 60%, Damon standing in the right third, facing them. Ring between them at 40% height. Attribution lower third at the bottom 12%. Progress tag top-right.",
+   "motion": "The elders lean forward 4 degrees at 169.6 s ('the Elders'). The ring floats toward Damon from 170.4 to 171.2 s ('want Damon married'). Lower third slides in at 168.4 s.",
+   "on_screen_text": [
+    {
+     "text": "THE ALPHA'S BRIDE · EP 1 · ROMANTASY",
+     "in_s": 7.554,
+     "out_s": 10.454,
+     "style": "Lower-third attribution: Inter SemiBold small caps 28px, paper on 60% charcoal strip"
+    },
+    {
+     "text": "9/10",
+     "in_s": 7.454,
+     "out_s": 10.454,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 10.454,
+   "end_s": 14.684,
+   "visual": "Quote card with Damon's line and the show name in small caps. Then the attribution's show name lifts off the card and grows into a full-screen show-name title card (plain text, not cover art).",
+   "layout": "Quote card centred. After 173.3 s the title text is centred full frame on charcoal. Progress tag top-right.",
+   "motion": "Hard snap-on at 171.3 s, with the quote appearing at once. At 173.3 s the card falls away (0.25 s, ease-in), and the show name scales from 26px to 160px and recentres over 0.4 s (ease-in-out). Hold.",
+   "on_screen_text": [
+    {
+     "text": "\"Watch me,\" Damon spat.",
+     "in_s": 10.454,
+     "out_s": 13.154,
+     "style": "Quote card: Courier Prime 64px charcoal on paper"
+    },
+    {
+     "text": "THE ALPHA'S BRIDE · EP 1 · ROMANTASY",
+     "in_s": 10.454,
+     "out_s": 13.154,
+     "style": "Quote attribution: Inter SemiBold small caps 26px, accent"
+    },
+    {
+     "text": "THE ALPHA'S BRIDE",
+     "in_s": 13.154,
+     "out_s": 14.684,
+     "style": "Title card: Bebas Neue 160px, paper colour on charcoal"
+    },
+    {
+     "text": "9/10",
+     "in_s": 10.454,
+     "out_s": 14.684,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 14.684,
+   "end_s": 18.516,
+   "visual": "The show-name title card, closer. A red accent strike-through draws across the word 'BRIDE'.",
+   "layout": "Title at 1.1x, centred. Strike line 12px thick across 'BRIDE' only, at the word's x-height midpoint. Progress tag top-right.",
+   "motion": "Hard cut to 1.1x, with a slow push to 1.15x. The strike-through draws left to right from 178.5 to 178.85 s ('refused to take one'). Hold.",
+   "on_screen_text": [
+    {
+     "text": "THE ALPHA'S BRIDE",
+     "in_s": 14.684,
+     "out_s": 18.514,
+     "style": "Title card: Bebas Neue 176px, paper colour on charcoal, accent strike-through on 'BRIDE' from 178.5 s"
+    },
+    {
+     "text": "9/10",
+     "in_s": 14.684,
+     "out_s": 18.514,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  }
+ ],
+ "vo": [
+  {
+   "line": "Nine. The refusal.",
+   "start_s": 0.25,
+   "end_s": 2.362
+  },
+  {
+   "line": "The lead flatly refuses the very thing the show promises.",
+   "start_s": 2.612,
+   "end_s": 6.5
+  },
+  {
+   "line": "In The Alpha's Bride, the Elders want Damon married.",
+   "start_s": 6.75,
+   "end_s": 10.35
+  },
+  {
+   "line": "\"Watch me,\" Damon spat.",
+   "start_s": 10.6,
+   "end_s": 12.904
+  },
+  {
+   "line": "The show is called The Alpha's Bride, and its hero just refused to take one.",
+   "start_s": 13.154,
+   "end_s": 18.266
+  }
+ ],
+ "bgm": [
+  {
+   "at_s": 0.004,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Steady bed."
+  },
+  {
+   "at_s": 10.454,
+   "action": "duck",
+   "level_db": -60,
+   "note": "Fully ducked under the quoted line."
+  },
+  {
+   "at_s": 12.954,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Back up for the title-card line (0.2 s fade)."
+  }
+ ],
+ "sfx": [
+  {
+   "at_s": 0.004,
+   "sound": "ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms (same file)",
+   "level_db": -18
+  }
+ ],
+ "duration_s": 18.516,
+ "start_s_abs": 160.746,
+ "end_s_abs": 179.262
+}

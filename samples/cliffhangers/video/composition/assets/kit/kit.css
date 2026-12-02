@@ -1,0 +1,83 @@
+/* Sherpa explainer kit: shared look for every rendered video (style_guide.md §2).
+   Loaded once by index.html; scene files use these classes inside their <template>.
+   Palette variables are overwritten per video from storyboard.global.palette by build_composition.py. */
+
+@font-face { font-family: "Bebas Neue"; src: url("../fonts/BebasNeue-Regular.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "Inter"; src: url("../fonts/Inter-Variable.ttf") format("truetype"); font-weight: 100 900; }
+@font-face { font-family: "Courier Prime"; src: url("../fonts/CourierPrime-Regular.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "Courier Prime"; src: url("../fonts/CourierPrime-Bold.ttf") format("truetype"); font-weight: 700; }
+
+:root {
+  --charcoal: #1E1B1A;   /* dark base */
+  --paper: #F2EBDD;      /* light base */
+  --accent: #E8472B;     /* single accent */
+  --stone: #8C8279;      /* neutral 1 */
+  --slate: #4F6D8A;      /* neutral 2 */
+  --caption-safe: 151px; /* bottom 14% of 1080 is reserved for burnt-in captions (decision D38) */
+  --display: "Bebas Neue", "League Gothic", sans-serif;
+  --body: "Inter", sans-serif;
+  --script: "Courier Prime", "Courier New", monospace;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--charcoal); }
+
+/* ---- grounds -------------------------------------------------------------------------------- */
+.sk-ground { position: absolute; inset: 0; }
+.sk-charcoal { background-color: var(--charcoal); }
+.sk-paper { background-color: var(--paper); }
+/* subtle printed-paper grain (SVG turbulence, deterministic) */
+.sk-grain::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .16; mix-blend-mode: multiply; z-index: 1;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='320'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='7'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+.sk-charcoal.sk-grain::after { mix-blend-mode: screen; opacity: .07; }
+
+/* ---- type ----------------------------------------------------------------------------------- */
+.sk-h1 { font-family: var(--display); font-size: 96px; line-height: .95; letter-spacing: .01em; color: var(--paper); text-transform: uppercase; }
+.sk-h2 { font-family: var(--display); font-size: 72px; line-height: 1; letter-spacing: .01em; color: var(--paper); text-transform: uppercase; }
+.sk-sub { font-family: var(--body); font-weight: 500; font-size: 36px; line-height: 1.25; color: var(--paper); }
+.sk-label { font-family: var(--body); font-weight: 600; font-size: 26px; letter-spacing: .12em; text-transform: uppercase; color: var(--paper); }
+.sk-accent { color: var(--accent); }
+.sk-ink { color: var(--charcoal); }
+.sk-center { position: absolute; left: 50%; transform: translateX(-50%); text-align: center; }
+
+/* ---- cards ---------------------------------------------------------------------------------- */
+.sk-card { position: absolute; border-radius: 18px; background: var(--charcoal); color: var(--paper); }
+.sk-card.paper { background: var(--paper); color: var(--charcoal); }
+.sk-item-num { font-family: var(--display); font-size: 220px; line-height: .8; color: var(--accent); }
+.sk-item-name { font-family: var(--display); font-size: 104px; line-height: .92; color: var(--paper); text-transform: uppercase; }
+
+/* quote card: dialogue set like a script page, show name in small caps underneath */
+.sk-quote { position: absolute; left: 240px; top: 110px; width: 1440px; height: 760px; background: var(--paper);
+  border-radius: 6px; box-shadow: 0 30px 80px rgba(0,0,0,.35); display: flex; flex-direction: column;
+  align-items: center; justify-content: center; padding: 0 240px; }
+.sk-quote-text { font-family: var(--script); font-size: 56px; line-height: 1.32; color: var(--charcoal); text-align: center; }
+.sk-quote-rule { width: 60px; height: 4px; background: var(--accent); margin: 44px auto 18px; }
+.sk-quote-attr { font-family: var(--body); font-weight: 600; font-size: 28px; letter-spacing: .12em;
+  text-transform: uppercase; color: var(--accent); text-align: center; }
+
+/* progress tag "4/10", top-right */
+.sk-progress { position: absolute; right: 72px; top: 56px; font-family: var(--body); font-weight: 600; font-size: 30px;
+  letter-spacing: .08em; color: var(--paper); background: rgba(30,27,26,.6); padding: 8px 18px; border-radius: 999px; }
+.sk-paper .sk-progress, .sk-progress.on-paper { color: var(--charcoal); background: rgba(242,235,221,.75); }
+
+/* lower third: lifted above the caption-safe band (decision D38) */
+.sk-lower-third { position: absolute; left: 72px; bottom: calc(var(--caption-safe) + 24px); padding: 12px 22px;
+  background: rgba(30,27,26,.6); font-family: var(--body); font-weight: 600; font-size: 28px; letter-spacing: .12em;
+  text-transform: uppercase; color: var(--paper); }
+
+/* icons from the sprite: <svg class="sk-icon"><use href="assets/kit/icons.svg#play"/></svg> */
+.sk-icon { width: 120px; height: 120px; color: var(--paper); fill: none; stroke: currentColor; stroke-width: 6;
+  stroke-linecap: round; stroke-linejoin: round; overflow: visible; }
+.sk-icon.accent { color: var(--accent); }
+.sk-icon.ink { color: var(--charcoal); }
+
+/* flat cut-out figures (filled shapes, no strokes) */
+.sk-figure { overflow: visible; }
+
+/* cards, tags and text always sit above the grain overlay (z-index 1) */
+.sk-quote, .sk-card, .sk-lower-third, .sk-progress, .sk-h1, .sk-h2, .sk-sub, .sk-label { z-index: 2; }
+
+/* caption-safe band: nothing important may sit here; scenes can draw ground into it */
+.sk-safe-guide { display: none; }

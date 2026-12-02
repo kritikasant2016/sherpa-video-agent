@@ -1,0 +1,169 @@
+{
+ "scene": 7,
+ "name": "4/10 Life or death",
+ "transition_in": {
+  "type": "push-left",
+  "duration_s": 0.4,
+  "note": "Item-card entrance."
+ },
+ "shots": [
+  {
+   "start_s": 0.0,
+   "end_s": 4.1,
+   "visual": "Item card (template): numeral '4', icon of a heartbeat line.",
+   "layout": "Item card template, with the progress tag top-right.",
+   "motion": "Template entrance at 70.7 s. The icon's heartbeat draws on left to right (0.6 s), then spikes once at 72.2 s.",
+   "on_screen_text": [
+    {
+     "text": "4 · Life or death",
+     "in_s": 0.15,
+     "out_s": 4.1,
+     "style": "Item name: Bebas Neue 110px, paper colour, with the numeral '4' as a 280px accent glyph"
+    },
+    {
+     "text": "4/10",
+     "in_s": 0.15,
+     "out_s": 4.1,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 4.1,
+   "end_s": 6.94,
+   "visual": "A large accent heartbeat line runs across a charcoal frame above a small, generic figure silhouette standing on a ledge.",
+   "layout": "Heartbeat line across the full width at 40% height. Figure (180px tall) centred at 75% height. Progress tag top-right.",
+   "motion": "The line scrolls right to left continuously. Spikes sharpen at 74.6 s ('real danger') and the figure wobbles once. The line's tempo eases from 76.4 s.",
+   "on_screen_text": [
+    {
+     "text": "4/10",
+     "in_s": 4.1,
+     "out_s": 6.94,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 6.94,
+   "end_s": 9.86,
+   "visual": "The heartbeat line straightens and compresses into a single sentence-bar (a row of grey text-shaped dashes) whose final dash glows accent, with the label above it.",
+   "layout": "Sentence-bar centred at 55% height, width 900px. Label centred at 35% height. Progress tag top-right.",
+   "motion": "The line morphs into the dash row from 77.3 to 77.8 s. Label fades up at 77.6 s. The final dash pulses accent at 79.2 s ('one sentence').",
+   "on_screen_text": [
+    {
+     "text": "Danger in one sentence",
+     "in_s": 7.2,
+     "out_s": 9.86,
+     "style": "H2 Bebas Neue 72px, paper colour, with 'one sentence' in accent"
+    },
+    {
+     "text": "4/10",
+     "in_s": 6.94,
+     "out_s": 9.86,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 9.86,
+   "end_s": 12.99,
+   "visual": "Flat silhouette of a carriage interior: a window with dark trees sliding past and two generic figures on facing benches, one in a plain servant's coat (Rowan). At 83.4 s the quote card snaps on over the scene.",
+   "layout": "Window centred in the upper half, figures left and right thirds facing each other. Attribution lower third at the bottom 12%. Quote card centred once on. Progress tag top-right.",
+   "motion": "Trees parallax-scroll past the window. The carriage sways 1 degree in a loop. Lower third slides in at 80.7 s. The quote card snaps on at 83.4 s (2 frames), and the quote appears all at once at 83.45 s.",
+   "on_screen_text": [
+    {
+     "text": "THE DUKE'S MASKED BRIDE · EP 26 · ROMANCE",
+     "in_s": 9.96,
+     "out_s": 12.44,
+     "style": "Lower-third attribution: Inter SemiBold small caps 28px, paper on 60% charcoal strip"
+    },
+    {
+     "text": "\"I remember these very words when I killed his first wife's father.\"",
+     "in_s": 12.49,
+     "out_s": 12.99,
+     "style": "Quote card: Courier Prime 56px charcoal on paper"
+    },
+    {
+     "text": "4/10",
+     "in_s": 9.86,
+     "out_s": 12.99,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 12.99,
+   "end_s": 17.152,
+   "visual": "The quote card, closer, with the show name in small caps. The last clause turns accent.",
+   "layout": "Card at 1.15x, centred, with the quote column (3 lines) and the attribution beneath. Progress tag top-right.",
+   "motion": "Hard cut to 1.15x. 'when I killed his first wife's father.' wipes to accent from 85.45 to 86.0 s. Slow push from 1.15 to 1.2x.",
+   "on_screen_text": [
+    {
+     "text": "\"I remember these very words when I killed his first wife's father.\"",
+     "in_s": 12.99,
+     "out_s": 17.15,
+     "style": "Quote card: Courier Prime 56px charcoal on paper, last clause in accent"
+    },
+    {
+     "text": "THE DUKE'S MASKED BRIDE · EP 26 · ROMANCE",
+     "in_s": 12.99,
+     "out_s": 17.15,
+     "style": "Quote attribution: Inter SemiBold small caps 26px, accent"
+    },
+    {
+     "text": "4/10",
+     "in_s": 12.99,
+     "out_s": 17.15,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  }
+ ],
+ "vo": [
+  {
+   "line": "Four. Life or death.",
+   "start_s": 0.25,
+   "end_s": 2.818
+  },
+  {
+   "line": "The ending leaves someone in real danger, and the danger can be as small as one sentence.",
+   "start_s": 3.068,
+   "end_s": 8.924
+  },
+  {
+   "line": "In The Duke's Masked Bride, the servant Rowan says, \"I remember these very words when I killed his first wife's father.\"",
+   "start_s": 9.174,
+   "end_s": 16.902
+  }
+ ],
+ "bgm": [
+  {
+   "at_s": 0.0,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Steady bed, slightly darker tone: pad filtered (low-pass about 4 kHz) for this item."
+  },
+  {
+   "at_s": 12.39,
+   "action": "duck",
+   "level_db": -60,
+   "note": "Fully ducked under the quoted line."
+  },
+  {
+   "at_s": 16.9,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Back up for the transition (0.25 s fade). Filter off."
+  }
+ ],
+ "sfx": [
+  {
+   "at_s": 0.0,
+   "sound": "ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms (same file)",
+   "level_db": -18
+  }
+ ],
+ "duration_s": 17.152,
+ "start_s_abs": 71.62,
+ "end_s_abs": 88.772
+}

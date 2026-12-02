@@ -1,0 +1,78 @@
+{
+ "scene": 14,
+ "name": "Rotate your endings",
+ "transition_in": {
+  "type": "match-cut",
+  "duration_s": 0.4,
+  "note": "The face-up card from scene 13 shrinks into slot 10 of the icon wheel."
+ },
+ "shots": [
+  {
+   "start_s": 0.0,
+   "end_s": 3.594,
+   "visual": "The ten item icons (the same line icons as the item cards) arranged in a wheel on charcoal, with the title in the hub. The icon in the top slot is accent, and the rest are paper colour.",
+   "layout": "Wheel radius 340px centred, icons 110px each at 36-degree spacing. Title centred in the hub, in two lines.",
+   "motion": "The wheel turns one notch (36 degrees, 0.3 s, ease-in-out) every 0.6 s from 201.5 s. Each new top icon turns accent as it arrives. Title fades in at 201.4 s.",
+   "on_screen_text": [
+    {
+     "text": "Rotate your endings",
+     "in_s": 0.204,
+     "out_s": 3.594,
+     "style": "H1 Bebas Neue 84px, paper colour, centred in the wheel hub"
+    }
+   ]
+  },
+  {
+   "start_s": 3.594,
+   "end_s": 7.534,
+   "visual": "A row of ten identical heartbeat-line icons (the item 4 icon), all accent at first, fading to grey one by one.",
+   "layout": "Row of ten 120px icons across the centre, x 200-1720, at 50% height, on charcoal.",
+   "motion": "Icons pop in left to right from 204.3 to 205.2 s (0.09 s stagger). From 205.9 to 208.1 s they desaturate from accent to warm grey one after another, and their lines flatten slightly ('stop believing').",
+   "on_screen_text": []
+  },
+  {
+   "start_s": 7.534,
+   "end_s": 10.48,
+   "visual": "Flat illustration of a bedroom at night: a window with a moon, and a generic character climbing into bed and pulling up the blanket. A large accent cross stamps over the scene.",
+   "layout": "Bed in the lower centre, window upper left. Cross (700px) centred over the bed. Text in the bottom 18%, centred.",
+   "motion": "The character climbs in from 208.5 to 209.6 s and the blanket rises. Text fades up at 208.8 s. The cross stamps at 211.0 s (scale 1.3 to 1.0, 0.15 s, with a slight frame shake).",
+   "on_screen_text": [
+    {
+     "text": "Don't close the night",
+     "in_s": 7.914,
+     "out_s": 10.484,
+     "style": "H2 Bebas Neue 72px, paper colour on a 60% charcoal bar"
+    }
+   ]
+  }
+ ],
+ "vo": [
+  {
+   "line": "Rotate your endings.",
+   "start_s": 0.25,
+   "end_s": 2.122
+  },
+  {
+   "line": "Ten life-or-death endings in a row, and listeners stop believing anyone is in danger.",
+   "start_s": 2.372,
+   "end_s": 7.628
+  },
+  {
+   "line": "And never close the story for the night.",
+   "start_s": 7.878,
+   "end_s": 10.23
+  }
+ ],
+ "bgm": [
+  {
+   "at_s": 0.004,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Steady bed, no change."
+  }
+ ],
+ "sfx": [],
+ "duration_s": 10.48,
+ "start_s_abs": 200.816,
+ "end_s_abs": 211.296
+}

@@ -1,0 +1,17 @@
+Background music
+================
+
+File:     atlasaudio-tutorial-explainer-632759.mp3
+Track:    "Tutorial Explainer" by atlasaudio (Pixabay ID 632759)
+Source:   https://pixabay.com/music/corporate-tutorial-explainer-632759/
+          (found via the Pixabay Music search "explainer corporate background")
+Licence:  Pixabay Content License  https://pixabay.com/service/license-summary/
+Added:    2026-12-02, downloaded from Pixabay by the repository owner
+
+Notes
+- The Pixabay Content License allows use in videos, commercial or not, without attribution.
+- It does not allow redistributing the track as a standalone file. So the MP3 is kept locally
+  and is NOT committed (*.mp3 is gitignored). Only this note is committed. To reproduce the
+  render, download the same track from the Pixabay page above into assets/music/.
+- Technical: MP3, 44.1 kHz stereo, 256 kbps, 202.08 s. That is shorter than the 233 s video,
+  so /render-video loops it with a crossfade (decision log).

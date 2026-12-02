@@ -1,0 +1,65 @@
+{
+ "scene": 2,
+ "name": "Promise: ten endings",
+ "transition_in": {
+  "type": "match-cut",
+  "duration_s": 0.3,
+  "note": "The play triangle from scene 1 rotates, fills and grows into the danger warning triangle."
+ },
+ "shots": [
+  {
+   "start_s": 0.0,
+   "end_s": 3.536,
+   "visual": "Kinetic text: a single danger-warning tile (rounded charcoal square, with an accent triangle and a '!' inside) on a charcoal background, with the line set beneath it.",
+   "layout": "Tile 360x360 centred at 42% height. Text centred below it at 72% height.",
+   "motion": "The triangle morphs in from the match cut (0.3 s). Text slides up 30px and fades in at 10.45 s (0.25 s, ease-out). At 12.6 s the tile begins shrinking toward its grid slot (continues into the next shot).",
+   "on_screen_text": [
+    {
+     "text": "Danger is only one option",
+     "in_s": 0.246,
+     "out_s": 3.536,
+     "style": "H1 Bebas Neue 84px, paper colour"
+    }
+   ]
+  },
+  {
+   "start_s": 3.536,
+   "end_s": 6.318,
+   "visual": "A 5 by 2 grid of ten numbered cards (charcoal tiles with paper-colour numerals 1-10 and a small line icon each). The danger tile becomes card 4, and its icon cross-fades into the heartbeat line. Icons: 1 arrow flipping a box upside down, 2 speech bubble with '?' beside an empty reply bubble, 3 page torn in half, 4 heartbeat line, 5 feeling meter at its top mark, 6 curtain held half closed, 7 ticked box beside a larger box opening, 8 fork in a path with an X on each branch, 9 hand raised in a stop gesture, 10 playing card face down.",
+   "layout": "Grid centred in the lower 70% of the frame, cards 300x220 with 32px gutters. Line of text across the upper 20%, centred.",
+   "motion": "The tile lands in slot 4 by 13.4 s. The other nine cards flip in around it on a 3D Y-axis flip (0.25 s each), staggered 0.08 s in reading order from 13.3 s. Text fades in at 13.25 s. The grid holds from 14.3 s with a 1.0 to 1.03x drift.",
+   "on_screen_text": [
+    {
+     "text": "10 endings from our biggest hits",
+     "in_s": 3.586,
+     "out_s": 6.316,
+     "style": "H2 Bebas Neue 72px, paper colour, with '10' in accent"
+    }
+   ]
+  }
+ ],
+ "vo": [
+  {
+   "line": "Danger is only one option.",
+   "start_s": 0.25,
+   "end_s": 2.818
+  },
+  {
+   "line": "Here are ten endings from our biggest hits.",
+   "start_s": 3.068,
+   "end_s": 6.068
+  }
+ ],
+ "bgm": [
+  {
+   "at_s": -0.004,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Pulse stem (plucked arpeggio, muted kick) enters, a slight lift in energy at the same level. This steady pulse carries the whole list."
+  }
+ ],
+ "sfx": [],
+ "duration_s": 6.318,
+ "start_s_abs": 10.264,
+ "end_s_abs": 16.582
+}

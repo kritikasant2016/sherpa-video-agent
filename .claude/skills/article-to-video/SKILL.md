@@ -17,6 +17,12 @@ Let `OUT` = `--out` (default `runs`) and `D` = `OUT/<slug>`, where slug = the la
 1. **Fetch**: `& $PY -I scripts/stage1/fetch_article.py <url> --out OUT`
    - If it prints `PARSE_FAILED`, open the URL in the built-in browser, get the page text, save it to the scratchpad with `## ` headings, and rerun with `--from-text <file>`.
 
+1b. **Plan the length**: `& $PY -I scripts/stage1/plan_length.py D` writes `D/length_plan.json` (D49).
+   - It estimates the content load and decides the length: **default** 3–4 min, **extended** up to 7 min, or **parts** (3–5 min each, each with its own recap and call to action).
+   - It records a one-line reason and the ordered coverage units, which are every section and list item in the article's order.
+   - Report the tier and reason to the user.
+   - For **parts**, steps 3–6 run once per part (`screenplay_partN.json`, `storyboard_partN.json`).
+
 2. **Extract**: launch the `article-extractor` subagent with: "Article: D/article_numbered.md. Write D/extraction.json."
    - Then run `& $PY -I scripts/stage1/validate.py extraction D`. If it fails, send the errors back to the same subagent once.
 

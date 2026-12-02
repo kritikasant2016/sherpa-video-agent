@@ -1,0 +1,84 @@
+{
+ "scene": 3,
+ "name": "What a cliffhanger is, and why the stop matters on Pocket FM",
+ "transition_in": {
+  "type": "push-left",
+  "duration_s": 0.4
+ },
+ "shots": [
+  {
+   "start_s": 0.0,
+   "end_s": 3.268,
+   "visual": "Simple diagram on paper: a flat, gender-neutral listener figure in profile wearing headphones. A large accent question mark drops from the top of the frame into their head.",
+   "layout": "Listener centre-left (x 500-900), head at 40% height. Question mark starts above the frame, directly over the head.",
+   "motion": "The listener nods gently (a 2-degree loop). The question mark drops at 18.5 s (0.35 s, ease-in with a small bounce) and settles inside the head outline, which then glows accent for 0.3 s.",
+   "on_screen_text": []
+  },
+  {
+   "start_s": 3.268,
+   "end_s": 6.538,
+   "visual": "A horizontal strip of dialogue (grey text-shaped bars inside a long speech bubble) runs toward an outlined answer bubble on the right. A pair of flat scissors snips the strip just before the answer bubble. The answer bubble never fills, and it fades.",
+   "layout": "Strip across the centre from x 160 to x 1300. Answer bubble at x 1400-1760. Scissors above the cut point at x 1340. Text line across the top 20%, centred.",
+   "motion": "Text-bars write on left to right from 19.95 to 20.8 s. Scissors close at 20.9 s, and the right end of the strip falls 40px away. The empty answer bubble fades to 20% from 22.0 to 22.4 s. Text fades in at 20.0 s.",
+   "on_screen_text": [
+    {
+     "text": "Question in. Stop before the answer.",
+     "in_s": 3.348,
+     "out_s": 6.538,
+     "style": "H2 Bebas Neue 72px, charcoal on paper, with 'Stop' in accent"
+    }
+   ]
+  },
+  {
+   "start_s": 6.538,
+   "end_s": 10.638,
+   "visual": "Simple UI mock-up of a generic audio-app phone screen (no Pocket FM logo or cover art): a dark player with a flat waveform and a single next-episode button (a play triangle icon, no label). A flat finger hovers over the button.",
+   "layout": "Phone 520x1040 centred slightly left (x 620-1140). Waveform across the middle of the screen, button in the lower third of the screen, finger entering from the bottom right. Text in the right third, vertically centred, left-aligned at x 1240.",
+   "motion": "Waveform animates low and then flatlines at 24.9 s (synced with 'silence'). The finger rises into frame at 25.6 s and hovers 20px above the button with a slight tremble, never tapping. The button pulses 1.0 to 1.05x once at 26.3 s. Text fades in at 23.6 s.",
+   "on_screen_text": [
+    {
+     "text": "Silence. Then: tap or not?",
+     "in_s": 6.748,
+     "out_s": 10.638,
+     "style": "H2 Bebas Neue 72px, paper colour on charcoal, with 'tap or not?' in accent"
+    }
+   ]
+  }
+ ],
+ "vo": [
+  {
+   "line": "A cliffhanger puts a question in the listener's head and stops before the answer.",
+   "start_s": 0.25,
+   "end_s": 5.074
+  },
+  {
+   "line": "On Pocket FM, a listener gets silence, then decides whether to tap.",
+   "start_s": 5.324,
+   "end_s": 10.388
+  }
+ ],
+ "bgm": [
+  {
+   "at_s": -0.002,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Steady bed under the voice."
+  },
+  {
+   "at_s": 8.168,
+   "action": "duck",
+   "level_db": -45,
+   "note": "About 1 s of near-silence right after the word 'silence', mirroring the idea (0.1 s fade-down)."
+  },
+  {
+   "at_s": 9.228,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Bed resumes (0.3 s fade-up)."
+  }
+ ],
+ "sfx": [],
+ "duration_s": 10.638,
+ "start_s_abs": 16.582,
+ "end_s_abs": 27.22
+}

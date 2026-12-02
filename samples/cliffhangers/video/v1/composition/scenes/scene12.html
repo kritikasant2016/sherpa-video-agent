@@ -1,0 +1,152 @@
+<template>
+  <!-- Scene 12 · 9/10 The refusal (local 0–18.516 s; clip runs +0.4 s under the next scene's push).
+       Shots 4–5 share one layer: the show name lifts off the quote card into the title, then hard-cuts to 1.1x for the strike. -->
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #s12-stage { position: absolute; inset: 0; background: var(--charcoal); }
+    #s12-stage .shot { position: absolute; inset: 0; opacity: 0; }
+
+    /* item-card template (matches scene04): numeral right-aligned in the left third, "·" at x662, icon above the name at x760 */
+    #s12-title { position: absolute; inset: 0; z-index: 2; }
+    #s12-num { position: absolute; left: 0; top: 398px; width: 610px; text-align: right; font-size: 280px; }
+    #s12-dot { position: absolute; left: 662px; top: 510px; font-family: var(--display); font-size: 110px; line-height: .92; color: var(--paper); }
+    #s12-name { position: absolute; left: 760px; top: 510px; width: 1090px; font-size: 110px; text-transform: none; }
+    #s12-icon { position: absolute; left: 760px; top: 290px; width: 200px; height: 200px; z-index: 2; }
+    #s12-progress { font-size: 32px; color: var(--stone); background: rgba(30,27,26,.85); z-index: 6; text-transform: none; }
+    /* shot 2: hand and ring */
+    #s12-hand { position: absolute; left: 1180px; top: 200px; width: 400px; height: 500px; overflow: visible; z-index: 2; }
+    #s12-ring { position: absolute; left: 940px; top: 380px; width: 160px; height: 160px; overflow: visible; z-index: 2; }
+
+    /* shot 3: the Elders and Damon */
+    #s12-floor { position: absolute; left: 0; right: 0; bottom: 0; height: 300px; background: #E3D7C3; }
+    .s12-elder { position: absolute; overflow: visible; color: var(--slate); z-index: 2; }
+    #s12-damon { position: absolute; left: 1450px; top: 360px; width: 240px; height: 480px; z-index: 2; }
+    #s12-ring3 { position: absolute; left: 1110px; top: 372px; width: 120px; height: 120px; overflow: visible; z-index: 3; }
+    #s12-lt { z-index: 4; text-transform: none; }
+
+    /* shots 4–5: quote card, then the show-name title */
+    #s12-q { opacity: 0; }
+    #s12-q-text { font-size: 64px; }
+    #s12-tcam { position: absolute; inset: 0; z-index: 3; }
+    #s12-show { position: absolute; left: 0; width: 1920px; top: 385px; font-family: var(--display); font-size: 160px; line-height: 1;
+      color: var(--paper); text-align: center; white-space: nowrap; opacity: 0; }
+    #s12-bride { position: relative; display: inline-block; }
+    #s12-strike { position: absolute; left: -8px; right: -8px; top: 50%; height: 11px; margin-top: -13px; background: var(--accent);
+      transform-origin: 0% 50%; }
+  </style>
+
+  <div id="root" data-composition-id="s12" data-width="1920" data-height="1080">
+    <div id="s12-stage">
+
+      <!-- SHOT 1 · 0.000–4.214 · item card -->
+      <div id="s12-shot1" class="shot sk-charcoal sk-grain">
+        <div id="s12-title"><div id="s12-num" class="sk-item-num">9</div> <div id="s12-dot">·</div> <div id="s12-name" class="sk-item-name">The refusal</div></div>
+        <svg id="s12-icon" class="sk-icon accent" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#hand-stop"/></svg>
+      </div>
+
+      <!-- SHOT 2 · 4.214–7.454 · the ring halts short of the raised hand -->
+      <div id="s12-shot2" class="shot sk-charcoal sk-grain">
+        <svg id="s12-hand" viewBox="0 0 400 500" fill="#F2EBDD">
+          <rect x="70" y="40" width="62" height="250" rx="31"/>
+          <rect x="140" y="10" width="62" height="280" rx="31"/>
+          <rect x="210" y="30" width="62" height="260" rx="31"/>
+          <rect x="280" y="90" width="58" height="210" rx="29"/>
+          <rect x="-20" y="250" width="170" height="64" rx="32" transform="rotate(-38 70 300)"/>
+          <rect x="66" y="200" width="274" height="250" rx="70"/>
+          <rect x="110" y="420" width="190" height="80"/>
+          <g fill="none" stroke="#8C8279" stroke-width="5" stroke-linecap="round" opacity=".6">
+            <path d="M136 120 V230 M206 100 V230 M276 130 V230"/>
+          </g>
+        </svg>
+        <svg id="s12-ring" viewBox="0 0 160 160"><circle cx="80" cy="80" r="62" fill="none" stroke="#E8472B" stroke-width="18"/></svg>
+      </div>
+
+      <!-- SHOT 3 · 7.454–10.454 · the Elders want Damon married -->
+      <div id="s12-shot3" class="shot sk-paper sk-grain">
+        <div id="s12-floor"></div>
+        <!-- elders drawn back to front so the arc reads -->
+        <svg id="s12-e3" class="s12-elder" viewBox="0 0 200 360" style="left:500px;top:370px;width:170px;height:306px"><use href="#s12-robe"/></svg>
+        <svg id="s12-e2" class="s12-elder" viewBox="0 0 200 360" style="left:300px;top:400px;width:180px;height:324px"><use href="#s12-robe"/></svg>
+        <svg id="s12-e4" class="s12-elder" viewBox="0 0 200 360" style="left:700px;top:400px;width:180px;height:324px"><use href="#s12-robe"/></svg>
+        <svg id="s12-e1" class="s12-elder" viewBox="0 0 200 360" style="left:80px;top:460px;width:200px;height:360px">
+          <defs><path id="s12-robe" d="M100 18 Q152 18 154 92 L192 360 H8 L46 92 Q48 18 100 18 Z M70 120 H130 V132 H70 Z" fill="currentColor" fill-rule="evenodd"/></defs>
+          <use href="#s12-robe"/>
+        </svg>
+        <svg id="s12-e5" class="s12-elder" viewBox="0 0 200 360" style="left:900px;top:460px;width:200px;height:360px"><use href="#s12-robe"/></svg>
+        <svg id="s12-damon" class="sk-figure" viewBox="0 0 100 200"><use href="assets/kit/icons.svg#fig-suit"/></svg>
+        <svg id="s12-ring3" viewBox="0 0 160 160"><circle cx="80" cy="80" r="62" fill="none" stroke="#E8472B" stroke-width="18"/></svg>
+        <div id="s12-lt" class="sk-lower-third">THE ALPHA'S BRIDE · EP 1 · ROMANTASY</div>
+      </div>
+
+      <!-- SHOTS 4–5 · 10.454–18.516 · quote card, then the show name (1.1x after the cut at 14.684) -->
+      <div id="s12-shot4" class="shot sk-charcoal sk-grain">
+        <div id="s12-q" class="sk-quote">
+          <div id="s12-q-text" class="sk-quote-text">"Watch me," Damon spat.</div>
+          <div class="sk-quote-rule"></div>
+          <div id="s12-q-attr" class="sk-quote-attr">THE ALPHA'S BRIDE · EP 1 · ROMANTASY</div>
+        </div>
+        <div id="s12-tcam">
+          <div id="s12-show">THE ALPHA'S <span id="s12-bride">BRIDE<span id="s12-strike"></span></span></div>
+        </div>
+      </div>
+
+      <div id="s12-progress" class="sk-progress">9/10</div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const $ = (id) => document.getElementById(id);
+      const tl = gsap.timeline({ paused: true });
+      const DUR = 18.516, END = DUR + 0.4; // last shot stays up under the next scene's push
+      const S2 = 4.214, S3 = 7.454, S4 = 10.454, S5 = 14.684, TITLE = 13.154;
+
+      SK.transitionIn(tl, $("s12-stage"), "push-left", 0.4);
+
+      SK.shotWindow(tl, $("s12-shot1"), 0, S2);
+      SK.shotWindow(tl, $("s12-shot2"), S2, S3);
+      SK.shotWindow(tl, $("s12-shot3"), S3, S4);
+      SK.shotWindow(tl, $("s12-shot4"), S4, END);
+
+      // progress tag: one continuous window across all shots
+      SK.textWindow(tl, $("s12-progress"), 0.154, 18.514);
+
+      // shot 1: item card entrance; the hand pushes forward (~8px) at 3.05 s
+      const IN = 0.154;
+      SK.slideIn(tl, $("s12-num"), IN, "left", 0.4, 80);
+      SK.textWindow(tl, $("s12-title"), IN, S2);
+      SK.pop(tl, $("s12-icon"), IN + 0.15, 0.3, 0.6);
+      tl.fromTo($("s12-icon"), { scale: 1 }, { scale: 1.045, duration: 0.15, ease: "power2.out", immediateRender: false }, 3.054);
+
+      // shot 2: ring drifts in from the left 4.35–5.65 s, stops dead 80px short of the palm, wobbles once
+      tl.fromTo($("s12-ring"), { x: -1100 }, { x: 0, duration: 1.3, ease: "none" }, 4.354);
+      tl.fromTo($("s12-ring"), { rotation: 0, scaleX: 1 }, { rotation: -8, scaleX: 0.92, duration: 0.09, ease: "sine.inOut", yoyo: true, repeat: 1 }, 5.754);
+
+      // shot 3: elders lean forward 4 degrees at 8.85 s; the ring floats toward Damon 9.65–10.4 s
+      ["s12-e1", "s12-e2", "s12-e3", "s12-e4", "s12-e5"].forEach((id) => {
+        tl.fromTo($(id), { rotation: 0, transformOrigin: "50% 100%" }, { rotation: 4, transformOrigin: "50% 100%", duration: 0.4, ease: "power2.out" }, 8.854);
+      });
+      tl.fromTo($("s12-ring3"), { x: 0 }, { x: 180, duration: 0.75, ease: "power2.inOut" }, 9.654);
+      SK.slideIn(tl, $("s12-lt"), 7.554, "left", 0.3, 60);
+      SK.fadeOut(tl, $("s12-lt"), S4 - 0.18 - 1 / 30, 0.18);
+
+      // shot 4: card snaps on with the quote at once; at 12.9 s it falls away and the show name lifts into the title
+      SK.snapOn(tl, $("s12-q"), S4);
+      SK.fadeOut(tl, $("s12-q-text"), TITLE - 0.18 - 1 / 30, 0.18);
+      SK.fadeOut(tl, $("s12-q-attr"), TITLE - 0.18 - 1 / 30, 0.18);
+      tl.fromTo($("s12-q"), { y: 0, rotation: 0 }, { y: 1300, rotation: 8, duration: 0.25, ease: "power3.in" }, TITLE - 0.25);
+      const show = $("s12-show");
+      tl.fromTo(show, { opacity: 0 }, { opacity: 1, duration: 0.06, ease: "none" }, TITLE);
+      tl.fromTo(show, { y: 95, scale: 0.1625 }, { y: 0, scale: 1, duration: 0.4, ease: "power2.inOut" }, TITLE);
+      SK.fadeOut(tl, show, 18.514 - 0.18 - 1 / 30, 0.18);
+
+      // shot 5 (hard cut to 1.1x, slow push to 1.15x); strike-through draws across BRIDE 17.75–18.1 s
+      const tcam = $("s12-tcam");
+      tl.set(tcam, { scale: 1 }, 0);
+      tl.fromTo(tcam, { scale: 1.1 }, { scale: 1.15, duration: DUR - S5, ease: "none", immediateRender: false }, S5);
+      tl.fromTo($("s12-strike"), { scaleX: 0 }, { scaleX: 1, duration: 0.35, ease: "power2.inOut" }, 17.754);
+
+      window.__timelines["s12"] = tl;
+    })();
+  </script>
+</template>

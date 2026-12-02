@@ -1,0 +1,116 @@
+{
+ "scene": 1,
+ "name": "Hook: Hazel's proposal",
+ "transition_in": {
+  "type": "fade-from-black",
+  "duration_s": 0.5,
+  "note": "Opening fade only."
+ },
+ "shots": [
+  {
+   "start_s": 0.0,
+   "end_s": 2.99,
+   "visual": "Flat cut-out illustration on paper texture: an empty wedding hall with rows of empty chairs, a floral arch and scattered petals. A generic bride in a white dress and veil walks from the left toward a tall, faceless figure in a dark suit standing at the right.",
+   "layout": "Wide shot. Arch centred in the background, bride in the lower-left third, suited figure in the right third, from floor to 70% height. Attribution lower third along the bottom 12%, left.",
+   "motion": "Fades from black over 0-0.5 s. Slow push-in from 1.00x to 1.06x across the shot. The bride walks left to right with a cut-out bob (2 steps/s), covering 35% of the frame width. Lower third slides in from the left at 0.5 s (0.3 s, ease-out).",
+   "on_screen_text": [
+    {
+     "text": "SIGNED & BOUND · EPISODE 1 · ROMANCE",
+     "in_s": 0.5,
+     "out_s": 2.99,
+     "style": "Lower-third attribution: Inter SemiBold small caps 28px, paper colour on 60% charcoal strip"
+    }
+   ]
+  },
+  {
+   "start_s": 2.99,
+   "end_s": 7.05,
+   "visual": "Medium two-shot: the bride stops in front of the tall suited figure (the groom's uncle) and holds her hand out, palm up. His head tilts down toward her. At 5.25 s a script-page quote card covers the frame and carries her line.",
+   "layout": "Bride on the left third, uncle on the right third, hand reaching into the centre. Quote card centred (1440x780 paper page), with the quote in a centred 960px column and the attribution beneath.",
+   "motion": "Hard cut in. The bride's arm extends from 3.6 to 4.4 s (ease-out), then holds. The uncle's head tilts 8 degrees at 4.6 s. At 5.25 s the quote card snaps on (2 frames, no tween), and the quote text appears all at once at 5.3 s. The card holds still.",
+   "on_screen_text": [
+    {
+     "text": "\"Sir, would you like to get married?\"",
+     "in_s": 5.28,
+     "out_s": 7.05,
+     "style": "Quote card: Courier Prime 56px charcoal on paper"
+    },
+    {
+     "text": "SIGNED & BOUND · EPISODE 1 · ROMANCE",
+     "in_s": 5.28,
+     "out_s": 7.05,
+     "style": "Quote attribution: Inter SemiBold small caps 26px, accent #E8472B, under a 60px accent rule"
+    }
+   ]
+  },
+  {
+   "start_s": 7.05,
+   "end_s": 10.264,
+   "visual": "Emphasis crop of the same quote card, centred on 'get married?'. At 8.35 s the card cuts to pure black, and a small accent play-button triangle (next-episode icon, outline only) appears and pulses once.",
+   "layout": "Card at 1.15x, with 'get married?' at frame centre. After the black cut, a 64px play triangle sits dead centre.",
+   "motion": "Hard cut to the 1.15x crop, with a slow push to 1.22x until 8.35 s. At 8.35 s it snaps to black (hard, synced with the low hit). The triangle fades in from 8.9 to 9.1 s, pulses 1.0 to 1.15 to 1.0x from 9.0 to 9.6 s, then holds. At 10.0 s it begins rotating 90 degrees for the match cut into scene 2.",
+   "on_screen_text": [
+    {
+     "text": "\"Sir, would you like to get married?\"",
+     "in_s": 7.05,
+     "out_s": 8.14,
+     "style": "Quote card: Courier Prime 56px charcoal on paper (cropped 1.15x)"
+    },
+    {
+     "text": "SIGNED & BOUND · EPISODE 1 · ROMANCE",
+     "in_s": 7.05,
+     "out_s": 8.14,
+     "style": "Quote attribution: Inter SemiBold small caps 26px, accent"
+    }
+   ]
+  }
+ ],
+ "vo": [
+  {
+   "line": "In Signed & Bound, a jilted bride walks up to the groom's uncle.",
+   "start_s": 0.25,
+   "end_s": 5.026
+  },
+  {
+   "line": "\"Sir, would you like to get married?\"",
+   "start_s": 5.276,
+   "end_s": 7.892
+  },
+  {
+   "line": "The episode ends there.",
+   "start_s": 8.142,
+   "end_s": 10.014
+  }
+ ],
+ "bgm": [
+  {
+   "at_s": 0.0,
+   "action": "start",
+   "level_db": -24,
+   "note": "Track intro (felt piano and pad only), fading in from -60 over 0.5 s with the picture. Low and warm, 15 dB under the voice."
+  },
+  {
+   "at_s": 5.18,
+   "action": "duck",
+   "level_db": -60,
+   "note": "Drops out completely under the quoted line (0.1 s fade)."
+  },
+  {
+   "at_s": 8.14,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Returns on the cut to black, right after the low hit (0.3 s fade-up)."
+  }
+ ],
+ "sfx": [
+  {
+   "at_s": 8.14,
+   "sound": "Single low cinematic hit: deep felt-mallet boom with a soft sub tail, 600 ms decay, no riser",
+   "level_db": -14,
+   "note": "The hook's turn. The only hit in the video."
+  }
+ ],
+ "duration_s": 10.264,
+ "start_s_abs": 0.0,
+ "end_s_abs": 10.264
+}

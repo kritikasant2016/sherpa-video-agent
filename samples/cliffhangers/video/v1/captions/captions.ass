@@ -1,0 +1,130 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sherpa,Inter SemiBold,46,&H00DDEBF2,&H00DDEBF2,&H661A1B1E,&H661A1B1E,0,0,0,0,100,100,0,0,3,14,0,2,200,200,52,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.39,0:00:01.65,Sherpa,,0,0,0,,In Signed & Bound,
+Dialogue: 0,0:00:02.05,0:00:03.38,Sherpa,,0,0,0,,a jilted bride walks up
+Dialogue: 0,0:00:03.42,0:00:04.55,Sherpa,,0,0,0,,to the groom's uncle.
+Dialogue: 0,0:00:05.43,0:00:07.53,Sherpa,,0,0,0,,"Sir, would you like to get married?"
+Dialogue: 0,0:00:08.27,0:00:09.55,Sherpa,,0,0,0,,The episode ends there.
+Dialogue: 0,0:00:10.63,0:00:12.65,Sherpa,,0,0,0,,Danger is only one option.
+Dialogue: 0,0:00:13.51,0:00:14.62,Sherpa,,0,0,0,,Here are ten endings
+Dialogue: 0,0:00:14.66,0:00:15.95,Sherpa,,0,0,0,,from our biggest hits.
+Dialogue: 0,0:00:16.97,0:00:18.24,Sherpa,,0,0,0,,A cliffhanger puts a question
+Dialogue: 0,0:00:18.28,0:00:19.28,Sherpa,,0,0,0,,in the listener's head
+Dialogue: 0,0:00:19.32,0:00:21.29,Sherpa,,0,0,0,,and stops before the answer.
+Dialogue: 0,0:00:22.04,0:00:22.95,Sherpa,,0,0,0,,On Pocket FM,
+Dialogue: 0,0:00:23.44,0:00:24.67,Sherpa,,0,0,0,,a listener gets silence,
+Dialogue: 0,0:00:25.09,0:00:26.65,Sherpa,,0,0,0,,then decides whether to tap.
+Dialogue: 0,0:00:27.59,0:00:29.51,Sherpa,,0,0,0,,One. The sudden twist.
+Dialogue: 0,0:00:30.20,0:00:32.00,Sherpa,,0,0,0,,A new fact turns everything the
+Dialogue: 0,0:00:32.04,0:00:33.57,Sherpa,,0,0,0,,listener believed upside down.
+Dialogue: 0,0:00:34.24,0:00:35.39,Sherpa,,0,0,0,,In My Dragon Princess,
+Dialogue: 0,0:00:35.64,0:00:36.44,Sherpa,,0,0,0,,Jacob hears,
+Dialogue: 0,0:00:36.82,0:00:37.63,Sherpa,,0,0,0,,"From now on,
+Dialogue: 0,0:00:38.02,0:00:38.90,Sherpa,,0,0,0,,you are not only a
+Dialogue: 0,0:00:38.94,0:00:40.11,Sherpa,,0,0,0,,student of the university
+Dialogue: 0,0:00:40.53,0:00:43.38,Sherpa,,0,0,0,,but also the dragon king's son-in-law."
+Dialogue: 0,0:00:43.87,0:00:45.95,Sherpa,,0,0,0,,Two. The unanswered question.
+Dialogue: 0,0:00:46.70,0:00:48.51,Sherpa,,0,0,0,,Someone asks a question that matters,
+Dialogue: 0,0:00:48.60,0:00:50.93,Sherpa,,0,0,0,,and the episode ends before the answer.
+Dialogue: 0,0:00:51.71,0:00:53.07,Sherpa,,0,0,0,,That's Hazel's proposal.
+Dialogue: 0,0:00:53.64,0:00:54.94,Sherpa,,0,0,0,,The listener is waiting
+Dialogue: 0,0:00:54.98,0:00:56.61,Sherpa,,0,0,0,,for one word from Landon.
+Dialogue: 0,0:00:57.45,0:00:59.11,Sherpa,,0,0,0,,Three. Half a secret.
+Dialogue: 0,0:00:59.90,0:01:01.69,Sherpa,,0,0,0,,The listener hears part of an answer,
+Dialogue: 0,0:01:02.06,0:01:03.37,Sherpa,,0,0,0,,just enough to know it's big.
+Dialogue: 0,0:01:04.07,0:01:05.43,Sherpa,,0,0,0,,In My Vampire System,
+Dialogue: 0,0:01:05.96,0:01:07.97,Sherpa,,0,0,0,,Quinn passes out hearing only this:
+Dialogue: 0,0:01:08.54,0:01:09.34,Sherpa,,0,0,0,,"Congratulations
+Dialogue: 0,0:01:09.52,0:01:10.79,Sherpa,,0,0,0,,you have been granted the Va...."
+Dialogue: 0,0:01:11.96,0:01:14.09,Sherpa,,0,0,0,,Four. Life or death.
+Dialogue: 0,0:01:14.83,0:01:16.73,Sherpa,,0,0,0,,The ending leaves someone in real danger,
+Dialogue: 0,0:01:17.11,0:01:18.36,Sherpa,,0,0,0,,and the danger can be as
+Dialogue: 0,0:01:18.40,0:01:20.01,Sherpa,,0,0,0,,small as one sentence.
+Dialogue: 0,0:01:20.93,0:01:22.37,Sherpa,,0,0,0,,In The Duke's Masked Bride,
+Dialogue: 0,0:01:22.72,0:01:23.81,Sherpa,,0,0,0,,the servant Rowan says,
+Dialogue: 0,0:01:24.42,0:01:26.16,Sherpa,,0,0,0,,"I remember these very words when
+Dialogue: 0,0:01:26.20,0:01:28.05,Sherpa,,0,0,0,,I killed his first wife's father."
+Dialogue: 0,0:01:29.12,0:01:31.17,Sherpa,,0,0,0,,Five. The emotional ending.
+Dialogue: 0,0:01:31.98,0:01:33.12,Sherpa,,0,0,0,,The episode stops on
+Dialogue: 0,0:01:33.16,0:01:34.41,Sherpa,,0,0,0,,a feeling at its peak.
+Dialogue: 0,0:01:35.14,0:01:37.67,Sherpa,,0,0,0,,Weakest Beast Tamer's first episode ends:
+Dialogue: 0,0:01:38.30,0:01:39.28,Sherpa,,0,0,0,,"He wouldn't give these brats
+Dialogue: 0,0:01:39.32,0:01:41.13,Sherpa,,0,0,0,,the pleasure of seeing him cry."
+Dialogue: 0,0:01:42.13,0:01:44.01,Sherpa,,0,0,0,,Nothing is unresolved in the plot.
+Dialogue: 0,0:01:44.42,0:01:46.35,Sherpa,,0,0,0,,That last line puts you on his side.
+Dialogue: 0,0:01:47.32,0:01:49.29,Sherpa,,0,0,0,,Six. The teased reveal.
+Dialogue: 0,0:01:50.08,0:01:51.28,Sherpa,,0,0,0,,The episode hints at something
+Dialogue: 0,0:01:51.32,0:01:52.87,Sherpa,,0,0,0,,coming and holds it back.
+Dialogue: 0,0:01:53.62,0:01:54.67,Sherpa,,0,0,0,,In The Eclipse Princess,
+Dialogue: 0,0:01:55.30,0:01:56.68,Sherpa,,0,0,0,,the narrator tells you Neveah
+Dialogue: 0,0:01:56.72,0:01:58.67,Sherpa,,0,0,0,,is riding into her own death.
+Dialogue: 0,0:01:59.37,0:02:00.29,Sherpa,,0,0,0,,The hook is dread.
+Dialogue: 0,0:02:00.65,0:02:02.37,Sherpa,,0,0,0,,You know something terrible is coming,
+Dialogue: 0,0:02:02.52,0:02:03.41,Sherpa,,0,0,0,,and she doesn't.
+Dialogue: 0,0:02:04.21,0:02:06.29,Sherpa,,0,0,0,,Seven. One problem solved,
+Dialogue: 0,0:02:06.34,0:02:07.31,Sherpa,,0,0,0,,a new one opens.
+Dialogue: 0,0:02:08.21,0:02:09.45,Sherpa,,0,0,0,,In The Royal Accident,
+Dialogue: 0,0:02:09.86,0:02:11.40,Sherpa,,0,0,0,,Amelia is offered eighteen
+Dialogue: 0,0:02:11.44,0:02:13.19,Sherpa,,0,0,0,,years of financial support.
+Dialogue: 0,0:02:14.01,0:02:14.81,Sherpa,,0,0,0,,The catch:
+Dialogue: 0,0:02:15.11,0:02:16.68,Sherpa,,0,0,0,,if the father wants to be present at
+Dialogue: 0,0:02:16.72,0:02:18.77,Sherpa,,0,0,0,,any point in the next eighteen years,
+Dialogue: 0,0:02:19.12,0:02:21.41,Sherpa,,0,0,0,,she and the child must live in his home.
+Dialogue: 0,0:02:22.28,0:02:23.55,Sherpa,,0,0,0,,Eight. The dilemma.
+Dialogue: 0,0:02:24.31,0:02:26.25,Sherpa,,0,0,0,,The lead faces two bad options,
+Dialogue: 0,0:02:26.59,0:02:28.49,Sherpa,,0,0,0,,and the episode ends before they choose.
+Dialogue: 0,0:02:29.35,0:02:31.57,Sherpa,,0,0,0,,In Insta Empire, if Lily says no,
+Dialogue: 0,0:02:31.92,0:02:32.85,Sherpa,,0,0,0,,her company falls.
+Dialogue: 0,0:02:33.37,0:02:34.37,Sherpa,,0,0,0,,If she says yes,
+Dialogue: 0,0:02:34.90,0:02:36.16,Sherpa,,0,0,0,,she takes on a deal that has
+Dialogue: 0,0:02:36.20,0:02:37.97,Sherpa,,0,0,0,,already humiliated her family.
+Dialogue: 0,0:02:38.76,0:02:40.11,Sherpa,,0,0,0,,"What choice did Lily have?"
+Dialogue: 0,0:02:41.13,0:02:42.63,Sherpa,,0,0,0,,Nine. The refusal.
+Dialogue: 0,0:02:43.50,0:02:45.10,Sherpa,,0,0,0,,The lead flatly refuses the
+Dialogue: 0,0:02:45.14,0:02:46.77,Sherpa,,0,0,0,,very thing the show promises.
+Dialogue: 0,0:02:47.64,0:02:48.91,Sherpa,,0,0,0,,In The Alpha's Bride,
+Dialogue: 0,0:02:49.09,0:02:50.73,Sherpa,,0,0,0,,the Elders want Damon married.
+Dialogue: 0,0:02:51.49,0:02:53.29,Sherpa,,0,0,0,,"Watch me," Damon spat.
+Dialogue: 0,0:02:54.04,0:02:56.08,Sherpa,,0,0,0,,The show is called The Alpha's Bride,
+Dialogue: 0,0:02:56.12,0:02:58.77,Sherpa,,0,0,0,,and its hero just refused to take one.
+Dialogue: 0,0:02:59.63,0:03:01.29,Sherpa,,0,0,0,,Ten. The hidden card.
+Dialogue: 0,0:03:02.01,0:03:03.44,Sherpa,,0,0,0,,The lead everyone looks down
+Dialogue: 0,0:03:03.48,0:03:05.47,Sherpa,,0,0,0,,on secretly holds real power,
+Dialogue: 0,0:03:05.56,0:03:07.04,Sherpa,,0,0,0,,and the episode ends the
+Dialogue: 0,0:03:07.08,0:03:08.61,Sherpa,,0,0,0,,moment they decide to use it.
+Dialogue: 0,0:03:09.26,0:03:10.27,Sherpa,,0,0,0,,In Insta Empire,
+Dialogue: 0,0:03:10.60,0:03:11.58,Sherpa,,0,0,0,,Kevin's in-laws treat
+Dialogue: 0,0:03:11.62,0:03:13.13,Sherpa,,0,0,0,,him as a broke failure.
+Dialogue: 0,0:03:13.60,0:03:14.77,Sherpa,,0,0,0,,He calls his grandfather
+Dialogue: 0,0:03:15.37,0:03:16.45,Sherpa,,0,0,0,,and offers his money.
+Dialogue: 0,0:03:17.16,0:03:19.13,Sherpa,,0,0,0,,Nobody in Kevin's life knows.
+Dialogue: 0,0:03:19.70,0:03:20.50,Sherpa,,0,0,0,,You do.
+Dialogue: 0,0:03:21.22,0:03:22.27,Sherpa,,0,0,0,,Rotate your endings.
+Dialogue: 0,0:03:23.32,0:03:25.27,Sherpa,,0,0,0,,Ten life-or-death endings in a row,
+Dialogue: 0,0:03:25.67,0:03:26.74,Sherpa,,0,0,0,,and listeners stop believing
+Dialogue: 0,0:03:26.78,0:03:28.11,Sherpa,,0,0,0,,anyone is in danger.
+Dialogue: 0,0:03:28.83,0:03:30.71,Sherpa,,0,0,0,,And never close the story for the night.
+Dialogue: 0,0:03:31.68,0:03:33.11,Sherpa,,0,0,0,,Twist. Question.
+Dialogue: 0,0:03:33.62,0:03:34.43,Sherpa,,0,0,0,,Half a secret.
+Dialogue: 0,0:03:34.89,0:03:36.09,Sherpa,,0,0,0,,Life or death.
+Dialogue: 0,0:03:36.56,0:03:37.57,Sherpa,,0,0,0,,Emotional ending.
+Dialogue: 0,0:03:38.07,0:03:38.89,Sherpa,,0,0,0,,Teased reveal.
+Dialogue: 0,0:03:39.38,0:03:41.05,Sherpa,,0,0,0,,Problem solved, new one opens.
+Dialogue: 0,0:03:41.64,0:03:42.44,Sherpa,,0,0,0,,Dilemma.
+Dialogue: 0,0:03:42.58,0:03:43.38,Sherpa,,0,0,0,,Refusal.
+Dialogue: 0,0:03:43.76,0:03:44.56,Sherpa,,0,0,0,,Hidden card.
+Dialogue: 0,0:03:45.47,0:03:46.89,Sherpa,,0,0,0,,Try it on your next episode.
+Dialogue: 0,0:03:47.68,0:03:48.48,Sherpa,,0,0,0,,Find the question,
+Dialogue: 0,0:03:49.00,0:03:50.73,Sherpa,,0,0,0,,find the line where the answer lands,
+Dialogue: 0,0:03:51.10,0:03:52.51,Sherpa,,0,0,0,,and cut just before it.

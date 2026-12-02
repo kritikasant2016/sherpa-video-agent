@@ -1,0 +1,195 @@
+<template>
+  <!-- Scene 11 · 8/10 The dilemma (local 0–18.842 s; clip runs +0.4 s under the next scene's push).
+       Shots 2–5 build one fork diagram, so they share a single diagram layer; a camera wrapper hard-cuts to the 0.9x wide. -->
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #s11-stage { position: absolute; inset: 0; background: var(--charcoal); }
+    #s11-stage .shot { position: absolute; inset: 0; opacity: 0; }
+
+    /* item-card template (matches scene04): numeral right-aligned in the left third, "·" at x662, icon above the name at x760 */
+    #s11-title { position: absolute; inset: 0; z-index: 2; }
+    #s11-num { position: absolute; left: 0; top: 398px; width: 610px; text-align: right; font-size: 280px; }
+    #s11-dot { position: absolute; left: 662px; top: 510px; font-family: var(--display); font-size: 110px; line-height: .92; color: var(--paper); }
+    #s11-name { position: absolute; left: 760px; top: 510px; width: 1090px; font-size: 110px; text-transform: none; }
+    #s11-icon { position: absolute; left: 760px; top: 290px; width: 200px; height: 200px; z-index: 2; }
+    #s11-progress { font-size: 32px; color: var(--stone); background: rgba(30,27,26,.85); z-index: 6; text-transform: none; }
+    /* shots 2–5: the fork diagram on paper */
+    #s11-cam { position: absolute; inset: 0; z-index: 2; }
+    #s11-paths { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; }
+    #s11-fig { position: absolute; left: 905px; top: 420px; width: 110px; height: 220px; overflow: visible; }
+    .s11-box { position: absolute; top: 180px; width: 320px; height: 260px; background: var(--paper); border: 6px solid var(--charcoal);
+      border-radius: 14px; overflow: hidden; opacity: 0; }
+    #s11-boxL { left: 260px; }
+    #s11-boxR { left: 1340px; }
+    #s11-bld { position: absolute; left: 95px; top: 30px; width: 120px; height: 190px; overflow: visible; }
+    #s11-folder { position: absolute; left: 70px; top: 50px; width: 170px; height: 140px; overflow: visible; }
+    #s11-frame { position: absolute; left: 1560px; top: 196px; width: 90px; height: 76px; overflow: visible; opacity: 0; z-index: 3; }
+    .s11-lab { position: absolute; top: 440px; font-family: var(--display); font-size: 56px; line-height: 1; color: var(--accent); opacity: 0; }
+    #s11-no { left: 616px; }
+    #s11-yes { left: 1244px; }
+    #s11-cost { position: absolute; left: 50%; top: 770px; transform: translateX(-50%); z-index: 3; }
+    #s11-cost-in { color: var(--charcoal); background: var(--paper); padding: 6px 28px; white-space: nowrap; }
+    #s11-dim { position: absolute; inset: 0; background: var(--charcoal); opacity: 0; z-index: 3; }
+    #s11-q { left: 360px; top: 260px; width: 1200px; height: 420px; padding: 0 120px; opacity: 0; z-index: 4; }
+    #s11-lt { z-index: 4; text-transform: none; }
+  </style>
+
+  <div id="root" data-composition-id="s11" data-width="1920" data-height="1080">
+    <div id="s11-stage">
+
+      <!-- SHOT 1 · 0.000–4.386 · item card -->
+      <div id="s11-shot1" class="shot sk-charcoal sk-grain">
+        <div id="s11-title"><div id="s11-num" class="sk-item-num">8</div> <div id="s11-dot">·</div> <div id="s11-name" class="sk-item-name">The dilemma</div></div>
+        <!-- fork icon inlined from the kit sprite so the two X marks can draw on -->
+        <svg id="s11-icon" class="sk-icon accent" viewBox="0 0 100 100">
+          <path d="M50 92 V56 L22 22"/><path d="M50 56 L78 22"/>
+          <path id="s11-ic-x1a" d="M14 14 L30 30" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+          <path id="s11-ic-x1b" d="M30 14 L14 30" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+          <path id="s11-ic-x2a" d="M70 14 L86 30" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+          <path id="s11-ic-x2b" d="M86 14 L70 30" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+        </svg>
+      </div>
+
+      <!-- SHOTS 2–5 · 4.386–18.842 · fork diagram (shot 3 adds the No box, shot 4 the Yes box, shot 5 is the wide + quote) -->
+      <div id="s11-shot2" class="shot sk-paper sk-grain">
+        <div id="s11-cam">
+          <svg id="s11-paths" viewBox="0 0 1920 1080" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path id="s11-stem" d="M960 1080 V600" stroke="#1E1B1A" stroke-width="14" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+            <path id="s11-brL" d="M960 600 L420 270" stroke="#1E1B1A" stroke-width="14" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+            <g id="s11-right">
+              <path id="s11-brR" d="M960 600 L1500 270" stroke="#1E1B1A" stroke-width="14" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+              <g id="s11-xR" stroke="#E8472B" stroke-width="16" opacity="0"><path d="M1465 235 L1535 305 M1535 235 L1465 305"/></g>
+            </g>
+            <g id="s11-xL" stroke="#E8472B" stroke-width="16" opacity="0"><path d="M385 235 L455 305 M455 235 L385 305"/></g>
+            <path id="s11-arL" d="M700 441 L596 377" stroke="#E8472B" stroke-width="12" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+            <path id="s11-arLh" d="M612 362 L586 371 L594 397" stroke="#E8472B" stroke-width="12" opacity="0"/>
+            <path id="s11-arR" d="M1220 441 L1324 377" stroke="#E8472B" stroke-width="12" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+            <path id="s11-arRh" d="M1308 362 L1334 371 L1326 397" stroke="#E8472B" stroke-width="12" opacity="0"/>
+          </svg>
+
+          <!-- left box: office building that tilts and falls -->
+          <div id="s11-boxL" class="s11-box">
+            <svg id="s11-bld" viewBox="0 0 120 190">
+              <g id="s11-bld-g">
+                <rect x="10" y="10" width="100" height="180" fill="#4F6D8A"/>
+                <g fill="#F2EBDD"><rect x="24" y="26" width="20" height="18"/><rect x="50" y="26" width="20" height="18"/><rect x="76" y="26" width="20" height="18"/>
+                  <rect x="24" y="58" width="20" height="18"/><rect x="50" y="58" width="20" height="18"/><rect x="76" y="58" width="20" height="18"/>
+                  <rect x="24" y="90" width="20" height="18"/><rect x="50" y="90" width="20" height="18"/><rect x="76" y="90" width="20" height="18"/>
+                  <rect x="24" y="122" width="20" height="18"/><rect x="50" y="122" width="20" height="18"/><rect x="76" y="122" width="20" height="18"/></g>
+                <rect x="48" y="154" width="24" height="36" fill="#1E1B1A"/>
+              </g>
+            </svg>
+          </div>
+          <!-- right box: deal folder -->
+          <div id="s11-boxR" class="s11-box">
+            <svg id="s11-folder" viewBox="0 0 170 140" style="opacity:0">
+              <rect x="30" y="4" width="110" height="80" rx="4" fill="#F2EBDD" stroke="#8C8279" stroke-width="4"/>
+              <path d="M44 24 H124 M44 40 H124 M44 56 H100" stroke="#B9AFA4" stroke-width="6" stroke-linecap="round"/>
+              <path d="M4 30 H58 L70 44 H166 V136 H4 Z" fill="#4F6D8A"/>
+            </svg>
+          </div>
+          <!-- small cracked picture frame (the family) -->
+          <svg id="s11-frame" viewBox="0 0 90 76">
+            <rect x="4" y="4" width="82" height="68" rx="4" fill="#1E1B1A"/>
+            <rect x="14" y="14" width="62" height="48" fill="#F2EBDD"/>
+            <g fill="#8C8279"><circle cx="36" cy="32" r="7"/><circle cx="56" cy="35" r="5"/><path d="M26 62 Q36 42 46 62 Z M48 62 Q56 46 64 62 Z"/></g>
+            <path d="M44 14 L38 30 L48 38 L40 62" fill="none" stroke="#E8472B" stroke-width="4" stroke-linejoin="round"/>
+          </svg>
+
+          <!-- the generic figure at the fork -->
+          <svg id="s11-fig" viewBox="0 0 110 220">
+            <path id="s11-body" d="M24 76 Q55 60 86 76 L92 164 H18 Z M30 160 H50 V218 H30 Z M60 160 H80 V218 H60 Z" fill="#1E1B1A"/>
+            <circle id="s11-head" cx="55" cy="34" r="22" fill="#1E1B1A"/>
+          </svg>
+
+          <div id="s11-no" class="s11-lab">No</div>
+          <div id="s11-yes" class="s11-lab">Yes</div>
+        </div>
+        <div id="s11-cost"><div id="s11-cost-in" class="sk-h2">Both choices cost her</div></div>
+        <div id="s11-dim"></div>
+        <div id="s11-q" class="sk-quote">
+          <div id="s11-q-text" class="sk-quote-text">What choice did Lily have?</div>
+          <div class="sk-quote-rule"></div>
+          <div id="s11-q-attr" class="sk-quote-attr">INSTA EMPIRE · EP 8 · DRAMA</div>
+        </div>
+        <div id="s11-lt" class="sk-lower-third">INSTA EMPIRE · EP 8 · DRAMA</div>
+      </div>
+
+      <div id="s11-progress" class="sk-progress">8/10</div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const $ = (id) => document.getElementById(id);
+      const tl = gsap.timeline({ paused: true });
+      const DUR = 18.842, END = DUR + 0.4; // last shot stays up under the next scene's push
+      const S2 = 4.386, S3 = 7.716, S4 = 10.826, S5 = 14.846;
+
+      SK.transitionIn(tl, $("s11-stage"), "push-left", 0.4);
+
+      SK.shotWindow(tl, $("s11-shot1"), 0, S2);
+      SK.shotWindow(tl, $("s11-shot2"), S2, END);
+
+      // progress tag: one continuous window across all shots
+      SK.textWindow(tl, $("s11-progress"), 0.146, 18.846);
+
+      // shot 1: item card entrance; the icon's X marks draw on at 2.0 s and 2.3 s
+      const IN = 0.146;
+      SK.slideIn(tl, $("s11-num"), IN, "left", 0.4, 80);
+      SK.textWindow(tl, $("s11-title"), IN, S2);
+      SK.pop(tl, $("s11-icon"), IN + 0.15, 0.3, 0.6);
+      SK.drawOn(tl, $("s11-ic-x1a"), 1.996, 0.12);
+      SK.drawOn(tl, $("s11-ic-x1b"), 2.116, 0.12);
+      SK.drawOn(tl, $("s11-ic-x2a"), 2.296, 0.12);
+      SK.drawOn(tl, $("s11-ic-x2b"), 2.416, 0.12);
+
+      // shot 2: path draws on from the bottom, X marks stamp, the figure looks left then right
+      SK.drawOn(tl, $("s11-stem"), 4.45, 0.3);
+      SK.drawOn(tl, $("s11-brL"), 4.75, 0.3);
+      SK.drawOn(tl, $("s11-brR"), 4.75, 0.3);
+      tl.fromTo($("s11-xL"), { opacity: 0, scale: 1.3, svgOrigin: "420 270" }, { opacity: 1, scale: 1, svgOrigin: "420 270", duration: 0.15, ease: "power2.out" }, 5.15);
+      tl.fromTo($("s11-xR"), { opacity: 0, scale: 1.3, svgOrigin: "1500 270" }, { opacity: 1, scale: 1, svgOrigin: "1500 270", duration: 0.15, ease: "power2.out" }, 5.45);
+      const head = $("s11-head");
+      tl.fromTo(head, { x: 0 }, { x: -9, duration: 0.2, ease: "power2.out" }, 5.696);
+      tl.fromTo(head, { x: -9 }, { x: 9, duration: 0.3, ease: "power2.inOut", immediateRender: false }, 6.396);
+      tl.fromTo(head, { x: 9 }, { x: 0, duration: 0.2, ease: "power2.inOut", immediateRender: false }, 7.2);
+
+      // shot 3 (hard cut): No box on the left, right branch greyed, "No" pops, arrow draws, building falls at 10.0 s
+      tl.set($("s11-boxL"), { opacity: 1 }, S3);
+      tl.set($("s11-right"), { opacity: 0.3 }, S3);
+      SK.pop(tl, $("s11-no"), 7.986, 0.25, 0.4);
+      SK.fadeOut(tl, $("s11-no"), 16.596 - 0.18 - 1 / 30, 0.18);
+      SK.drawOn(tl, $("s11-arL"), 8.296, 0.35);
+      tl.fromTo($("s11-arLh"), { opacity: 0 }, { opacity: 1, duration: 0.08, ease: "none" }, 8.62);
+      tl.fromTo($("s11-bld-g"), { rotation: 0, y: 0, svgOrigin: "110 190" }, { rotation: 20, y: 60, svgOrigin: "110 190", duration: 0.4, ease: "power2.in" }, 9.996);
+      SK.slideIn(tl, $("s11-lt"), 7.756, "left", 0.3, 60);
+      SK.fadeOut(tl, $("s11-lt"), S4 - 0.18 - 1 / 30, 0.18);
+
+      // shot 4 (hard cut): right branch lights up, "Yes" pops, arrow, folder slides in, line fades up, cracked frame pins
+      tl.set($("s11-boxR"), { opacity: 1 }, S4);
+      tl.set($("s11-right"), { opacity: 1 }, S4);
+      SK.pop(tl, $("s11-yes"), 10.9, 0.25, 0.4);
+      SK.fadeOut(tl, $("s11-yes"), 16.596 - 0.18 - 1 / 30, 0.18);
+      SK.drawOn(tl, $("s11-arR"), 11.396, 0.35);
+      tl.fromTo($("s11-arRh"), { opacity: 0 }, { opacity: 1, duration: 0.08, ease: "none" }, 11.72);
+      tl.fromTo($("s11-folder"), { opacity: 0, x: 60 }, { opacity: 1, x: 0, duration: 0.35, ease: "power4.out" }, 11.896);
+      SK.textWindow(tl, $("s11-cost"), 12.466, S5);
+      tl.fromTo($("s11-frame"), { opacity: 0, y: -50 }, { opacity: 1, y: 0, duration: 0.18, ease: "power3.out" }, 13.9);
+      tl.fromTo($("s11-frame"), { rotation: 0 }, { rotation: 7, duration: 0.05, ease: "sine.inOut", yoyo: true, repeat: 3 }, 14.08);
+
+      // shot 5 (hard cut to the 0.9x wide): shoulders drop, labels go, frame dims 50%, quote card snaps on
+      tl.set($("s11-cam"), { scale: 1 }, 0);
+      tl.set($("s11-cam"), { scale: 0.9 }, S5);
+      tl.fromTo($("s11-body"), { scaleY: 1, svgOrigin: "55 218" }, { scaleY: 0.95, svgOrigin: "55 218", duration: 0.35, ease: "power2.out" }, 15.9);
+      tl.fromTo(head, { y: 0 }, { y: 12, duration: 0.35, ease: "power2.out" }, 15.9);
+      tl.fromTo($("s11-dim"), { opacity: 0 }, { opacity: 0.5, duration: 0.15, ease: "power1.out" }, 16.5);
+      SK.snapOn(tl, $("s11-q"), 16.646);
+      SK.textWindow(tl, $("s11-q-text"), 16.646, 18.846);
+      SK.textWindow(tl, $("s11-q-attr"), 16.646, 18.846);
+      SK.fadeOut(tl, $("s11-q"), 18.846 - 0.18 - 1 / 30, 0.18);
+
+      window.__timelines["s11"] = tl;
+    })();
+  </script>
+</template>

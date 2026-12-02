@@ -1,0 +1,402 @@
+{
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+0%",
+ "service": "edge-tts (Microsoft Edge online TTS)",
+ "lines": [
+  {
+   "scene": 1,
+   "line": 1,
+   "text": "In Signed & Bound, a jilted bride walks up to the groom's uncle.",
+   "file": "s01_l01.mp3",
+   "words": 12,
+   "duration_s": 4.776
+  },
+  {
+   "scene": 1,
+   "line": 2,
+   "text": "\"Sir, would you like to get married?\"",
+   "file": "s01_l02.mp3",
+   "words": 7,
+   "duration_s": 2.616
+  },
+  {
+   "scene": 1,
+   "line": 3,
+   "text": "The episode ends there.",
+   "file": "s01_l03.mp3",
+   "words": 4,
+   "duration_s": 1.872
+  },
+  {
+   "scene": 2,
+   "line": 1,
+   "text": "Danger is only one option.",
+   "file": "s02_l01.mp3",
+   "words": 5,
+   "duration_s": 2.568
+  },
+  {
+   "scene": 2,
+   "line": 2,
+   "text": "Here are ten endings from our biggest hits.",
+   "file": "s02_l02.mp3",
+   "words": 8,
+   "duration_s": 3.0
+  },
+  {
+   "scene": 3,
+   "line": 1,
+   "text": "A cliffhanger puts a question in the listener's head and stops before the answer.",
+   "file": "s03_l01.mp3",
+   "words": 14,
+   "duration_s": 4.824
+  },
+  {
+   "scene": 3,
+   "line": 2,
+   "text": "On Pocket FM, a listener gets silence, then decides whether to tap.",
+   "file": "s03_l02.mp3",
+   "words": 12,
+   "duration_s": 5.064
+  },
+  {
+   "scene": 4,
+   "line": 1,
+   "text": "One. The sudden twist.",
+   "file": "s04_l01.mp3",
+   "words": 4,
+   "duration_s": 2.328
+  },
+  {
+   "scene": 4,
+   "line": 2,
+   "text": "A new fact turns everything the listener believed upside down.",
+   "file": "s04_l02.mp3",
+   "words": 10,
+   "duration_s": 3.816
+  },
+  {
+   "scene": 4,
+   "line": 3,
+   "text": "In My Dragon Princess, Jacob hears, \"From now on, you are not only a student of the university but also the dragon king's son-in-law.\"",
+   "file": "s04_l03.mp3",
+   "words": 24,
+   "duration_s": 9.12
+  },
+  {
+   "scene": 5,
+   "line": 1,
+   "text": "Two. The unanswered question.",
+   "file": "s05_l01.mp3",
+   "words": 4,
+   "duration_s": 2.592
+  },
+  {
+   "scene": 5,
+   "line": 2,
+   "text": "Someone asks a question that matters, and the episode ends before the answer.",
+   "file": "s05_l02.mp3",
+   "words": 13,
+   "duration_s": 4.728
+  },
+  {
+   "scene": 5,
+   "line": 3,
+   "text": "That's Hazel's proposal. The listener is waiting for one word from Landon.",
+   "file": "s05_l03.mp3",
+   "words": 12,
+   "duration_s": 5.328
+  },
+  {
+   "scene": 6,
+   "line": 1,
+   "text": "Three. Half a secret.",
+   "file": "s06_l01.mp3",
+   "words": 4,
+   "duration_s": 2.112
+  },
+  {
+   "scene": 6,
+   "line": 2,
+   "text": "The listener hears part of an answer, just enough to know it's big.",
+   "file": "s06_l02.mp3",
+   "words": 13,
+   "duration_s": 3.936
+  },
+  {
+   "scene": 6,
+   "line": 3,
+   "text": "In My Vampire System, Quinn passes out hearing only this: \"Congratulations you have been granted the Va....\"",
+   "file": "s06_l03.mp3",
+   "words": 17,
+   "duration_s": 7.44
+  },
+  {
+   "scene": 7,
+   "line": 1,
+   "text": "Four. Life or death.",
+   "file": "s07_l01.mp3",
+   "words": 4,
+   "duration_s": 2.568
+  },
+  {
+   "scene": 7,
+   "line": 2,
+   "text": "The ending leaves someone in real danger, and the danger can be as small as one sentence.",
+   "file": "s07_l02.mp3",
+   "words": 17,
+   "duration_s": 5.856
+  },
+  {
+   "scene": 7,
+   "line": 3,
+   "text": "In The Duke's Masked Bride, the servant Rowan says, \"I remember these very words when I killed his first wife's father.\"",
+   "file": "s07_l03.mp3",
+   "words": 21,
+   "duration_s": 7.728
+  },
+  {
+   "scene": 8,
+   "line": 1,
+   "text": "Five. The emotional ending.",
+   "file": "s08_l01.mp3",
+   "words": 4,
+   "duration_s": 2.568
+  },
+  {
+   "scene": 8,
+   "line": 2,
+   "text": "The episode stops on a feeling at its peak.",
+   "file": "s08_l02.mp3",
+   "words": 9,
+   "duration_s": 2.928
+  },
+  {
+   "scene": 8,
+   "line": 3,
+   "text": "Weakest Beast Tamer's first episode ends: \"He wouldn't give these brats the pleasure of seeing him cry.\"",
+   "file": "s08_l03.mp3",
+   "words": 17,
+   "duration_s": 6.72
+  },
+  {
+   "scene": 8,
+   "line": 4,
+   "text": "Nothing is unresolved in the plot. That last line puts you on his side.",
+   "file": "s08_l04.mp3",
+   "words": 14,
+   "duration_s": 4.68
+  },
+  {
+   "scene": 9,
+   "line": 1,
+   "text": "Six. The teased reveal.",
+   "file": "s09_l01.mp3",
+   "words": 4,
+   "duration_s": 2.52
+  },
+  {
+   "scene": 9,
+   "line": 2,
+   "text": "The episode hints at something coming and holds it back.",
+   "file": "s09_l02.mp3",
+   "words": 10,
+   "duration_s": 3.288
+  },
+  {
+   "scene": 9,
+   "line": 3,
+   "text": "In The Eclipse Princess, the narrator tells you Neveah is riding into her own death.",
+   "file": "s09_l03.mp3",
+   "words": 15,
+   "duration_s": 5.496
+  },
+  {
+   "scene": 9,
+   "line": 4,
+   "text": "The hook is dread. You know something terrible is coming, and she doesn't.",
+   "file": "s09_l04.mp3",
+   "words": 13,
+   "duration_s": 4.392
+  },
+  {
+   "scene": 10,
+   "line": 1,
+   "text": "Seven. One problem solved, a new one opens.",
+   "file": "s10_l01.mp3",
+   "words": 8,
+   "duration_s": 3.696
+  },
+  {
+   "scene": 10,
+   "line": 2,
+   "text": "In The Royal Accident, Amelia is offered eighteen years of financial support.",
+   "file": "s10_l02.mp3",
+   "words": 12,
+   "duration_s": 5.568
+  },
+  {
+   "scene": 10,
+   "line": 3,
+   "text": "The catch: if the father wants to be present at any point in the next eighteen years, she and the child must live in his home.",
+   "file": "s10_l03.mp3",
+   "words": 26,
+   "duration_s": 7.776
+  },
+  {
+   "scene": 11,
+   "line": 1,
+   "text": "Eight. The dilemma.",
+   "file": "s11_l01.mp3",
+   "words": 3,
+   "duration_s": 1.776
+  },
+  {
+   "scene": 11,
+   "line": 2,
+   "text": "The lead faces two bad options, and the episode ends before they choose.",
+   "file": "s11_l02.mp3",
+   "words": 13,
+   "duration_s": 4.776
+  },
+  {
+   "scene": 11,
+   "line": 3,
+   "text": "In Insta Empire, if Lily says no, her company falls. If she says yes, she takes on a deal that has already humiliated her family.",
+   "file": "s11_l03.mp3",
+   "words": 25,
+   "duration_s": 9.144
+  },
+  {
+   "scene": 11,
+   "line": 4,
+   "text": "\"What choice did Lily have?\"",
+   "file": "s11_l04.mp3",
+   "words": 5,
+   "duration_s": 1.896
+  },
+  {
+   "scene": 12,
+   "line": 1,
+   "text": "Nine. The refusal.",
+   "file": "s12_l01.mp3",
+   "words": 3,
+   "duration_s": 2.112
+  },
+  {
+   "scene": 12,
+   "line": 2,
+   "text": "The lead flatly refuses the very thing the show promises.",
+   "file": "s12_l02.mp3",
+   "words": 10,
+   "duration_s": 3.888
+  },
+  {
+   "scene": 12,
+   "line": 3,
+   "text": "In The Alpha's Bride, the Elders want Damon married.",
+   "file": "s12_l03.mp3",
+   "words": 9,
+   "duration_s": 3.6
+  },
+  {
+   "scene": 12,
+   "line": 4,
+   "text": "\"Watch me,\" Damon spat.",
+   "file": "s12_l04.mp3",
+   "words": 4,
+   "duration_s": 2.304
+  },
+  {
+   "scene": 12,
+   "line": 5,
+   "text": "The show is called The Alpha's Bride, and its hero just refused to take one.",
+   "file": "s12_l05.mp3",
+   "words": 15,
+   "duration_s": 5.112
+  },
+  {
+   "scene": 13,
+   "line": 1,
+   "text": "Ten. The hidden card.",
+   "file": "s13_l01.mp3",
+   "words": 4,
+   "duration_s": 2.112
+  },
+  {
+   "scene": 13,
+   "line": 2,
+   "text": "The lead everyone looks down on secretly holds real power, and the episode ends the moment they decide to use it.",
+   "file": "s13_l02.mp3",
+   "words": 21,
+   "duration_s": 7.008
+  },
+  {
+   "scene": 13,
+   "line": 3,
+   "text": "In Insta Empire, Kevin's in-laws treat him as a broke failure. He calls his grandfather and offers his money.",
+   "file": "s13_l03.mp3",
+   "words": 19,
+   "duration_s": 7.632
+  },
+  {
+   "scene": 13,
+   "line": 4,
+   "text": "Nobody in Kevin's life knows. You do.",
+   "file": "s13_l04.mp3",
+   "words": 7,
+   "duration_s": 3.552
+  },
+  {
+   "scene": 14,
+   "line": 1,
+   "text": "Rotate your endings.",
+   "file": "s14_l01.mp3",
+   "words": 3,
+   "duration_s": 1.872
+  },
+  {
+   "scene": 14,
+   "line": 2,
+   "text": "Ten life-or-death endings in a row, and listeners stop believing anyone is in danger.",
+   "file": "s14_l02.mp3",
+   "words": 14,
+   "duration_s": 5.256
+  },
+  {
+   "scene": 14,
+   "line": 3,
+   "text": "And never close the story for the night.",
+   "file": "s14_l03.mp3",
+   "words": 8,
+   "duration_s": 2.352
+  },
+  {
+   "scene": 15,
+   "line": 1,
+   "text": "Twist. Question. Half a secret. Life or death. Emotional ending. Teased reveal. Problem solved, new one opens. Dilemma. Refusal. Hidden card.",
+   "file": "s15_l01.mp3",
+   "words": 21,
+   "duration_s": 13.296
+  },
+  {
+   "scene": 16,
+   "line": 1,
+   "text": "Try it on your next episode.",
+   "file": "s16_l01.mp3",
+   "words": 6,
+   "duration_s": 1.872
+  },
+  {
+   "scene": 16,
+   "line": 2,
+   "text": "Find the question, find the line where the answer lands, and cut just before it.",
+   "file": "s16_l02.mp3",
+   "words": 15,
+   "duration_s": 5.304
+  }
+ ],
+ "words": 542,
+ "speech_s": 216.77,
+ "wpm": 150.0
+}
