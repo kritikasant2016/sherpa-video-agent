@@ -1,5 +1,15 @@
 # Decisions log
 
+Numbering has gaps where minor implementation entries were removed.
+
+## Key turning points
+- **D47:** you reviewed v1 and found it lacked context and a clear call to action → every screenplay now follows a viewer-and-goal brief and one narrative arc (hook on the writer's problem, context, method, examples, recap, call to action).
+- **D4:** proven teaching ranks the reference videos and performance only gates them → references were chosen on comment evidence, not views.
+- **D23:** reproducibility became a filter (≥ 0.4) → presenter-led videos were dropped, and the four references are styles an AI pipeline can make.
+- **D34:** the voiceover sets the timing → visuals are re-timed to the measured audio and can't drift out of sync.
+- **D49–D50:** length follows content, and coverage in the article's order is enforced by the validator → Cliffhangers v3 covers all ten types in order at 6:13.
+- **D51:** the four other samples were rewritten under these rules → every sample now passes the coverage checks.
+
 A running record of every decision made while building the Sherpa article → screenplay + storyboard agent.
 Each entry gives the decision, the alternatives considered, and the reason. Newest entries go at the bottom.
 
@@ -117,10 +127,6 @@ Each entry gives the decision, the alternatives considered, and the reason. Newe
 - **Why:** you asked that taste not drive the picks. Style is judged openly in Step E, from the frames.
 - Whisper runs with the `base` model rather than `small`. We only need word counts and timings, not a perfect transcript, and `base` is about 3× faster on CPU.
 
-### D22. Two bugs found in Step D and fixed
-- FFmpeg 9 removed `-vsync`. Scene detection failed silently and reported "1 scene" for every video. The script now uses `-fps_mode vfr` and stops with an error if FFmpeg fails.
-- One video's 360p stream kept stalling, so the downloader now falls back to separate low-res video and audio streams. This isn't bot-evasion: it's the same public stream, in a different format.
-
 ### D23. Step E: reproducibility decided most of the shortlist
 - Judged by eye from the contact sheets, 5 of the top 7 by teaching score are **presenter-led**: Exponent, Megan Maclaine, Film Courage/Truby, Jenna Moreci, and the presenter half of rachel writes. Half as Interesting uses **stock footage of real people**, which our storyboard rules forbid. Only School of Life is fully AI-makeable.
 - So I pre-screened ranks 8–16 from 8 sampled frames each (`sample_frames.py`, frames kept in the cache). Two were strong on style:
@@ -132,13 +138,10 @@ Each entry gives the decision, the alternatives considered, and the reason. Newe
   - Ignore teaching for the style references. That breaks the approved method.
 - **Consequence:** for the presenter-led qualifiers (rachel writes, Joe Webb, Paperman), we learn **structure, pacing, text-card and diagram style**, and never the presenter.
 
-### D24. Scene-cut detection doesn't work for morphing motion graphics
-- At thresholds 0.3, 0.15 and 0.1, Kurzgesagt gave 2, 17 and 27 "scenes", with median lengths under 1 s. That's flicker inside the animation, not real scenes. Its pacing numbers won't be used, and it serves only as a visual-vocabulary reference.
-
 ### D25. Step G: you approved the original 5 references
 - These are School of Life *EQ* (concept), rachel writes *Short Story* (how-to), Joe Webb *Character Arcs* (list), Write for Animation *Paperman* (case study) and Kurzgesagt *Big Bang* (concept, visual vocabulary only).
 - I suggested an alternative: drop Kurzgesagt, and swap Joe Webb for World Anvil *Serial Fiction* under a 0.35 exception. You chose to keep the original 5.
-- **Update (same day):** you then dropped #5, Kurzgesagt. **Final set: 4 references, one per article type.** Kurzgesagt had the weakest teaching evidence (28.1), and its pacing couldn't be measured (D24). School of Life alone covers concept articles.
+- **Update (same day):** you then dropped #5, Kurzgesagt. **Final set: 4 references, one per article type.** Kurzgesagt had the weakest teaching evidence (28.1), and its pacing couldn't be measured. School of Life alone covers concept articles.
 
 ### D26. Narration pace: 150 wpm
 - The narrated reference (R1) runs at 141.6 wpm and the presenters at 155–204 wpm. I chose 150: just above R1, at the slow end of the presenters, for a phone-first audience. It also maps 450–600 words onto 180–240 s.

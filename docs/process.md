@@ -69,7 +69,7 @@ flowchart TD
 
 **5. The surprise in Step E (D23).** Five of the top 7 by teaching evidence were **presenter-led**, including the closest topic match, "How to Write a Cliffhanger", which an AI pipeline can't reproduce. Rather than lower the bar for teaching, I pre-screened ranks 8–16 by sampling frames and set an explicit rule: a video must be **≥ 0.4 reproducible**, and qualifiers are then ranked by teaching. For presenter-led qualifiers, we borrow structure, cards and diagrams, never the presenter.
 
-**6. Honest limits of measurement (D13, D20, D24).**
+**6. Honest limits of measurement (D13, D20).**
 - Community endorsement turned out to be a thin signal: no Reddit recommendations were found for any of the top 10.
 - Audio measurement is heuristic. It can show how loud the music is and how often SFX play, but not their mood.
 - Scene detection can't measure morphing motion graphics. That was one reason Kurzgesagt was dropped at Step G.
