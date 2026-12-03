@@ -48,6 +48,19 @@ Lines flagged **UNSURE** are left for a human to decide and listed at the top of
 
 The rendered Cliffhangers videos are hosted on Google Drive: **[watch them here](https://drive.google.com/drive/folders/1a9RELKgUyjFx6vPneDHfNLCMZLOiZcSA?usp=sharing)**. They're kept out of the repo because of their size. The latest version is v3 (6:13, all ten types in the article's order; QC in [samples/cliffhangers/video/qc_report.md](samples/cliffhangers/video/qc_report.md)).
 
+## Time per video
+
+The unit time to turn one article into a finished video. Stage 0 isn't included: it runs once, not per article.
+
+| Part | What happens | Default article (3–4 min video) | Extended article (up to 7 min, e.g. Cliffhangers) | Source |
+|---|---|---|---|---|
+| **A · Screenplay** | fetch → plan length → extract → write → fact-check → revise | **7–12 min** (measured) | **12–15 min** (measured) | Step run times from the sample runs: extraction 1–1.5 min, writing 3.5–5.5 min (8.7 min for Cliffhangers v3), fact-check 1.5–2.5 min, a revision round about 1 min |
+| **B · Storyboard** | screenplay → storyboard, plus a fact-check of its on-screen text | **10–15 min** (measured) | **12–15 min** (measured) | Storyboard runs: Cliffhangers v1 9.6 min, v2 13 min, v3 10.6 min; on-screen fact-checks 2–3 min |
+| **C · Video** | voiceover → scene building → render → music, SFX and captions → assembly → QC | **25–30 min** (measured) | **30–35 min** (measured) | v3 file times: voiceover 06:35, QC done 07:07 (32 min). Scene builders run in parallel (7–13 min). Renders: 4:49 (v1), 6:50 (v2), 7:55 (v3), per the decisions log and render output. Assembly about 2 min, QC 2–3 min |
+| **Total** | one article → finished MP4 | **about 45–55 min** | **about 55–65 min** | sum of the rows above |
+
+Time spent waiting on you (choosing the voice, approving the music, reviewing UNSURE lines) is not included.
+
 ## Running it
 
 Requirements: **Windows, macOS or Linux** with **Python 3.10+**, **FFmpeg**, **yt-dlp** and **Claude Code**; **Node 22+** for Stage 2.
