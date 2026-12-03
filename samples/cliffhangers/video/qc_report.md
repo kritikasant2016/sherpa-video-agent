@@ -6,7 +6,7 @@
 - `screenplay.json`: 20 scenes, 881 words; all 19 article units in order (D49–D50); fact-check clean.
 - `storyboard.json`: 20 scenes; the fact-check of its 238 on-screen strings is clean.
 
-**Earlier versions:** v1 (`v1/cliffhangers_v1.mp4`, `v1/qc_report.md`) and v2 (`cliffhangers_v2.mp4`, build files in `v2/`) are kept for comparison.
+**Earlier versions:** v1 and v2 fell short (no context and call to action; then rushed or skipped types). The decisions that fixed this (D47, D49–D50) produced v3, the final and only shared version.
 
 ## Automated checks (`scripts/stage2/qc.py` → `qc/qc_metrics.json`)
 

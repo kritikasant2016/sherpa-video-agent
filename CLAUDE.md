@@ -3,7 +3,7 @@
 The agent turns a Sherpa Academy article URL into a fact-checked screenplay, a storyboard, and now a rendered MP4. Read `README.md` for the overview, `docs/process.md` for the why, and `docs/decisions_log.md` (D1–D47) for every decision. Private repo: `kritikasant2016/sherpa-video-agent`, branch `main`.
 
 
-> **Latest (v3, 2026-12-03 07:00):** all 20 v3 HyperFrames scenes are built (`samples/cliffhangers/video/composition/`, lint and check clean); the storyboard fact-check is clean; v2's build files are in `video/v2/`. v3 is rendered: `video/cliffhangers_v3.mp4` (6:13, 51.6 MB, QC passed, see `video/qc_report.md`, D52); the MP4 isn't committed; the videos are hosted on Google Drive (https://drive.google.com/drive/folders/1a9RELKgUyjFx6vPneDHfNLCMZLOiZcSA?usp=sharing), linked from the README. On a new machine, regenerate the gitignored voiceover, audio, captions and render (see the next-steps prompt), then report `cliffhangers_v3.mp4` and any QC failures. Don't push until the user has watched v3.
+> **Latest (v3, 2026-12-03 07:00):** all 20 v3 HyperFrames scenes are built (`samples/cliffhangers/video/composition/`, lint and check clean); the storyboard fact-check is clean; v2's build files are in `video/v2/`. v3 is rendered: `video/cliffhangers_v3.mp4` (6:13, 51.6 MB, QC passed, see `video/qc_report.md`, D52); the MP4 isn't committed; the v3 video (the only one shared) is hosted on Google Drive (https://drive.google.com/drive/folders/1a9RELKgUyjFx6vPneDHfNLCMZLOiZcSA?usp=sharing), linked from the README. On a new machine, regenerate the gitignored voiceover, audio, captions and render (see the next-steps prompt), then report `cliffhangers_v3.mp4` and any QC failures.
 
 ## Environment (Windows)
 - **Python:** `$env:LOCALAPPDATA\Programs\Python\Python312\python.exe`. The `python` on PATH is the Microsoft Store stub. Run scripts with `-I`.
@@ -49,7 +49,7 @@ The agent turns a Sherpa Academy article URL into a fact-checked screenplay, a s
 ## Unfinished / open
 1. **Nothing since commit `ae1ec9a` is committed**: all of Stage 2 and v2 (about 32 changed or untracked paths). Ask before committing or pushing.
    - `.gitignore` keeps Stage 2 intermediates out and whitelists `qc/frames`, `qc/contact_*.jpg` and `assets/sfx/*.wav`.
-   - **Video files:** the v1 and v2 MP4s are each about 30 MB and still gitignored. The plan was to add a whitelist line for each MP4 under 50 MB, and only with your OK. Otherwise host them unlisted and link from the README.
+   - **Video files:** only v3 is shared, hosted on Google Drive (https://drive.google.com/drive/folders/1a9RELKgUyjFx6vPneDHfNLCMZLOiZcSA?usp=sharing) and linked from the README. The v1 and v2 MP4s stay local and are never committed.
    - The licensed music (`assets/music/*.mp3`) must never be committed.
 2. Write D47 in `docs/decisions_log.md`. Also add the v2 notes: the promise lands at 18.9 s vs the 18 s target, which is accepted.
 3. **README / process.md:** the README's sample table still describes v1 (535 words · 3:53). Add the v2 video row and the D47–D47 changes to process.md once v2 is accepted.
@@ -62,7 +62,7 @@ The agent turns a Sherpa Academy article URL into a fact-checked screenplay, a s
 
 ## Next steps
 1. When the render finishes: give you the v2 path and any QC failures (one short message).
-2. Your review of v2, then fixes if needed: edit `video/composition/scenes/sceneNN.html` and re-run render, `assemble.py --out cliffhangers_v2.mp4` and `qc.py --video …`.
+2. Done: v3 is rendered, reviewed and shared.
 3. On approval:
    - finish the docs (items 2–4 above)
    - ask about committing the MP4s

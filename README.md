@@ -46,7 +46,7 @@ Lines flagged **UNSURE** are left for a human to decide and listed at the top of
 
 ## Videos
 
-The rendered Cliffhangers videos are hosted on Google Drive: **[watch them here](https://drive.google.com/drive/folders/1a9RELKgUyjFx6vPneDHfNLCMZLOiZcSA?usp=sharing)**. They're kept out of the repo because of their size. The latest version is v3 (6:13, all ten types in the article's order; QC in [samples/cliffhangers/video/qc_report.md](samples/cliffhangers/video/qc_report.md)).
+The final Cliffhangers video (v3) is hosted on Google Drive: **[watch it here](https://drive.google.com/drive/folders/1a9RELKgUyjFx6vPneDHfNLCMZLOiZcSA?usp=sharing)**. It's kept out of the repo because of its size. It's 6:13 long and covers all ten types in the article's order (QC in [samples/cliffhangers/video/qc_report.md](samples/cliffhangers/video/qc_report.md)). Two earlier versions fell short: the first lacked context and a clear call to action, and the second rushed or skipped types. The decisions that fixed this (D47, D49–D50) produced v3, the version shared here.
 
 ## Time per video
 

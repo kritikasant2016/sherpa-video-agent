@@ -402,8 +402,8 @@ Each entry gives the decision, the alternatives considered, and the reason. Newe
 - **QC passes** on format, duration (+0.013 s), loudness (−16.0 LUFS, −1.5 dBTP) and audio sync.
   - Caption sync: the automated check reported a 0.42 s maximum. A manual check against the voiceover's pauses showed that reading was the checker's error.
   - The real issue is 4 of 199 captions starting 0.3–0.4 s off on a short opening word after a comma. That's within normal tolerance, so they weren't re-timed. Details are in `video/qc_report.md`.
-- **v1 and v2 are kept** for comparison (`video/v1/`, `video/v2/`, `cliffhangers_v2.mp4`).
-- **Hosted, not committed:** the MP4 is 51.6 MB, over the 50 MB limit for committing, so the videos are hosted on Google Drive (https://drive.google.com/drive/folders/1a9RELKgUyjFx6vPneDHfNLCMZLOiZcSA?usp=sharing) and linked from the README.
+- **v1 and v2 fell short.** v1 lacked context and a clear call to action, and v2 rushed or skipped types. The changes in D47 and D49–D50 produced v3, the version that is shared.
+- **Hosted, not committed:** the MP4 is 51.6 MB, over the 50 MB limit for committing, so the v3 video is hosted on Google Drive (https://drive.google.com/drive/folders/1a9RELKgUyjFx6vPneDHfNLCMZLOiZcSA?usp=sharing) and linked from the README.
 
 ## 2026-12-03: Runs on Windows, macOS and Linux
 
