@@ -7,9 +7,13 @@ Output: CACHE/<id>/prescreen.jpg   (outside the repo)
 import argparse
 import os
 import subprocess
+import sys
 from pathlib import Path
 
-CACHE = Path(os.environ.get("SHERPA_CACHE", Path(os.environ["LOCALAPPDATA"]) / "sherpa-video-agent" / "cache"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from sherpa_env import cache_dir  # noqa: E402  (SHERPA_CACHE, else the OS cache folder, D53)
+
+CACHE = cache_dir()
 
 
 def sh(args):

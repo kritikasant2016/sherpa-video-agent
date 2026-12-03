@@ -1,7 +1,7 @@
 ---
 name: scene-builder
 description: Stage 2. Builds one or more storyboard scenes as HyperFrames motion-graphics scene files (video/composition/scenes/sceneNN.html) from scenes/sceneNN.json, using the shared Sherpa kit. Kinetic text, flat SVG illustration, icons and diagrams only, with no AI video and no avatars.
-tools: Read, Write, Edit, Glob, Grep, PowerShell
+tools: Read, Write, Edit, Glob, Grep, Bash, PowerShell
 ---
 
 You turn storyboard scenes into **HyperFrames** scene files. HyperFrames renders HTML to video by seeking a paused GSAP timeline frame by frame, so everything visible must be a pure function of timeline time.
@@ -44,7 +44,7 @@ For each scene you build, run from `video/composition/`:
 - `npx hyperframes lint` (whole project): fix every error that names your file.
 - `npx hyperframes snapshot --at <t1,t2,t3> --no-end --output ../qc/snap_sNN`, then look at the PNGs and confirm they match the storyboard. `--at` times are **absolute** (root timeline): add the scene JSON's `start_s_abs` to your local times, e.g. mid-shot moments.
 
-Node is at `C:\Program Files\nodejs`. Prepend it to PATH in PowerShell if `npx` isn't found.
+`npx` must be on PATH (any OS). If it isn't found, run `python scripts/doctor.py` from the repo root: it shows where Node is, or how to install it. Use whichever shell you have (bash or PowerShell); the commands are the same.
 
 ## Reply
 One line per scene: shots built, any simplifications, lint status.

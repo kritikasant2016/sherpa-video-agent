@@ -6,7 +6,7 @@ description: Stage 1. Turn one Sherpa Academy article URL into a fact-checked 3�
 # /article-to-video
 
 Turns one article into `screenplay.md` (+ `factcheck.md`), and with `--storyboard`, `storyboard.md`. It runs on Windows with Python 3.12:
-`PY = $env:LOCALAPPDATA\Programs\Python\Python312\python.exe` (the `python` on PATH may be the Store stub).
+**Runs on Windows, macOS and Linux (D53).** First run `python scripts/doctor.py` (`python3` on macOS/Linux; `python` or `py -3` on Windows). It checks the tools and prints **PY**, the Python to use, plus the cache folder. Commands below are written `PY -I scripts/...` with forward slashes, which every shell accepts. In bash, write `"$PY" -I scripts/...`; in PowerShell, `& $PY -I scripts/...`. If doctor shows a plain `python3`/`python` on PATH, just type that. `npx` must be on PATH for HyperFrames, and doctor checks it.
 
 **Before you start:** open `style_params.json`. If `"provisional": true`, Stage 0 is not finished. Warn the user that the output follows provisional style numbers, and don't write into `samples/` (decision D10).
 
@@ -14,17 +14,17 @@ Let `OUT` = `--out` (default `runs`) and `D` = `OUT/<slug>`, where slug = the la
 
 ## Steps (stop and report if any step fails twice)
 
-1. **Fetch**: `& $PY -I scripts/stage1/fetch_article.py <url> --out OUT`
+1. **Fetch**: `PY -I scripts/stage1/fetch_article.py <url> --out OUT`
    - If it prints `PARSE_FAILED`, open the URL in the built-in browser, get the page text, save it to the scratchpad with `## ` headings, and rerun with `--from-text <file>`.
 
-1b. **Plan the length**: `& $PY -I scripts/stage1/plan_length.py D` writes `D/length_plan.json` (D49).
+1b. **Plan the length**: `PY -I scripts/stage1/plan_length.py D` writes `D/length_plan.json` (D49).
    - It estimates the content load and decides the length: **default** 3–4 min, **extended** up to 7 min, or **parts** (3–5 min each, each with its own recap and call to action).
    - It records a one-line reason and the ordered coverage units, which are every section and list item in the article's order.
    - Report the tier and reason to the user.
    - For **parts**, steps 3–6 run once per part (`screenplay_partN.json`, `storyboard_partN.json`).
 
 2. **Extract**: launch the `article-extractor` subagent with: "Article: D/article_numbered.md. Write D/extraction.json."
-   - Then run `& $PY -I scripts/stage1/validate.py extraction D`. If it fails, send the errors back to the same subagent once.
+   - Then run `PY -I scripts/stage1/validate.py extraction D`. If it fails, send the errors back to the same subagent once.
 
 3. **Write**: launch the `screenplay-writer` subagent with: "Slug <slug>, run dir D. Article type: <type from extraction>. Write D/screenplay.json."
    - Then run `validate.py screenplay D`. If it fails on length or ids, resume the writer with the exact errors. Allow at most 2 revisions.
@@ -36,15 +36,15 @@ Let `OUT` = `--out` (default `runs`) and `D` = `OUT/<slug>`, where slug = the la
    - Anything still flagged after pass 2 stays flagged. It's shown to the human in `factcheck.md`, not hidden.
 
 5. **Storyboard** (only with `--storyboard`):
-   - Run `& $PY -I scripts/stage1/timing.py D/screenplay.json`.
+   - Run `PY -I scripts/stage1/timing.py D/screenplay.json`.
    - Launch the `storyboarder` subagent with: "Run dir D. Write D/storyboard.json."
    - Run `validate.py storyboard D`. If it fails, resume the storyboarder with the errors (max 2).
    - Launch a **fresh** `fact-checker` in storyboard mode, which writes D/factcheck_storyboard.json. Then run `validate.py factcheck D --target storyboard`.
    - If any on-screen text is UNSUPPORTED, have the storyboarder fix only that text, then re-check.
 
 6. **Render and final check**:
-   - `& $PY -I scripts/stage1/render.py D`
-   - `& $PY -I scripts/stage1/validate.py all D`. It must exit 0.
+   - `PY -I scripts/stage1/render.py D`
+   - `PY -I scripts/stage1/validate.py all D`. It must exit 0.
 
 7. **Report** to the user:
    - article type

@@ -1,0 +1,49 @@
+name: ci
+
+# Proves the deterministic parts of the agent run on Linux (decision D53).
+# No network fetches, media, LLM calls or rendering: only the scripts and the validator.
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  linux-deterministic:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Stage 1 dependencies
+        run: python -m pip install requests beautifulsoup4 jsonschema numpy platformdirs
+
+      - name: Doctor (Stage 1 requirements)
+        run: python scripts/doctor.py --stage 1
+
+      - name: Compile every script
+        run: python -m compileall -q scripts
+
+      - name: Cache folder resolves to the Linux default
+        run: |
+          python -I -c "import sys; sys.path.insert(0, 'scripts'); import sherpa_env as e; p = str(e.cache_dir()); print(p); assert p.endswith('.cache/sherpa-video-agent'), p"
+          SHERPA_CACHE=/tmp/sherpa python -I -c "import sys; sys.path.insert(0, 'scripts'); import sherpa_env as e; assert str(e.cache_dir()) == '/tmp/sherpa'"
+
+      - name: Length plans are reproducible on Linux
+        run: |
+          for d in samples/*/; do python -I scripts/stage1/plan_length.py "$d"; done
+          git diff --exit-code -- 'samples/*/length_plan.json'
+
+      - name: Timing, render and validate every sample
+        run: |
+          for d in samples/*/; do
+            echo "== $d"
+            python -I scripts/stage1/timing.py "$d/screenplay.json"
+            python -I scripts/stage1/render.py "$d"
+            python -I scripts/stage1/validate.py all "$d"
+          done
+
+      - name: Synthesize the sound effects (numpy, deterministic)
+        run: python -I scripts/stage2/sfx.py

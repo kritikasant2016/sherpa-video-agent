@@ -48,11 +48,16 @@ The rendered Cliffhangers videos are hosted on Google Drive: **[watch them here]
 
 ## Running it
 
-Requirements:
-- Windows or macOS/Linux with **Python 3.12**, **FFmpeg**, **yt-dlp** and **Claude Code**
-- `pip install -r requirements.txt` (Whisper is only needed for Stage 0)
+Requirements: **Windows, macOS or Linux** with **Python 3.10+**, **FFmpeg**, **yt-dlp** and **Claude Code**; **Node 22+** for Stage 2.
 
-```powershell
+```
+pip install -r requirements.txt      # use python3 -m pip on macOS/Linux
+python scripts/doctor.py             # checks every tool and prints how to install anything missing
+```
+
+The commands below work the same in bash and PowerShell. Use `python3` instead of `python` on macOS/Linux, or the **PY** path that `doctor.py` prints.
+
+```
 # Stage 1, in Claude Code, from the repo root
 /article-to-video https://sherpa.pocketfm.com/academy/write-your-episodes/cliffhangers --storyboard --out samples
 
@@ -60,13 +65,13 @@ Requirements:
 python scripts/stage1/validate.py all samples/cliffhangers
 ```
 
-Stage 0 (`/learn-style`) stops for human approval at the reference shortlist (Step G). Downloaded reference videos, frames, transcripts and raw comments live in `%LOCALAPPDATA%\sherpa-video-agent\cache` and are **never** committed. The references are used to learn style only; no content is copied.
+Stage 0 (`/learn-style`) stops for human approval at the reference shortlist (Step G). Downloaded reference videos, frames, transcripts and raw comments live in the cache folder `doctor.py` prints (`SHERPA_CACHE` if set, else the OS cache folder: `%LOCALAPPDATA%\sherpa-video-agent\Cache` on Windows, `~/Library/Caches/sherpa-video-agent` on macOS, `~/.cache/sherpa-video-agent` on Linux) and are **never** committed. The references are used to learn style only; no content is copied.
 
 ## Rendering a video (Stage 2)
 
 One-time setup, from the repo root:
 
-```powershell
+```
 npm install
 npx hyperframes browser ensure
 pip install edge-tts
@@ -74,7 +79,7 @@ pip install edge-tts
 
 Then, in Claude Code:
 
-```powershell
+```
 /render-video samples/cliffhangers
 ```
 

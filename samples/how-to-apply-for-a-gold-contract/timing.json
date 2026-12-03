@@ -1,0 +1,332 @@
+{
+ "wpm": 150,
+ "provisional_params": false,
+ "total_words": 535,
+ "total_s": 226.5,
+ "scenes": [
+  {
+   "scene": 1,
+   "start_s": 0.0,
+   "end_s": 12.2,
+   "duration_s": 12.2,
+   "vo": [
+    {
+     "line": "Fifty thousand words.",
+     "words": 3,
+     "start_s": 0.25,
+     "end_s": 1.45
+    },
+    {
+     "line": "That's a lot of late nights, a lot of cliffhangers, and probably a lot of coffee.",
+     "words": 16,
+     "start_s": 1.7,
+     "end_s": 8.1
+    },
+    {
+     "line": "Now you're ready to apply for a Gold contract.",
+     "words": 9,
+     "start_s": 8.35,
+     "end_s": 11.95
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "start_s": 12.2,
+   "end_s": 22.15,
+   "duration_s": 9.95,
+   "vo": [
+    {
+     "line": "Here's the application, screen by screen, and what happens after Submit.",
+     "words": 11,
+     "start_s": 12.45,
+     "end_s": 16.85
+    },
+    {
+     "line": "Editors read it alongside the story you've published, so make it count.",
+     "words": 12,
+     "start_s": 17.1,
+     "end_s": 21.9
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "start_s": 22.15,
+   "end_s": 50.45,
+   "duration_s": 28.3,
+   "vo": [
+    {
+     "line": "First, the bigger path.",
+     "words": 4,
+     "start_s": 22.4,
+     "end_s": 24.0
+    },
+    {
+     "line": "Stage one: Apply for Gold.",
+     "words": 5,
+     "start_s": 24.25,
+     "end_s": 26.25
+    },
+    {
+     "line": "Publish fifty thousand words, and editors will review your audio series and reply within fifteen days.",
+     "words": 16,
+     "start_s": 26.5,
+     "end_s": 32.9
+    },
+    {
+     "line": "Stage two: Sign a Gold contract. Apply up to three times and get editorial feedback. Once approved, Gold benefits kick in.",
+     "words": 21,
+     "start_s": 33.15,
+     "end_s": 41.55
+    },
+    {
+     "line": "Stage three: Get invited to Platinum. Keep publishing. Series with the strongest listener retention get invited to the upgraded Platinum contract.",
+     "words": 21,
+     "start_s": 41.8,
+     "end_s": 50.2
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "start_s": 50.45,
+   "end_s": 85.8,
+   "duration_s": 35.35,
+   "vo": [
+    {
+     "line": "You can apply if your story is approved and still ongoing on Pocket FM. Completed stories can't apply.",
+     "words": 18,
+     "start_s": 50.7,
+     "end_s": 57.9
+    },
+    {
+     "line": "It needs at least fifty thousand words, and can't be signed elsewhere.",
+     "words": 12,
+     "start_s": 58.15,
+     "end_s": 62.95
+    },
+    {
+     "line": "Each story gets three attempts, so get the first one right.",
+     "words": 11,
+     "start_s": 63.2,
+     "end_s": 67.6
+    },
+    {
+     "line": "Today, editors look for listeners who keep coming back, and a strong premise in a genre Pocket FM listeners enjoy.",
+     "words": 20,
+     "start_s": 67.85,
+     "end_s": 75.85
+    },
+    {
+     "line": "Consistent posting, and episodes that generally run eight to twelve minutes.",
+     "words": 11,
+     "start_s": 76.1,
+     "end_s": 80.5
+    },
+    {
+     "line": "A story that's yours to sign, and a clean author track record.",
+     "words": 12,
+     "start_s": 80.75,
+     "end_s": 85.55
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "start_s": 85.8,
+   "end_s": 106.8,
+   "duration_s": 21.0,
+   "vo": [
+    {
+     "line": "Before you start, gather your outline, your lead, and what makes your story stand out.",
+     "words": 15,
+     "start_s": 86.05,
+     "end_s": 92.05
+    },
+    {
+     "line": "Write it yourself, and avoid AI-generated content. Editors want to hear you, not a tool.",
+     "words": 15,
+     "start_s": 92.3,
+     "end_s": 98.3
+    },
+    {
+     "line": "Think of it as a trailer. In one minute, a busy editor should know why listeners will love your story.",
+     "words": 20,
+     "start_s": 98.55,
+     "end_s": 106.55
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "start_s": 106.8,
+   "end_s": 116.75,
+   "duration_s": 9.95,
+   "vo": [
+    {
+     "line": "Step one: select Apply for contract. Open your story in Sherpa.",
+     "words": 11,
+     "start_s": 107.05,
+     "end_s": 111.45
+    },
+    {
+     "line": "When it's eligible, the contract card shows Apply for contract. Select it.",
+     "words": 12,
+     "start_s": 111.7,
+     "end_s": 116.5
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "start_s": 116.75,
+   "end_s": 126.45,
+   "duration_s": 9.7,
+   "vo": [
+    {
+     "line": "Step two: check the top of the form. The badge next to the title tells you which of your three attempts this is.",
+     "words": 23,
+     "start_s": 117.0,
+     "end_s": 126.2
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "start_s": 126.45,
+   "end_s": 163.4,
+   "duration_s": 36.95,
+   "vo": [
+    {
+     "line": "Step three: fill in every field. All seven are required. Email: one you check often.",
+     "words": 15,
+     "start_s": 126.7,
+     "end_s": 132.7
+    },
+    {
+     "line": "Story outline: your hook and where it goes. Who wants what, and what's at stake? Make your genre clear early.",
+     "words": 20,
+     "start_s": 132.95,
+     "end_s": 140.95
+    },
+    {
+     "line": "Main character: who your lead is, and why listeners will follow them.",
+     "words": 12,
+     "start_s": 141.2,
+     "end_s": 146.0
+    },
+    {
+     "line": "Book's wow factor: what makes someone tap next episode? Name the hook, twist, or promise.",
+     "words": 15,
+     "start_s": 146.25,
+     "end_s": 152.25
+    },
+    {
+     "line": "Release Frequency: a pace you can keep for months, not your best week.",
+     "words": 13,
+     "start_s": 152.5,
+     "end_s": 157.7
+    },
+    {
+     "line": "Estimated length: how long you expect it to run. Other platforms? Answer honestly.",
+     "words": 13,
+     "start_s": 157.95,
+     "end_s": 163.15
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "start_s": 163.4,
+   "end_s": 181.2,
+   "duration_s": 17.8,
+   "vo": [
+    {
+     "line": "Step four: check your answers match your published story, then select Submit.",
+     "words": 12,
+     "start_s": 163.65,
+     "end_s": 168.45
+    },
+    {
+     "line": "Empty or too-short required fields get flagged in red.",
+     "words": 9,
+     "start_s": 168.7,
+     "end_s": 172.3
+    },
+    {
+     "line": "Step five: confirm your application is in. You'll see Application submitted. Then select Continue writing to get back to your story.",
+     "words": 21,
+     "start_s": 172.55,
+     "end_s": 180.95
+    }
+   ]
+  },
+  {
+   "scene": 10,
+   "start_s": 181.2,
+   "end_s": 215.1,
+   "duration_s": 33.9,
+   "vo": [
+    {
+     "line": "Reviews can take up to fifteen days. Keep publishing: writers who publish steadily get more weight.",
+     "words": 16,
+     "start_s": 181.45,
+     "end_s": 187.85
+    },
+    {
+     "line": "Yes or no, your editor tells you why.",
+     "words": 8,
+     "start_s": 188.1,
+     "end_s": 191.3
+    },
+    {
+     "line": "If it's a yes, you'll see: Congratulations, your Gold contract is ready! Then select Sign contract to review and sign it.",
+     "words": 21,
+     "start_s": 191.55,
+     "end_s": 199.95
+    },
+    {
+     "line": "If not yet, select Review feedback, read your editor's note, make changes, and Reapply while you have attempts left.",
+     "words": 19,
+     "start_s": 200.2,
+     "end_s": 207.8
+    },
+    {
+     "line": "Fifty thousand words lets you apply, but doesn't guarantee a contract. A great application gets you there.",
+     "words": 17,
+     "start_s": 208.05,
+     "end_s": 214.85
+    }
+   ]
+  },
+  {
+   "scene": 11,
+   "start_s": 215.1,
+   "end_s": 221.6,
+   "duration_s": 6.5,
+   "vo": [
+    {
+     "line": "So: Apply for contract, check the top, fill every field, submit, confirm, and keep publishing.",
+     "words": 15,
+     "start_s": 215.35,
+     "end_s": 221.35
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "start_s": 221.6,
+   "end_s": 226.5,
+   "duration_s": 4.9,
+   "vo": [
+    {
+     "line": "Is your story at fifty thousand words? Open it in Sherpa.",
+     "words": 11,
+     "start_s": 221.85,
+     "end_s": 226.25
+    }
+   ]
+  }
+ ]
+}

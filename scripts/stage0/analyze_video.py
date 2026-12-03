@@ -17,13 +17,17 @@ import os
 import re
 import statistics
 import subprocess
+import sys
 from pathlib import Path
 
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "stage0_output" / "analysis"
-CACHE = Path(os.environ.get("SHERPA_CACHE", Path(os.environ["LOCALAPPDATA"]) / "sherpa-video-agent" / "cache"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from sherpa_env import cache_dir  # noqa: E402  (SHERPA_CACHE, else the OS cache folder, D53)
+
+CACHE = cache_dir()
 SR = 16000
 HOP = 0.05  # 50 ms analysis frames
 

@@ -1,0 +1,434 @@
+{
+ "wpm": 150,
+ "provisional_params": false,
+ "total_words": 612,
+ "total_s": 261.55,
+ "scenes": [
+  {
+   "scene": 1,
+   "start_s": 0.0,
+   "end_s": 11.4,
+   "duration_s": 11.4,
+   "vo": [
+    {
+     "line": "You've given your lead a power.",
+     "words": 6,
+     "start_s": 0.25,
+     "end_s": 2.65
+    },
+    {
+     "line": "How do you stop it solving everything?",
+     "words": 7,
+     "start_s": 2.9,
+     "end_s": 5.7
+    },
+    {
+     "line": "Build a power that creates a new problem every time it solves one.",
+     "words": 13,
+     "start_s": 5.95,
+     "end_s": 11.15
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "start_s": 11.4,
+   "end_s": 42.75,
+   "duration_s": 31.35,
+   "vo": [
+    {
+     "line": "My Vampire System, a Pocket FM show, does exactly that.",
+     "words": 10,
+     "start_s": 11.65,
+     "end_s": 15.65
+    },
+    {
+     "line": "Every reward creates its lead's next problem, so the story never runs out of road.",
+     "words": 15,
+     "start_s": 15.9,
+     "end_s": 21.9
+    },
+    {
+     "line": "In one line: a bullied orphan, Quinn, opens the book his parents left him.",
+     "words": 14,
+     "start_s": 22.15,
+     "end_s": 27.75
+    },
+    {
+     "line": "It gives him a game-like system that makes him stronger, while slowly turning him into a vampire.",
+     "words": 17,
+     "start_s": 28.0,
+     "end_s": 34.8
+    },
+    {
+     "line": "It's our biggest show, at about two thousand two hundred episodes.",
+     "words": 11,
+     "start_s": 35.05,
+     "end_s": 39.45
+    },
+    {
+     "line": "Here are the decisions that carry it.",
+     "words": 7,
+     "start_s": 39.7,
+     "end_s": 42.5
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "start_s": 42.75,
+   "end_s": 64.65,
+   "duration_s": 21.9,
+   "vo": [
+    {
+     "line": "Decision one: start at the bottom, then pay something small.",
+     "words": 10,
+     "start_s": 43.0,
+     "end_s": 47.0
+    },
+    {
+     "line": "Episode one starts Quinn mocked, and alone in a government flat.",
+     "words": 11,
+     "start_s": 47.25,
+     "end_s": 51.65
+    },
+    {
+     "line": "Then Episode two pays something tiny.",
+     "words": 6,
+     "start_s": 51.9,
+     "end_s": 54.3
+    },
+    {
+     "line": "His vision only turns hazy when he puts his glasses on.",
+     "words": 11,
+     "start_s": 54.55,
+     "end_s": 58.95
+    },
+    {
+     "line": "A small, personal reward right away buys the patience the big rewards need.",
+     "words": 13,
+     "start_s": 59.2,
+     "end_s": 64.4
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "start_s": 64.65,
+   "end_s": 89.9,
+   "duration_s": 25.25,
+   "vo": [
+    {
+     "line": "Decision two: make every reward send a bill.",
+     "words": 8,
+     "start_s": 64.9,
+     "end_s": 68.1
+    },
+    {
+     "line": "In Episode seventeen, Quinn becomes a Halfling with a new attack skill, and the bill comes straight after.",
+     "words": 18,
+     "start_s": 68.35,
+     "end_s": 75.55
+    },
+    {
+     "line": "Your HP will decrease by minus one HP every hour until you have consumed human blood!",
+     "words": 16,
+     "start_s": 75.8,
+     "end_s": 82.2
+    },
+    {
+     "line": "The gift and the price come together, so every upgrade is good news and bad news at once.",
+     "words": 18,
+     "start_s": 82.45,
+     "end_s": 89.65
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "start_s": 89.9,
+   "end_s": 113.65,
+   "duration_s": 23.75,
+   "vo": [
+    {
+     "line": "Decision three: turn the rules into a puzzle.",
+     "words": 8,
+     "start_s": 90.15,
+     "end_s": 93.35
+    },
+    {
+     "line": "The system never hands Quinn a manual.",
+     "words": 7,
+     "start_s": 93.6,
+     "end_s": 96.4
+    },
+    {
+     "line": "In Episode twenty-six, he spots a pattern.",
+     "words": 7,
+     "start_s": 96.65,
+     "end_s": 99.45
+    },
+    {
+     "line": "A type had given him strength, B gave him Agility and AB stamina.",
+     "words": 13,
+     "start_s": 99.7,
+     "end_s": 104.9
+    },
+    {
+     "line": "That leaves O, kept open for nine episodes.",
+     "words": 8,
+     "start_s": 105.15,
+     "end_s": 108.35
+    },
+    {
+     "line": "A rule that's only partly revealed turns the listener into a player.",
+     "words": 12,
+     "start_s": 108.6,
+     "end_s": 113.4
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "start_s": 113.65,
+   "end_s": 137.15,
+   "duration_s": 23.5,
+   "vo": [
+    {
+     "line": "Decision four: keep the label while the strength climbs.",
+     "words": 9,
+     "start_s": 113.9,
+     "end_s": 117.5
+    },
+    {
+     "line": "Quinn's watch says level one, and the writer never lets it change.",
+     "words": 12,
+     "start_s": 117.75,
+     "end_s": 122.55
+    },
+    {
+     "line": "At first, it's a humiliation. By Episode thirty, a mystery.",
+     "words": 10,
+     "start_s": 122.8,
+     "end_s": 126.8
+    },
+    {
+     "line": "By Episode thirty-eight, a shield: level one makes people doubt he's the attacker.",
+     "words": 13,
+     "start_s": 127.05,
+     "end_s": 132.25
+    },
+    {
+     "line": "Each time someone sees that one, you know what they don't.",
+     "words": 11,
+     "start_s": 132.5,
+     "end_s": 136.9
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "start_s": 137.15,
+   "end_s": 162.1,
+   "duration_s": 24.95,
+   "vo": [
+    {
+     "line": "Decision five: let a side character flip the scene.",
+     "words": 9,
+     "start_s": 137.4,
+     "end_s": 141.0
+    },
+    {
+     "line": "Biting his classmate Layla should be a disaster.",
+     "words": 8,
+     "start_s": 141.25,
+     "end_s": 144.45
+    },
+    {
+     "line": "Instead, in Episode twenty-two, she asks:",
+     "words": 6,
+     "start_s": 144.7,
+     "end_s": 147.1
+    },
+    {
+     "line": "I want you to make me a Vampire.",
+     "words": 8,
+     "start_s": 147.35,
+     "end_s": 150.55
+    },
+    {
+     "line": "Horror turns into comedy, and a secret into a partnership.",
+     "words": 10,
+     "start_s": 150.8,
+     "end_s": 154.8
+    },
+    {
+     "line": "A side character who reacts the wrong way, on purpose, gives a dark story room to breathe.",
+     "words": 17,
+     "start_s": 155.05,
+     "end_s": 161.85
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "start_s": 162.1,
+   "end_s": 194.25,
+   "duration_s": 32.15,
+   "vo": [
+    {
+     "line": "Decision six: give him a way around the price, then send the bill somewhere else.",
+     "words": 15,
+     "start_s": 162.35,
+     "end_s": 168.35
+    },
+    {
+     "line": "Episodes thirty to one hundred are where a lot of system stories sag.",
+     "words": 13,
+     "start_s": 168.6,
+     "end_s": 173.8
+    },
+    {
+     "line": "In Episode fifty-three, a virtual reality game lets Quinn level up without the hunger.",
+     "words": 14,
+     "start_s": 174.05,
+     "end_s": 179.65
+    },
+    {
+     "line": "But grinding makes him look like a bully, and draws attention.",
+     "words": 11,
+     "start_s": 179.9,
+     "end_s": 184.3
+    },
+    {
+     "line": "Then his roommate Peter pushes him into a red portal, and the hunger returns.",
+     "words": 14,
+     "start_s": 184.55,
+     "end_s": 190.15
+    },
+    {
+     "line": "Make the shortcut create a debt of its own.",
+     "words": 9,
+     "start_s": 190.4,
+     "end_s": 194.0
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "start_s": 194.25,
+   "end_s": 221.35,
+   "duration_s": 27.1,
+   "vo": [
+    {
+     "line": "Decision seven: show the listener the knife early, then let the price spread.",
+     "words": 13,
+     "start_s": 194.5,
+     "end_s": 199.7
+    },
+    {
+     "line": "You saw the push coming: fourteen episodes earlier, a gang broke Peter's fingers until his mind gave in.",
+     "words": 18,
+     "start_s": 199.95,
+     "end_s": 207.15
+    },
+    {
+     "line": "Quinn later saves Peter with a blood ritual.",
+     "words": 8,
+     "start_s": 207.4,
+     "end_s": 210.6
+    },
+    {
+     "line": "Peter wakes up a ghoul, and a ghoul needs human flesh.",
+     "words": 11,
+     "start_s": 210.85,
+     "end_s": 215.25
+    },
+    {
+     "line": "Once the cost lands on the people your lead loves, every choice gets heavier.",
+     "words": 14,
+     "start_s": 215.5,
+     "end_s": 221.1
+    }
+   ]
+  },
+  {
+   "scene": 10,
+   "start_s": 221.35,
+   "end_s": 242.45,
+   "duration_s": 21.1,
+   "vo": [
+    {
+     "line": "About half of the people who start this show come back for Episode two.",
+     "words": 14,
+     "start_s": 221.6,
+     "end_s": 227.2
+    },
+    {
+     "line": "But it keeps the people it hooks.",
+     "words": 7,
+     "start_s": 227.45,
+     "end_s": 230.25
+    },
+    {
+     "line": "No one can prove which decision did that.",
+     "words": 8,
+     "start_s": 230.5,
+     "end_s": 233.7
+    },
+    {
+     "line": "Borrow the engine, not the vampires: a gain that costs something.",
+     "words": 11,
+     "start_s": 233.95,
+     "end_s": 238.35
+    },
+    {
+     "line": "It works with dragons, beasts, money, memories, or fame.",
+     "words": 9,
+     "start_s": 238.6,
+     "end_s": 242.2
+    }
+   ]
+  },
+  {
+   "scene": 11,
+   "start_s": 242.45,
+   "end_s": 252.0,
+   "duration_s": 9.55,
+   "vo": [
+    {
+     "line": "Start small. Send the bill. Make it a puzzle. Keep the label.",
+     "words": 12,
+     "start_s": 242.7,
+     "end_s": 247.5
+    },
+    {
+     "line": "Flip the scene. Make the shortcut cost. Spread the price.",
+     "words": 10,
+     "start_s": 247.75,
+     "end_s": 251.75
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "start_s": 252.0,
+   "end_s": 261.55,
+   "duration_s": 9.55,
+   "vo": [
+    {
+     "line": "Give your lead a power this week.",
+     "words": 7,
+     "start_s": 252.25,
+     "end_s": 255.05
+    },
+    {
+     "line": "Then write down what it will cost them, and who else will end up paying.",
+     "words": 15,
+     "start_s": 255.3,
+     "end_s": 261.3
+    }
+   ]
+  }
+ ]
+}

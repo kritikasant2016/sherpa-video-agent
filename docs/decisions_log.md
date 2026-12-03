@@ -402,3 +402,26 @@ Each entry gives the decision, the alternatives considered, and the reason. Newe
 - **v1 and v2 are kept** for comparison (`video/v1/`, `video/v2/`, `cliffhangers_v2.mp4`).
 - **Hosted, not committed:** the MP4 is 51.6 MB, over the 50 MB limit for committing, so the videos are hosted on Google Drive (https://drive.google.com/drive/folders/1a9RELKgUyjFx6vPneDHfNLCMZLOiZcSA?usp=sharing) and linked from the README.
 
+## 2026-12-03: Runs on Windows, macOS and Linux
+
+### D53. The agent is cross-platform, with no change to the pipeline's logic
+- **Why:** it was built on one Windows laptop. Scripts, skills and the scene-builder had hardcoded `%LOCALAPPDATA%`, the full Python 3.12 path, `C:\Program Files
+odejs` and PowerShell-only command syntax, so it couldn't run on a Mac, on Linux, or on another Windows machine set up differently.
+- **What changed:**
+  - **`scripts/sherpa_env.py`** is one shared helper.
+    - **Cache folder:** `SHERPA_CACHE` if set, otherwise the OS's standard user cache folder via `platformdirs`:
+      - Windows: `%LOCALAPPDATA%\sherpa-video-agent\Cache` (the same folder as before)
+      - macOS: `~/Library/Caches/sherpa-video-agent`
+      - Linux: `~/.cache/sherpa-video-agent`
+      
+      If `platformdirs` is missing, the same rules are applied by hand.
+    - **Tool lookup:** on PATH first; the Windows Store Python stub is ignored. Known install folders are only a fallback, with a clear error if the tool still isn't found.
+  - **`scripts/doctor.py`** checks Python (3.10+), the Python packages, FFmpeg/FFprobe, yt-dlp, Node/npx and HyperFrames. It prints install commands for each OS (winget, Homebrew, apt), plus the Python command to use (**PY**) and the cache folder. `--stage N` checks only what that stage needs.
+  - **Skills and the scene-builder** have no hardcoded paths. Each skill starts by running the doctor, and commands are written once (`PY -I scripts/...`, forward slashes), with the bash and PowerShell forms noted.
+  - **`requirements.txt`** adds `platformdirs` and `edge-tts`. The README setup now covers all three OSes.
+  - **GitHub Actions (`.github/workflows/ci.yml`)** runs on Ubuntu. It runs the doctor, compiles every script, checks the cache folder, regenerates every sample's length plan (they must match the committed ones exactly), then re-times, renders and validates all five samples, and synthesizes the SFX. There's no network, media, LLM or rendering in CI.
+- **Not changed:** every script's logic, the validator, the timing rules and the outputs. All five samples validate, and their length plans regenerate byte-identically.
+- **Limits:**
+  - The media steps (Whisper, HyperFrames rendering, edge-tts) aren't exercised in CI, because they need network, media and a browser.
+  - They only call tools by name, so they work wherever `doctor.py` passes, but they've only been run end to end on Windows.
+

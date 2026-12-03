@@ -1,0 +1,374 @@
+{
+ "wpm": 150,
+ "provisional_params": false,
+ "total_words": 559,
+ "total_s": 237.85,
+ "scenes": [
+  {
+   "scene": 1,
+   "start_s": 0.0,
+   "end_s": 13.0,
+   "duration_s": 13.0,
+   "vo": [
+    {
+     "line": "Picture two early episodes changing places.",
+     "words": 6,
+     "start_s": 0.25,
+     "end_s": 2.65
+    },
+    {
+     "line": "If nothing breaks, one of them isn't doing its job.",
+     "words": 10,
+     "start_s": 2.9,
+     "end_s": 6.9
+    },
+    {
+     "line": "Plan your first ten episodes as a chain. Each one should cause the next.",
+     "words": 14,
+     "start_s": 7.15,
+     "end_s": 12.75
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "start_s": 13.0,
+   "end_s": 43.3,
+   "duration_s": 30.3,
+   "vo": [
+    {
+     "line": "Here's how to plan an opening where every episode makes the next one necessary.",
+     "words": 14,
+     "start_s": 13.25,
+     "end_s": 18.85
+    },
+    {
+     "line": "Start with a ten-episode outline: a few lines per episode on what changes, and what the listener is left wanting.",
+     "words": 20,
+     "start_s": 19.1,
+     "end_s": 27.1
+    },
+    {
+     "line": "Why ten? A new listener spends this whole stretch deciding whether the show is theirs.",
+     "words": 15,
+     "start_s": 27.35,
+     "end_s": 33.35
+    },
+    {
+     "line": "Each episode has to give them a fresh reason to stay.",
+     "words": 11,
+     "start_s": 33.6,
+     "end_s": 38.0
+    },
+    {
+     "line": "Your outline checks that, before you write words you'd have to cut.",
+     "words": 12,
+     "start_s": 38.25,
+     "end_s": 43.05
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "start_s": 43.3,
+   "end_s": 65.75,
+   "duration_s": 22.45,
+   "vo": [
+    {
+     "line": "Here's how, in five steps.",
+     "words": 5,
+     "start_s": 43.55,
+     "end_s": 45.55
+    },
+    {
+     "line": "Step one: write your promise in one line. What does your title tell listeners they'll get?",
+     "words": 16,
+     "start_s": 45.8,
+     "end_s": 52.2
+    },
+    {
+     "line": "In Twists of Love and Revenge, a Pocket FM romantasy show, it's a betrayed woman who marries her ex's cousin to get back at him.",
+     "words": 25,
+     "start_s": 52.45,
+     "end_s": 62.45
+    },
+    {
+     "line": "Every episode should move that promise forward.",
+     "words": 7,
+     "start_s": 62.7,
+     "end_s": 65.5
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "start_s": 65.75,
+   "end_s": 78.9,
+   "duration_s": 13.15,
+   "vo": [
+    {
+     "line": "Step two: pick your engine, what pulls listeners episode to episode.",
+     "words": 11,
+     "start_s": 66.0,
+     "end_s": 70.4
+    },
+    {
+     "line": "The two most common on Pocket FM: a big event the story heads for, or a ladder of small gains.",
+     "words": 20,
+     "start_s": 70.65,
+     "end_s": 78.65
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "start_s": 78.9,
+   "end_s": 93.1,
+   "duration_s": 14.2,
+   "vo": [
+    {
+     "line": "Step three: give each episode four lines.",
+     "words": 7,
+     "start_s": 79.15,
+     "end_s": 81.95
+    },
+    {
+     "line": "The lead's goal. What stands in the way. What changes by the end. The question left open.",
+     "words": 17,
+     "start_s": 82.2,
+     "end_s": 89.0
+    },
+    {
+     "line": "The change line is the one writers skip most.",
+     "words": 9,
+     "start_s": 89.25,
+     "end_s": 92.85
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "start_s": 93.1,
+   "end_s": 105.3,
+   "duration_s": 12.2,
+   "vo": [
+    {
+     "line": "Step four: split what the lead knows from what the listener knows.",
+     "words": 12,
+     "start_s": 93.35,
+     "end_s": 98.15
+    },
+    {
+     "line": "Note when the listener learns something the lead doesn't.",
+     "words": 9,
+     "start_s": 98.4,
+     "end_s": 102.0
+    },
+    {
+     "line": "Those notes make the slower episodes tense.",
+     "words": 7,
+     "start_s": 102.25,
+     "end_s": 105.05
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "start_s": 105.3,
+   "end_s": 118.05,
+   "duration_s": 12.75,
+   "vo": [
+    {
+     "line": "Step five: test the chain. Read only your change lines. Does each one cause the next?",
+     "words": 16,
+     "start_s": 105.55,
+     "end_s": 111.95
+    },
+    {
+     "line": "Then read only your questions. If they're all \"who just walked in?\", vary them.",
+     "words": 14,
+     "start_s": 112.2,
+     "end_s": 117.8
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "start_s": 118.05,
+   "end_s": 160.05,
+   "duration_s": 42.0,
+   "vo": [
+    {
+     "line": "Now, two openings, mapped. First, a big event.",
+     "words": 8,
+     "start_s": 118.3,
+     "end_s": 121.5
+    },
+    {
+     "line": "In Twists, Episode three, a cold stranger tells Susan to come to the clerk's office if she really wants to marry him.",
+     "words": 22,
+     "start_s": 121.75,
+     "end_s": 130.55
+    },
+    {
+     "line": "In Episode six, they marry.",
+     "words": 5,
+     "start_s": 130.8,
+     "end_s": 132.8
+    },
+    {
+     "line": "The listener learns what Susan doesn't. Here's the stranger, Ethan, at the end of Episode four.",
+     "words": 16,
+     "start_s": 133.05,
+     "end_s": 139.45
+    },
+    {
+     "line": "\"Felix,\" Ethan said coldly, \"start preparing to bankrupt the Drew Corporation. If that woman doesn't show up… I want them to bleed in the market.\"",
+     "words": 25,
+     "start_s": 139.7,
+     "end_s": 149.7
+    },
+    {
+     "line": "After the wedding, Susan's job is handed to her sister.",
+     "words": 10,
+     "start_s": 149.95,
+     "end_s": 153.95
+    },
+    {
+     "line": "When your big event lands, the next problem should already be on its way.",
+     "words": 14,
+     "start_s": 154.2,
+     "end_s": 159.8
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "start_s": 160.05,
+   "end_s": 195.0,
+   "duration_s": 34.95,
+   "vo": [
+    {
+     "line": "Second, a ladder of small gains: First Legendary Beast Master, a Pocket FM fantasy show.",
+     "words": 15,
+     "start_s": 160.3,
+     "end_s": 166.3
+    },
+    {
+     "line": "Karl, a poor boy from a mining town, gains a power nobody can identify.",
+     "words": 14,
+     "start_s": 166.55,
+     "end_s": 172.15
+    },
+    {
+     "line": "Each episode answers one small question about his power and opens another.",
+     "words": 12,
+     "start_s": 172.4,
+     "end_s": 177.2
+    },
+    {
+     "line": "Plan one gain per episode, each pointing at the next.",
+     "words": 10,
+     "start_s": 177.45,
+     "end_s": 181.45
+    },
+    {
+     "line": "Which engine is yours? You can use both, but one should lead.",
+     "words": 12,
+     "start_s": 181.7,
+     "end_s": 186.5
+    },
+    {
+     "line": "A big event suits romance, drama and revenge. A ladder suits system fantasy, beast tamers, and stories about getting stronger.",
+     "words": 20,
+     "start_s": 186.75,
+     "end_s": 194.75
+    }
+   ]
+  },
+  {
+   "scene": 10,
+   "start_s": 195.0,
+   "end_s": 219.95,
+   "duration_s": 24.95,
+   "vo": [
+    {
+     "line": "Five mistakes to avoid.",
+     "words": 4,
+     "start_s": 195.25,
+     "end_s": 196.85
+    },
+    {
+     "line": "Ten versions of the premise. Each episode needs something new.",
+     "words": 10,
+     "start_s": 197.1,
+     "end_s": 201.1
+    },
+    {
+     "line": "Episodes you could swap. Find what one causes in the other.",
+     "words": 11,
+     "start_s": 201.35,
+     "end_s": 205.75
+    },
+    {
+     "line": "Saving every answer. A listener who learns nothing for ten episodes stops trusting you.",
+     "words": 14,
+     "start_s": 206.0,
+     "end_s": 211.6
+    },
+    {
+     "line": "Planning only what the lead knows.",
+     "words": 6,
+     "start_s": 211.85,
+     "end_s": 214.25
+    },
+    {
+     "line": "And writing the outline like prose. Four short lines per episode is enough.",
+     "words": 13,
+     "start_s": 214.5,
+     "end_s": 219.7
+    }
+   ]
+  },
+  {
+   "scene": 11,
+   "start_s": 219.95,
+   "end_s": 224.85,
+   "duration_s": 4.9,
+   "vo": [
+    {
+     "line": "Promise. Engine. Four lines. Who knows what. Then test the chain.",
+     "words": 11,
+     "start_s": 220.2,
+     "end_s": 224.6
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "start_s": 224.85,
+   "end_s": 237.85,
+   "duration_s": 13.0,
+   "vo": [
+    {
+     "line": "Try it before you write your next episode.",
+     "words": 8,
+     "start_s": 225.1,
+     "end_s": 228.3
+    },
+    {
+     "line": "Fill in the change column for Episodes one to ten.",
+     "words": 10,
+     "start_s": 228.55,
+     "end_s": 232.55
+    },
+    {
+     "line": "Then read it top to bottom, checking each line causes the next.",
+     "words": 12,
+     "start_s": 232.8,
+     "end_s": 237.6
+    }
+   ]
+  }
+ ]
+}

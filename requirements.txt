@@ -2,5 +2,7 @@ requests>=2.31
 beautifulsoup4>=4.12
 jsonschema>=4.20
 numpy>=1.26
+platformdirs>=4.0          # cross-platform cache folder (D53)
 openai-whisper>=20250625   # Stage 0 Step D only (also needs FFmpeg on PATH)
-# external tools on PATH: yt-dlp, ffmpeg, ffprobe
+edge-tts>=7.0             # Stage 2 voiceover only
+# external tools on PATH: yt-dlp, ffmpeg, ffprobe; Node 22+ for Stage 2 (npm install). Check with: python scripts/doctor.py
