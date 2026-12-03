@@ -1,0 +1,118 @@
+{
+ "scene": 13,
+ "name": "Call to action: try it on your next episode in Sherpa",
+ "transition_in": {
+  "type": "push-left",
+  "duration_s": 0.4,
+  "note": "The recap screen is carried off left with its text."
+ },
+ "shots": [
+  {
+   "start_s": 0.0,
+   "end_s": 2.272,
+   "visual": "Full-screen text card on charcoal with paper grain, with an accent underline beneath 'next episode'.",
+   "layout": "Text centred at 46% height. Underline 8px accent, 40px beneath, spanning 'next episode'.",
+   "motion": "Text slides up 40px and fades in at its in-time (0.3 s ease-out). Underline draws left-to-right on 'next episode' (≈223.65 s), 0.5 s.",
+   "on_screen_text": [
+    {
+     "text": "Try it on your next episode",
+     "in_s": 0.202,
+     "out_s": 2.272,
+     "style": "H1 Bebas Neue 120px, paper colour"
+    }
+   ]
+  },
+  {
+   "start_s": 2.272,
+   "end_s": 5.112,
+   "visual": "Flat illustration (adapted from v1 scene 16): a generic, gender-neutral writer at a laptop, seen over the shoulder. On screen, a script page of grey text-bars (their draft, no readable words). An accent question-mark marker pops into the margin; the page scrolls; a highlighter sweeps one line.",
+   "layout": "Writer's shoulder and head in the left foreground. Laptop screen fills the centre-right 60% (x 640-1800, y 120-820). Question marker in the page's left margin.",
+   "motion": "Hard cut. Question marker pops on 'question' (≈225.5 s), scale 0.6 to 1.0, 0.2 s. Page scrolls up 3 lines (0.6 s) on 'find the line' (≈225.9 s). Highlighter (accent, 50% opacity) sweeps one line left-to-right on 'where the answer lands' (≈227.1-227.8 s).",
+   "on_screen_text": []
+  },
+  {
+   "start_s": 5.112,
+   "end_s": 7.822,
+   "visual": "Close on the script page: flat scissors snip a horizontal cut just above the highlighted answer line; the highlighted line and everything below it falls away, still carrying its text-bars. The page now ends on the line before the answer.",
+   "layout": "Page fills x 360-1560, y 240-900; highlighted line at y 640. Scissors enter from the left at y 615. Text centred at y 130.",
+   "motion": "Hard cut. Text fades in at its in-time. Scissors travel across and snip on 'cut' (≈229.1 s); the lower part drops 300px and fades over 0.5 s. The remaining last line pulses accent once on 'before it' (≈229.9 s).",
+   "on_screen_text": [
+    {
+     "text": "Find the question. Cut just before the answer.",
+     "in_s": 5.202,
+     "out_s": 7.822,
+     "style": "H2 Bebas Neue 80px, paper colour on charcoal band, 'Cut' in accent"
+    }
+   ]
+  },
+  {
+   "start_s": 7.822,
+   "end_s": 13.488,
+   "visual": "Two flat UI-style buttons (template 'button') on paper ground, no logo, no real UI screenshot: primary button 'Open your draft in Sherpa', secondary button 'Pick an ending type'. A simple arrow cursor presses the first. Then fade to black.",
+   "layout": "Buttons side by side, each 760x128: primary at x 160-920, secondary at x 1000-1760, both centred at y 470. Cursor starts at (1400, 820).",
+   "motion": "Hard cut. Primary button pops in (scale 0.9 to 1.0, 0.2 s ease-out-back) on 'Open your draft' (230.95 s). Cursor glides to it and presses on 'Sherpa' (≈232.55 s): press state 0.15 s with the click SFX. Secondary button pops in the same way at its in-time, just ahead of 'pick an ending type' (≈233.35 s). Both hold; the whole frame (buttons and labels together) fades to black over the last 0.45 s, from 234.75 s.",
+   "on_screen_text": [
+    {
+     "text": "Open your draft in Sherpa",
+     "in_s": 7.922,
+     "out_s": 13.492,
+     "style": "Primary button label: Inter SemiBold 46px, paper colour on accent fill"
+    },
+    {
+     "text": "Pick an ending type",
+     "in_s": 9.792,
+     "out_s": 13.492,
+     "style": "Secondary button label: Inter SemiBold 46px, charcoal on paper with 4px accent outline"
+    }
+   ]
+  }
+ ],
+ "vo": [
+  {
+   "line": "Try it on your next episode.",
+   "start_s": 0.25,
+   "end_s": 2.122
+  },
+  {
+   "line": "Find the question, find the line where the answer lands, and cut just before it.",
+   "start_s": 2.372,
+   "end_s": 7.676
+  },
+  {
+   "line": "Open your draft in Sherpa, and pick an ending type.",
+   "start_s": 7.926,
+   "end_s": 11.238
+  }
+ ],
+ "bgm": [
+  {
+   "at_s": 0.002,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Bright bed continues under the call to action."
+  },
+  {
+   "at_s": 9.622,
+   "action": "hit",
+   "level_db": -22,
+   "note": "Bed resolves on its final chord (track ending, not an SFX), ringing out under the last words."
+  },
+  {
+   "at_s": 13.492,
+   "action": "stop",
+   "level_db": -60,
+   "note": "Ring-out fades with the picture from 234.75 s, silent at 235.2 s."
+  }
+ ],
+ "sfx": [
+  {
+   "at_s": 9.252,
+   "sound": "Soft UI click: short muted tap, 60 ms, no tonal beep",
+   "level_db": -20,
+   "note": "As the cursor presses 'Open your draft in Sherpa'."
+  }
+ ],
+ "duration_s": 13.488,
+ "start_s_abs": 220.568,
+ "end_s_abs": 234.056
+}

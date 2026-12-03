@@ -1,200 +1,148 @@
 {
  "scene": 6,
- "name": "Bridge: one kind of ending, ten in the hits, three up close",
+ "name": "Step 4: Start the next episode on the answer",
  "transition_in": {
-  "type": "match-cut",
+  "type": "push-left",
   "duration_s": 0.4,
-  "note": "The shrinking frame from scene 5 becomes a thumbnail (bubble still visible) that lands in tile 2 of the grid."
+  "note": "Step-card entrance; the black frame is carried off left with its text."
  },
  "shots": [
   {
    "start_s": 0.0,
-   "end_s": 3.71,
-   "visual": "The 5 by 2 grid (template) on charcoal, dim state. The thumbnail from scene 5 flies into tile 2 and cross-fades into its icon (speech bubble with '?' beside an empty reply bubble); tile 2 lights.",
-   "layout": "Grid centred at y 300-772. Text centred above the grid at y 150.",
-   "motion": "Thumbnail flies into tile 2 over 0.4 s at scene start (ease-in-out) and cross-fades into the icon; the other tiles fade up dim around it, 0.04 s stagger. Text fades up at its in-time. Tile 2 goes lit on 'the unanswered question' (≈90.7 s).",
+   "end_s": 4.046,
+   "visual": "Step card (template), step 4: numeral '4', icon of a play triangle with a small tick, name 'Start the next episode on the answer'.",
+   "layout": "Step card template (name wraps to two lines at 96px), tracker top-right.",
+   "motion": "Template entrance landing on 'Step four' (84.35 s). The icon's tick draws on over 0.3 s on 'on the answer' (≈87.15 s).",
    "on_screen_text": [
     {
-     "text": "2 · The unanswered question",
-     "in_s": 0.57,
-     "out_s": 3.71,
-     "style": "H2 Bebas Neue 72px, paper colour, '2' in accent"
+     "text": "4 · Start the next episode on the answer",
+     "in_s": 0.246,
+     "out_s": 4.046,
+     "style": "Step name: Bebas Neue 96px (two lines), charcoal on paper, with the numeral '4' as a 280px accent glyph"
+    },
+    {
+     "text": "STEP 4/4",
+     "in_s": 0.246,
+     "out_s": 4.046,
+     "style": "Step tracker: Inter SemiBold 32px, warm grey, top-right"
     }
    ]
   },
   {
-   "start_s": 3.71,
-   "end_s": 6.08,
-   "visual": "Same grid, all ten tiles now showing their names under their icons; tile 2 settles to done state (accent outline and tick).",
-   "layout": "Grid centred at y 300-772, names on each tile's lower edge. No other text.",
-   "motion": "Hard cut. Name labels flip on in reading order from 'Ten kinds' (92.15 s), 0.05 s stagger. Grid drifts 1.0 to 1.03x.",
+   "start_s": 4.046,
+   "end_s": 8.616,
+   "visual": "A new script page turns over onto the frame with the episode label at its head, then the quote card (template) for Landon's reply lands on it.",
+   "layout": "Quote card centred at y 120-840. The attribution sits at the head of the page (y 180) as the page label, then stays above the quote once the quote appears. Tracker top-right.",
+   "motion": "Page-turn (0.35 s, right-to-left curl) on 'Episode two opens' (88.2 s); attribution fades in at its in-time. Quote snaps on all at once on the first quoted word 'Miss' (≈89.4 s).",
    "on_screen_text": [
     {
-     "text": "1 · The sudden twist",
-     "in_s": 3.96,
-     "out_s": 6.08,
-     "style": "Tile name: Bebas Neue 36px, paper colour"
+     "text": "SIGNED & BOUND · EPISODE 2",
+     "in_s": 4.266,
+     "out_s": 8.616,
+     "style": "Quote attribution: Inter SemiBold small caps 26px, accent"
     },
     {
-     "text": "2 · The unanswered question",
-     "in_s": 3.96,
-     "out_s": 6.08,
-     "style": "Tile name: Bebas Neue 36px, paper colour"
+     "text": "\"Miss Ellington, are you kidding me?\"",
+     "in_s": 5.606,
+     "out_s": 8.616,
+     "style": "Quote card: Courier Prime 56px charcoal on paper"
     },
     {
-     "text": "3 · Half a secret",
-     "in_s": 3.96,
-     "out_s": 6.08,
-     "style": "Tile name: Bebas Neue 36px, paper colour"
-    },
-    {
-     "text": "4 · Life or death",
-     "in_s": 3.96,
-     "out_s": 6.08,
-     "style": "Tile name: Bebas Neue 36px, paper colour"
-    },
-    {
-     "text": "5 · The emotional ending",
-     "in_s": 3.96,
-     "out_s": 6.08,
-     "style": "Tile name: Bebas Neue 36px, paper colour"
-    },
-    {
-     "text": "6 · The teased reveal",
-     "in_s": 3.96,
-     "out_s": 6.08,
-     "style": "Tile name: Bebas Neue 36px, paper colour"
-    },
-    {
-     "text": "7 · One problem solved, a new one opens",
-     "in_s": 3.96,
-     "out_s": 6.08,
-     "style": "Tile name: Bebas Neue 30px (two lines), paper colour"
-    },
-    {
-     "text": "8 · The dilemma",
-     "in_s": 3.96,
-     "out_s": 6.08,
-     "style": "Tile name: Bebas Neue 36px, paper colour"
-    },
-    {
-     "text": "9 · The refusal",
-     "in_s": 3.96,
-     "out_s": 6.08,
-     "style": "Tile name: Bebas Neue 36px, paper colour"
-    },
-    {
-     "text": "10 · The hidden card",
-     "in_s": 3.96,
-     "out_s": 6.08,
-     "style": "Tile name: Bebas Neue 36px, paper colour"
+     "text": "STEP 4/4",
+     "in_s": 4.046,
+     "out_s": 8.616,
+     "style": "Step tracker: Inter SemiBold 32px, warm grey, top-right"
     }
    ]
   },
   {
-   "start_s": 6.08,
-   "end_s": 9.016,
-   "visual": "Same grid with names. Tiles 3, 8 and 9 lift forward in the accent colour; the other seven dim to 35% (names still legible).",
-   "layout": "Grid centred at y 300-772; lifted tiles scaled 1.12x in place.",
-   "motion": "Hard cut to a slight push (1.03 to 1.06x). On 'three up close' (≈96.8 s) tiles 3, 8, 9 go lit and scale to 1.12x with a 0.1 s stagger; the others dim over 0.3 s. In the last 0.3 s the camera starts zooming into tile 3 (carried into scene 7).",
+   "start_s": 8.616,
+   "end_s": 12.006,
+   "visual": "The Episode 2 page shrinks to the upper half, its quote now shown as grey text-bars with an accent tick beside them (the payoff). Below it, a fresh empty line opens and an outlined accent question-mark bubble appears on it (the new question).",
+   "layout": "Page thumbnail 760x300 centred at y 120-420 with the tick at its right edge. Question bubble 220x160 centred at y 470-630. Text centred at y 760. Tracker top-right.",
+   "motion": "Page scales down and up over 0.4 s from shot start (its text-bars stay visible, so the card is never blank). Text fades up at its in-time. Tick stamps on 'Pay off' (≈92.05-92.45 s), scale 1.3 to 1.0, 0.15 s. Bubble pops on 'open a new one' (≈94.85 s), scale 0.6 to 1.0, 0.2 s.",
    "on_screen_text": [
     {
-     "text": "1 · The sudden twist",
-     "in_s": 6.08,
-     "out_s": 9.02,
-     "style": "Tile name: Bebas Neue 36px, paper colour (dimmed from 96.8 s)"
+     "text": "Pay off, then open a new question",
+     "in_s": 8.806,
+     "out_s": 12.006,
+     "style": "H2 Bebas Neue 72px, charcoal on paper, 'new question' in accent"
     },
     {
-     "text": "2 · The unanswered question",
-     "in_s": 6.08,
-     "out_s": 9.02,
-     "style": "Tile name: Bebas Neue 36px, paper colour (dimmed from 96.8 s)"
-    },
+     "text": "STEP 4/4",
+     "in_s": 8.616,
+     "out_s": 12.006,
+     "style": "Step tracker: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 12.006,
+   "end_s": 14.57,
+   "visual": "Close on the new question-mark bubble, over a faint cut-out of the uncle figure from the hall (same asset) looking sideways. The four margin tick boxes from scene 3 appear small at the left, all four ticked.",
+   "layout": "Bubble 420x300 centred at y 260-560. Uncle figure faint (30% opacity) in the right third, lower half. Four 40px ticked boxes stacked at x 120, y 300-600. Tracker top-right.",
+   "motion": "Hard cut. Bubble fills accent on 'why he'd agree' (≈98.7 s) and pulses 1.0 to 1.1 to 1.0x once. The four boxes tick on in turn from shot start, 0.1 s stagger. Slow push 1.0 to 1.05x.",
+   "on_screen_text": [
     {
-     "text": "3 · Half a secret",
-     "in_s": 6.08,
-     "out_s": 9.02,
-     "style": "Tile name: Bebas Neue 36px, paper colour on accent from 96.8 s"
-    },
-    {
-     "text": "4 · Life or death",
-     "in_s": 6.08,
-     "out_s": 9.02,
-     "style": "Tile name: Bebas Neue 36px, paper colour (dimmed from 96.8 s)"
-    },
-    {
-     "text": "5 · The emotional ending",
-     "in_s": 6.08,
-     "out_s": 9.02,
-     "style": "Tile name: Bebas Neue 36px, paper colour (dimmed from 96.8 s)"
-    },
-    {
-     "text": "6 · The teased reveal",
-     "in_s": 6.08,
-     "out_s": 9.02,
-     "style": "Tile name: Bebas Neue 36px, paper colour (dimmed from 96.8 s)"
-    },
-    {
-     "text": "7 · One problem solved, a new one opens",
-     "in_s": 6.08,
-     "out_s": 9.02,
-     "style": "Tile name: Bebas Neue 30px (two lines), paper colour (dimmed from 96.8 s)"
-    },
-    {
-     "text": "8 · The dilemma",
-     "in_s": 6.08,
-     "out_s": 9.02,
-     "style": "Tile name: Bebas Neue 36px, paper colour on accent from 96.8 s"
-    },
-    {
-     "text": "9 · The refusal",
-     "in_s": 6.08,
-     "out_s": 9.02,
-     "style": "Tile name: Bebas Neue 36px, paper colour on accent from 96.8 s"
-    },
-    {
-     "text": "10 · The hidden card",
-     "in_s": 6.08,
-     "out_s": 9.02,
-     "style": "Tile name: Bebas Neue 36px, paper colour (dimmed from 96.8 s)"
+     "text": "STEP 4/4",
+     "in_s": 12.006,
+     "out_s": 14.566,
+     "style": "Step tracker: Inter SemiBold 32px, warm grey, top-right"
     }
    ]
   }
  ],
  "vo": [
   {
-   "line": "That's one kind of ending: the unanswered question.",
+   "line": "Step four. Start the next episode on the answer.",
    "start_s": 0.25,
-   "end_s": 3.706
+   "end_s": 3.898
   },
   {
-   "line": "Ten kinds keep turning up in our biggest hits.",
-   "start_s": 3.956,
-   "end_s": 6.644
+   "line": "Episode two opens: \"Miss Ellington, are you kidding me?\"",
+   "start_s": 4.148,
+   "end_s": 8.516
   },
   {
-   "line": "Here are three up close.",
-   "start_s": 6.894,
-   "end_s": 8.766
+   "line": "Pay off the question first, then open a new one.",
+   "start_s": 8.766,
+   "end_s": 11.958
+  },
+  {
+   "line": "Now you want to know why he'd agree.",
+   "start_s": 12.208,
+   "end_s": 14.32
   }
  ],
  "bgm": [
   {
-   "at_s": 0.0,
+   "at_s": -0.004,
    "action": "continue",
    "level_db": -24,
    "note": "Steady pulse bed."
+  },
+  {
+   "at_s": 5.486,
+   "action": "duck",
+   "level_db": -60,
+   "note": "Fully ducked under Landon's quoted reply (0.1 s fade)."
+  },
+  {
+   "at_s": 8.566,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Back up as the quote ends (0.25 s fade)."
   }
  ],
  "sfx": [
   {
-   "at_s": 0.15,
-   "sound": "Soft paper-slide whoosh, dry, 400 ms (same file as the scene 2 grid)",
-   "level_db": -20,
-   "note": "As the grid reassembles around the incoming thumbnail."
+   "at_s": -0.004,
+   "sound": "STEP-CARD ENTRANCE: soft paper slide, dry, 300 ms (same file)",
+   "level_db": -18,
+   "note": "Step 4 card entrance."
   }
  ],
- "duration_s": 9.016,
- "start_s_abs": 87.65,
- "end_s_abs": 96.666
+ "duration_s": 14.57,
+ "start_s_abs": 84.884,
+ "end_s_abs": 99.454
 }

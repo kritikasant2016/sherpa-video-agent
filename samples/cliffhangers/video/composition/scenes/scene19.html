@@ -1,0 +1,129 @@
+<template>
+  <!-- Scene 19 · Recap: the four steps and all ten endings (local 0–10.014 s; clip holds to 10.414 under scene 20's push,
+       which carries the recap screen off with its text). Adapted from v2 scene 12, now with the named 5x2 grid.
+       Beats from silencedetect on vo lines s19_l01..l02: "Name the question" 0.39, "let something change" 1.68,
+       "cut before anyone answers" 3.03, "start the next episode" 4.79, "the ten" 8.45, "rotate" 9.0. -->
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #s19-stage { position: absolute; inset: 0; background: var(--charcoal); }
+    #s19-stage .shot { position: absolute; inset: 0; opacity: 0; }
+    #s19-edge { position: absolute; left: 0; top: 0; width: 6px; height: 1080px; background: var(--accent); z-index: 5; }
+
+    #s19-content { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 960px 400px; z-index: 2; }
+
+    /* step row: four 400x170 paper cards, 32px gutters, y 60-230 */
+    #s19-content .step { position: absolute; top: 60px; width: 400px; height: 170px; border-radius: 14px; background: var(--paper); }
+    #s19-content .step .ring { position: absolute; inset: 0; border-radius: 14px; border: 5px solid var(--accent); opacity: 0; }
+    #s19-content .step .sic { position: absolute; left: 22px; top: 53px; width: 64px; height: 64px; color: var(--charcoal); stroke-width: 7; }
+    #s19-content .step .name { position: absolute; left: 104px; right: 18px; top: 0; bottom: 0; display: flex; align-items: center;
+      font-family: var(--display); font-size: 44px; line-height: 1; color: var(--charcoal); }
+    #s19-content .step .name.small { font-size: 40px; }
+
+    /* grid: ten 300x170 tiles, 28px gutters, y 300-668, icon and name, dim until lit */
+    #s19-content .cell { position: absolute; width: 300px; height: 170px; }
+    #s19-content .tile { position: absolute; inset: 0; border-radius: 10px; background: #2B2624; }
+    #s19-content .tring { position: absolute; inset: 0; border-radius: 10px; border: 3px solid var(--accent); opacity: 0; }
+    #s19-content .ic { position: absolute; left: 16px; top: 14px; width: 64px; height: 64px; color: var(--stone); opacity: .5; stroke-width: 7; }
+    #s19-content .tname { position: absolute; left: 16px; right: 16px; bottom: 14px; font-family: var(--display); font-size: 32px; line-height: 1;
+      color: var(--paper); opacity: .6; }
+    #s19-content .tname.small { font-size: 28px; }
+    #s19-hl { position: absolute; left: 154px; top: 300px; width: 300px; height: 170px; border-radius: 10px; border: 7px solid var(--accent);
+      background: rgba(232,71,43,.22); opacity: 0; z-index: 3; }
+
+    #s19-line-wrap { position: absolute; left: 0; right: 0; top: 790px; height: 0; display: flex; justify-content: center; align-items: center; z-index: 3; }
+    #s19-line { white-space: nowrap; }
+  </style>
+
+  <div id="root" data-composition-id="s19" data-width="1920" data-height="1080">
+    <div id="s19-stage">
+
+      <!-- shot grounds (hard cuts; the recap screen persists above them) -->
+      <div id="s19-shot1" class="shot sk-charcoal sk-grain"></div>
+      <div id="s19-shot2" class="shot sk-charcoal sk-grain"></div>
+      <div id="s19-shot3" class="shot sk-charcoal sk-grain"></div>
+
+      <div id="s19-content">
+        <!-- step cards -->
+        <div id="s19-s1" class="step" style="left:112px"><div id="s19-sr1" class="ring"></div>
+          <svg class="sk-icon sic" viewBox="0 0 100 100"><path d="M58 12 L76 30 L38 68 L18 74 L24 54 Z"/><path d="M52 18 L70 36"/><path d="M62 62 Q64 52 74 52 Q84 53 83 62 Q82 68 75 71 V77"/><path d="M75 88 V89"/></svg>
+          <div class="name"><span><span class="sk-accent">1</span> Name the question</span></div></div>
+        <div id="s19-s2" class="step" style="left:544px"><div id="s19-sr2" class="ring"></div>
+          <svg class="sk-icon sic" viewBox="0 0 100 100"><path d="M18 42 Q50 10 82 42"/><path d="M84 24 L82 42 L64 40"/><path d="M82 60 Q50 92 18 60"/><path d="M16 78 L18 60 L36 62"/></svg>
+          <div class="name"><span><span class="sk-accent">2</span> Let something change</span></div></div>
+        <div id="s19-s3" class="step" style="left:976px"><div id="s19-sr3" class="ring"></div>
+          <svg class="sk-icon sic" viewBox="0 0 100 100"><circle cx="22" cy="30" r="11"/><circle cx="22" cy="70" r="11"/><path d="M31 37 L88 72"/><path d="M31 63 L88 28"/></svg>
+          <div class="name small"><span><span class="sk-accent">3</span> Cut before anyone answers</span></div></div>
+        <div id="s19-s4" class="step" style="left:1408px"><div id="s19-sr4" class="ring"></div>
+          <svg class="sk-icon sic" viewBox="0 0 100 100"><path d="M20 16 L66 46 L20 76 Z"/><path d="M58 76 L70 88 L92 62"/></svg>
+          <div class="name small"><span><span class="sk-accent">4</span> Start the next episode on the answer</span></div></div>
+
+        <!-- grid tiles: icon + number + name -->
+        <div id="s19-c1" class="cell" style="left:154px;top:300px"><div class="tile"></div><div class="tring"></div><svg class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#flip-box"/></svg><div class="tname">1 The sudden twist</div></div>
+        <div id="s19-c2" class="cell" style="left:482px;top:300px"><div class="tile"></div><div class="tring"></div><svg class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#question-bubble"/></svg><div class="tname">2 The unanswered question</div></div>
+        <div id="s19-c3" class="cell" style="left:810px;top:300px"><div class="tile"></div><div class="tring"></div><svg class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#torn-page"/></svg><div class="tname">3 Half a secret</div></div>
+        <div id="s19-c4" class="cell" style="left:1138px;top:300px"><div class="tile"></div><div class="tring"></div><svg class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#heartbeat"/></svg><div class="tname">4 Life or death</div></div>
+        <div id="s19-c5" class="cell" style="left:1466px;top:300px"><div class="tile"></div><div class="tring"></div><svg class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#meter"/></svg><div class="tname">5 The emotional ending</div></div>
+        <div id="s19-c6" class="cell" style="left:154px;top:498px"><div class="tile"></div><div class="tring"></div><svg class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#curtain"/></svg><div class="tname">6 The teased reveal</div></div>
+        <div id="s19-c7" class="cell" style="left:482px;top:498px"><div class="tile"></div><div class="tring"></div><svg class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#tick-open-box"/></svg><div class="tname small">7 One problem solved, a new one opens</div></div>
+        <div id="s19-c8" class="cell" style="left:810px;top:498px"><div class="tile"></div><div class="tring"></div><svg class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#fork"/></svg><div class="tname">8 The dilemma</div></div>
+        <div id="s19-c9" class="cell" style="left:1138px;top:498px"><div class="tile"></div><div class="tring"></div><svg class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#hand-stop"/></svg><div class="tname">9 The refusal</div></div>
+        <div id="s19-c10" class="cell" style="left:1466px;top:498px"><div class="tile"></div><div class="tring"></div><svg class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#card-down"/></svg><div class="tname">10 The hidden card</div></div>
+        <div id="s19-hl"></div>
+      </div>
+
+      <div id="s19-line-wrap"><div id="s19-line" class="sk-h2"><span class="sk-accent">Rotate</span> types</div></div>
+
+    </div>
+    <div id="s19-edge"></div>
+  </div>
+
+  <script>
+    (function () {
+      const $ = (id) => document.getElementById(id);
+      const tl = gsap.timeline({ paused: true });
+      const css = getComputedStyle(document.documentElement);
+      const pick = (v, d) => ((css.getPropertyValue(v) || "").trim() || d);
+      const PAPER = pick("--paper", "#F2EBDD"), STONE = pick("--stone", "#8C8279");
+      const S2 = 3.026, S3 = 7.096, DUR = 10.014, END = DUR + 0.4; // holds under scene 20's push, text still on
+
+      // wipe left to right with a 6px accent leading edge
+      SK.transitionIn(tl, $("s19-stage"), "wipe", 0.4);
+      tl.fromTo($("s19-edge"), { x: -6 }, { x: 1926, duration: 0.4, ease: "power2.inOut" }, 0);
+
+      SK.shotWindow(tl, $("s19-shot1"), 0, S2);
+      SK.shotWindow(tl, $("s19-shot2"), S2, S3);
+      SK.shotWindow(tl, $("s19-shot3"), S3, END);
+
+      // ---- assemble: step cards and tiles (with their text) slide up 40px and fade in, 0.04 s stagger
+      const steps = [1, 2, 3, 4].map((j) => $("s19-s" + j));
+      const ids = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+      const cells = ids.map((i) => $("s19-c" + i));
+      tl.fromTo(steps.concat(cells), { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.3, ease: "expo.out", stagger: 0.04 }, 0.096);
+
+      // ---- step cards light as they are named: accent outline, scale 1.06 then settle; all hold lit
+      [0.45, 1.75, 3.05, 4.85].forEach((t, j) => {
+        const s = $("s19-s" + (j + 1));
+        tl.fromTo($("s19-sr" + (j + 1)), { opacity: 0 }, { opacity: 1, duration: 0.15, ease: "power2.out" }, t);
+        tl.fromTo(s, { scale: 1 }, { scale: 1.06, duration: 0.15, ease: "power3.out", immediateRender: false }, t);
+        tl.fromTo(s, { scale: 1.06 }, { scale: 1, duration: 0.25, ease: "power2.inOut", immediateRender: false }, t + 0.3);
+      });
+
+      // ---- shot 2: slow push 1.0 -> 1.04 (hard cut back to 1.0 at shot 3)
+      tl.set($("s19-content"), { scale: 1 }, 0);
+      tl.fromTo($("s19-content"), { scale: 1 }, { scale: 1.04, duration: S3 - S2, ease: "none", immediateRender: false }, S2);
+      tl.set($("s19-content"), { scale: 1 }, S3);
+
+      // ---- shot 3: line in; all ten tiles light on "the ten"; on "rotate" the accent highlight steps one tile along
+      SK.blurIn(tl, $("s19-line"), 7.286, 0.25);
+      const q = (sel) => cells.map((c) => c.querySelector(sel));
+      tl.fromTo(q(".tring"), { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power3.out" }, 8.45);
+      tl.fromTo(q(".ic"), { color: STONE, opacity: 0.5 }, { color: PAPER, opacity: 1, duration: 0.2, ease: "power3.out", immediateRender: false }, 8.45);
+      tl.fromTo(q(".tname"), { opacity: 0.6 }, { opacity: 1, duration: 0.2, ease: "power3.out", immediateRender: false }, 8.45);
+      tl.fromTo(cells, { scale: 1 }, { scale: 1.05, duration: 0.15, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, 8.45);
+      tl.fromTo($("s19-hl"), { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power2.out" }, 8.45);
+      tl.fromTo($("s19-hl"), { x: 0 }, { x: 328, duration: 0.3, ease: "power2.inOut" }, 9.0);
+
+      window.__timelines["s19"] = tl;
+    })();
+  </script>
+</template>

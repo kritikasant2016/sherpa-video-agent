@@ -88,7 +88,9 @@ def main():
         rows.append(f"| {ps['scene']} | {ps['start_s']:.2f} | {a_['start_s']:.2f} | {ps['duration_s']:.2f} | "
                     f"{a_['duration_s']:.2f} | {a_['duration_s'] - ps['duration_s']:+.2f} |")
     (vd / "timing_changes.md").write_text("\n".join(rows) + "\n", encoding="utf-8")
-    lo, hi = p["target_seconds"]
+    lp = d / "length_plan.json"  # the run's own length decision (D49), else the 3-4 min default
+    lo, hi = json.loads(lp.read_text(encoding="utf-8-sig"))["target_seconds"] if lp.exists() else p["target_seconds"]
+    hi += p.get("end_hold_s", 0)
     flag = "" if lo <= t <= hi else f"  !! outside {lo}-{hi} s: adjust --rate and re-run tts.py"
     print(f"actual {t:.2f} s vs planned {planned['total_s']:.2f} s; VO track {track:.2f} s{flag}")
 

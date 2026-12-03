@@ -1,0 +1,194 @@
+<template>
+  <!-- Scene 13 · Call to action: try it on your next episode in Sherpa (local 0–13.488 s). Last scene: fades to black over the final 0.6 s.
+       Adapted from v1 scene 16. Beats from the pauses in vo lines s13_l01..l03 (silencedetect): "next episode" 1.30, "question" 3.27,
+       "find the line" 3.91, "where the answer lands" 4.6, "cut" 6.12, "before it" 6.87; click SFX 9.252 ("Sherpa"). -->
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #s13-stage { position: absolute; inset: 0; background: var(--charcoal); }
+    #s13-stage .shot { position: absolute; inset: 0; opacity: 0; }
+
+    /* shot 1: text card at 46% height */
+    #s13-cta-wrap { position: absolute; left: 0; right: 0; top: 497px; height: 0; display: flex; justify-content: center; align-items: center; }
+    #s13-cta { font-size: 120px; line-height: 1; text-align: center; white-space: nowrap; }
+    #s13-ne { position: relative; display: inline-block; }
+    #s13-uline { position: absolute; left: 0; right: 0; top: calc(100% + 30px); height: 8px; background: var(--accent); transform-origin: 0% 50%; }
+
+    /* shot 2: writer at a laptop, over the shoulder */
+    #s13-screen { position: absolute; left: 672px; top: 142px; width: 1096px; height: 626px; overflow: hidden; background: var(--paper); }
+    #s13-page { position: absolute; left: 0; top: 0; width: 1096px; height: 900px; }
+    #s13-page .ln { position: absolute; height: 14px; border-radius: 7px; background: #B5ABA0; }
+    #s13-hl { position: absolute; left: 130px; top: 494px; width: 700px; height: 30px; border-radius: 4px; background: var(--accent);
+      opacity: .5; transform-origin: 0% 50%; }
+    #s13-marker { position: absolute; left: 34px; top: 235px; width: 76px; height: 76px; }
+    #s13-writer { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+
+    /* shot 3: page x 360-1560, y 240-900; cut at y 615; highlighted line at y 640 */
+    #s13-band { position: absolute; left: 0; right: 0; top: 0; height: 230px; background: var(--charcoal); z-index: 3;
+      display: flex; justify-content: center; align-items: center; }
+    #s13-close { font-size: 80px; text-align: center; white-space: nowrap; }
+    #s13-upper { position: absolute; left: 360px; top: 240px; width: 1200px; height: 375px; background: var(--paper); border-radius: 6px 6px 0 0; z-index: 2; }
+    #s13-lower { position: absolute; left: 360px; top: 615px; width: 1200px; height: 285px; background: var(--paper); border-radius: 0 0 6px 6px; z-index: 2; }
+    #s13-upper .ln, #s13-lower .ln { position: absolute; height: 14px; border-radius: 7px; background: #B5ABA0; }
+    #s13-hl3 { position: absolute; left: 90px; top: 18px; width: 760px; height: 30px; border-radius: 4px; background: var(--accent); opacity: .5; }
+    #s13-gap { position: absolute; left: 360px; top: 613px; width: 1200px; height: 4px; background: var(--charcoal); transform-origin: 0% 50%; z-index: 2; }
+    #s13-scissors { position: absolute; left: 102px; top: 535px; width: 260px; height: 160px; overflow: visible; z-index: 4; }
+
+    /* shot 4: two flat UI-style buttons on paper, 760x128, centred at y 470 */
+    .s13-btn { position: absolute; top: 406px; width: 760px; height: 128px; border-radius: 64px; display: flex; align-items: center; justify-content: center;
+      font-family: var(--body); font-weight: 600; font-size: 46px; box-shadow: 0 12px 24px rgba(30,27,26,.18); z-index: 2; }
+    #s13-btn1 { left: 160px; background: var(--accent); color: var(--paper); }
+    #s13-btn2 { left: 1000px; background: var(--paper); color: var(--charcoal); border: 4px solid var(--accent); }
+    #s13-cursor { position: absolute; left: 1400px; top: 820px; width: 52px; height: 76px; overflow: visible; z-index: 3; }
+  </style>
+
+  <div id="root" data-composition-id="s13" data-width="1920" data-height="1080">
+    <div id="s13-stage">
+
+      <!-- SHOT 1 · 0.000–2.272 -->
+      <div id="s13-shot1" class="shot sk-charcoal sk-grain">
+        <div id="s13-cta-wrap"><div id="s13-cta" class="sk-h1">Try it on your <span id="s13-ne">next episode<span id="s13-uline"></span></span></div></div>
+      </div>
+
+      <!-- SHOT 2 · 2.272–5.112 -->
+      <div id="s13-shot2" class="shot sk-charcoal sk-grain">
+        <svg style="position:absolute;left:0;top:0;width:1920px;height:1080px" viewBox="0 0 1920 1080">
+          <rect x="0" y="860" width="1920" height="220" fill="#8C8279" opacity=".55"/>
+          <rect x="640" y="110" width="1160" height="690" rx="22" fill="#2B2624"/>
+          <path d="M600 800 H1840 L1800 848 H640 Z" fill="#3A3431"/>
+        </svg>
+        <div id="s13-screen">
+          <div id="s13-page">
+            <div id="s13-hl"></div>
+            <div class="ln" style="left:160px;top:40px;width:860px"></div>
+            <div class="ln" style="left:160px;top:86px;width:780px"></div>
+            <div class="ln" style="left:470px;top:132px;width:170px"></div>
+            <div class="ln" style="left:300px;top:178px;width:560px"></div>
+            <div class="ln" style="left:300px;top:224px;width:480px"></div>
+            <div class="ln" style="left:160px;top:270px;width:880px"></div>
+            <div class="ln" style="left:160px;top:316px;width:620px"></div>
+            <div class="ln" style="left:470px;top:362px;width:150px"></div>
+            <div class="ln" style="left:300px;top:408px;width:590px"></div>
+            <div class="ln" style="left:300px;top:454px;width:520px"></div>
+            <div class="ln" style="left:160px;top:502px;width:640px"></div>
+            <div class="ln" style="left:160px;top:546px;width:820px"></div>
+            <div class="ln" style="left:470px;top:592px;width:180px"></div>
+            <div class="ln" style="left:300px;top:638px;width:540px"></div>
+            <div class="ln" style="left:300px;top:684px;width:600px"></div>
+            <div class="ln" style="left:160px;top:730px;width:840px"></div>
+            <div class="ln" style="left:160px;top:776px;width:700px"></div>
+            <div class="ln" style="left:470px;top:822px;width:160px"></div>
+            <svg id="s13-marker" viewBox="-38 -38 76 76">
+              <circle r="36" fill="#E8472B"/>
+              <path d="M-11 -9 Q-11 -22 0 -22 Q12 -22 12 -10 Q12 -2 0 3 V9" fill="none" stroke="#F2EBDD" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="0" cy="20" r="4.5" fill="#F2EBDD"/>
+            </svg>
+          </div>
+        </div>
+        <!-- writer: generic, faceless, gender-neutral silhouette; head and shoulder in the left foreground -->
+        <svg id="s13-writer" viewBox="0 0 1920 1080">
+          <path d="M-160 1080 Q-120 790 360 780 Q760 774 880 1080 Z" fill="#4F6D8A"/>
+          <rect x="330" y="690" width="110" height="120" rx="40" fill="#4F6D8A"/>
+          <circle cx="400" cy="590" r="150" fill="#4F6D8A"/>
+          <path d="M262 540 Q300 420 420 432 Q530 444 548 560 Q470 500 380 506 Q300 512 262 540 Z" fill="#1E1B1A" opacity=".55"/>
+        </svg>
+      </div>
+
+      <!-- SHOT 3 · 5.112–7.822 -->
+      <div id="s13-shot3" class="shot sk-charcoal sk-grain">
+        <div id="s13-lower">
+          <div id="s13-hl3"></div>
+          <div class="ln" style="left:110px;top:26px;width:700px"></div>
+          <div class="ln" style="left:110px;top:74px;width:860px"></div>
+          <div class="ln" style="left:480px;top:122px;width:170px"></div>
+          <div class="ln" style="left:280px;top:170px;width:600px"></div>
+          <div class="ln" style="left:280px;top:218px;width:520px"></div>
+        </div>
+        <div id="s13-upper">
+          <div class="ln" style="left:110px;top:40px;width:880px"></div>
+          <div class="ln" style="left:480px;top:88px;width:180px"></div>
+          <div class="ln" style="left:280px;top:136px;width:600px"></div>
+          <div class="ln" style="left:280px;top:184px;width:540px"></div>
+          <div class="ln" style="left:110px;top:232px;width:920px"></div>
+          <div class="ln" style="left:480px;top:280px;width:160px"></div>
+          <div id="s13-last" class="ln" style="left:280px;top:328px;width:620px"></div>
+        </div>
+        <div id="s13-gap"></div>
+        <svg id="s13-scissors" viewBox="0 0 260 160">
+          <g id="s13-bladeA">
+            <path d="M120 80 L258 75 L246 86 Z" fill="#8C8279"/>
+            <path d="M120 80 L82 58" stroke="#E8472B" stroke-width="12" stroke-linecap="round"/>
+            <circle cx="62" cy="46" r="26" fill="none" stroke="#E8472B" stroke-width="12"/>
+          </g>
+          <g id="s13-bladeB">
+            <path d="M120 80 L258 85 L246 74 Z" fill="#6E655D"/>
+            <path d="M120 80 L82 102" stroke="#E8472B" stroke-width="12" stroke-linecap="round"/>
+            <circle cx="62" cy="114" r="26" fill="none" stroke="#E8472B" stroke-width="12"/>
+          </g>
+          <circle cx="120" cy="80" r="6" fill="#1E1B1A"/>
+        </svg>
+        <div id="s13-band"><div id="s13-close" class="sk-h2">Find the question. <span class="sk-accent">Cut</span> just before the answer.</div></div>
+      </div>
+
+      <!-- SHOT 4 · 7.822–13.488 -->
+      <div id="s13-shot4" class="shot sk-paper sk-grain">
+        <div id="s13-btn1" class="s13-btn">Open your draft in Sherpa</div>
+        <div id="s13-btn2" class="s13-btn">Pick an ending type</div>
+        <svg id="s13-cursor" viewBox="0 0 52 76">
+          <path d="M3 3 L3 60 L17 47 L27 71 L37 67 L27 43 L46 43 Z" fill="#1E1B1A" stroke="#F2EBDD" stroke-width="4" stroke-linejoin="round"/>
+        </svg>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const $ = (id) => document.getElementById(id);
+      const tl = gsap.timeline({ paused: true });
+      const css = getComputedStyle(document.documentElement);
+      const pick = (v, d) => ((css.getPropertyValue(v) || "").trim() || d);
+      const ACCENT = pick("--accent", "#E8472B"), GREY = "#B5ABA0";
+      const END = 13.488;
+
+      SK.transitionIn(tl, $("s13-stage"), "push-left", 0.4);
+
+      SK.shotWindow(tl, $("s13-shot1"), 0, 2.272);
+      SK.shotWindow(tl, $("s13-shot2"), 2.272, 5.112);
+      SK.shotWindow(tl, $("s13-shot3"), 5.112, 7.822);
+      SK.shotWindow(tl, $("s13-shot4"), 7.822, END);
+
+      // ---- shot 1: line slides up 40px and fades in (0.3 s); underline draws under "next episode"
+      tl.fromTo($("s13-cta"), { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 0.202);
+      SK.fadeOut(tl, $("s13-cta"), 2.272 - 0.18 - 1 / 30, 0.18);
+      tl.fromTo($("s13-uline"), { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power2.inOut" }, 1.30);
+
+      // ---- shot 2: question marker pops, page scrolls 3 lines, highlighter sweeps the answer line
+      tl.fromTo($("s13-marker"), { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(1.6)" }, 3.27);
+      tl.fromTo($("s13-page"), { y: 0 }, { y: -138, duration: 0.6, ease: "power2.inOut" }, 3.91);
+      tl.fromTo($("s13-hl"), { scaleX: 0 }, { scaleX: 1, duration: 0.45, ease: "power1.inOut" }, 4.6);
+
+      // ---- shot 3: line in; scissors cross the page along y 615 and snip on "cut"; the answer and everything
+      //      below it drop 300px and fade (still carrying their text-bars); the new last line pulses accent on "before it"
+      SK.textWindow(tl, $("s13-close"), 5.202, 7.822);
+      tl.fromTo($("s13-scissors"), { x: -500, opacity: 1 }, { x: 1200, duration: 0.82, ease: "none" }, 5.3);
+      tl.fromTo($("s13-bladeA"), { rotation: -14, svgOrigin: "120 80" }, { rotation: 0, svgOrigin: "120 80", duration: 0.1, ease: "power1.inOut", yoyo: true, repeat: 7 }, 5.3);
+      tl.fromTo($("s13-bladeB"), { rotation: 14, svgOrigin: "120 80" }, { rotation: 0, svgOrigin: "120 80", duration: 0.1, ease: "power1.inOut", yoyo: true, repeat: 7 }, 5.3);
+      tl.fromTo($("s13-gap"), { scaleX: 0 }, { scaleX: 1, duration: 6.12 - 5.541, ease: "none" }, 5.541);
+      tl.fromTo($("s13-scissors"), { x: 1200, opacity: 1 }, { x: 1500, opacity: 0, duration: 0.3, ease: "power2.in", immediateRender: false }, 6.14);
+      tl.fromTo($("s13-lower"), { y: 0, opacity: 1 }, { y: 300, opacity: 0, duration: 0.5, ease: "power2.in" }, 6.12);
+      tl.fromTo($("s13-last"), { backgroundColor: GREY }, { backgroundColor: ACCENT, duration: 0.2, ease: "power2.out", yoyo: true, repeat: 1 }, 6.87);
+
+      // ---- shot 4: primary pops on "Open your draft"; cursor glides and presses on the click SFX; secondary pops at its in-time
+      tl.fromTo($("s13-btn1"), { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(1.7)" }, 7.922);
+      tl.fromTo($("s13-cursor"), { x: 0, y: 0 }, { x: -583, y: -315, duration: 0.65, ease: "power2.inOut" }, 8.5);
+      tl.fromTo($("s13-btn1"), { scale: 1, filter: "brightness(1)" }, { scale: 0.96, filter: "brightness(0.9)", duration: 0.075, ease: "power1.out", yoyo: true, repeat: 1, immediateRender: false }, 9.252);
+      tl.fromTo($("s13-cursor"), { scale: 1 }, { scale: 0.86, duration: 0.075, ease: "power1.out", yoyo: true, repeat: 1, immediateRender: false }, 9.252);
+      tl.fromTo($("s13-btn2"), { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(1.7)" }, 9.792);
+
+      // the video's final fade to black over the last 0.6 s (buttons and labels fade together)
+      SK.fadeToBlack(tl, $("s13-stage"), END - 0.6, 0.6);
+
+      window.__timelines["s13"] = tl;
+    })();
+  </script>
+</template>

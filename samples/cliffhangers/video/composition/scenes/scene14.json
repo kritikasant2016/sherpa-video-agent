@@ -1,0 +1,233 @@
+{
+ "scene": 14,
+ "name": "Ending 7 of 10: One problem solved, a new one opens (The Royal Accident)",
+ "transition_in": {
+  "type": "push-left",
+  "duration_s": 0.4,
+  "note": "Item-card entrance; the road frame is carried off left with its text."
+ },
+ "shots": [
+  {
+   "start_s": 0.0,
+   "end_s": 4.362,
+   "visual": "Item card (template): numeral '7', icon of a ticked box beside a larger box opening, name 'One problem solved, a new one opens'.",
+   "layout": "Item card template (name wraps to two lines at 96px), progress tag top-right.",
+   "motion": "Template entrance landing on 'Number seven' (226.25 s). The icon's tick draws on 'solved' (≈227.85 s); the larger box's lid opens on 'a new one opens' (≈228.25-229.85 s).",
+   "on_screen_text": [
+    {
+     "text": "7 · One problem solved, a new one opens",
+     "in_s": 0.252,
+     "out_s": 4.362,
+     "style": "Item name: Bebas Neue 96px (two lines), paper colour, with the numeral '7' as a 280px accent glyph"
+    },
+    {
+     "text": "7/10",
+     "in_s": 0.252,
+     "out_s": 4.362,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 4.362,
+   "end_s": 8.162,
+   "visual": "Diagram on paper: two boxes and an arrow. A small box closes and gets an accent tick; in the same motion, a bigger box beside it springs open, its lid flipping up.",
+   "layout": "Small box 220px at x 420-640, y 360-580; bigger box 360px at x 1080-1440, y 290-650; arrow between them at y 470. Text centred at y 800. Progress tag top-right.",
+   "motion": "Hard cut. Small box lid closes and tick stamps on 'closes one problem' (≈230.9-231.7 s). Arrow draws to the bigger box and its lid flips open on 'opens a bigger one' (≈232.5-233.7 s), 0.3 s after the tick. Text fades up at its in-time.",
+   "on_screen_text": [
+    {
+     "text": "In the same breath",
+     "in_s": 5.272,
+     "out_s": 8.162,
+     "style": "H2 Bebas Neue 80px, charcoal on paper, 'same breath' in accent"
+    },
+    {
+     "text": "7/10",
+     "in_s": 4.362,
+     "out_s": 8.162,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 8.162,
+   "end_s": 12.372,
+   "visual": "Show title card (template): show name and genre on charcoal, no cover art.",
+   "layout": "Title line centred at 46% height, accent rule beneath. Progress tag top-right.",
+   "motion": "Hard cut. Text fades up 0.25 s on 'The Royal Accident' (≈234.75 s); rule draws on 0.3 s after. Slow push 1.0 to 1.04x.",
+   "on_screen_text": [
+    {
+     "text": "THE ROYAL ACCIDENT · ROMANCE",
+     "in_s": 8.482,
+     "out_s": 12.372,
+     "style": "Show title card: Bebas Neue 140px, show name paper colour, '· ROMANCE' in accent"
+    },
+    {
+     "text": "7/10",
+     "in_s": 8.162,
+     "out_s": 12.372,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 12.372,
+   "end_s": 16.522,
+   "visual": "Flat illustration in a plain office: a lawyer in a dark suit slides a contract across a table to a young woman (Amelia). Above the table, the small box from the diagram returns, labelled, and gets an accent tick.",
+   "layout": "Table across the lower third; lawyer right, Amelia left, both seated, waist up. Labelled box 360x140 centred above the table at y 160-300. Progress tag top-right.",
+   "motion": "Hard cut. Contract slides across on 'is offered' (≈238.35-238.75 s), 0.5 s ease-out. Box label fades in on 'eighteen years' (≈239.15 s); tick stamps on 'financial support' (≈240.35-241.15 s), scale 1.3 to 1.0, 0.15 s.",
+   "on_screen_text": [
+    {
+     "text": "18 years of support",
+     "in_s": 13.802,
+     "out_s": 16.522,
+     "style": "Box label: Bebas Neue 56px, charcoal on paper"
+    },
+    {
+     "text": "7/10",
+     "in_s": 12.372,
+     "out_s": 16.522,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 16.522,
+   "end_s": 20.542,
+   "visual": "Same office, wider: beside the ticked '18 years of support' box, a bigger box labelled 'custody' rises from the contract and its lid springs open. Amelia leans back from the table.",
+   "layout": "Ticked box shifts left to x 300-660, y 160-300; custody box 480x200 at x 900-1380, y 120-320. Table and figures in the lower half. Progress tag top-right.",
+   "motion": "Hard cut (0.95x reframe). Custody box rises from the contract on 'The catch' (≈241.4-241.8 s, shown from shot start), its label fades in on 'the father wants in' (≈242.6-243.4 s), lid springs open on 'within those eighteen years' (≈243.8-245.8 s). Amelia leans back 5 degrees.",
+   "on_screen_text": [
+    {
+     "text": "18 years of support",
+     "in_s": 16.522,
+     "out_s": 20.542,
+     "style": "Box label: Bebas Neue 56px, charcoal on paper"
+    },
+    {
+     "text": "custody",
+     "in_s": 17.432,
+     "out_s": 20.542,
+     "style": "Box label: Bebas Neue 72px, accent"
+    },
+    {
+     "text": "7/10",
+     "in_s": 16.522,
+     "out_s": 20.542,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 20.542,
+   "end_s": 24.212,
+   "visual": "Quote card (template) carrying the contract clause, set like a script page, with the show name in small caps underneath.",
+   "layout": "Quote card centred at y 120-840; quote in the 960px column (4 lines). Progress tag top-right.",
+   "motion": "Hard snap-on (2 frames) on the first quoted word (246.05 s); quote all at once. Card drifts 1.0 to 1.02x.",
+   "on_screen_text": [
+    {
+     "text": "\"...you agree to grant him immediate shared custody and you, along with the child, must reside in my client's home.\"",
+     "in_s": 20.592,
+     "out_s": 24.212,
+     "style": "Quote card: Courier Prime 56px charcoal on paper"
+    },
+    {
+     "text": "THE ROYAL ACCIDENT · EPISODE 2 · ROMANCE",
+     "in_s": 20.592,
+     "out_s": 24.212,
+     "style": "Quote attribution: Inter SemiBold small caps 26px, accent, under a 60px accent rule"
+    },
+    {
+     "text": "7/10",
+     "in_s": 20.542,
+     "out_s": 24.212,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 24.212,
+   "end_s": 28.164,
+   "visual": "Emphasis crop of the same quote card: 'must reside in my client's home.' turns accent colour.",
+   "layout": "Card at 1.15x centred on the last clause; quote and attribution remain legible. Progress tag top-right.",
+   "motion": "Hard cut to the crop. Clause colour-wipes charcoal to accent on 'must reside' (≈252.05 s), 0.6 s. Slow push 1.15 to 1.2x.",
+   "on_screen_text": [
+    {
+     "text": "\"...you agree to grant him immediate shared custody and you, along with the child, must reside in my client's home.\"",
+     "in_s": 24.212,
+     "out_s": 28.162,
+     "style": "Quote card crop: Courier Prime 56px at 1.15x, last clause in accent"
+    },
+    {
+     "text": "THE ROYAL ACCIDENT · EPISODE 2 · ROMANCE",
+     "in_s": 24.212,
+     "out_s": 28.162,
+     "style": "Quote attribution: Inter SemiBold small caps 26px, accent"
+    },
+    {
+     "text": "7/10",
+     "in_s": 24.212,
+     "out_s": 28.162,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  }
+ ],
+ "vo": [
+  {
+   "line": "Number seven. One problem solved, a new one opens.",
+   "start_s": 0.25,
+   "end_s": 4.21
+  },
+  {
+   "line": "The episode closes one problem and opens a bigger one.",
+   "start_s": 4.46,
+   "end_s": 8.06
+  },
+  {
+   "line": "In The Royal Accident, a Pocket FM romance show, Amelia is offered eighteen years of financial support.",
+   "start_s": 8.31,
+   "end_s": 16.086
+  },
+  {
+   "line": "The catch: if the father wants in within those eighteen years,",
+   "start_s": 16.336,
+   "end_s": 20.344
+  },
+  {
+   "line": "\"...you agree to grant him immediate shared custody and you, along with the child, must reside in my client's home.\"",
+   "start_s": 20.594,
+   "end_s": 27.914
+  }
+ ],
+ "bgm": [
+  {
+   "at_s": 0.002,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Steady list pulse."
+  },
+  {
+   "at_s": 20.492,
+   "action": "duck",
+   "level_db": -60,
+   "note": "Fully ducked under the quoted clause (0.1 s fade)."
+  },
+  {
+   "at_s": 27.962,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Back up into the transition (0.2 s fade)."
+  }
+ ],
+ "sfx": [
+  {
+   "at_s": 0.002,
+   "sound": "ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms (same file)",
+   "level_db": -18
+  }
+ ],
+ "duration_s": 28.164,
+ "start_s_abs": 223.288,
+ "end_s_abs": 251.452
+}

@@ -1,0 +1,98 @@
+{
+ "scene": 20,
+ "name": "Call to action: try it on your next episode in Sherpa",
+ "transition_in": {
+  "type": "push-left",
+  "duration_s": 0.4,
+  "note": "The recap screen is carried off left with its text."
+ },
+ "shots": [
+  {
+   "start_s": 0.0,
+   "end_s": 2.332,
+   "visual": "Flat illustration: a generic, gender-neutral writer at a laptop, seen over the shoulder. On screen, a script page of grey text-bars (their draft, no readable words). An accent question-mark marker pops into the margin. A heading sits above the laptop.",
+   "layout": "Writer's shoulder and head in the left foreground. Laptop screen fills the centre-right 60% (x 640-1800, y 240-880). Heading centred at y 130. Question marker in the page's left margin.",
+   "motion": "Heading slides up 40px and fades in at its in-time (0.3 s ease-out). Question marker pops on 'the question' (≈367.55-367.95 s), scale 0.6 to 1.0, 0.2 s. Page scrolls up 3 lines (0.6 s) on 'find the line' (≈368.35-369.15 s).",
+   "on_screen_text": [
+    {
+     "text": "Try it on your next episode",
+     "in_s": 0.102,
+     "out_s": 2.332,
+     "style": "H1 Bebas Neue 96px, paper colour on a charcoal band, 'next episode' in accent"
+    }
+   ]
+  },
+  {
+   "start_s": 2.332,
+   "end_s": 5.702,
+   "visual": "Close on the script page: a highlighter marks the line where the answer lands; flat scissors snip a horizontal cut just above it; the highlighted line and everything below it falls away, still carrying its text-bars. The page now ends on the line before the answer.",
+   "layout": "Page fills x 360-1560, y 120-900; highlighted line at y 600. Scissors enter from the left at y 575. No text.",
+   "motion": "Hard cut. Highlighter (accent, 50% opacity) sweeps one line left-to-right on 'where the answer lands' (≈369.55-371.15 s). Scissors travel across and snip on 'cut' (≈371.55 s); the lower part drops 300px and fades over 0.5 s. The remaining last line pulses accent once on 'before it' (≈372.35-373.15 s).",
+   "on_screen_text": []
+  },
+  {
+   "start_s": 5.702,
+   "end_s": 11.366,
+   "visual": "Two flat UI-style buttons (template 'button') on paper ground, no logo, no real UI screenshot: primary button 'Open your draft in Sherpa', secondary button 'Pick an ending type'. A simple arrow cursor presses the first. Then fade to black.",
+   "layout": "Buttons side by side, each 760x128: primary at x 160-920, secondary at x 1000-1760, both centred at y 470. Cursor starts at (1400, 820).",
+   "motion": "Hard cut. Primary button pops in (scale 0.9 to 1.0, 0.2 s ease-out-back) on 'Open your draft' (373.4 s). Cursor glides to it and presses on 'Sherpa' (≈375.0 s): press state 0.15 s with the click SFX. Secondary button pops in the same way at its in-time, just ahead of 'pick an ending type' (≈376.2 s). Both hold; the whole frame (buttons and labels together) fades to black over the last 0.5 s, from 377.15 s.",
+   "on_screen_text": [
+    {
+     "text": "Open your draft in Sherpa",
+     "in_s": 5.802,
+     "out_s": 11.362,
+     "style": "Primary button label: Inter SemiBold 46px, paper colour on accent fill"
+    },
+    {
+     "text": "Pick an ending type",
+     "in_s": 7.622,
+     "out_s": 11.362,
+     "style": "Secondary button label: Inter SemiBold 46px, charcoal on paper with 4px accent outline"
+    }
+   ]
+  }
+ ],
+ "vo": [
+  {
+   "line": "Find the question, find the line where the answer lands, and cut just before it.",
+   "start_s": 0.25,
+   "end_s": 5.554
+  },
+  {
+   "line": "Open your draft in Sherpa, and pick an ending type.",
+   "start_s": 5.804,
+   "end_s": 9.116
+  }
+ ],
+ "bgm": [
+  {
+   "at_s": 0.002,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Bright bed continues under the call to action."
+  },
+  {
+   "at_s": 7.872,
+   "action": "hit",
+   "level_db": -22,
+   "note": "Bed resolves on its final chord (track ending, not an SFX), ringing out under the last words."
+  },
+  {
+   "at_s": 11.362,
+   "action": "stop",
+   "level_db": -60,
+   "note": "Ring-out fades with the picture from 377.15 s, silent at 377.65 s."
+  }
+ ],
+ "sfx": [
+  {
+   "at_s": 7.132,
+   "sound": "Soft UI click: short muted tap, 60 ms, no tonal beep",
+   "level_db": -20,
+   "note": "As the cursor presses 'Open your draft in Sherpa'."
+  }
+ ],
+ "duration_s": 11.366,
+ "start_s_abs": 361.988,
+ "end_s_abs": 373.354
+}

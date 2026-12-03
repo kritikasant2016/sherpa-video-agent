@@ -1,143 +1,168 @@
 <template>
-  <!-- Scene 13 · Call to action: try it on your next episode in Sherpa (local 0–13.488 s). Last scene: fades to black over the final 0.6 s.
-       Adapted from v1 scene 16. Beats from the pauses in vo lines s13_l01..l03 (silencedetect): "next episode" 1.30, "question" 3.27,
-       "find the line" 3.91, "where the answer lands" 4.6, "cut" 6.12, "before it" 6.87; click SFX 9.252 ("Sherpa"). -->
+  <!-- Scene 13 · 6/10 The teased reveal (The Eclipse Princess). Local 0–20.81 s (abs 202.478–223.288);
+       the clip runs +0.4 s so the last shot holds under scene 14's push. Item card = v1 scene04 template.
+       Shots 4–7 share one road layer (woman and wolf walking away); shot 6 lays the dim + quote card over it.
+       Word times inside VO lines are interpolated by character position; prose times re-anchored to the JSON. -->
   <style>
     #root { position: absolute; inset: 0; overflow: hidden; }
     #s13-stage { position: absolute; inset: 0; background: var(--charcoal); }
-    #s13-stage .shot { position: absolute; inset: 0; opacity: 0; }
+    #s13-stage .shot { position: absolute; inset: 0; opacity: 0; isolation: isolate; }
 
-    /* shot 1: text card at 46% height */
-    #s13-cta-wrap { position: absolute; left: 0; right: 0; top: 497px; height: 0; display: flex; justify-content: center; align-items: center; }
-    #s13-cta { font-size: 120px; line-height: 1; text-align: center; white-space: nowrap; }
-    #s13-ne { position: relative; display: inline-block; }
-    #s13-uline { position: absolute; left: 0; right: 0; top: calc(100% + 30px); height: 8px; background: var(--accent); transform-origin: 0% 50%; }
+    /* item-card template (v1 scene04) */
+    #s13-title { position: absolute; inset: 0; z-index: 2; }
+    #s13-num { position: absolute; left: 0; top: 398px; width: 610px; text-align: right; font-size: 280px; }
+    #s13-dot { position: absolute; left: 662px; top: 510px; font-family: var(--display); font-size: 110px; line-height: .92; color: var(--paper); }
+    #s13-name { position: absolute; left: 760px; top: 510px; width: 1090px; font-size: 110px; text-transform: none; }
+    #s13-icon { position: absolute; left: 760px; top: 290px; width: 200px; height: 200px; z-index: 2; }
+    #s13-progress { font-size: 32px; color: var(--stone); background: rgba(30,27,26,.85); z-index: 6; text-transform: none; }
 
-    /* shot 2: writer at a laptop, over the shoulder */
-    #s13-screen { position: absolute; left: 672px; top: 142px; width: 1096px; height: 626px; overflow: hidden; background: var(--paper); }
-    #s13-page { position: absolute; left: 0; top: 0; width: 1096px; height: 900px; }
-    #s13-page .ln { position: absolute; height: 14px; border-radius: 7px; background: #B5ABA0; }
-    #s13-hl { position: absolute; left: 130px; top: 494px; width: 700px; height: 30px; border-radius: 4px; background: var(--accent);
-      opacity: .5; transform-origin: 0% 50%; }
-    #s13-marker { position: absolute; left: 34px; top: 235px; width: 76px; height: 76px; }
-    #s13-writer { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    /* shot 2: the curtain held half closed (x 360–1560, y 80–880) */
+    #s13-cframe { position: absolute; left: 360px; top: 80px; width: 1200px; height: 800px; overflow: hidden; background: #2B2522; z-index: 2; }
+    #s13-glow { position: absolute; left: 690px; top: 170px; width: 300px; height: 460px; border-radius: 50%; background: var(--accent);
+      box-shadow: 0 0 120px 50px rgba(232,71,43,.5); }
+    #s13-curL { position: absolute; left: 0; top: 0; width: 740px; height: 800px; }
+    #s13-curR { position: absolute; left: 900px; top: 0; width: 300px; height: 800px; }
+    #s13-stage .drape { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+    #s13-hand { position: absolute; left: 700px; top: 330px; width: 80px; height: 110px; }
+    #s13-rail { position: absolute; left: 330px; top: 60px; width: 1260px; height: 30px; border-radius: 6px; background: #3A3330; z-index: 3; }
 
-    /* shot 3: page x 360-1560, y 240-900; cut at y 615; highlighted line at y 640 */
-    #s13-band { position: absolute; left: 0; right: 0; top: 0; height: 230px; background: var(--charcoal); z-index: 3;
-      display: flex; justify-content: center; align-items: center; }
-    #s13-close { font-size: 80px; text-align: center; white-space: nowrap; }
-    #s13-upper { position: absolute; left: 360px; top: 240px; width: 1200px; height: 375px; background: var(--paper); border-radius: 6px 6px 0 0; z-index: 2; }
-    #s13-lower { position: absolute; left: 360px; top: 615px; width: 1200px; height: 285px; background: var(--paper); border-radius: 0 0 6px 6px; z-index: 2; }
-    #s13-upper .ln, #s13-lower .ln { position: absolute; height: 14px; border-radius: 7px; background: #B5ABA0; }
-    #s13-hl3 { position: absolute; left: 90px; top: 18px; width: 760px; height: 30px; border-radius: 4px; background: var(--accent); opacity: .5; }
-    #s13-gap { position: absolute; left: 360px; top: 613px; width: 1200px; height: 4px; background: var(--charcoal); transform-origin: 0% 50%; z-index: 2; }
-    #s13-scissors { position: absolute; left: 102px; top: 535px; width: 260px; height: 160px; overflow: visible; z-index: 4; }
+    /* show title card */
+    #s13-tc { position: absolute; inset: 0; z-index: 2; }
+    #s13-tc-text { position: absolute; left: 0; width: 1920px; top: 437px; font-family: var(--display); font-size: 120px; line-height: 1;
+      color: var(--paper); text-align: center; white-space: nowrap; }
+    #s13-tc-rule { position: absolute; left: 880px; top: 590px; width: 160px; height: 6px; background: var(--accent); }
 
-    /* shot 4: two flat UI-style buttons on paper, 760x128, centred at y 470 */
-    .s13-btn { position: absolute; top: 406px; width: 760px; height: 128px; border-radius: 64px; display: flex; align-items: center; justify-content: center;
-      font-family: var(--body); font-weight: 600; font-size: 46px; box-shadow: 0 12px 24px rgba(30,27,26,.18); z-index: 2; }
-    #s13-btn1 { left: 160px; background: var(--accent); color: var(--paper); }
-    #s13-btn2 { left: 1000px; background: var(--paper); color: var(--charcoal); border: 4px solid var(--accent); }
-    #s13-cursor { position: absolute; left: 1400px; top: 820px; width: 52px; height: 76px; overflow: visible; z-index: 3; }
+    /* shots 4–7: the road */
+    #s13-road { position: absolute; inset: 0; }
+    #s13-rcam { position: absolute; inset: 0; z-index: 2; }
+    #s13-land { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    #s13-gate { position: absolute; left: 160px; top: 150px; width: 400px; height: 240px; overflow: visible; }
+    #s13-pair { position: absolute; left: 780px; top: 640px; width: 360px; height: 300px; overflow: visible; }
+    #s13-pair-in { position: absolute; inset: 0; }
+    #s13-pair-in svg { width: 100%; height: 100%; overflow: visible; }
+    #s13-rcur { position: absolute; left: 960px; top: 0; width: 960px; height: 1080px; z-index: 3; }
+    #s13-rcur-sway { position: absolute; inset: 0; }
+    #s13-line7 { position: absolute; left: 0; width: 1920px; top: 124px; text-align: center; z-index: 4; }
+    #s13-line7-in { display: inline-block; color: var(--charcoal); background: var(--paper); padding: 6px 28px; text-transform: none; }
+
+    /* shot 6: dim + quote card (1440x520, y 180–700) */
+    #s13-shot6 { z-index: 3; }
+    #s13-dim { position: absolute; inset: 0; background: var(--charcoal); opacity: .6; }
+    #s13-qwrap { position: absolute; inset: 0; }
+    #s13-q { top: 180px; height: 520px; }
+    #s13-q-text { font-size: 60px; }
   </style>
 
   <div id="root" data-composition-id="s13" data-width="1920" data-height="1080">
     <div id="s13-stage">
 
-      <!-- SHOT 1 · 0.000–2.272 -->
+      <!-- SHOT 1 · 0.000–3.832 · item card -->
       <div id="s13-shot1" class="shot sk-charcoal sk-grain">
-        <div id="s13-cta-wrap"><div id="s13-cta" class="sk-h1">Try it on your <span id="s13-ne">next episode<span id="s13-uline"></span></span></div></div>
+        <div id="s13-title">
+          <div id="s13-num" class="sk-item-num">6</div>
+          <div id="s13-dot">·</div>
+          <div id="s13-name" class="sk-item-name">The teased reveal</div>
+        </div>
+        <!-- curtain icon inlined from the kit sprite so the right drape can twitch -->
+        <svg id="s13-icon" class="sk-icon accent" viewBox="0 0 100 100">
+          <path d="M10 12 H90"/>
+          <path d="M14 12 Q22 50 14 88 H46 Q40 50 46 12"/>
+          <path id="s13-ic-drape" d="M86 12 Q80 50 86 88 H70 Q76 50 70 12" stroke-dasharray="5 6"/>
+        </svg>
       </div>
 
-      <!-- SHOT 2 · 2.272–5.112 -->
+      <!-- SHOT 2 · 3.832–6.652 · slate curtain half closed, accent glow behind the gap -->
       <div id="s13-shot2" class="shot sk-charcoal sk-grain">
-        <svg style="position:absolute;left:0;top:0;width:1920px;height:1080px" viewBox="0 0 1920 1080">
-          <rect x="0" y="860" width="1920" height="220" fill="#8C8279" opacity=".55"/>
-          <rect x="640" y="110" width="1160" height="690" rx="22" fill="#2B2624"/>
-          <path d="M600 800 H1840 L1800 848 H640 Z" fill="#3A3431"/>
-        </svg>
-        <div id="s13-screen">
-          <div id="s13-page">
-            <div id="s13-hl"></div>
-            <div class="ln" style="left:160px;top:40px;width:860px"></div>
-            <div class="ln" style="left:160px;top:86px;width:780px"></div>
-            <div class="ln" style="left:470px;top:132px;width:170px"></div>
-            <div class="ln" style="left:300px;top:178px;width:560px"></div>
-            <div class="ln" style="left:300px;top:224px;width:480px"></div>
-            <div class="ln" style="left:160px;top:270px;width:880px"></div>
-            <div class="ln" style="left:160px;top:316px;width:620px"></div>
-            <div class="ln" style="left:470px;top:362px;width:150px"></div>
-            <div class="ln" style="left:300px;top:408px;width:590px"></div>
-            <div class="ln" style="left:300px;top:454px;width:520px"></div>
-            <div class="ln" style="left:160px;top:502px;width:640px"></div>
-            <div class="ln" style="left:160px;top:546px;width:820px"></div>
-            <div class="ln" style="left:470px;top:592px;width:180px"></div>
-            <div class="ln" style="left:300px;top:638px;width:540px"></div>
-            <div class="ln" style="left:300px;top:684px;width:600px"></div>
-            <div class="ln" style="left:160px;top:730px;width:840px"></div>
-            <div class="ln" style="left:160px;top:776px;width:700px"></div>
-            <div class="ln" style="left:470px;top:822px;width:160px"></div>
-            <svg id="s13-marker" viewBox="-38 -38 76 76">
-              <circle r="36" fill="#E8472B"/>
-              <path d="M-11 -9 Q-11 -22 0 -22 Q12 -22 12 -10 Q12 -2 0 3 V9" fill="none" stroke="#F2EBDD" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-              <circle cx="0" cy="20" r="4.5" fill="#F2EBDD"/>
+        <div id="s13-cframe">
+          <div id="s13-glow"></div>
+          <div id="s13-curR">
+            <svg class="drape" viewBox="0 0 300 800" preserveAspectRatio="none"><rect width="300" height="800" fill="#4F6D8A"/>
+              <g fill="#3F5A73"><rect x="40" width="40" height="800"/><rect x="150" width="40" height="800"/><rect x="250" width="40" height="800"/></g>
+              <rect width="10" height="800" fill="#6A87A3"/></svg>
+          </div>
+          <div id="s13-curL">
+            <svg class="drape" viewBox="0 0 740 800" preserveAspectRatio="none"><rect width="740" height="800" fill="#4F6D8A"/>
+              <g fill="#3F5A73"><rect x="50" width="44" height="800"/><rect x="190" width="44" height="800"/><rect x="330" width="44" height="800"/><rect x="470" width="44" height="800"/><rect x="610" width="44" height="800"/></g>
+              <rect x="730" width="10" height="800" fill="#6A87A3"/></svg>
+            <svg id="s13-hand" viewBox="0 0 80 110">
+              <g fill="#C9A88E"><rect x="0" y="28" width="54" height="70" rx="20"/>
+                <rect x="38" y="12" width="36" height="16" rx="8"/><rect x="40" y="32" width="38" height="16" rx="8"/><rect x="40" y="52" width="36" height="16" rx="8"/><rect x="36" y="72" width="30" height="15" rx="7"/></g>
             </svg>
           </div>
         </div>
-        <!-- writer: generic, faceless, gender-neutral silhouette; head and shoulder in the left foreground -->
-        <svg id="s13-writer" viewBox="0 0 1920 1080">
-          <path d="M-160 1080 Q-120 790 360 780 Q760 774 880 1080 Z" fill="#4F6D8A"/>
-          <rect x="330" y="690" width="110" height="120" rx="40" fill="#4F6D8A"/>
-          <circle cx="400" cy="590" r="150" fill="#4F6D8A"/>
-          <path d="M262 540 Q300 420 420 432 Q530 444 548 560 Q470 500 380 506 Q300 512 262 540 Z" fill="#1E1B1A" opacity=".55"/>
-        </svg>
+        <div id="s13-rail"></div>
       </div>
 
-      <!-- SHOT 3 · 5.112–7.822 -->
+      <!-- SHOT 3 · 6.652–10.382 · show title card -->
       <div id="s13-shot3" class="shot sk-charcoal sk-grain">
-        <div id="s13-lower">
-          <div id="s13-hl3"></div>
-          <div class="ln" style="left:110px;top:26px;width:700px"></div>
-          <div class="ln" style="left:110px;top:74px;width:860px"></div>
-          <div class="ln" style="left:480px;top:122px;width:170px"></div>
-          <div class="ln" style="left:280px;top:170px;width:600px"></div>
-          <div class="ln" style="left:280px;top:218px;width:520px"></div>
+        <div id="s13-tc">
+          <div id="s13-tc-text">THE ECLIPSE PRINCESS <span class="sk-accent">· ROMANTASY</span></div>
+          <div id="s13-tc-rule"></div>
         </div>
-        <div id="s13-upper">
-          <div class="ln" style="left:110px;top:40px;width:880px"></div>
-          <div class="ln" style="left:480px;top:88px;width:180px"></div>
-          <div class="ln" style="left:280px;top:136px;width:600px"></div>
-          <div class="ln" style="left:280px;top:184px;width:540px"></div>
-          <div class="ln" style="left:110px;top:232px;width:920px"></div>
-          <div class="ln" style="left:480px;top:280px;width:160px"></div>
-          <div id="s13-last" class="ln" style="left:280px;top:328px;width:620px"></div>
-        </div>
-        <div id="s13-gap"></div>
-        <svg id="s13-scissors" viewBox="0 0 260 160">
-          <g id="s13-bladeA">
-            <path d="M120 80 L258 75 L246 86 Z" fill="#8C8279"/>
-            <path d="M120 80 L82 58" stroke="#E8472B" stroke-width="12" stroke-linecap="round"/>
-            <circle cx="62" cy="46" r="26" fill="none" stroke="#E8472B" stroke-width="12"/>
-          </g>
-          <g id="s13-bladeB">
-            <path d="M120 80 L258 85 L246 74 Z" fill="#6E655D"/>
-            <path d="M120 80 L82 102" stroke="#E8472B" stroke-width="12" stroke-linecap="round"/>
-            <circle cx="62" cy="114" r="26" fill="none" stroke="#E8472B" stroke-width="12"/>
-          </g>
-          <circle cx="120" cy="80" r="6" fill="#1E1B1A"/>
-        </svg>
-        <div id="s13-band"><div id="s13-close" class="sk-h2">Find the question. <span class="sk-accent">Cut</span> just before the answer.</div></div>
       </div>
 
-      <!-- SHOT 4 · 7.822–13.488 -->
-      <div id="s13-shot4" class="shot sk-paper sk-grain">
-        <div id="s13-btn1" class="s13-btn">Open your draft in Sherpa</div>
-        <div id="s13-btn2" class="s13-btn">Pick an ending type</div>
-        <svg id="s13-cursor" viewBox="0 0 52 76">
-          <path d="M3 3 L3 60 L17 47 L27 71 L37 67 L27 43 L46 43 Z" fill="#1E1B1A" stroke="#F2EBDD" stroke-width="4" stroke-linejoin="round"/>
-        </svg>
+      <!-- SHOTS 4–7 · 10.382–20.81 · the road (shot 4 near, shots 5–7 further along) -->
+      <div id="s13-road" class="shot sk-paper sk-grain">
+        <div id="s13-rcam">
+          <svg id="s13-land" viewBox="0 0 1920 1080">
+            <rect y="360" width="1920" height="720" fill="#E3D7C3"/>
+            <g fill="#D4C6AE"><path d="M0 360 Q240 300 520 350 Q760 310 960 360 Z"/><path d="M960 360 Q1240 300 1500 345 Q1720 310 1920 352 V360 Z"/></g>
+            <path d="M940 360 H980 L1480 1080 H440 Z" fill="#C9B89E"/>
+            <path d="M960 366 L960 1080" stroke="#F2EBDD" stroke-width="10" stroke-dasharray="40 46" opacity=".8"/>
+          </svg>
+          <!-- castle gate, upper-left background, with two small figures in the arch -->
+          <svg id="s13-gate" viewBox="0 0 400 240">
+            <g fill="#A89880">
+              <rect x="20" y="20" width="80" height="220"/><rect x="300" y="20" width="80" height="220"/><rect x="100" y="70" width="200" height="170"/>
+              <rect x="20" y="4" width="18" height="18"/><rect x="51" y="4" width="18" height="18"/><rect x="82" y="4" width="18" height="18"/>
+              <rect x="300" y="4" width="18" height="18"/><rect x="331" y="4" width="18" height="18"/><rect x="362" y="4" width="18" height="18"/>
+            </g>
+            <path d="M140 240 V150 A60 60 0 0 1 260 150 V240 Z" fill="#5E534C"/>
+            <g id="s13-wavers" fill="#4F6D8A">
+              <g><circle cx="178" cy="188" r="8"/><path d="M168 200 Q178 194 188 200 L190 236 H166 Z"/>
+                <rect id="s13-armA" x="184" y="174" width="5" height="26" rx="2.5"/></g>
+              <g><circle cx="222" cy="190" r="7"/><path d="M213 201 Q222 196 231 201 L233 236 H211 Z"/>
+                <rect id="s13-armB" x="210" y="176" width="5" height="25" rx="2.5"/></g>
+            </g>
+          </svg>
+          <!-- Neveah (travelling cloak) and a large grey wolf, seen from behind -->
+          <div id="s13-pair"><div id="s13-pair-in">
+            <svg viewBox="0 0 360 300">
+              <rect x="88" y="270" width="18" height="24" rx="5" fill="#2B2522"/><rect x="118" y="270" width="18" height="24" rx="5" fill="#2B2522"/>
+              <path d="M70 96 Q112 76 154 96 L186 276 H38 Z" fill="#4F6D8A"/>
+              <path d="M112 96 L112 276" stroke="#3E5770" stroke-width="6"/>
+              <circle cx="112" cy="62" r="30" fill="#4A3C35"/>
+              <path d="M80 70 Q80 22 112 22 Q144 22 144 70 Q140 98 112 100 Q84 98 80 70 Z" fill="#3E5770"/>
+              <rect x="236" y="250" width="20" height="44" rx="8" fill="#6E655D"/><rect x="286" y="250" width="20" height="44" rx="8" fill="#6E655D"/>
+              <ellipse cx="271" cy="218" rx="58" ry="56" fill="#8C8279"/>
+              <circle cx="271" cy="148" r="32" fill="#8C8279"/>
+              <path d="M246 132 L252 96 L266 126 Z M276 126 L290 96 L296 132 Z" fill="#6E655D"/>
+              <path d="M266 262 Q262 290 284 298 Q300 296 290 286 Q278 280 280 260 Z" fill="#6E655D"/>
+            </svg>
+          </div></div>
+        </div>
+        <!-- the slate curtain from the icon, half closed over the road ahead (from x 960) -->
+        <div id="s13-rcur"><div id="s13-rcur-sway">
+          <svg class="drape" viewBox="0 0 960 1080" preserveAspectRatio="none"><rect width="960" height="1080" fill="#4F6D8A"/>
+            <g fill="#3F5A73"><rect x="60" width="48" height="1080"/><rect x="230" width="48" height="1080"/><rect x="400" width="48" height="1080"/><rect x="570" width="48" height="1080"/><rect x="740" width="48" height="1080"/><rect x="900" width="48" height="1080"/></g>
+            <rect width="12" height="1080" fill="#6A87A3"/></svg>
+        </div></div>
+        <div id="s13-line7"><div id="s13-line7-in" class="sk-h2">You know something terrible is coming. <span class="sk-accent">She doesn't.</span></div></div>
       </div>
 
+      <!-- SHOT 6 · 16.062–18.532 · quote card over the dimmed road -->
+      <div id="s13-shot6" class="shot">
+        <div id="s13-dim"></div>
+        <div id="s13-qwrap">
+          <div id="s13-q" class="sk-quote">
+            <div id="s13-q-text" class="sk-quote-text">"...she would <span class="sk-accent">not return alive</span> from this trip..."</div>
+            <div class="sk-quote-rule"></div>
+            <div id="s13-q-attr" class="sk-quote-attr">THE ECLIPSE PRINCESS · EPISODE 1 · ROMANTASY</div>
+          </div>
+        </div>
+      </div>
+
+      <div id="s13-progress" class="sk-progress">6/10</div>
     </div>
   </div>
 
@@ -145,48 +170,66 @@
     (function () {
       const $ = (id) => document.getElementById(id);
       const tl = gsap.timeline({ paused: true });
-      const css = getComputedStyle(document.documentElement);
-      const pick = (v, d) => ((css.getPropertyValue(v) || "").trim() || d);
-      const ACCENT = pick("--accent", "#E8472B"), GREY = "#B5ABA0";
-      const END = 13.488;
+      const S2 = 3.832, S3 = 6.652, S4 = 10.382, S5 = 13.592, S6 = 16.062, S7 = 18.532;
+      const DUR = 20.81, END = DUR + 0.4; // last shot stays up under scene 14's push
+      const fo = (el, out, d = 0.18) => SK.fadeOut(tl, el, out - d - 1 / 30, d);
 
       SK.transitionIn(tl, $("s13-stage"), "push-left", 0.4);
 
-      SK.shotWindow(tl, $("s13-shot1"), 0, 2.272);
-      SK.shotWindow(tl, $("s13-shot2"), 2.272, 5.112);
-      SK.shotWindow(tl, $("s13-shot3"), 5.112, 7.822);
-      SK.shotWindow(tl, $("s13-shot4"), 7.822, END);
+      SK.shotWindow(tl, $("s13-shot1"), 0, S2);
+      SK.shotWindow(tl, $("s13-shot2"), S2, S3);
+      SK.shotWindow(tl, $("s13-shot3"), S3, S4);
+      SK.shotWindow(tl, $("s13-road"), S4, END);
+      SK.shotWindow(tl, $("s13-shot6"), S6, S7);
 
-      // ---- shot 1: line slides up 40px and fades in (0.3 s); underline draws under "next episode"
-      tl.fromTo($("s13-cta"), { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 0.202);
-      SK.fadeOut(tl, $("s13-cta"), 2.272 - 0.18 - 1 / 30, 0.18);
-      tl.fromTo($("s13-uline"), { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power2.inOut" }, 1.30);
+      // progress tag "6/10": one continuous window from 0.252; held into the push (the frame leaves with it)
+      SK.blurIn(tl, $("s13-progress"), 0.252, 0.22);
 
-      // ---- shot 2: question marker pops, page scrolls 3 lines, highlighter sweeps the answer line
-      tl.fromTo($("s13-marker"), { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(1.6)" }, 3.27);
-      tl.fromTo($("s13-page"), { y: 0 }, { y: -138, duration: 0.6, ease: "power2.inOut" }, 3.91);
-      tl.fromTo($("s13-hl"), { scaleX: 0 }, { scaleX: 1, duration: 0.45, ease: "power1.inOut" }, 4.6);
+      // ---- shot 1: item-card entrance on "Number six"; drape twitches open 10% (re-anchored inside the shot, before "hints")
+      const IN = 0.252;
+      SK.slideIn(tl, $("s13-num"), IN, "left", 0.4, 80);
+      SK.textWindow(tl, $("s13-title"), IN, S2);
+      SK.pop(tl, $("s13-icon"), IN + 0.15, 0.3, 0.6);
+      tl.fromTo($("s13-ic-drape"), { x: 0 }, { x: 5, duration: 0.15, ease: "power2.out", yoyo: true, repeat: 1 }, 3.3);
 
-      // ---- shot 3: line in; scissors cross the page along y 615 and snip on "cut"; the answer and everything
-      //      below it drop 300px and fade (still carrying their text-bars); the new last line pulses accent on "before it"
-      SK.textWindow(tl, $("s13-close"), 5.202, 7.822);
-      tl.fromTo($("s13-scissors"), { x: -500, opacity: 1 }, { x: 1200, duration: 0.82, ease: "none" }, 5.3);
-      tl.fromTo($("s13-bladeA"), { rotation: -14, svgOrigin: "120 80" }, { rotation: 0, svgOrigin: "120 80", duration: 0.1, ease: "power1.inOut", yoyo: true, repeat: 7 }, 5.3);
-      tl.fromTo($("s13-bladeB"), { rotation: 14, svgOrigin: "120 80" }, { rotation: 0, svgOrigin: "120 80", duration: 0.1, ease: "power1.inOut", yoyo: true, repeat: 7 }, 5.3);
-      tl.fromTo($("s13-gap"), { scaleX: 0 }, { scaleX: 1, duration: 6.12 - 5.541, ease: "none" }, 5.541);
-      tl.fromTo($("s13-scissors"), { x: 1200, opacity: 1 }, { x: 1500, opacity: 0, duration: 0.3, ease: "power2.in", immediateRender: false }, 6.14);
-      tl.fromTo($("s13-lower"), { y: 0, opacity: 1 }, { y: 300, opacity: 0, duration: 0.5, ease: "power2.in" }, 6.12);
-      tl.fromTo($("s13-last"), { backgroundColor: GREY }, { backgroundColor: ACCENT, duration: 0.2, ease: "power2.out", yoyo: true, repeat: 1 }, 6.87);
+      // ---- shot 2: glow pulses on "something coming" (~4.45); curtain opens 15% on "coming" (~5.03), falls back on "holds it back" (~5.68)
+      tl.fromTo($("s13-glow"), { opacity: 0.55 }, { opacity: 1, duration: 0.35, ease: "sine.inOut", yoyo: true, repeat: 1 }, 4.45);
+      tl.fromTo($("s13-curL"), { x: 0 }, { x: -110, duration: 0.4, ease: "power2.out" }, 5.03);
+      tl.fromTo($("s13-curL"), { x: -110 }, { x: 0, duration: 0.5, ease: "power3.inOut", immediateRender: false }, 5.68);
 
-      // ---- shot 4: primary pops on "Open your draft"; cursor glides and presses on the click SFX; secondary pops at its in-time
-      tl.fromTo($("s13-btn1"), { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(1.7)" }, 7.922);
-      tl.fromTo($("s13-cursor"), { x: 0, y: 0 }, { x: -583, y: -315, duration: 0.65, ease: "power2.inOut" }, 8.5);
-      tl.fromTo($("s13-btn1"), { scale: 1, filter: "brightness(1)" }, { scale: 0.96, filter: "brightness(0.9)", duration: 0.075, ease: "power1.out", yoyo: true, repeat: 1, immediateRender: false }, 9.252);
-      tl.fromTo($("s13-cursor"), { scale: 1 }, { scale: 0.86, duration: 0.075, ease: "power1.out", yoyo: true, repeat: 1, immediateRender: false }, 9.252);
-      tl.fromTo($("s13-btn2"), { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(1.7)" }, 9.792);
+      // ---- shot 3: show title card; text fades up 0.25 s, rule draws 0.3 s after, slow push 1.0 -> 1.04
+      SK.push(tl, $("s13-tc"), S3, S4 - S3, 1.0, 1.04);
+      SK.fadeIn(tl, $("s13-tc-text"), 6.862, 0.25);
+      fo($("s13-tc-text"), S4);
+      tl.fromTo($("s13-tc-rule"), { scaleX: 0 }, { scaleX: 1, duration: 0.3, ease: "power2.inOut" }, 7.162);
+      fo($("s13-tc-rule"), S4);
 
-      // the video's final fade to black over the last 0.6 s (buttons and labels fade together)
-      SK.fadeToBlack(tl, $("s13-stage"), END - 0.6, 0.6);
+      // ---- road framings: shot 4 push 1.0 -> 1.04; shots 5–7 hard cut back to 1.0, further along
+      const rcam = $("s13-rcam"), pair = $("s13-pair");
+      tl.fromTo(rcam, { scale: 1 }, { scale: 1.04, duration: S5 - S4 - 0.05, ease: "none" }, S4);
+      tl.set(rcam, { scale: 1 }, S5);
+      // walking away: shot 4 scale 1.0 -> 0.9; shot 5 small mid-road 0.55 -> 0.5; shot 7 0.5 -> 0.44
+      tl.fromTo(pair, { scale: 1, x: 0, y: 0, transformOrigin: "50% 100%" }, { scale: 0.9, x: 0, y: -20, transformOrigin: "50% 100%", duration: S5 - S4 - 0.05, ease: "none" }, S4);
+      tl.fromTo(pair, { scale: 0.55, x: -120, y: -190 }, { scale: 0.5, x: -120, y: -205, duration: S6 - S5 - 0.05, ease: "none", immediateRender: false }, S5);
+      tl.fromTo(pair, { scale: 0.5, x: -120, y: -205 }, { scale: 0.44, x: -120, y: -225, duration: END - S7, ease: "none", immediateRender: false }, S7);
+      // cut-out bob across shots 4–7 (finite, ends at rest)
+      tl.fromTo($("s13-pair-in"), { y: 0 }, { y: -6, duration: 0.2, ease: "sine.inOut", yoyo: true, repeat: 53 }, S4);
+
+      // gate figures wave from "narrator says" (~10.86) into shot 5, then fade to grey on "never see them again" (~14.3)
+      tl.fromTo($("s13-armA"), { rotation: -25, svgOrigin: "186.5 200" }, { rotation: 25, svgOrigin: "186.5 200", duration: 0.28, ease: "sine.inOut", yoyo: true, repeat: 17 }, 10.86);
+      tl.fromTo($("s13-armB"), { rotation: 25, svgOrigin: "212.5 201" }, { rotation: -25, svgOrigin: "212.5 201", duration: 0.28, ease: "sine.inOut", yoyo: true, repeat: 17 }, 10.86);
+      tl.fromTo($("s13-wavers"), { opacity: 1 }, { opacity: 0.3, duration: 0.8, ease: "power1.inOut" }, 14.3);
+
+      // shot 5: the curtain slides in from the right 0.5 s ease-out on "that she would" (~15.35) and stops half closed
+      tl.fromTo($("s13-rcur"), { x: 980 }, { x: 0, duration: 0.5, ease: "power3.out" }, 15.35);
+
+      // ---- shot 6: card snaps on with the fragment on "she would not return" (16.102); drifts 1.0 -> 1.02
+      SK.snapOn(tl, $("s13-q"), 16.102);
+      SK.push(tl, $("s13-qwrap"), S6, S7 - S6 - 0.03, 1.0, 1.02);
+
+      // ---- shot 7: commentary line fades up at 18.612 and holds into the push; curtain sways 2%, never opens
+      SK.blurIn(tl, $("s13-line7"), 18.612, 0.22);
+      tl.fromTo($("s13-rcur-sway"), { scaleX: 1, transformOrigin: "100% 50%" }, { scaleX: 0.98, transformOrigin: "100% 50%", duration: 0.6, ease: "sine.inOut", yoyo: true, repeat: 1 }, 19.0);
 
       window.__timelines["s13"] = tl;
     })();

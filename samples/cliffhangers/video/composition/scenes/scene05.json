@@ -1,171 +1,102 @@
 {
  "scene": 5,
- "name": "The method, steps 3-4: cut before anyone answers, start the next episode on the answer",
+ "name": "Step 3: Cut before anyone answers",
  "transition_in": {
   "type": "push-left",
   "duration_s": 0.4,
-  "note": "Step-card entrance; the question-bubble frame is carried off with its text."
+  "note": "Step-card entrance; the hall frame is carried off left."
  },
  "shots": [
   {
    "start_s": 0.0,
-   "end_s": 3.884,
+   "end_s": 4.178,
    "visual": "Step card (template), step 3: numeral '3', icon of open scissors, name 'Cut before anyone answers'.",
    "layout": "Step card template (name wraps to two lines at 96px), tracker top-right.",
-   "motion": "Template entrance landing on 'Step three' (61.65 s). The icon's scissors snap shut once on 'Cut' (≈62.45 s), 0.15 s.",
+   "motion": "Template entrance landing on 'Step three' (69.5 s). The icon's scissors snap shut once on 'Cut' (≈70.3 s), 0.15 s.",
    "on_screen_text": [
     {
      "text": "3 · Cut before anyone answers",
-     "in_s": 0.324,
-     "out_s": 3.884,
+     "in_s": 0.248,
+     "out_s": 4.178,
      "style": "Step name: Bebas Neue 96px (two lines), charcoal on paper, with the numeral '3' as a 280px accent glyph"
     },
     {
      "text": "STEP 3/4",
-     "in_s": 0.324,
-     "out_s": 3.884,
+     "in_s": 0.248,
+     "out_s": 4.178,
      "style": "Step tracker: Inter SemiBold 32px, warm grey, top-right"
     }
    ]
   },
   {
-   "start_s": 3.884,
-   "end_s": 6.724,
-   "visual": "A script page of grey text-bars (no readable words) scrolls up. A translucent accent highlighter marks one line (Hazel's). Flat scissors snip horizontally just below it, and the next line (the reply) and everything under it falls away.",
-   "layout": "Page 900x860 centred at y 40-900, highlighted line at 45% height. Scissors enter from the left at the cut line. Tracker top-right.",
-   "motion": "Hard cut. Page scrolls up 3 lines (0.6 s) from shot start; highlighter sweeps left-to-right on 'the line' (≈65.1 s), 0.5 s. Scissors travel in and snip on 'before the reply' (≈65.9 s); the lower part of the page (still carrying its text-bars) drops 300px and fades over 0.5 s.",
+   "start_s": 4.178,
+   "end_s": 6.258,
+   "visual": "A script page of grey text-bars (no readable words) scrolls up. One line lower on the page (the reply) gets a dashed warm-grey outline: the spot where the answer would land.",
+   "layout": "Page 900x860 centred at y 40-900; reply line at 55% height. Tracker top-right.",
+   "motion": "Hard cut. Page scrolls up 3 lines (0.6 s) from shot start. Dashed outline draws around the reply line on 'reply would land' (≈73.35-74.55 s), 0.4 s.",
    "on_screen_text": [
     {
      "text": "STEP 3/4",
-     "in_s": 3.884,
-     "out_s": 6.724,
+     "in_s": 4.178,
+     "out_s": 6.258,
      "style": "Step tracker: Inter SemiBold 32px, warm grey, top-right"
     }
    ]
   },
   {
-   "start_s": 6.724,
-   "end_s": 9.544,
-   "visual": "Quote card (template) carrying Hazel's line, with the show name in small caps underneath.",
+   "start_s": 6.258,
+   "end_s": 8.138,
+   "visual": "Same page: a translucent accent highlighter marks the line just above the reply (Hazel's). Flat scissors snip horizontally between the two lines, and the reply line and everything under it falls away.",
+   "layout": "As before; highlighted line at 45% height. Scissors enter from the left at the cut line. Tracker top-right.",
+   "motion": "Hard cut (1.0 to 1.04x). Highlighter sweeps left-to-right on 'end on the line' (≈75.35-76.15 s), 0.5 s. Scissors travel in and snip on 'before it' (≈76.55 s); the lower part of the page (still carrying its text-bars) drops 300px and fades over 0.5 s.",
+   "on_screen_text": [
+    {
+     "text": "STEP 3/4",
+     "in_s": 6.258,
+     "out_s": 8.138,
+     "style": "Step tracker: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 8.138,
+   "end_s": 11.058,
+   "visual": "Quote card (template) carrying Hazel's line, set like a script page, with the show name in small caps underneath.",
    "layout": "Quote card centred at y 120-840, quote in the 960px column, attribution beneath. Tracker top-right.",
-   "motion": "Hard snap-on (2 frames) on the first quoted word (68.15 s); quote appears all at once. Card drifts 1.0 to 1.02x.",
+   "motion": "Hard snap-on (2 frames) on the first quoted word (77.6 s); quote appears all at once. Card drifts 1.0 to 1.02x.",
    "on_screen_text": [
     {
      "text": "\"Sir, would you like to get married?\"",
-     "in_s": 6.774,
-     "out_s": 9.544,
+     "in_s": 8.238,
+     "out_s": 11.058,
      "style": "Quote card: Courier Prime 56px charcoal on paper"
     },
     {
      "text": "SIGNED & BOUND · EPISODE 1 · ROMANCE",
-     "in_s": 6.774,
-     "out_s": 9.544,
+     "in_s": 8.238,
+     "out_s": 11.058,
      "style": "Quote attribution: Inter SemiBold small caps 26px, accent, under a 60px accent rule"
     },
     {
      "text": "STEP 3/4",
-     "in_s": 6.724,
-     "out_s": 9.544,
+     "in_s": 8.138,
+     "out_s": 11.058,
      "style": "Step tracker: Inter SemiBold 32px, warm grey, top-right"
     }
    ]
   },
   {
-   "start_s": 9.544,
-   "end_s": 11.734,
+   "start_s": 11.058,
+   "end_s": 14.762,
    "visual": "Pure black frame with one short line of paper-colour text. Nothing else.",
    "layout": "Text centred at 46% height.",
-   "motion": "Hard snap to black (the quote card cuts out with its text, no tween). Text fades in over 0.2 s with 'Landon doesn't get to speak' (71.2 s) and holds still.",
+   "motion": "Hard snap to black (the quote card cuts out with its text, no tween). Text fades in over 0.2 s on 'The episode ends.' (80.65 s) and holds still through 'Landon doesn't get to speak' (≈81.85-83.85 s).",
    "on_screen_text": [
     {
      "text": "The episode ends.",
-     "in_s": 9.644,
-     "out_s": 11.734,
+     "in_s": 11.158,
+     "out_s": 14.758,
      "style": "H2 Bebas Neue 80px, paper colour on black"
-    }
-   ]
-  },
-  {
-   "start_s": 11.734,
-   "end_s": 15.584,
-   "visual": "Step card (template), step 4: numeral '4', icon of a play triangle with a small tick, name 'Start the next episode on the answer'.",
-   "layout": "Step card template (name wraps to two lines at 96px), tracker top-right.",
-   "motion": "Template entrance landing on 'Step four' (73.45 s). The icon's tick draws on over 0.3 s on 'on the answer' (≈75.85 s).",
-   "on_screen_text": [
-    {
-     "text": "4 · Start the next episode on the answer",
-     "in_s": 11.834,
-     "out_s": 15.584,
-     "style": "Step name: Bebas Neue 96px (two lines), charcoal on paper, with the numeral '4' as a 280px accent glyph"
-    },
-    {
-     "text": "STEP 4/4",
-     "in_s": 11.834,
-     "out_s": 15.584,
-     "style": "Step tracker: Inter SemiBold 32px, warm grey, top-right"
-    }
-   ]
-  },
-  {
-   "start_s": 15.584,
-   "end_s": 20.154,
-   "visual": "A new script page turns over onto the frame with the episode label at its head, then the quote card (template) for Landon's reply lands on it.",
-   "layout": "Quote card centred at y 120-840. The attribution sits at the head of the page (y 180) as the page label, then stays above the quote once the quote appears. Tracker top-right.",
-   "motion": "Page-turn (0.35 s, right-to-left curl) on 'Episode two opens' (77.3 s); attribution fades in at its in-time. Quote snaps on all at once on the first quoted word 'Miss' (≈78.5 s).",
-   "on_screen_text": [
-    {
-     "text": "SIGNED & BOUND · EPISODE 2",
-     "in_s": 15.804,
-     "out_s": 20.154,
-     "style": "Quote attribution: Inter SemiBold small caps 26px, accent"
-    },
-    {
-     "text": "\"Miss Ellington, are you kidding me?\"",
-     "in_s": 17.144,
-     "out_s": 20.154,
-     "style": "Quote card: Courier Prime 56px charcoal on paper"
-    },
-    {
-     "text": "STEP 4/4",
-     "in_s": 15.584,
-     "out_s": 20.154,
-     "style": "Step tracker: Inter SemiBold 32px, warm grey, top-right"
-    }
-   ]
-  },
-  {
-   "start_s": 20.154,
-   "end_s": 23.334,
-   "visual": "The Episode 2 page shrinks to the upper half, its quote now shown as grey text-bars with an accent tick beside them (the payoff). Below it, a fresh empty line opens and an outlined accent question-mark bubble appears on it (the new question).",
-   "layout": "Page thumbnail 760x300 centred at y 120-420 with the tick at its right edge. Question bubble 220x160 centred at y 470-630. Text centred at y 760. Tracker top-right.",
-   "motion": "Page scales down and up over 0.4 s from shot start (its text-bars stay visible, so the card is never blank). Text fades up at its in-time. Tick stamps on 'off' (≈81.95 s), scale 1.3 to 1.0, 0.15 s. Bubble pops on 'open a new question' (≈83.15 s), scale 0.6 to 1.0, 0.2 s.",
-   "on_screen_text": [
-    {
-     "text": "Pay off, then open a new question",
-     "in_s": 20.344,
-     "out_s": 23.334,
-     "style": "H2 Bebas Neue 72px, charcoal on paper, 'new question' in accent"
-    },
-    {
-     "text": "STEP 4/4",
-     "in_s": 20.154,
-     "out_s": 23.334,
-     "style": "Step tracker: Inter SemiBold 32px, warm grey, top-right"
-    }
-   ]
-  },
-  {
-   "start_s": 23.334,
-   "end_s": 25.794,
-   "visual": "Close on the new question-mark bubble, now filled accent, over a faint cut-out of the uncle figure from the hall (same asset) looking sideways.",
-   "layout": "Bubble 420x300 centred at y 260-560. Uncle figure faint (30% opacity) in the right third, lower half. Tracker top-right.",
-   "motion": "Hard cut. Bubble fills accent on 'why he'd agree' (≈87.0 s) and pulses 1.0 to 1.1 to 1.0x once. Slow push 1.0 to 1.05x. In the last 0.3 s the frame (bubble and uncle still visible) starts shrinking toward the centre, carried into scene 6.",
-   "on_screen_text": [
-    {
-     "text": "STEP 4/4",
-     "in_s": 23.334,
-     "out_s": 25.794,
-     "style": "Step tracker: Inter SemiBold 32px, warm grey, top-right"
     }
    ]
   }
@@ -177,94 +108,56 @@
    "end_s": 3.562
   },
   {
-   "line": "End on the line before the reply would land.",
+   "line": "Find where the reply would land, and end on the line before it.",
    "start_s": 3.812,
-   "end_s": 6.524
+   "end_s": 7.988
   },
   {
    "line": "\"Sir, would you like to get married?\"",
-   "start_s": 6.774,
-   "end_s": 9.39
+   "start_s": 8.238,
+   "end_s": 10.854
   },
   {
-   "line": "Landon doesn't get to speak.",
-   "start_s": 9.64,
-   "end_s": 11.536
-  },
-  {
-   "line": "Step four. Start the next episode on the answer.",
-   "start_s": 11.786,
-   "end_s": 15.434
-  },
-  {
-   "line": "Episode two opens: \"Miss Ellington, are you kidding me?\"",
-   "start_s": 15.684,
-   "end_s": 20.052
-  },
-  {
-   "line": "Pay it off first, then open a new question.",
-   "start_s": 20.302,
-   "end_s": 23.182
-  },
-  {
-   "line": "Now you want to know why he'd agree.",
-   "start_s": 23.432,
-   "end_s": 25.544
+   "line": "The episode ends. Landon doesn't get to speak.",
+   "start_s": 11.104,
+   "end_s": 14.512
   }
  ],
  "bgm": [
   {
-   "at_s": 0.004,
+   "at_s": -0.002,
    "action": "continue",
    "level_db": -24,
    "note": "Steady pulse bed."
   },
   {
-   "at_s": 6.674,
+   "at_s": 8.138,
    "action": "duck",
    "level_db": -60,
    "note": "Fully ducked under Hazel's quoted line (0.1 s fade)."
   },
   {
-   "at_s": 9.544,
+   "at_s": 11.058,
    "action": "duck",
    "level_db": -45,
    "note": "Near-silence on the snap to black, held about 1 s."
   },
   {
-   "at_s": 10.584,
+   "at_s": 12.118,
    "action": "continue",
    "level_db": -24,
-   "note": "Bed returns (0.3 s fade-up) before 'Step four'."
-  },
-  {
-   "at_s": 17.014,
-   "action": "duck",
-   "level_db": -60,
-   "note": "Fully ducked under Landon's quoted reply."
-  },
-  {
-   "at_s": 20.104,
-   "action": "continue",
-   "level_db": -24,
-   "note": "Back up as the quote ends (0.25 s fade)."
+   "note": "Bed returns (0.3 s fade-up) under 'Landon doesn't get to speak'."
   }
  ],
  "sfx": [
   {
-   "at_s": 0.004,
+   "at_s": -0.002,
    "sound": "STEP-CARD ENTRANCE: soft paper slide, dry, 300 ms (same file)",
    "level_db": -18,
    "note": "Step 3 card entrance."
-  },
-  {
-   "at_s": 11.734,
-   "sound": "STEP-CARD ENTRANCE: soft paper slide, dry, 300 ms (same file)",
-   "level_db": -18,
-   "note": "Step 4 card entrance."
   }
  ],
- "duration_s": 25.794,
- "start_s_abs": 61.856,
- "end_s_abs": 87.65
+ "duration_s": 14.762,
+ "start_s_abs": 70.122,
+ "end_s_abs": 84.884
 }

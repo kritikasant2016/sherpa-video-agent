@@ -1,147 +1,195 @@
 {
  "scene": 12,
- "name": "Recap: the four steps and the ten-ending grid",
+ "name": "Ending 5 of 10: The emotional ending (Weakest Beast Tamer)",
  "transition_in": {
-  "type": "wipe",
+  "type": "push-left",
   "duration_s": 0.4,
-  "note": "Left-to-right wipe with a 6px accent leading edge."
+  "note": "Item-card entrance; the quote crop is carried off left with its text."
  },
  "shots": [
   {
    "start_s": 0.0,
-   "end_s": 3.482,
-   "visual": "One recap screen on charcoal: the four step cards (paper, accent numeral, step icon, step name) in a row across the top; the 5 by 2 grid of ten item tiles (icons only, dim) below. Step cards light as they are named.",
-   "layout": "Step row: four 400x200 paper cards, 32px gutters, centred at y 90-290, names on up to two lines inside. Grid: ten 260x150 tiles, 24px gutters, centred at y 380-704. Grid line (shot 3) centred at y 800.",
-   "motion": "Cards and tiles slide up 40px and fade in, staggered 0.04 s, over the first 0.5 s. Step card 1 lights (accent outline, scale 1.06 then settle) on 'name the question' (≈211.7 s); card 2 on 'Let something change' (≈212.9 s).",
+   "end_s": 4.052,
+   "visual": "Item card (template): numeral '5', icon of a feeling meter at its top mark, name 'The emotional ending'.",
+   "layout": "Item card template, progress tag top-right.",
+   "motion": "Template entrance landing on 'Number five'. The meter icon's needle settles at mid and holds; it sweeps to the top mark in the next shot, on 'a feeling'.",
    "on_screen_text": [
     {
-     "text": "1 Name the question",
-     "in_s": 0.152,
-     "out_s": 3.482,
-     "style": "Step card: Bebas Neue 44px charcoal on paper, numeral in accent"
+     "text": "5 · The emotional ending",
+     "in_s": 0.252,
+     "out_s": 4.052,
+     "style": "Item name: Bebas Neue 110px, paper colour, with the numeral '5' as a 280px accent glyph"
     },
     {
-     "text": "2 Let something change",
-     "in_s": 0.152,
-     "out_s": 3.482,
-     "style": "Step card: Bebas Neue 44px charcoal on paper, numeral in accent"
-    },
-    {
-     "text": "3 Cut before anyone answers",
-     "in_s": 0.152,
-     "out_s": 3.482,
-     "style": "Step card: Bebas Neue 44px charcoal on paper, numeral in accent"
-    },
-    {
-     "text": "4 Start the next episode on the answer",
-     "in_s": 0.152,
-     "out_s": 3.482,
-     "style": "Step card: Bebas Neue 40px (two lines) charcoal on paper, numeral in accent"
+     "text": "5/10",
+     "in_s": 0.252,
+     "out_s": 4.052,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
     }
    ]
   },
   {
-   "start_s": 3.482,
-   "end_s": 8.872,
-   "visual": "Same recap screen; step cards 3 and 4 light in turn.",
-   "layout": "As the previous shot, with a slow push from 1.0 to 1.04x.",
-   "motion": "Hard cut. Card 3 lights on 'Cut before anyone answers' (≈214.1 s); card 4 on 'Start the next episode' (≈215.7 s). All four hold lit.",
+   "start_s": 4.052,
+   "end_s": 6.842,
+   "visual": "Charcoal ground: the feeling meter large, a half-circle gauge with a needle; beside it a thin episode progress bar. The needle climbs to the top mark and the bar hits its end notch at the same moment.",
+   "layout": "Gauge 700x380 centred at x 760, y 200-580. Progress bar x 360-1560 at y 720. Progress tag top-right.",
+   "motion": "Hard cut. Needle climbs from 'stops on a feeling' (≈187.2-188.8 s) to the top mark on 'at its peak' (≈189.2-190.4 s), where the gauge fills accent; the progress bar reaches its end notch at the same instant and both freeze.",
    "on_screen_text": [
     {
-     "text": "1 Name the question",
-     "in_s": 3.482,
-     "out_s": 8.872,
-     "style": "Step card: Bebas Neue 44px charcoal on paper, numeral in accent"
-    },
-    {
-     "text": "2 Let something change",
-     "in_s": 3.482,
-     "out_s": 8.872,
-     "style": "Step card: Bebas Neue 44px charcoal on paper, numeral in accent"
-    },
-    {
-     "text": "3 Cut before anyone answers",
-     "in_s": 3.482,
-     "out_s": 8.872,
-     "style": "Step card: Bebas Neue 44px charcoal on paper, numeral in accent"
-    },
-    {
-     "text": "4 Start the next episode on the answer",
-     "in_s": 3.482,
-     "out_s": 8.872,
-     "style": "Step card: Bebas Neue 40px (two lines) charcoal on paper, numeral in accent"
+     "text": "5/10",
+     "in_s": 4.052,
+     "out_s": 6.842,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
     }
    ]
   },
   {
-   "start_s": 8.872,
-   "end_s": 11.55,
-   "visual": "Same recap screen; all ten grid tiles light together, and the grid's line appears beneath it.",
-   "layout": "As above; grid line centred at y 800.",
-   "motion": "Hard cut. Grid line fades up at its in-time. All ten tiles go lit together on 'the ten' (≈219.95 s), then ripple accent left-to-right once on 'rotate' (≈221.15 s), 0.03 s stagger.",
+   "start_s": 6.842,
+   "end_s": 10.282,
+   "visual": "Show title card (template): show name and genre on charcoal, no cover art.",
+   "layout": "Title line centred at 46% height, accent rule beneath. Progress tag top-right.",
+   "motion": "Hard cut. Text fades up 0.25 s on 'Weakest Beast Tamer' (≈191.05 s); rule draws on 0.3 s after. Slow push 1.0 to 1.04x.",
    "on_screen_text": [
     {
-     "text": "1 Name the question",
-     "in_s": 8.872,
-     "out_s": 11.552,
-     "style": "Step card: Bebas Neue 44px charcoal on paper, numeral in accent"
+     "text": "WEAKEST BEAST TAMER · FANTASY",
+     "in_s": 6.942,
+     "out_s": 10.282,
+     "style": "Show title card: Bebas Neue 140px, show name paper colour, '· FANTASY' in accent"
     },
     {
-     "text": "2 Let something change",
-     "in_s": 8.872,
-     "out_s": 11.552,
-     "style": "Step card: Bebas Neue 44px charcoal on paper, numeral in accent"
+     "text": "5/10",
+     "in_s": 6.842,
+     "out_s": 10.282,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 10.282,
+   "end_s": 15.062,
+   "visual": "Flat illustration: a boy (Ren) stands at a stone temple altar; over his open palm floats a small grey cloud of spores. Behind him a crowd of flat silhouettes starts laughing, shoulders shaking, pointing.",
+   "layout": "Altar and Ren centre, from floor to 65% height; spore cloud 120px over his palm. Crowd silhouettes across the lower background, left and right. Progress tag top-right.",
+   "motion": "Hard cut. Spore cloud puffs into being over his palm on 'weakest beast' (≈195.85-196.25 s), drifting 6px. Crowd silhouettes pop in left and right on 'the crowd laughs' (≈197.85-198.65 s) with a shoulder-shake loop; Ren's head drops 6 degrees. Slow push 1.0 to 1.05x.",
+   "on_screen_text": [
+    {
+     "text": "5/10",
+     "in_s": 10.282,
+     "out_s": 15.062,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 15.062,
+   "end_s": 16.982,
+   "visual": "Quote card (template) with the narration line, over the dimmed altar illustration.",
+   "layout": "Quote card 1440x560 centred at y 120-680 over the illustration dimmed 60%. Progress tag top-right.",
+   "motion": "Hard snap-on (2 frames) on the first quoted word (198.9 s); quote all at once. Card drifts 1.0 to 1.02x.",
+   "on_screen_text": [
+    {
+     "text": "\"He wouldn't give these brats the pleasure of seeing him cry.\"",
+     "in_s": 15.162,
+     "out_s": 16.982,
+     "style": "Quote card: Courier Prime 56px charcoal on paper"
     },
     {
-     "text": "3 Cut before anyone answers",
-     "in_s": 8.872,
-     "out_s": 11.552,
-     "style": "Step card: Bebas Neue 44px charcoal on paper, numeral in accent"
+     "text": "WEAKEST BEAST TAMER · EPISODE 1 · FANTASY",
+     "in_s": 15.162,
+     "out_s": 16.982,
+     "style": "Quote attribution: Inter SemiBold small caps 26px, accent, under a 60px accent rule"
     },
     {
-     "text": "4 Start the next episode on the answer",
-     "in_s": 8.872,
-     "out_s": 11.552,
-     "style": "Step card: Bebas Neue 40px (two lines) charcoal on paper, numeral in accent"
+     "text": "5/10",
+     "in_s": 15.062,
+     "out_s": 16.982,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 16.982,
+   "end_s": 18.89,
+   "visual": "The quote card lifts to the upper half; below it, behind the dim, Ren walks down the temple steps with his head high while the silhouettes keep laughing. One line of commentary sits under the card.",
+   "layout": "Quote card scaled to 0.75x at y 60-480 (quote and attribution still legible). Ren on the steps lower-left, small (40% height). Commentary centred at y 780. Progress tag top-right.",
+   "motion": "Hard cut with the card already moved up. Ren walks down two steps with a cut-out bob, chin lifting 6 degrees on 'seeing him cry' (≈202.1-203.3 s). Commentary fades up at its in-time. Whole frame is carried off by the next push.",
+   "on_screen_text": [
+    {
+     "text": "\"He wouldn't give these brats the pleasure of seeing him cry.\"",
+     "in_s": 16.982,
+     "out_s": 18.892,
+     "style": "Quote card: Courier Prime 44px charcoal on paper (card at 0.75x)"
     },
     {
-     "text": "10 endings · rotate them",
-     "in_s": 8.972,
-     "out_s": 11.552,
-     "style": "H2 Bebas Neue 64px, paper colour, '10' in accent"
+     "text": "WEAKEST BEAST TAMER · EPISODE 1 · FANTASY",
+     "in_s": 16.982,
+     "out_s": 18.892,
+     "style": "Quote attribution: Inter SemiBold small caps 22px, accent"
+    },
+    {
+     "text": "You come back to see him prove them wrong",
+     "in_s": 17.062,
+     "out_s": 18.892,
+     "style": "H2 Bebas Neue 64px, paper colour, 'prove them wrong' in accent"
+    },
+    {
+     "text": "5/10",
+     "in_s": 16.982,
+     "out_s": 18.892,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
     }
    ]
   }
  ],
  "vo": [
   {
-   "line": "So: name the question. Let something change. Cut before anyone answers. Start the next episode on the answer.",
+   "line": "Number five. The emotional ending.",
    "start_s": 0.25,
-   "end_s": 8.722
+   "end_s": 3.154
   },
   {
-   "line": "Then pick from the ten, and rotate.",
-   "start_s": 8.972,
-   "end_s": 11.3
+   "line": "The episode stops on a feeling at its peak.",
+   "start_s": 3.404,
+   "end_s": 6.332
+  },
+  {
+   "line": "In Weakest Beast Tamer, a Pocket FM fantasy show, Ren gets the weakest beast ever recorded, and the crowd laughs.",
+   "start_s": 6.582,
+   "end_s": 14.91
+  },
+  {
+   "line": "\"He wouldn't give these brats the pleasure of seeing him cry.\"",
+   "start_s": 15.16,
+   "end_s": 18.64
   }
  ],
  "bgm": [
   {
    "at_s": 0.002,
-   "action": "change",
+   "action": "continue",
    "level_db": -24,
-   "note": "The single track change: cut on the wipe to the brighter variation of the same theme (glockenspiel plus lifted pad), which runs to the end."
+   "note": "Steady pulse, softer: drums stem dropped for this item, piano and pad carry it."
+  },
+  {
+   "at_s": 15.062,
+   "action": "duck",
+   "level_db": -60,
+   "note": "Fully ducked under the quoted line (0.1 s fade)."
+  },
+  {
+   "at_s": 18.692,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Back up into the transition (0.2 s fade); drums return."
   }
  ],
  "sfx": [
   {
-   "at_s": 0.152,
-   "sound": "Soft paper slide, a single longer slide, 500 ms, slightly brighter than the item whoosh",
-   "level_db": -20,
-   "note": "As the full recap screen assembles."
+   "at_s": 0.002,
+   "sound": "ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms (same file)",
+   "level_db": -18
   }
  ],
- "duration_s": 11.55,
- "start_s_abs": 209.018,
- "end_s_abs": 220.568
+ "duration_s": 18.89,
+ "start_s_abs": 183.588,
+ "end_s_abs": 202.478
 }

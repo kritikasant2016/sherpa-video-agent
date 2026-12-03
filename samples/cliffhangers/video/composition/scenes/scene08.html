@@ -1,168 +1,161 @@
 <template>
-  <!-- Scene 8 · 8/10 The dilemma (Insta Empire). Local 0–23.988 s (abs 118.134–142.122);
-       the clip runs +0.4 s so the last shot holds under scene 9's push. Adapted from v1 scene11.
-       Shots 2, 4, 5, 6 and 7 build one fork diagram, so they share one diagram layer (hidden during the shot-3 title card);
-       a camera wrapper hard-cuts between 1.0x, 1.03x and 1.05x. Word times inside VO lines are interpolated by character position. -->
+  <!-- Scene 8 · Ending 1/10: The sudden twist, My Dragon Princess (103.266–124.676 s abs, 21.410 s local;
+       clip holds +0.4 s under scene 9's entrance).
+       ITEM-CARD TEMPLATE (v1 scene04): charcoal ground, 280px accent numeral right-aligned in the left third,
+       "·" at x662, 200px accent icon at x760 top 290, name Bebas 110px paper at x760 top 510 (text-transform none),
+       progress tag .sk-progress 32px stone on an 85% charcoal pill, top-right, persisting across shots.
+       Order (v3): item card -> concept diagram -> show title card NAME · GENRE -> illustration -> quote -> crop. -->
   <style>
     #root { position: absolute; inset: 0; overflow: hidden; }
     #s08-stage { position: absolute; inset: 0; background: var(--charcoal); }
     #s08-stage .shot { position: absolute; inset: 0; opacity: 0; }
 
-    /* item-card template (v1 scene04) */
-    #s08-title { position: absolute; inset: 0; z-index: 2; }
-    #s08-num { position: absolute; left: 0; top: 398px; width: 610px; text-align: right; font-size: 280px; }
-    #s08-dot { position: absolute; left: 662px; top: 510px; font-family: var(--display); font-size: 110px; line-height: .92; color: var(--paper); }
-    #s08-name { position: absolute; left: 760px; top: 510px; width: 1090px; font-size: 110px; text-transform: none; }
-    #s08-icon { position: absolute; left: 760px; top: 290px; width: 200px; height: 200px; z-index: 2; }
-    #s08-progress { font-size: 32px; color: var(--stone); background: rgba(30,27,26,.85); z-index: 6; text-transform: none; }
+    /* ---- item card template ---- */
+    #s08-stage .ic-title { position: absolute; inset: 0; z-index: 2; }
+    #s08-stage .ic-num { position: absolute; left: 0; top: 398px; width: 610px; text-align: right; font-size: 280px; }
+    #s08-stage .ic-dot { position: absolute; left: 662px; top: 510px; font-family: var(--display); font-size: 110px; line-height: .92; color: var(--paper); }
+    #s08-stage .ic-name { position: absolute; left: 760px; top: 510px; width: 1090px; font-size: 110px; text-transform: none; }
+    #s08-stage .ic-icon { position: absolute; left: 760px; top: 290px; width: 200px; height: 200px; z-index: 2; }
+    #s08-prog { font-size: 32px; color: var(--stone); background: rgba(30,27,26,.85); z-index: 6; opacity: 0; }
 
-    /* show title card */
-    #s08-tc { position: absolute; inset: 0; z-index: 2; }
-    #s08-tc-text { position: absolute; left: 0; width: 1920px; top: 427px; font-family: var(--display); font-size: 140px; line-height: 1;
-      color: var(--paper); text-align: center; white-space: nowrap; }
-    #s08-tc-rule { position: absolute; left: 880px; top: 597px; width: 160px; height: 6px; background: var(--accent); }
+    /* ---- shot 2: belief diagram ---- */
+    #s08-diag { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    #s08-box { position: absolute; left: 840px; top: 220px; width: 200px; height: 200px; z-index: 2; }
+    #s08-bang { position: absolute; left: 1070px; top: 190px; width: 96px; height: 128px; z-index: 3; }
+    #s08-flips { top: 724px; font-size: 72px; white-space: nowrap; text-transform: none; color: var(--charcoal); }
 
-    /* the fork diagram on paper */
-    #s08-cam { position: absolute; inset: 0; z-index: 2; }
-    #s08-paths { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; }
-    #s08-fig { position: absolute; left: 910px; top: 330px; width: 100px; height: 200px; overflow: visible; }
-    #s08-lily { position: absolute; left: 905px; top: 310px; width: 110px; height: 220px; overflow: visible; opacity: 0; }
-    .s08-box { position: absolute; top: 160px; width: 320px; height: 260px; border: 6px solid transparent; border-radius: 14px; overflow: hidden; }
-    #s08-boxL { left: 240px; opacity: 0; }
-    #s08-boxR { left: 1360px; opacity: 0; background: var(--paper); }
-    #s08-bld { position: absolute; left: 54px; top: 34px; width: 200px; height: 220px; overflow: visible; }
-    #s08-folder { position: absolute; left: 70px; top: 50px; width: 170px; height: 140px; overflow: visible; opacity: 0; }
-    #s08-funds { position: absolute; left: 230px; top: 446px; width: 360px; height: 28px; opacity: 0; }
-    #s08-funds-track { position: absolute; inset: 0; border-radius: 4px; background: #D8CFC2; border: 3px solid var(--charcoal); }
-    #s08-funds-fill { position: absolute; left: 0; top: 0; bottom: 0; width: 100%; background: var(--slate); transform-origin: 0% 50%; border-radius: 4px; }
-    #s08-funds-gap { position: absolute; left: 198px; right: 0; top: 0; bottom: 0; background: var(--accent); opacity: 0; }
-    #s08-funds-notch { position: absolute; right: -6px; top: -14px; width: 8px; height: 56px; background: var(--charcoal); }
-    #s08-stamp { position: absolute; left: 1460px; top: 230px; width: 120px; height: 120px; overflow: visible; opacity: 0; z-index: 3; }
-    #s08-frame { position: absolute; left: 1580px; top: 168px; width: 90px; height: 76px; overflow: visible; opacity: 0; z-index: 3; }
-    .s08-lab { position: absolute; top: 452px; font-family: var(--display); font-size: 56px; line-height: 1; color: var(--accent); opacity: 0; }
-    #s08-no { left: 760px; }
-    #s08-yes { left: 1090px; }
-    #s08-txt2 { position: absolute; left: 0; width: 1920px; top: 768px; text-align: center; z-index: 3; }
-    #s08-txt2-in { display: inline-block; color: var(--charcoal); background: var(--paper); padding: 6px 28px; text-transform: none; }
-    #s08-cost { position: absolute; left: 0; width: 1920px; top: 744px; text-align: center; z-index: 3; }
-    #s08-cost-in { display: inline-block; color: var(--charcoal); background: var(--paper); padding: 6px 28px; text-transform: none; }
-    #s08-dim { position: absolute; inset: 0; background: var(--charcoal); opacity: 0; z-index: 4; }
-    #s08-q { left: 360px; top: 200px; width: 1200px; height: 460px; padding: 0 120px; opacity: 0; z-index: 5; }
+    /* ---- shot 3: show title card ---- */
+    #s08-titlewrap { position: absolute; inset: 0; transform-origin: 50% 46%; }
+    #s08-show { top: 427px; font-size: 140px; line-height: 1; white-space: nowrap; }
+    #s08-rule { position: absolute; left: 880px; top: 590px; width: 160px; height: 8px; background: var(--accent); transform-origin: 0% 50%; z-index: 2; }
+
+    /* ---- shot 4: courtyard ---- */
+    #s08-court { position: absolute; inset: 0; transform-origin: 50% 60%; }
+    #s08-floor { position: absolute; left: 0; right: 0; top: 860px; bottom: 0; background: #E3D7C3; }
+    #s08-cols { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    #s08-jacob { position: absolute; left: 380px; top: 250px; width: 310px; height: 620px; }
+    #s08-elder { position: absolute; left: 1220px; top: 250px; width: 310px; height: 620px; }
+
+    /* ---- shots 5-6: quote card ---- */
+    #s08-qwrap { position: absolute; inset: 0; transform-origin: 50% 0%; }
+    #s08-crop { position: absolute; inset: 0; transform-origin: 50% 52%; }
   </style>
 
   <div id="root" data-composition-id="s08" data-width="1920" data-height="1080">
     <div id="s08-stage">
 
-      <!-- SHOT 1 · 0.000–4.116 · item card -->
+      <!-- SHOT 1 · 0.000–3.954 · item card -->
       <div id="s08-shot1" class="shot sk-charcoal sk-grain">
-        <div id="s08-title">
-          <div id="s08-num" class="sk-item-num">8</div>
-          <div id="s08-dot">·</div>
-          <div id="s08-name" class="sk-item-name">The dilemma</div>
-        </div>
-        <!-- fork icon inlined from the kit sprite so the two X marks can draw on -->
-        <svg id="s08-icon" class="sk-icon accent" viewBox="0 0 100 100">
-          <path d="M50 92 V56 L22 22"/><path d="M50 56 L78 22"/>
-          <path id="s08-ic-x1a" d="M14 14 L30 30" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
-          <path id="s08-ic-x1b" d="M30 14 L14 30" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
-          <path id="s08-ic-x2a" d="M70 14 L86 30" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
-          <path id="s08-ic-x2b" d="M86 14 L70 30" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+        <svg id="s08-icon" class="sk-icon accent ic-icon" viewBox="0 0 100 100">
+          <g id="s08-icon-box"><rect x="30" y="44" width="40" height="40" rx="3"/><path d="M44 44 V38 H56 V44"/><path d="M30 56 H70"/></g>
+          <path d="M22 34 A30 30 0 0 1 74 22"/><path d="M66 12 L76 22 L64 30"/>
         </svg>
-      </div>
-
-      <!-- SHOTS 2, 4–7 · fork diagram (shot 2: 4.116–8.236; shots 4–7: 11.936–23.988) -->
-      <div id="s08-dg" class="shot sk-paper sk-grain">
-        <div id="s08-cam">
-          <svg id="s08-paths" viewBox="0 0 1920 1080" fill="none" stroke-linecap="round" stroke-linejoin="round">
-            <path id="s08-stem" d="M960 1080 V520" stroke="#1E1B1A" stroke-width="14" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
-            <path id="s08-brL" d="M960 520 L480 200" stroke="#1E1B1A" stroke-width="14" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
-            <path id="s08-brR" d="M960 520 L1440 200" stroke="#1E1B1A" stroke-width="14" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
-            <g id="s08-xL" stroke="#E8472B" stroke-width="16" opacity="0"><path d="M445 165 L515 235 M515 165 L445 235"/></g>
-            <g id="s08-xR" stroke="#E8472B" stroke-width="16" opacity="0"><path d="M1405 165 L1475 235 M1475 165 L1405 235"/></g>
-            <!-- shot 2: episode progress bar with an end notch -->
-            <g id="s08-pbar">
-              <rect x="360" y="674" width="1200" height="12" rx="6" fill="#D8CFC2" stroke="none"/>
-              <rect id="s08-pfill" x="360" y="674" width="1200" height="12" rx="6" fill="#E8472B" stroke="none"/>
-              <rect x="1556" y="656" width="10" height="48" fill="#1E1B1A" stroke="none"/>
-            </g>
-            <!-- shot 5: arrow along the right branch -->
-            <path id="s08-arR" d="M1086 436 L1316 283" stroke="#E8472B" stroke-width="12" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
-            <path id="s08-arRh" d="M1290 274 L1320 280 L1310 308" stroke="#E8472B" stroke-width="12" opacity="0"/>
-          </svg>
-
-          <!-- left: office building (shot 4 on its own, shot 5 boxed) -->
-          <div id="s08-boxL" class="s08-box">
-            <svg id="s08-bld" viewBox="0 0 200 220">
-              <g id="s08-bld-g">
-                <rect x="40" y="10" width="120" height="210" fill="#4F6D8A"/>
-                <g fill="#F2EBDD"><rect x="56" y="28" width="22" height="20"/><rect x="89" y="28" width="22" height="20"/><rect x="122" y="28" width="22" height="20"/>
-                  <rect x="56" y="64" width="22" height="20"/><rect x="89" y="64" width="22" height="20"/><rect x="122" y="64" width="22" height="20"/>
-                  <rect x="56" y="100" width="22" height="20"/><rect x="89" y="100" width="22" height="20"/><rect x="122" y="100" width="22" height="20"/>
-                  <rect x="56" y="136" width="22" height="20"/><rect x="89" y="136" width="22" height="20"/><rect x="122" y="136" width="22" height="20"/></g>
-                <rect x="86" y="176" width="28" height="44" fill="#1E1B1A"/>
-              </g>
-            </svg>
-          </div>
-          <div id="s08-funds"><div id="s08-funds-track"></div><div id="s08-funds-fill"></div><div id="s08-funds-gap"></div><div id="s08-funds-notch"></div></div>
-
-          <!-- right: deal folder -->
-          <div id="s08-boxR" class="s08-box">
-            <svg id="s08-folder" viewBox="0 0 170 140">
-              <rect x="30" y="4" width="110" height="80" rx="4" fill="#F2EBDD" stroke="#8C8279" stroke-width="4"/>
-              <path d="M44 24 H124 M44 40 H124 M44 56 H100" stroke="#B9AFA4" stroke-width="6" stroke-linecap="round"/>
-              <path d="M4 30 H58 L70 44 H166 V136 H4 Z" fill="#4F6D8A"/>
-            </svg>
-          </div>
-          <!-- frown stamp and cracked family frame -->
-          <svg id="s08-stamp" viewBox="0 0 120 120">
-            <circle cx="60" cy="60" r="52" fill="none" stroke="#E8472B" stroke-width="10"/>
-            <circle cx="42" cy="46" r="7" fill="#E8472B"/><circle cx="78" cy="46" r="7" fill="#E8472B"/>
-            <path d="M36 88 Q60 66 84 88" fill="none" stroke="#E8472B" stroke-width="10" stroke-linecap="round"/>
-          </svg>
-          <svg id="s08-frame" viewBox="0 0 90 76">
-            <rect x="4" y="4" width="82" height="68" rx="4" fill="#1E1B1A"/>
-            <rect x="14" y="14" width="62" height="48" fill="#F2EBDD"/>
-            <g fill="#8C8279"><circle cx="36" cy="32" r="7"/><circle cx="56" cy="35" r="5"/><path d="M26 62 Q36 42 46 62 Z M48 62 Q56 46 64 62 Z"/></g>
-            <path d="M44 14 L38 30 L48 38 L40 62" fill="none" stroke="#E8472B" stroke-width="4" stroke-linejoin="round"/>
-          </svg>
-
-          <!-- shot 2: a generic figure frozen at the fork -->
-          <svg id="s08-fig" class="sk-figure" viewBox="0 0 100 200" style="color:#1E1B1A"><use href="assets/kit/icons.svg#fig-person"/></svg>
-          <!-- shots 4–7: Lily, a generic businesswoman in a blazer -->
-          <svg id="s08-lily" class="sk-figure" viewBox="0 0 110 220">
-            <path d="M34 22 Q55 0 76 22 L80 58 H30 Z" fill="#1E1B1A"/>
-            <circle cx="55" cy="34" r="20" fill="#C9A88E"/>
-            <rect x="48" y="52" width="14" height="14" fill="#C9A88E"/>
-            <path d="M24 74 Q55 58 86 74 L90 150 H20 Z" fill="#4F6D8A"/>
-            <path d="M44 64 L55 100 L66 64 Z" fill="#F2EBDD"/>
-            <path d="M44 64 L50 112 L40 92 Z M66 64 L60 112 L70 92 Z" fill="#3D5770"/>
-            <path d="M28 148 H82 L78 176 H32 Z" fill="#1E1B1A"/>
-            <rect x="36" y="174" width="14" height="44" rx="5" fill="#C9A88E"/><rect x="60" y="174" width="14" height="44" rx="5" fill="#C9A88E"/>
-            <rect x="32" y="212" width="20" height="8" rx="3" fill="#1E1B1A"/><rect x="58" y="212" width="20" height="8" rx="3" fill="#1E1B1A"/>
-          </svg>
-
-          <div id="s08-no" class="s08-lab">No</div>
-          <div id="s08-yes" class="s08-lab">Yes</div>
-        </div>
-        <div id="s08-txt2"><div id="s08-txt2-in" class="sk-h2">Two bad options. <span class="sk-accent">Cut</span> before the choice.</div></div>
-        <div id="s08-cost"><div id="s08-cost-in" class="sk-h2">Both choices cost her</div></div>
-        <div id="s08-dim"></div>
-        <div id="s08-q" class="sk-quote">
-          <div id="s08-q-text" class="sk-quote-text">"What choice did Lily have?"</div>
-          <div class="sk-quote-rule"></div>
-          <div id="s08-q-attr" class="sk-quote-attr">INSTA EMPIRE · EPISODE 8 · DRAMA</div>
+        <div id="s08-title" class="ic-title">
+          <div id="s08-num" class="sk-item-num ic-num">1</div>
+          <div class="ic-dot">·</div>
+          <div class="sk-item-name ic-name">The sudden twist</div>
         </div>
       </div>
 
-      <!-- SHOT 3 · 8.236–11.936 · show title card -->
+      <!-- SHOT 2 · 3.954–7.104 · listener's belief flips -->
+      <div id="s08-shot2" class="shot sk-paper sk-grain">
+        <svg id="s08-diag" viewBox="0 0 1920 1080">
+          <!-- thought bubble 600x400 at x640-1240, y120-520, trailing dots toward the listener's head -->
+          <rect x="640" y="120" width="600" height="400" rx="150" fill="#FBF8F1" stroke="#8C8279" stroke-width="6"/>
+          <circle cx="598" cy="330" r="22" fill="#FBF8F1" stroke="#8C8279" stroke-width="6"/>
+          <circle cx="540" cy="300" r="13" fill="#FBF8F1" stroke="#8C8279" stroke-width="5"/>
+          <!-- headphone listener in profile, facing right (x ~300-470, clear of the text line at y 724) -->
+          <g transform="translate(250 180) scale(2.6)">
+            <path d="M28 66 Q50 54 76 66 L82 150 H22 Z" fill="#4F6D8A"/>
+            <rect x="28" y="146" width="18" height="50" rx="6" fill="#4F6D8A"/><rect x="58" y="146" width="18" height="50" rx="6" fill="#4F6D8A"/>
+            <circle cx="52" cy="32" r="20" fill="#C9A88E"/>
+            <circle cx="71" cy="36" r="5" fill="#C9A88E"/>
+            <path d="M32 30 A20 20 0 0 1 70 18" fill="none" stroke="#1E1B1A" stroke-width="5" stroke-linecap="round"/>
+            <rect x="38" y="24" width="14" height="20" rx="5" fill="#E8472B"/>
+          </g>
+        </svg>
+        <!-- what they believed: an upright box -->
+        <svg id="s08-box" class="sk-icon ink" viewBox="0 0 100 100">
+          <g id="s08-box-g"><rect x="20" y="30" width="60" height="54" rx="4"/><path d="M38 30 V18 H62 V30"/><path d="M20 48 H80"/></g>
+        </svg>
+        <!-- the new fact: a small accent card carrying an exclamation mark (drawn as shapes) -->
+        <svg id="s08-bang" viewBox="0 0 96 128">
+          <rect x="0" y="0" width="96" height="128" rx="12" fill="#E8472B"/>
+          <rect x="40" y="22" width="16" height="60" rx="8" fill="#F2EBDD"/>
+          <circle cx="48" cy="102" r="9" fill="#F2EBDD"/>
+        </svg>
+        <div id="s08-flips" class="sk-h2 sk-center">A new fact <span class="sk-accent">flips</span> what the listener believed</div>
+      </div>
+
+      <!-- SHOT 3 · 7.104–11.034 · show title card -->
       <div id="s08-shot3" class="shot sk-charcoal sk-grain">
-        <div id="s08-tc">
-          <div id="s08-tc-text">INSTA EMPIRE <span class="sk-accent">· DRAMA</span></div>
-          <div id="s08-tc-rule"></div>
+        <div id="s08-titlewrap">
+          <div id="s08-show" class="sk-h1 sk-center">MY DRAGON PRINCESS <span class="sk-accent">· FANTASY</span></div>
+          <div id="s08-rule"></div>
         </div>
       </div>
 
-      <div id="s08-progress" class="sk-progress">8/10</div>
+      <!-- SHOT 4 · 11.034–14.414 · courtyard: the old man offers a card to the student -->
+      <div id="s08-shot4" class="shot sk-paper sk-grain">
+        <div id="s08-court">
+          <div id="s08-floor"></div>
+          <svg id="s08-cols" viewBox="0 0 1920 1080">
+            <g fill="#C9B89E">
+              <rect x="0" y="250" width="1920" height="34"/>
+              <rect x="110" y="284" width="64" height="576"/><rect x="330" y="284" width="64" height="576" opacity=".6"/>
+              <rect x="1526" y="284" width="64" height="576" opacity=".6"/><rect x="1746" y="284" width="64" height="576"/>
+            </g>
+            <path d="M700 860 V560 A260 260 0 0 1 1220 560 V860" fill="none" stroke="#C9B89E" stroke-width="26" opacity=".7"/>
+          </svg>
+          <!-- student with a backpack; starts facing away (left), turns toward the old man -->
+          <svg id="s08-jacob" class="sk-figure" viewBox="0 0 100 200">
+            <rect x="8" y="70" width="26" height="62" rx="9" fill="#8C8279"/>
+            <g style="color:#4F6D8A"><use href="assets/kit/icons.svg#fig-person"/></g>
+            <path d="M30 68 L40 120" stroke="#8C8279" stroke-width="5" stroke-linecap="round"/>
+          </svg>
+          <!-- kind old man: white hair and beard, plain coat; arm holds out a business card -->
+          <svg id="s08-elder" class="sk-figure" viewBox="0 0 100 200">
+            <circle cx="50" cy="28" r="18" fill="#C9A88E"/>
+            <path d="M32 24 Q34 8 50 8 Q66 8 68 24 Q60 14 50 14 Q40 14 32 24 Z" fill="#FFFFFF"/>
+            <path d="M36 36 Q50 64 64 36 Q60 52 50 54 Q40 52 36 36 Z" fill="#FFFFFF"/>
+            <path d="M24 62 Q50 48 76 62 L84 150 H16 Z" fill="#8C8279"/>
+            <path d="M47 56 V150" stroke="#1E1B1A" stroke-opacity=".25" stroke-width="2"/>
+            <rect x="26" y="146" width="18" height="52" rx="5" fill="#4A403A"/><rect x="56" y="146" width="18" height="52" rx="5" fill="#4A403A"/>
+            <g id="s08-arm">
+              <rect x="18" y="62" width="14" height="64" rx="7" fill="#8C8279" stroke="#1E1B1A" stroke-opacity=".25" stroke-width="2"/>
+              <circle cx="25" cy="128" r="7" fill="#C9A88E"/>
+              <rect x="19" y="130" width="13" height="20" rx="1.5" fill="#FBF8F1" stroke="#1E1B1A" stroke-opacity=".3" stroke-width="1"/>
+              <rect x="22" y="130" width="3" height="20" fill="#E8472B"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+
+      <!-- SHOT 5 · 14.414–17.854 · quote card -->
+      <div id="s08-shot5" class="shot sk-charcoal sk-grain">
+        <div id="s08-qwrap">
+          <div id="s08-qcard" class="sk-quote">
+            <div id="s08-q-text" class="sk-quote-text">"From now on, you are not only a student of the university but also the dragon king's son-in-law."</div>
+            <div class="sk-quote-rule"></div>
+            <div id="s08-q-attr" class="sk-quote-attr">MY DRAGON PRINCESS · EPISODE 9 · FANTASY</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SHOT 6 · 17.854–21.410 · emphasis crop at 1.15x, last clause turns accent -->
+      <div id="s08-shot6" class="shot sk-charcoal sk-grain">
+        <div id="s08-crop">
+          <div class="sk-quote">
+            <div class="sk-quote-text">"From now on, you are not only a student of the university <span class="s08-cw">but</span> <span class="s08-cw">also</span> <span class="s08-cw">the</span> <span class="s08-cw">dragon</span> <span class="s08-cw">king's</span> <span class="s08-cw">son-in-law."</span></div>
+            <div class="sk-quote-rule"></div>
+            <div class="sk-quote-attr">MY DRAGON PRINCESS · EPISODE 9 · FANTASY</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- persistent progress tag -->
+      <div id="s08-prog" class="sk-progress">1/10</div>
+
     </div>
   </div>
 
@@ -170,95 +163,57 @@
     (function () {
       const $ = (id) => document.getElementById(id);
       const tl = gsap.timeline({ paused: true });
-      const S2 = 4.116, S3 = 8.236, S4 = 11.936, S5 = 15.556, S6 = 19.256, S7 = 21.746;
-      const DUR = 23.988, END = DUR + 0.4; // last shot stays up under the next scene's push
-      const fo = (el, out, d = 0.18) => SK.fadeOut(tl, el, out - d - 1 / 30, d);
+      const S2 = 3.954, S3 = 7.104, S4 = 11.034, S5 = 14.414, S6 = 17.854, END = 21.41;
 
       SK.transitionIn(tl, $("s08-stage"), "push-left", 0.4);
 
       SK.shotWindow(tl, $("s08-shot1"), 0, S2);
+      SK.shotWindow(tl, $("s08-shot2"), S2, S3);
       SK.shotWindow(tl, $("s08-shot3"), S3, S4);
-      // diagram layer: shot 2, then shots 4–7 (hidden under the title card)
-      const dg = $("s08-dg");
-      tl.set(dg, { opacity: 0 }, 0);
-      tl.set(dg, { opacity: 1 }, S2);
-      tl.set(dg, { opacity: 0 }, S3);
-      tl.set(dg, { opacity: 1 }, S4);
-      tl.set(dg, { opacity: 0 }, END);
+      SK.shotWindow(tl, $("s08-shot4"), S4, S5);
+      SK.shotWindow(tl, $("s08-shot5"), S5, S6);
+      SK.shotWindow(tl, $("s08-shot6"), S6, END + 0.4); // ground holds under scene 9's entrance; the card fades out first
 
-      // progress tag "8/10": one continuous window (0.246–23.986)
-      SK.textWindow(tl, $("s08-progress"), 0.246, 23.986);
+      // progress tag 1/10: on screen 0.254 -> 21.414 (continuous across all shots)
+      SK.textWindow(tl, $("s08-prog"), 0.254, 21.414);
 
-      // ---- shot 1: item-card entrance; the icon's X marks draw on "must choose" (~3.3 and ~3.65)
-      const IN = 0.246;
-      SK.slideIn(tl, $("s08-num"), IN, "left", 0.4, 80);
-      SK.textWindow(tl, $("s08-title"), IN, S2);
-      SK.pop(tl, $("s08-icon"), IN + 0.15, 0.3, 0.6);
-      SK.drawOn(tl, $("s08-ic-x1a"), 3.3, 0.12);
-      SK.drawOn(tl, $("s08-ic-x1b"), 3.42, 0.12);
-      SK.drawOn(tl, $("s08-ic-x2a"), 3.65, 0.12);
-      SK.drawOn(tl, $("s08-ic-x2b"), 3.77, 0.12);
+      // ---- shot 1: item-card entrance (template), the icon's box flips on "A new fact"
+      const IN1 = 0.254;
+      SK.textWindow(tl, $("s08-title"), IN1, S2);
+      SK.slideIn(tl, $("s08-num"), IN1, "left", 0.4, 80);
+      SK.pop(tl, $("s08-icon"), IN1 + 0.15, 0.3, 0.6);
+      tl.fromTo($("s08-icon-box"), { rotation: 0, svgOrigin: "50 64" }, { rotation: 180, svgOrigin: "50 64", duration: 0.4, ease: "power2.inOut" }, 3.2);
 
-      // ---- shot 2: path draws on (0.4 s), X marks stamp on "two" (~5.0) and "options" (~5.5),
-      //      the episode bar fills from "the episode ends" (~6.2) to "they choose" (~7.9); the figure never steps
-      SK.drawOn(tl, $("s08-stem"), S2, 0.2);
-      SK.drawOn(tl, $("s08-brL"), S2 + 0.2, 0.2);
-      SK.drawOn(tl, $("s08-brR"), S2 + 0.2, 0.2);
-      tl.fromTo($("s08-xL"), { opacity: 0, scale: 1.3, svgOrigin: "480 200" }, { opacity: 1, scale: 1, svgOrigin: "480 200", duration: 0.15, ease: "power2.out" }, 5.0);
-      tl.fromTo($("s08-xR"), { opacity: 0, scale: 1.3, svgOrigin: "1440 200" }, { opacity: 1, scale: 1, svgOrigin: "1440 200", duration: 0.15, ease: "power2.out" }, 5.5);
-      tl.fromTo($("s08-pfill"), { scaleX: 0, svgOrigin: "360 680" }, { scaleX: 1, svgOrigin: "360 680", duration: 1.7, ease: "none" }, 6.2);
-      SK.textWindow(tl, $("s08-txt2"), 4.476, S3);
-      // the hard cut to shot 4 removes the shot-2 props
-      [$("s08-xL"), $("s08-xR"), $("s08-pbar"), $("s08-fig")].forEach((el) => tl.set(el, { opacity: 0 }, S4));
-      tl.set($("s08-pbar"), { opacity: 1 }, 0);
-      tl.set($("s08-fig"), { opacity: 1 }, 0);
+      // ---- shot 2: text fades up, "!" card slides into the bubble on "believed", box flips on "upside down" + 2-frame shake
+      tl.fromTo($("s08-flips"), { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, 4.044);
+      SK.fadeOut(tl, $("s08-flips"), S3 - 0.18 - 1 / 30, 0.18);
+      tl.fromTo($("s08-bang"), { opacity: 0, x: 260 }, { opacity: 1, x: 0, duration: 0.3, ease: "power4.out" }, 5.6);
+      tl.fromTo($("s08-box-g"), { rotation: 0, svgOrigin: "50 51" }, { rotation: 180, svgOrigin: "50 51", duration: 0.4, ease: "power2.inOut" }, 6.2);
+      tl.fromTo($("s08-box"), { x: 0 }, { x: 8, duration: 1 / 30, ease: "none", yoyo: true, repeat: 1 }, 6.6);
 
-      // ---- shot 3: show title card
-      SK.push(tl, $("s08-tc"), S3, S4 - S3, 1.0, 1.04);
-      SK.fadeIn(tl, $("s08-tc-text"), 8.796, 0.25);
-      fo($("s08-tc-text"), S4);
-      tl.fromTo($("s08-tc-rule"), { scaleX: 0 }, { scaleX: 1, duration: 0.3, ease: "power2.inOut" }, 9.096);
-      fo($("s08-tc-rule"), S4);
+      // ---- shot 3: title fades up on the show name, rule draws on 0.3 s after, slow push
+      tl.fromTo($("s08-show"), { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, 7.314);
+      SK.fadeOut(tl, $("s08-show"), S4 - 0.18 - 1 / 30, 0.18);
+      tl.fromTo($("s08-rule"), { scaleX: 0 }, { scaleX: 1, duration: 0.3, ease: "power2.inOut" }, 7.614);
+      SK.push(tl, $("s08-titlewrap"), S3, S4 - S3, 1.0, 1.04);
 
-      // ---- shot 4: Lily fades in at the fork; building + funds bar; bar stalls short on "millions short" (~13.2); gap flashes
-      tl.set($("s08-boxL"), { opacity: 0 }, 0);
-      tl.set($("s08-boxL"), { opacity: 1 }, S4);
-      tl.set($("s08-funds"), { opacity: 0 }, 0);
-      tl.set($("s08-funds"), { opacity: 1 }, S4);
-      tl.set($("s08-funds"), { opacity: 0 }, S5);
-      SK.fadeIn(tl, $("s08-lily"), 11.986, 0.3);
-      tl.fromTo($("s08-funds-fill"), { scaleX: 0 }, { scaleX: 0.55, duration: 0.6, ease: "power2.out" }, 12.6);
-      tl.fromTo($("s08-funds-gap"), { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "none", yoyo: true, repeat: 1 }, 13.3);
-      // "No" lands on "Say no" and carries into shots 5 and 6
-      SK.fadeIn(tl, $("s08-no"), 15.066, 0.2);
-      fo($("s08-no"), S7);
+      // ---- shot 4: slow push, the old man raises the card on "tells", the student turns toward him on "Jacob"
+      SK.push(tl, $("s08-court"), S4, S5 - S4, 1.0, 1.05);
+      tl.fromTo($("s08-arm"), { rotation: 0, svgOrigin: "25 66" }, { rotation: 78, svgOrigin: "25 66", duration: 0.4, ease: "power2.out" }, 12.5);
+      tl.fromTo($("s08-jacob"), { scaleX: -1 }, { scaleX: 1, duration: 0.2, ease: "power2.inOut" }, 13.8);
 
-      // ---- shot 5 (hard cut, 1.03x): boxes framed; building falls on "falls" (~16.2); "Yes" pops; arrow draws; folder slides in on "deal" (~18.1)
-      tl.set($("s08-cam"), { scale: 1 }, 0);
-      tl.set($("s08-cam"), { scale: 1.03 }, S5);
-      tl.set($("s08-cam"), { scale: 1.05 }, S6);
-      tl.set($("s08-boxL"), { borderColor: "rgba(30,27,26,0)", backgroundColor: "rgba(242,235,221,0)" }, 0);
-      tl.set($("s08-boxL"), { borderColor: "#1E1B1A", backgroundColor: "#F2EBDD" }, S5);
-      tl.set($("s08-boxR"), { opacity: 0, borderColor: "#1E1B1A" }, 0);
-      tl.set($("s08-boxR"), { opacity: 1 }, S5);
-      tl.fromTo($("s08-bld-g"), { rotation: 0, y: 0, svgOrigin: "160 220" }, { rotation: 20, y: 60, svgOrigin: "160 220", duration: 0.4, ease: "power2.in" }, 16.2);
-      SK.pop(tl, $("s08-yes"), 17.246, 0.25, 0.4);
-      fo($("s08-yes"), S7);
-      SK.drawOn(tl, $("s08-arR"), 17.4, 0.4);
-      tl.fromTo($("s08-arRh"), { opacity: 0 }, { opacity: 1, duration: 0.08, ease: "none" }, 17.78);
-      tl.fromTo($("s08-folder"), { opacity: 0, x: 60 }, { opacity: 1, x: 0, duration: 0.35, ease: "power4.out" }, 18.1);
+      // ---- shot 5: card snaps on at the cut, quote all at once on the first quoted word, slow drift
+      SK.snapOn(tl, $("s08-qcard"), S5);
+      SK.snapOn(tl, $("s08-q-text"), 14.464);
+      SK.snapOn(tl, $("s08-q-attr"), 14.464);
+      SK.push(tl, $("s08-qwrap"), S5, S6 - S5, 1.0, 1.02);
 
-      // ---- shot 6 (hard cut, 1.05x): line fades up; frown stamp on "humiliated" (~19.55); cracked frame pins on "family" (~21.1)
-      SK.textWindow(tl, $("s08-cost"), 19.366, S7);
-      tl.fromTo($("s08-stamp"), { opacity: 0, scale: 1.3 }, { opacity: 1, scale: 1, duration: 0.15, ease: "power3.out" }, 19.55);
-      tl.fromTo($("s08-frame"), { opacity: 0, y: -40 }, { opacity: 1, y: 0, duration: 0.12, ease: "power3.out" }, 21.1);
-      tl.fromTo($("s08-frame"), { x: 0 }, { x: 6, duration: 1 / 30, ease: "none", yoyo: true, repeat: 1 }, 21.22);
-
-      // ---- shot 7: diagram already dimmed 50%; quote card snaps on with the quote at its in-time; card fades out with its text
-      tl.set($("s08-dim"), { opacity: 0 }, 0);
-      tl.set($("s08-dim"), { opacity: 0.5 }, S7);
-      SK.snapOn(tl, $("s08-q"), 21.846);
-      fo($("s08-q"), 23.986);
+      // ---- shot 6: crop 1.15 -> 1.2x, last clause turns charcoal -> accent word by word, left to right
+      SK.push(tl, $("s08-crop"), S6, END - S6, 1.15, 1.2);
+      tl.fromTo(document.querySelectorAll("#s08-crop .s08-cw"), { color: "#1E1B1A" },
+        { color: "#E8472B", duration: 0.15, ease: "none", stagger: 0.09 }, 19.7);
+      // the card leaves with its text: whole card fades out at the quote's out-time, before the next scene moves the frame
+      SK.fadeOut(tl, $("s08-crop"), 21.414 - 0.15 - 1 / 30, 0.15);
 
       window.__timelines["s08"] = tl;
     })();

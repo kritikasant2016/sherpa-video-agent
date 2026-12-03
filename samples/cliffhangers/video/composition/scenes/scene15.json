@@ -1,0 +1,242 @@
+{
+ "scene": 15,
+ "name": "Ending 8 of 10: The dilemma (Insta Empire)",
+ "transition_in": {
+  "type": "push-left",
+  "duration_s": 0.4,
+  "note": "Item-card entrance; the quote crop is carried off left with its text."
+ },
+ "shots": [
+  {
+   "start_s": 0.0,
+   "end_s": 3.798,
+   "visual": "Item card (template): numeral '8', icon of a fork in a path with an X on each branch, name 'The dilemma'.",
+   "layout": "Item card template, progress tag top-right.",
+   "motion": "Template entrance landing on 'Number eight' (254.55 s). The icon's X marks draw on in turn on 'must choose' (≈257.2-257.6 s).",
+   "on_screen_text": [
+    {
+     "text": "8 · The dilemma",
+     "in_s": 0.248,
+     "out_s": 3.798,
+     "style": "Item name: Bebas Neue 110px, paper colour, with the numeral '8' as a 280px accent glyph"
+    },
+    {
+     "text": "8/10",
+     "in_s": 0.248,
+     "out_s": 3.798,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 3.798,
+   "end_s": 6.118,
+   "visual": "Diagram on paper: a path drawn from the bottom of the frame splits into two branches; a generic figure stands at the fork; each branch end gets an accent X.",
+   "layout": "Fork point at (960, 520). Branches to x 480 and x 1440 at y 200. Figure 200px at the fork. Progress tag top-right.",
+   "motion": "Hard cut. Path draws on 0.4 s from shot start. X marks stamp on 'two' (≈258.4 s) and 'bad options' (≈258.8-259.6 s), scale 1.3 to 1.0, 0.15 s each.",
+   "on_screen_text": [
+    {
+     "text": "8/10",
+     "in_s": 3.798,
+     "out_s": 6.118,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 6.118,
+   "end_s": 8.388,
+   "visual": "Same fork, wider: a thin episode progress bar along the bottom runs to its end notch while the figure stays frozen at the fork, never stepping onto either branch.",
+   "layout": "Fork as before, scaled 0.9x. Progress bar x 360-1560 at y 760. Progress tag top-right.",
+   "motion": "Hard cut. Progress bar fills from 'the episode ends' (≈260.4 s) to its end notch on 'they choose' (≈261.6-262.4 s) and freezes; the figure's foot lifts 4px and sets back down.",
+   "on_screen_text": [
+    {
+     "text": "8/10",
+     "in_s": 6.118,
+     "out_s": 8.388,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 8.388,
+   "end_s": 11.768,
+   "visual": "Show title card (template): show name and genre on charcoal, no cover art.",
+   "layout": "Title line centred at 46% height, accent rule beneath. Progress tag top-right.",
+   "motion": "Hard cut. Text fades up 0.25 s on 'Insta Empire' (≈263.05 s); rule draws on 0.3 s after. Slow push 1.0 to 1.04x.",
+   "on_screen_text": [
+    {
+     "text": "INSTA EMPIRE · DRAMA",
+     "in_s": 8.568,
+     "out_s": 11.768,
+     "style": "Show title card: Bebas Neue 140px, show name paper colour, '· DRAMA' in accent"
+    },
+    {
+     "text": "8/10",
+     "in_s": 8.388,
+     "out_s": 11.768,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 11.768,
+   "end_s": 14.948,
+   "visual": "The fork diagram returns with a generic businesswoman figure (Lily, blazer, no real likeness) at the fork. Beside her, a flat office-building icon with a funds bar underneath that fills only part-way and stops well short of its target notch.",
+   "layout": "Fork at (960, 520), Lily 220px at the fork. Building icon 220px at x 300-520, y 200-420; funds bar 360x28 under it at y 460 with the target notch at its right end. Progress tag top-right.",
+   "motion": "Hard cut. Lily fades in at the fork on 'Lily's company' (≈266.25 s). Funds bar fills 0.6 s and stalls short of the notch on 'millions short' (≈267.05-267.85 s); the gap flashes accent once.",
+   "on_screen_text": [
+    {
+     "text": "8/10",
+     "in_s": 11.768,
+     "out_s": 14.948,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 14.948,
+   "end_s": 18.138,
+   "visual": "Two boxes and an arrow, built on the fork. The left branch labelled 'No' leads to the office building, which tilts and falls. The right branch labelled 'Yes' leads to an empty box.",
+   "layout": "Left box 320x260 at x 240-560, y 160-420; right box 320x260 at x 1360-1680, y 160-420. Branch labels beside each branch at y 480. Lily at the fork. Progress tag top-right.",
+   "motion": "Hard cut (reframe 1.03x). 'No' label pops on 'Say no' (≈268.1-268.5 s, shown from shot start); building tilts 20 degrees and drops 60px on 'falls' (≈269.7 s). 'Yes' label pops on 'Say yes' (≈270.1-270.5 s); arrow draws to the right box over 0.4 s.",
+   "on_screen_text": [
+    {
+     "text": "No",
+     "in_s": 14.948,
+     "out_s": 18.138,
+     "style": "Branch label: Bebas Neue 56px, accent"
+    },
+    {
+     "text": "Yes",
+     "in_s": 16.858,
+     "out_s": 18.138,
+     "style": "Branch label: Bebas Neue 56px, accent"
+    },
+    {
+     "text": "8/10",
+     "in_s": 14.948,
+     "out_s": 18.138,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 18.138,
+   "end_s": 21.958,
+   "visual": "Same diagram: a deal folder slides into the right box and a frowning stamp lands on it. Both boxes now carry a loss; Lily stays frozen at the fork.",
+   "layout": "As the previous shot. Text centred at y 780. Progress tag top-right.",
+   "motion": "Hard cut to 1.05x. Deal folder slides in on 'a deal' (≈272.5-272.9 s). Frown stamp lands on 'humiliated' (≈273.75 s), scale 1.3 to 1.0, 0.15 s, with a 2-frame shake. Text fades up at its in-time.",
+   "on_screen_text": [
+    {
+     "text": "No",
+     "in_s": 18.138,
+     "out_s": 21.958,
+     "style": "Branch label: Bebas Neue 56px, accent"
+    },
+    {
+     "text": "Yes",
+     "in_s": 18.138,
+     "out_s": 21.958,
+     "style": "Branch label: Bebas Neue 56px, accent"
+    },
+    {
+     "text": "Both choices cost her",
+     "in_s": 18.348,
+     "out_s": 21.958,
+     "style": "H2 Bebas Neue 72px, charcoal on paper"
+    },
+    {
+     "text": "8/10",
+     "in_s": 18.138,
+     "out_s": 21.958,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 21.958,
+   "end_s": 24.252,
+   "visual": "The whole diagram dims 50% behind a quote card (template) with the narration line and the show name in small caps; Lily still frozen at the fork behind it.",
+   "layout": "Quote card 1200x460 centred at y 200-660 over the dimmed diagram. Progress tag top-right.",
+   "motion": "Hard cut with the diagram already dimmed; the quote card snaps on (2 frames) on the first quoted word (275.15 s), quote all at once. Hold.",
+   "on_screen_text": [
+    {
+     "text": "\"What choice did Lily have?\"",
+     "in_s": 22.108,
+     "out_s": 24.248,
+     "style": "Quote card: Courier Prime 56px charcoal on paper"
+    },
+    {
+     "text": "INSTA EMPIRE · EPISODE 8 · DRAMA",
+     "in_s": 22.108,
+     "out_s": 24.248,
+     "style": "Quote attribution: Inter SemiBold small caps 26px, accent"
+    },
+    {
+     "text": "8/10",
+     "in_s": 21.958,
+     "out_s": 24.248,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  }
+ ],
+ "vo": [
+  {
+   "line": "Number eight. The dilemma.",
+   "start_s": 0.25,
+   "end_s": 2.482
+  },
+  {
+   "line": "The lead must choose between two bad options, and the episode ends before they choose.",
+   "start_s": 2.732,
+   "end_s": 8.084
+  },
+  {
+   "line": "In Insta Empire, a Pocket FM drama show, Lily's company is millions short.",
+   "start_s": 8.334,
+   "end_s": 14.382
+  },
+  {
+   "line": "Say no, her company falls. Say yes, she takes on a deal that already humiliated her family.",
+   "start_s": 14.632,
+   "end_s": 21.856
+  },
+  {
+   "line": "\"What choice did Lily have?\"",
+   "start_s": 22.106,
+   "end_s": 24.002
+  }
+ ],
+ "bgm": [
+  {
+   "at_s": -0.002,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Steady pulse, slightly tenser: pad filtered (low-pass about 4 kHz) for this item."
+  },
+  {
+   "at_s": 22.008,
+   "action": "duck",
+   "level_db": -60,
+   "note": "Fully ducked under the quoted line (0.1 s fade)."
+  },
+  {
+   "at_s": 24.048,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Back up into the transition (0.2 s fade). Filter off."
+  }
+ ],
+ "sfx": [
+  {
+   "at_s": -0.002,
+   "sound": "ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms (same file)",
+   "level_db": -18
+  }
+ ],
+ "duration_s": 24.252,
+ "start_s_abs": 251.452,
+ "end_s_abs": 275.704
+}

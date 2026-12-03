@@ -1,185 +1,174 @@
 {
  "scene": 10,
- "name": "Fast recap of the other seven: 1, 2, 4, 5, 6, 7, 10",
+ "name": "Ending 3 of 10: Half a secret (My Vampire System)",
  "transition_in": {
   "type": "push-left",
   "duration_s": 0.4,
-  "note": "The bubble frame is carried off left; the grid slides in already full."
+  "note": "Item-card entrance; the uncle frame is carried off left with its text."
  },
  "shots": [
   {
    "start_s": 0.0,
-   "end_s": 2.248,
-   "visual": "The 5 by 2 grid (template) fills the upper frame on charcoal, icons only (no names). Tiles 3, 8 and 9 are in done state (accent outline and tick); the other seven are dim. An empty phrase band (charcoal, 2px warm-grey outline) waits below the grid.",
-   "layout": "Grid at y 140-612. Phrase band 1600x170 centred at y 690-860. No text.",
-   "motion": "Grid slides in with the push and settles at 1.0x; ticks on 3, 8, 9 pop in 0.05 s apart on 'The other seven' (168.85 s). A deliberately short beat: from here the grid carries the pace.",
-   "on_screen_text": []
-  },
-  {
-   "start_s": 2.248,
-   "end_s": 6.748,
-   "visual": "Same grid. Tile 1 (arrow flipping a box) lights and flips; its line appears in the phrase band.",
-   "layout": "Grid at y 140-612; lit tile scales 1.08x in place. Phrase centred in the band at y 775.",
-   "motion": "Hard cut (grid nudges 1.0 to 1.01x so the cut reads). Tile 1 flips on its Y axis (0.25 s) and goes lit on 'The sudden twist' (170.7 s); phrase slides up 20px and fades in at its in-time. The icon's box rotates 180 degrees on 'upside down' (≈173.9 s). At the shot end tile 1 settles to done state.",
+   "end_s": 3.69,
+   "visual": "Item card (template): numeral '3', icon of a page torn in half, name 'Half a secret'.",
+   "layout": "Item card template, progress tag top-right.",
+   "motion": "Template entrance landing on 'Number three' (143.4 s). The icon's two halves part by 12px on 'hears part' (≈146.05-146.45 s), 0.3 s.",
    "on_screen_text": [
     {
-     "text": "1 · The sudden twist · a new fact flips everything",
-     "in_s": 2.368,
-     "out_s": 6.748,
-     "style": "Phrase band: Bebas Neue 64px, paper colour, item name in accent"
+     "text": "3 · Half a secret",
+     "in_s": 0.25,
+     "out_s": 3.69,
+     "style": "Item name: Bebas Neue 110px, paper colour, with the numeral '3' as a 280px accent glyph"
+    },
+    {
+     "text": "3/10",
+     "in_s": 0.25,
+     "out_s": 3.69,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
     }
    ]
   },
   {
-   "start_s": 6.748,
-   "end_s": 11.098,
-   "visual": "Same grid. Tile 2 (speech bubble with '?' and empty reply bubble) lights and flips; tile 1 stays done.",
-   "layout": "As above.",
-   "motion": "Hard cut. The previous phrase is replaced by a 0.15 s cross-fade (the band is never empty). Tile 2 lights on 'The unanswered question' (174.95 s); its empty reply bubble blinks on 'before the answer' (≈177.35 s), then the tile settles to done.",
+   "start_s": 3.69,
+   "end_s": 6.99,
+   "visual": "A single paper page with three grey text-bar lines and one bolder 'answer' line. The page tears vertically down the middle; the right half falls away still carrying its half of the lines. The surviving left half of the answer line glows accent at its torn edge.",
+   "layout": "Page 600x760 at x 280-880, y 100-860, on charcoal; answer line at 60% page height. Text left-aligned at x 1040, vertically centred at y 440, three lines. Progress tag top-right.",
+   "motion": "Hard cut. Text fades up at its in-time. Page tears over 0.4 s on 'just enough' (≈149.25 s) and the right half drops out of frame (0.5 s ease-in, 6-degree rotation). Torn edge glows accent on 'know it's big' (≈150.05-150.85 s), 0.6 s.",
    "on_screen_text": [
     {
-     "text": "2 · The unanswered question · ends before the answer",
-     "in_s": 6.868,
-     "out_s": 11.098,
-     "style": "Phrase band: Bebas Neue 64px, paper colour, item name in accent"
+     "text": "Part of an answer, just enough to know it's big",
+     "in_s": 3.77,
+     "out_s": 6.99,
+     "style": "Subtitle: Inter SemiBold 52px, paper colour, three lines, 'it's big' in accent"
+    },
+    {
+     "text": "3/10",
+     "in_s": 3.69,
+     "out_s": 6.99,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
     }
    ]
   },
   {
-   "start_s": 11.098,
-   "end_s": 14.828,
-   "visual": "Same grid. Tile 4 (heartbeat line) lights and flips.",
-   "layout": "As above.",
-   "motion": "Hard cut, phrase cross-fade. Tile 4 lights on 'Life or death' (178.8 s); its heartbeat spikes once on 'real danger' (≈181.2 s), then the tile settles to done.",
+   "start_s": 6.99,
+   "end_s": 10.61,
+   "visual": "Show title card (template): show name and genre on charcoal, no cover art.",
+   "layout": "Title line centred at 46% height, accent rule beneath. Progress tag top-right.",
+   "motion": "Hard cut. Text fades up 0.25 s on 'My Vampire System' (≈151.5 s); rule draws on 0.3 s after. Slow push 1.0 to 1.04x.",
    "on_screen_text": [
     {
-     "text": "4 · Life or death · someone in real danger",
-     "in_s": 11.228,
-     "out_s": 14.828,
-     "style": "Phrase band: Bebas Neue 64px, paper colour, item name in accent"
+     "text": "MY VAMPIRE SYSTEM · FANTASY",
+     "in_s": 7.29,
+     "out_s": 10.61,
+     "style": "Show title card: Bebas Neue 140px, show name paper colour, '· FANTASY' in accent"
+    },
+    {
+     "text": "3/10",
+     "in_s": 6.99,
+     "out_s": 10.61,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
     }
    ]
   },
   {
-   "start_s": 14.828,
-   "end_s": 18.388,
-   "visual": "Same grid. Tile 5 (feeling meter) lights and flips.",
-   "layout": "As above.",
-   "motion": "Hard cut, phrase cross-fade. Tile 5 lights on 'The emotional ending' (182.25 s); its meter fills to the top mark on 'at its peak' (≈184.25 s), then the tile settles to done.",
+   "start_s": 10.61,
+   "end_s": 14.13,
+   "visual": "Flat illustration: a generic young man (Quinn) in a plain hoodie in a dim room slumps sideways to the floor, eyes closing, his vision blurring at the frame edges. A faint translucent slate-blue rectangular panel flickers in the air above him.",
+   "layout": "Figure centre-left, lower half. Panel 600x220 above him at 25% height, right of centre. Progress tag top-right.",
+   "motion": "Hard cut on 'Quinn' (≈154.7 s). Panel flickers (opacity 20% to 50%, 3 irregular flickers) on 'hears this' (≈155.1-155.9 s). Figure slumps on 'passes out' (≈156.7-157.5 s), 0.8 s, and an edge vignette blur closes in 30%.",
    "on_screen_text": [
     {
-     "text": "5 · The emotional ending · a feeling at its peak",
-     "in_s": 14.958,
-     "out_s": 18.388,
-     "style": "Phrase band: Bebas Neue 64px, paper colour, item name in accent"
+     "text": "3/10",
+     "in_s": 10.61,
+     "out_s": 14.13,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
     }
    ]
   },
   {
-   "start_s": 18.388,
-   "end_s": 22.888,
-   "visual": "Same grid. Tile 6 (curtain held half closed) lights and flips.",
-   "layout": "As above.",
-   "motion": "Hard cut, phrase cross-fade. Tile 6 lights on 'The teased reveal' (185.7 s); its curtain twitches open 10% on 'hinted' (≈187.3 s) and closes again on 'held back' (≈188.5 s), then the tile settles to done.",
+   "start_s": 14.13,
+   "end_s": 17.594,
+   "visual": "Quote card variant, styled as a glowing system message: a slate-blue rectangular panel with a soft glow on black. The message types out and cuts off mid-word, the rest fading to black; the show attribution sits under the panel and one line of commentary sits below it.",
+   "layout": "Panel 1300x300 centred at y 220-520. Message on one or two lines inside. Attribution at y 580. Commentary line centred at y 760. Progress tag top-right.",
+   "motion": "Panel snaps on (2 frames) at shot start. Message types character by character, synced to the VO, from the first quoted word (158.15 s); the cursor stops after 'Va' as the VO stops (≈160.55 s) and the trailing dots fade in; an empty accent underline slot follows 'Va' with a blinking cursor (0.5 s). The word is never completed. Attribution appears with the panel. The commentary line fades up at its in-time, under the panel.",
    "on_screen_text": [
     {
-     "text": "6 · The teased reveal · hinted, then held back",
-     "in_s": 18.518,
-     "out_s": 22.888,
-     "style": "Phrase band: Bebas Neue 64px, paper colour, item name in accent"
-    }
-   ]
-  },
-  {
-   "start_s": 22.888,
-   "end_s": 27.198,
-   "visual": "Same grid. Tile 7 (ticked box beside a larger box opening) lights and flips.",
-   "layout": "As above; the phrase wraps to two lines in the band at 56px.",
-   "motion": "Hard cut, phrase cross-fade. Tile 7 lights on 'One problem solved' (189.55 s); its tick draws on 'solved' (≈190.35 s) and the larger box's lid opens on 'a new one opens' (≈190.75-191.95 s), then the tile settles to done.",
-   "on_screen_text": [
+     "text": "<Congratulations you have been granted the Va....>",
+     "in_s": 14.18,
+     "out_s": 17.59,
+     "style": "System message: Courier Prime 54px, #F2EBDD with slate-blue #4F6D8A outer glow, typewriter reveal"
+    },
     {
-     "text": "7 · One problem solved, a new one opens · in the same breath",
-     "in_s": 23.018,
-     "out_s": 27.198,
-     "style": "Phrase band: Bebas Neue 56px (two lines), paper colour, item name in accent"
-    }
-   ]
-  },
-  {
-   "start_s": 27.198,
-   "end_s": 32.154,
-   "visual": "Same grid. Tile 10 (playing card face down) lights and flips; then all ten tiles sit in done state.",
-   "layout": "As above; the phrase wraps to two lines in the band at 56px.",
-   "motion": "Hard cut, phrase cross-fade. Tile 10 lights on 'the hidden card' (≈194.6 s); its card corner lifts 5 degrees with a thin accent glow on 'decides to use' (≈197.0 s). At the line's end (199.0 s) all ten outlines pulse once together. In the last 0.25 s the icons begin to lift off the tiles toward a ring (carried into scene 11), with the phrase still on.",
-   "on_screen_text": [
+     "text": "MY VAMPIRE SYSTEM · EPISODE 1 · FANTASY",
+     "in_s": 14.18,
+     "out_s": 17.59,
+     "style": "Quote attribution: Inter SemiBold small caps 26px, accent"
+    },
     {
-     "text": "10 · The hidden card · the lead everyone looks down on holds real power",
-     "in_s": 27.318,
-     "out_s": 32.158,
-     "style": "Phrase band: Bebas Neue 56px (two lines), paper colour, item name in accent"
+     "text": "One missing word carries the episode",
+     "in_s": 15.31,
+     "out_s": 17.59,
+     "style": "H2 Bebas Neue 64px, paper colour, 'missing word' in accent"
+    },
+    {
+     "text": "3/10",
+     "in_s": 14.13,
+     "out_s": 17.59,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
     }
    ]
   }
  ],
  "vo": [
   {
-   "line": "The other seven, fast.",
+   "line": "Number three. Half a secret.",
    "start_s": 0.25,
-   "end_s": 2.122
+   "end_s": 2.65
   },
   {
-   "line": "The sudden twist: a new fact turns everything upside down.",
-   "start_s": 2.372,
-   "end_s": 6.62
+   "line": "The listener hears part of an answer, just enough to know it's big.",
+   "start_s": 2.9,
+   "end_s": 6.836
   },
   {
-   "line": "The unanswered question: the episode ends before the answer.",
-   "start_s": 6.87,
-   "end_s": 10.974
+   "line": "In My Vampire System, a Pocket FM fantasy show, Quinn hears this just before he passes out:",
+   "start_s": 7.086,
+   "end_s": 13.926
   },
   {
-   "line": "Life or death: someone left in real danger.",
-   "start_s": 11.224,
-   "end_s": 14.704
-  },
-  {
-   "line": "The emotional ending: a feeling at its peak.",
-   "start_s": 14.954,
-   "end_s": 18.266
-  },
-  {
-   "line": "The teased reveal: something hinted at, then held back.",
-   "start_s": 18.516,
-   "end_s": 22.764
-  },
-  {
-   "line": "One problem solved, a new one opens, in the same breath.",
-   "start_s": 23.014,
-   "end_s": 27.07
-  },
-  {
-   "line": "And the hidden card: the underdog lead decides to use secret power.",
-   "start_s": 27.32,
-   "end_s": 31.904
+   "line": "\"Congratulations you have been granted the Va....\"",
+   "start_s": 14.176,
+   "end_s": 17.344
   }
  ],
  "bgm": [
   {
-   "at_s": -0.002,
+   "at_s": 0.0,
    "action": "continue",
    "level_db": -24,
-   "note": "Same bed with a light hi-hat stem added for a slightly quicker feel through the run-through."
+   "note": "Steady list pulse."
+  },
+  {
+   "at_s": 14.08,
+   "action": "duck",
+   "level_db": -60,
+   "note": "Fully ducked under the quoted system message (0.1 s fade)."
+  },
+  {
+   "at_s": 17.39,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Back up into the transition (0.2 s fade)."
   }
  ],
  "sfx": [
   {
-   "at_s": 0.098,
-   "sound": "Soft paper-slide whoosh, dry, 400 ms (same file as the scene 2 grid)",
-   "level_db": -20,
-   "note": "One slide as the grid comes to full frame. No sound per tile."
+   "at_s": 0.0,
+   "sound": "ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms (same file)",
+   "level_db": -18
   }
  ],
- "duration_s": 32.154,
- "start_s_abs": 165.832,
- "end_s_abs": 197.986
+ "duration_s": 17.594,
+ "start_s_abs": 142.03,
+ "end_s_abs": 159.624
 }

@@ -1,129 +1,151 @@
 <template>
-  <!-- Scene 9 · 9/10 The refusal (The Alpha's Bride). Local 0–23.71 s (abs 142.122–165.832);
-       the clip runs +0.4 s so the last shot holds under scene 10's transition. Adapted from v1 scene12.
-       Shots 5–7 share one layer: the show name lifts off the quote card, hard-cuts to 1.1x for the strike,
-       then shrinks to the top over the question bubble. Word times inside VO lines are interpolated by character position. -->
+  <!-- Scene 9 · 2/10 The unanswered question (Signed & Bound callback). Local 0–17.354 s (abs 124.676–142.030);
+       the clip runs +0.4 s so the last shot holds under scene 10's push.
+       Item card = v1 scene04 ITEM-CARD TEMPLATE (two-line variant: name 96px at top 470, icon at top 250).
+       Word times inside VO lines are interpolated by character position (no word-level timings). -->
   <style>
     #root { position: absolute; inset: 0; overflow: hidden; }
     #s09-stage { position: absolute; inset: 0; background: var(--charcoal); }
     #s09-stage .shot { position: absolute; inset: 0; opacity: 0; }
 
-    /* item-card template (v1 scene04) */
+    /* item-card template (two-line variant) */
     #s09-title { position: absolute; inset: 0; z-index: 2; }
     #s09-num { position: absolute; left: 0; top: 398px; width: 610px; text-align: right; font-size: 280px; }
-    #s09-dot { position: absolute; left: 662px; top: 510px; font-family: var(--display); font-size: 110px; line-height: .92; color: var(--paper); }
-    #s09-name { position: absolute; left: 760px; top: 510px; width: 1090px; font-size: 110px; text-transform: none; }
-    #s09-icon { position: absolute; left: 760px; top: 290px; width: 200px; height: 200px; z-index: 2; }
+    #s09-dot { position: absolute; left: 662px; top: 470px; font-family: var(--display); font-size: 96px; line-height: .92; color: var(--paper); }
+    #s09-name { position: absolute; left: 760px; top: 470px; width: 1090px; font-size: 96px; text-transform: none; }
+    #s09-icon { position: absolute; left: 760px; top: 250px; width: 200px; height: 200px; z-index: 2; }
     #s09-progress { font-size: 32px; color: var(--stone); background: rgba(30,27,26,.85); z-index: 6; text-transform: none; }
 
-    /* shot 2: hand and ring */
-    #s09-hand { position: absolute; left: 1180px; top: 170px; width: 400px; height: 500px; overflow: visible; z-index: 2; }
-    #s09-ring { position: absolute; left: 976px; top: 340px; width: 160px; height: 160px; overflow: visible; z-index: 2; }
-    #s09-txt2 { position: absolute; left: 0; width: 1920px; top: 744px; text-align: center; text-transform: none; }
+    /* shot 2: question / empty reply diagram */
+    #s09-floor2 { position: absolute; left: 0; right: 0; top: 740px; bottom: 0; background: #E3D7C3; }
+    #s09-figL, #s09-figR { position: absolute; top: 440px; width: 150px; height: 300px; }
+    #s09-figL { left: 285px; color: var(--slate); }
+    #s09-figR { left: 1485px; color: var(--stone); }
+    #s09-qbub { position: absolute; left: 560px; top: 220px; width: 300px; height: 200px; overflow: visible; z-index: 2; }
+    #s09-reply { position: absolute; left: 1260px; top: 220px; width: 300px; height: 200px; overflow: visible; z-index: 2; }
+    #s09-track { position: absolute; left: 360px; top: 754px; width: 1200px; height: 12px; border-radius: 6px; background: rgba(140,130,121,.45); z-index: 2; }
+    #s09-fill { position: absolute; left: 360px; top: 754px; width: 1200px; height: 12px; border-radius: 6px; background: var(--accent); transform-origin: 0% 50%; z-index: 2; }
+    #s09-notch { position: absolute; left: 1555px; top: 736px; width: 10px; height: 48px; border-radius: 3px; background: var(--charcoal); z-index: 3; }
 
-    /* show title card */
-    #s09-tc { position: absolute; inset: 0; z-index: 2; }
-    #s09-tc-text { position: absolute; left: 0; width: 1920px; top: 427px; font-family: var(--display); font-size: 140px; line-height: 1;
-      color: var(--paper); text-align: center; white-space: nowrap; }
-    #s09-tc-rule { position: absolute; left: 880px; top: 597px; width: 160px; height: 6px; background: var(--accent); }
+    /* shot 3: callback quote card (same asset as scene 5) with an accent outline */
+    #s09-qwrap { position: absolute; inset: 0; transform-origin: 50% 50%; }
+    #s09-qset { position: absolute; inset: 0; }
+    #s09-outline { position: absolute; left: 228px; top: 98px; width: 1464px; height: 784px; overflow: visible; z-index: 3; }
 
-    /* shot 4: the Elders and Damon */
-    #s09-floor { position: absolute; left: 0; right: 0; bottom: 0; height: 300px; background: #E3D7C3; }
-    #s09-wolf { position: absolute; left: 1500px; top: 0px; width: 420px; height: 680px; overflow: visible; }
-    .s09-elder { position: absolute; overflow: visible; color: var(--slate); z-index: 2; }
-    #s09-damon { position: absolute; left: 1450px; top: 360px; width: 240px; height: 480px; z-index: 2; }
-    #s09-ring4 { position: absolute; left: 1110px; top: 320px; width: 120px; height: 120px; overflow: visible; z-index: 3; }
-
-    /* shots 5–7: quote card, then the show-name title */
-    #s09-q { top: 120px; height: 720px; opacity: 0; }
-    #s09-q-text { font-size: 64px; }
-    #s09-tcam { position: absolute; inset: 0; z-index: 3; }
-    #s09-show { position: absolute; left: 0; width: 1920px; top: 400px; font-family: var(--display); font-size: 160px; line-height: 1;
-      color: var(--paper); text-align: center; white-space: nowrap; opacity: 0; }
-    #s09-bride { position: relative; display: inline-block; }
-    #s09-strike { position: absolute; left: -8px; right: -8px; top: 50%; height: 12px; margin-top: -21px; background: var(--accent);
-      transform-origin: 0% 50%; }
-    #s09-qb { position: absolute; left: 460px; top: 380px; width: 1000px; height: 290px; opacity: 0; z-index: 4; }
-    #s09-qb svg { position: absolute; left: 0; top: 0; width: 1000px; height: 290px; overflow: visible; }
-    #s09-qb-text { position: absolute; left: 0; top: 70px; width: 1000px; text-align: center; font-size: 80px; text-transform: none; }
+    /* shots 4-5: the wedding hall (same assets as scene 4/5) */
+    #s09-hall4, #s09-hall5 { position: absolute; inset: 0; }
+    #s09-stage .hallbg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    #s09-bride4 { position: absolute; left: 358px; top: 330px; width: 285px; height: 570px; }
+    #s09-suit4 { position: absolute; left: 1278px; top: 330px; width: 285px; height: 570px; }
+    #s09-stage .rim { position: absolute; border-radius: 50%; background: var(--accent); opacity: 0; filter: blur(26px); }
+    #s09-rimB { left: 330px; top: 300px; width: 340px; height: 620px; }
+    #s09-rimU { left: 1250px; top: 300px; width: 340px; height: 620px; }
+    #s09-arrow { position: absolute; left: 600px; top: 402px; width: 680px; height: 60px; overflow: visible; z-index: 2; }
+    #s09-push5 { position: absolute; inset: 0; transform-origin: 75% 40%; }
+    #s09-bride5 { position: absolute; left: -170px; top: 250px; width: 390px; height: 780px; opacity: .75; }
+    #s09-suit5 { position: absolute; left: 1400px; top: 300px; width: 360px; height: 720px; }
+    #s09-bub5 { position: absolute; left: 1390px; top: 120px; width: 300px; height: 220px; overflow: visible; z-index: 2; transform-origin: 40% 100%; }
+    #s09-t5 { position: absolute; left: 120px; width: 1240px; top: 744px; text-align: center; white-space: nowrap; text-transform: none; }
   </style>
 
   <div id="root" data-composition-id="s09" data-width="1920" data-height="1080">
     <div id="s09-stage">
 
-      <!-- SHOT 1 · 0.000–4.138 · item card -->
+      <!-- SHOT 1 · 0.000–4.294 · item card -->
       <div id="s09-shot1" class="shot sk-charcoal sk-grain">
         <div id="s09-title">
-          <div id="s09-num" class="sk-item-num">9</div>
+          <div id="s09-num" class="sk-item-num">2</div>
           <div id="s09-dot">·</div>
-          <div id="s09-name" class="sk-item-name">The refusal</div>
+          <div id="s09-name" class="sk-item-name">The unanswered<br>question</div>
         </div>
-        <svg id="s09-icon" class="sk-icon accent" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#hand-stop"/></svg>
-      </div>
-
-      <!-- SHOT 2 · 4.138–7.268 · the ring halts short of the raised hand -->
-      <div id="s09-shot2" class="shot sk-charcoal sk-grain">
-        <svg id="s09-hand" viewBox="0 0 400 500" fill="#F2EBDD">
-          <rect x="70" y="40" width="62" height="250" rx="31"/>
-          <rect x="140" y="10" width="62" height="280" rx="31"/>
-          <rect x="210" y="30" width="62" height="260" rx="31"/>
-          <rect x="280" y="90" width="58" height="210" rx="29"/>
-          <rect x="-20" y="250" width="170" height="64" rx="32" transform="rotate(-38 70 300)"/>
-          <rect x="66" y="200" width="274" height="250" rx="70"/>
-          <rect x="110" y="420" width="190" height="80"/>
-          <g fill="none" stroke="#8C8279" stroke-width="5" stroke-linecap="round" opacity=".6">
-            <path d="M136 120 V230 M206 100 V230 M276 130 V230"/>
-          </g>
+        <!-- speech bubble with "?" beside an empty (dashed) reply bubble -->
+        <svg id="s09-icon" class="sk-icon accent" viewBox="0 0 100 100">
+          <path d="M10 18 H62 V54 H34 L20 66 V54 H10 Z"/><path d="M30 30 Q36 24 42 30 Q44 36 36 40 V44"/><path d="M36 49 V50"/>
+          <path id="s09-icon-reply" d="M70 46 H90 V74 H82 V84 L72 74 H70" stroke-dasharray="6 7"/>
         </svg>
-        <svg id="s09-ring" viewBox="0 0 160 160"><circle cx="80" cy="80" r="62" fill="none" stroke="#E8472B" stroke-width="18"/></svg>
-        <div id="s09-txt2" class="sk-h2"><span class="sk-accent">Refuse</span> what the show promises</div>
       </div>
 
-      <!-- SHOT 3 · 7.268–10.318 · show title card -->
+      <!-- SHOT 2 · 4.294–8.304 · the question leaves, the episode ends before the reply -->
+      <div id="s09-shot2" class="shot sk-paper sk-grain">
+        <div id="s09-floor2"></div>
+        <svg id="s09-figL" class="sk-figure" viewBox="0 0 100 200"><use href="assets/kit/icons.svg#fig-person"/></svg>
+        <svg id="s09-figR" class="sk-figure" viewBox="0 0 100 200"><use href="assets/kit/icons.svg#fig-person"/></svg>
+        <svg id="s09-qbub" viewBox="0 0 300 200">
+          <path d="M40 4 H260 A36 36 0 0 1 296 40 V130 A36 36 0 0 1 260 166 H90 L30 198 L50 166 H40 A36 36 0 0 1 4 130 V40 A36 36 0 0 1 40 4 Z" fill="#E8472B"/>
+          <path d="M128 64 Q130 40 152 40 Q174 42 172 62 Q170 78 152 84 V100" fill="none" stroke="#F2EBDD" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="152" cy="128" r="9" fill="#F2EBDD"/>
+        </svg>
+        <svg id="s09-reply" viewBox="0 0 300 200">
+          <path d="M40 4 H260 A36 36 0 0 1 296 40 V130 A36 36 0 0 1 260 166 H250 L270 198 L210 166 H40 A36 36 0 0 1 4 130 V40 A36 36 0 0 1 40 4 Z" fill="none" stroke="#1E1B1A" stroke-width="6" stroke-linejoin="round"/>
+        </svg>
+        <div id="s09-track"></div>
+        <div id="s09-fill"></div>
+        <div id="s09-notch"></div>
+      </div>
+
+      <!-- SHOT 3 · 8.304–12.374 · callback: the Signed & Bound quote card -->
       <div id="s09-shot3" class="shot sk-charcoal sk-grain">
-        <div id="s09-tc">
-          <div id="s09-tc-text">THE ALPHA'S BRIDE <span class="sk-accent">· ROMANTASY</span></div>
-          <div id="s09-tc-rule"></div>
+        <div id="s09-qwrap">
+          <div id="s09-qset">
+            <div id="s09-qcard" class="sk-quote">
+              <div id="s09-q3-text" class="sk-quote-text">"Sir, would you like to get married?"</div>
+              <div class="sk-quote-rule"></div>
+              <div id="s09-q3-attr" class="sk-quote-attr">SIGNED &amp; BOUND · EPISODE 1 · ROMANCE</div>
+            </div>
+            <svg id="s09-outline" viewBox="0 0 1464 784">
+              <rect x="4" y="4" width="1456" height="776" rx="10" fill="none" stroke="#E8472B" stroke-width="6" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+            </svg>
+          </div>
         </div>
       </div>
 
-      <!-- SHOT 4 · 10.318–13.138 · the Elders want Damon married -->
+      <!-- SHOT 4 · 12.374–14.864 · the hall: asked out loud, lead to the one person -->
       <div id="s09-shot4" class="shot sk-paper sk-grain">
-        <div id="s09-floor"></div>
-        <!-- wolf-shaped shadow cast on the wall behind Damon -->
-        <svg id="s09-wolf" viewBox="0 0 420 680">
-          <path d="M300 680 L290 420 Q330 360 330 300 L372 120 L300 210 Q280 200 250 200 L214 60 L190 214 Q150 228 120 262 L30 300 Q10 312 24 328 L60 344 L120 350 Q150 400 200 420 L170 680 Z" fill="#CDBFA8"/>
-        </svg>
-        <!-- elders drawn back to front so the arc reads -->
-        <svg id="s09-e3" class="s09-elder" viewBox="0 0 200 360" style="left:500px;top:370px;width:170px;height:306px"><use href="#s09-robe"/></svg>
-        <svg id="s09-e2" class="s09-elder" viewBox="0 0 200 360" style="left:300px;top:400px;width:180px;height:324px"><use href="#s09-robe"/></svg>
-        <svg id="s09-e4" class="s09-elder" viewBox="0 0 200 360" style="left:700px;top:400px;width:180px;height:324px"><use href="#s09-robe"/></svg>
-        <svg id="s09-e1" class="s09-elder" viewBox="0 0 200 360" style="left:80px;top:460px;width:200px;height:360px">
-          <defs><path id="s09-robe" d="M100 18 Q152 18 154 92 L192 360 H8 L46 92 Q48 18 100 18 Z M70 120 H130 V132 H70 Z" fill="currentColor" fill-rule="evenodd"/></defs>
-          <use href="#s09-robe"/>
-        </svg>
-        <svg id="s09-e5" class="s09-elder" viewBox="0 0 200 360" style="left:900px;top:460px;width:200px;height:360px"><use href="#s09-robe"/></svg>
-        <svg id="s09-damon" class="sk-figure" viewBox="0 0 100 200"><use href="assets/kit/icons.svg#fig-suit"/></svg>
-        <svg id="s09-ring4" viewBox="0 0 160 160"><circle cx="80" cy="80" r="62" fill="none" stroke="#E8472B" stroke-width="18"/></svg>
-      </div>
-
-      <!-- SHOTS 5–7 · 13.138–23.71 · quote card, then the show name; 1.1x from 17.368; shrinks to the top at 21.058 -->
-      <div id="s09-shot5" class="shot sk-charcoal sk-grain">
-        <div id="s09-q" class="sk-quote">
-          <div id="s09-q-text" class="sk-quote-text">"Watch me," Damon spat.</div>
-          <div class="sk-quote-rule"></div>
-          <div id="s09-q-attr" class="sk-quote-attr">THE ALPHA'S BRIDE · EPISODE 1 · ROMANTASY</div>
-        </div>
-        <div id="s09-tcam">
-          <div id="s09-show">THE ALPHA'S <span id="s09-bride">BRIDE<span id="s09-strike"></span></span></div>
-        </div>
-        <div id="s09-qb">
-          <svg viewBox="0 0 1000 290"><path d="M40 0 H960 Q1000 0 1000 40 V180 Q1000 220 960 220 H300 L220 290 L230 220 H40 Q0 220 0 180 V40 Q0 0 40 0 Z" fill="#E8472B"/></svg>
-          <div id="s09-qb-text" class="sk-h2">How does he end up married?</div>
+        <div id="s09-hall4">
+          <svg class="hallbg" viewBox="0 0 1920 1080">
+            <rect x="0" y="860" width="1920" height="220" fill="#E3D7C3"/>
+            <g transform="translate(760 240)">
+              <path d="M40 620 V230 A160 160 0 0 1 360 230 V620" fill="none" stroke="#C9B89E" stroke-width="34"/>
+              <g fill="#E8472B" opacity=".85"><circle cx="60" cy="220" r="22"/><circle cx="110" cy="120" r="20"/><circle cx="200" cy="78" r="24"/><circle cx="290" cy="120" r="20"/><circle cx="340" cy="220" r="22"/></g>
+              <g fill="#8C8279"><circle cx="85" cy="168" r="14"/><circle cx="155" cy="92" r="13"/><circle cx="245" cy="92" r="13"/><circle cx="315" cy="168" r="14"/></g>
+            </g>
+            <g fill="#C9B89E"><rect x="40" y="760" width="70" height="90" rx="8"/><rect x="150" y="760" width="70" height="90" rx="8"/><rect x="1700" y="760" width="70" height="90" rx="8"/><rect x="1810" y="760" width="70" height="90" rx="8"/></g>
+          </svg>
+          <div id="s09-rimB" class="rim"></div>
+          <div id="s09-rimU" class="rim"></div>
+          <svg id="s09-bride4" class="sk-figure" viewBox="0 0 100 200"><use href="assets/kit/icons.svg#fig-bride"/></svg>
+          <svg id="s09-suit4" class="sk-figure" viewBox="0 0 100 200"><use href="assets/kit/icons.svg#fig-suit"/></svg>
+          <svg id="s09-arrow" viewBox="0 0 680 60">
+            <path id="s09-arrow-line" d="M6 30 H650" fill="none" stroke="#E8472B" stroke-width="10" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+            <path id="s09-arrow-head" d="M630 8 L670 30 L630 52 Z" fill="#E8472B" opacity="0"/>
+          </svg>
         </div>
       </div>
 
-      <div id="s09-progress" class="sk-progress">9/10</div>
+      <!-- SHOT 5 · 14.864–17.354 · closer on the uncle, an empty reply bubble -->
+      <div id="s09-shot5" class="shot sk-paper sk-grain">
+        <div id="s09-hall5">
+          <div id="s09-push5">
+            <svg class="hallbg" viewBox="0 0 1920 1080">
+              <rect x="0" y="920" width="1920" height="160" fill="#E3D7C3"/>
+              <g transform="translate(560 40) scale(1.5)">
+                <path d="M40 620 V230 A160 160 0 0 1 360 230 V620" fill="none" stroke="#C9B89E" stroke-width="30"/>
+                <g fill="#E8472B" opacity=".6"><circle cx="60" cy="220" r="22"/><circle cx="110" cy="120" r="20"/><circle cx="200" cy="78" r="24"/><circle cx="290" cy="120" r="20"/><circle cx="340" cy="220" r="22"/></g>
+              </g>
+            </svg>
+            <svg id="s09-bride5" class="sk-figure" viewBox="0 0 100 200"><use href="assets/kit/icons.svg#fig-bride"/></svg>
+            <svg id="s09-suit5" class="sk-figure" viewBox="0 0 100 200"><use href="assets/kit/icons.svg#fig-suit"/></svg>
+            <svg id="s09-bub5" viewBox="0 0 300 220">
+              <path d="M36 6 H264 A30 30 0 0 1 294 36 V150 A30 30 0 0 1 264 180 H150 L120 214 L118 180 H36 A30 30 0 0 1 6 150 V36 A30 30 0 0 1 36 6 Z" fill="#FFFFFF" stroke="#1E1B1A" stroke-width="7" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </div>
+        <div id="s09-t5" class="sk-h2 sk-ink">Waiting for <span class="sk-accent">one word</span> from Landon</div>
+      </div>
+
+      <!-- persistent progress tag -->
+      <div id="s09-progress" class="sk-progress">2/10</div>
+
     </div>
   </div>
 
@@ -131,8 +153,7 @@
     (function () {
       const $ = (id) => document.getElementById(id);
       const tl = gsap.timeline({ paused: true });
-      const S2 = 4.138, S3 = 7.268, S4 = 10.318, S5 = 13.138, S6 = 17.368, S7 = 21.058;
-      const DUR = 23.71, END = DUR + 0.4; // last shot stays up under the next scene's transition
+      const S2 = 4.294, S3 = 8.304, S4 = 12.374, S5 = 14.864, DUR = 17.354, END = DUR + 0.4;
       const fo = (el, out, d = 0.18) => SK.fadeOut(tl, el, out - d - 1 / 30, d);
 
       SK.transitionIn(tl, $("s09-stage"), "push-left", 0.4);
@@ -141,55 +162,47 @@
       SK.shotWindow(tl, $("s09-shot2"), S2, S3);
       SK.shotWindow(tl, $("s09-shot3"), S3, S4);
       SK.shotWindow(tl, $("s09-shot4"), S4, S5);
-      SK.shotWindow(tl, $("s09-shot5"), S5, END);
+      SK.shotWindow(tl, $("s09-shot5"), S5, END); // last shot holds under the next scene's push
 
-      // progress tag "9/10": one continuous window (0.248–23.708)
-      SK.textWindow(tl, $("s09-progress"), 0.248, 23.708);
+      // progress tag "2/10": one continuous window (0.254–17.354)
+      SK.textWindow(tl, $("s09-progress"), 0.254, DUR);
 
-      // ---- shot 1: item-card entrance; the hand pushes forward (~8px) on "flatly refuses" (~3.55)
-      const IN = 0.248;
+      // ---- shot 1: item-card entrance on "Number two"; the empty reply bubble blinks once on "asks" (~3.97)
+      const IN = 0.254;
       SK.slideIn(tl, $("s09-num"), IN, "left", 0.4, 80);
       SK.textWindow(tl, $("s09-title"), IN, S2);
       SK.pop(tl, $("s09-icon"), IN + 0.15, 0.3, 0.6);
-      tl.fromTo($("s09-icon"), { scale: 1 }, { scale: 1.045, duration: 0.15, ease: "power2.out", immediateRender: false }, 3.55);
+      tl.fromTo($("s09-icon-reply"), { opacity: 1 }, { opacity: 0.1, duration: 0.12, ease: "power1.inOut", yoyo: true, repeat: 1, immediateRender: false }, 3.97);
 
-      // ---- shot 2: ring drifts in from the left from shot start, stops dead 80px short of the palm on "the show promises" (~6.0), wobbles once
-      SK.textWindow(tl, $("s09-txt2"), 4.238, S3);
-      tl.fromTo($("s09-ring"), { x: -1180 }, { x: 0, duration: 6.0 - S2, ease: "none" }, S2);
-      tl.fromTo($("s09-ring"), { rotation: 0, scaleX: 1 }, { rotation: -8, scaleX: 0.92, duration: 0.09, ease: "sine.inOut", yoyo: true, repeat: 1 }, 6.0);
+      // ---- shot 2: "?" bubble pops on "a question" (~4.45); bar fills from "the episode ends" (~6.06)
+      //      to its end notch on "answer" (~7.6); the reply bubble stays empty and dims to 40%
+      tl.fromTo($("s09-qbub"), { opacity: 0, scale: 0.6, transformOrigin: "10% 100%" },
+        { opacity: 1, scale: 1, transformOrigin: "10% 100%", duration: 0.22, ease: "back.out(1.4)" }, 4.45);
+      tl.fromTo($("s09-fill"), { scaleX: 0 }, { scaleX: 1, duration: 1.54, ease: "none" }, 6.06);
+      tl.fromTo($("s09-notch"), { scaleY: 1, backgroundColor: "#1E1B1A" }, { scaleY: 1.3, backgroundColor: "#E8472B", duration: 0.12, ease: "power2.out" }, 7.6);
+      tl.fromTo($("s09-reply"), { opacity: 1 }, { opacity: 0.4, duration: 0.3, ease: "power2.out", immediateRender: false }, 7.75);
 
-      // ---- shot 3: show title card
-      SK.fadeIn(tl, $("s09-tc-text"), 7.478, 0.25);
-      fo($("s09-tc-text"), S4);
-      tl.fromTo($("s09-tc-rule"), { scaleX: 0 }, { scaleX: 1, duration: 0.3, ease: "power2.inOut" }, 7.778);
-      fo($("s09-tc-rule"), S4);
+      // ---- shot 3: card snaps on at the cut, quote on "You've already seen" (8.454); drift 1.0->1.02;
+      //      accent outline draws around the card on "the best version" (~9.82); card leaves WITH its text
+      SK.snapOn(tl, $("s09-qcard"), S3);
+      tl.set([$("s09-q3-text"), $("s09-q3-attr")], { opacity: 0 }, 0);
+      tl.set([$("s09-q3-text"), $("s09-q3-attr")], { opacity: 1 }, 8.454);
+      SK.push(tl, $("s09-qwrap"), S3, S4 - S3, 1.0, 1.02);
+      SK.drawOn(tl, document.querySelector("#s09-outline rect"), 9.82, 0.6);
+      fo($("s09-qset"), S4);
 
-      // ---- shot 4: elders lean forward 4 degrees on "the Elders" (~10.75); the ring floats toward Damon on "want Damon married" (~11.5–12.4)
-      ["s09-e1", "s09-e2", "s09-e3", "s09-e4", "s09-e5"].forEach((id) => {
-        tl.fromTo($(id), { rotation: 0, transformOrigin: "50% 100%" }, { rotation: 4, transformOrigin: "50% 100%", duration: 0.4, ease: "power2.out" }, 10.75);
-      });
-      tl.fromTo($("s09-ring4"), { x: -260 }, { x: 160, duration: 0.9, ease: "power2.inOut" }, 11.5);
+      // ---- shot 4: arrow draws left-to-right on "asked out loud" (~12.80, 0.5 s);
+      //      rim light on the bride on "by the lead" (~13.86), on the uncle on "to the" (~14.45)
+      SK.drawOn(tl, $("s09-arrow-line"), 12.8, 0.5);
+      tl.fromTo($("s09-arrow-head"), { opacity: 0 }, { opacity: 1, duration: 0.08, ease: "none" }, 13.24);
+      tl.fromTo($("s09-rimB"), { opacity: 0 }, { opacity: 0.4, duration: 0.3, ease: "power2.out" }, 13.86);
+      tl.fromTo($("s09-rimU"), { opacity: 0 }, { opacity: 0.4, duration: 0.3, ease: "power2.out" }, 14.45);
 
-      // ---- shot 5: card snaps on with the quote at once; it falls away carrying its quote (15.668–15.918);
-      //      the show name lifts from the attribution and recentres over 0.4 s
-      SK.snapOn(tl, $("s09-q"), 13.188);
-      tl.fromTo($("s09-q"), { y: 0, rotation: 0 }, { y: 1300, rotation: 8, duration: 0.25, ease: "power3.in" }, 15.918 - 0.25);
-      tl.set($("s09-q"), { opacity: 0 }, 15.918);
-      const show = $("s09-show");
-      tl.fromTo(show, { opacity: 0 }, { opacity: 1, duration: 0.06, ease: "none" }, 15.918);
-      tl.fromTo(show, { x: -230, y: 75, scale: 0.1625 }, { x: 0, y: 0, scale: 1, duration: 0.4, ease: "power2.inOut" }, 15.918);
-      fo(show, 23.708);
-
-      // ---- shot 6 (hard cut to 1.1x, slow push to 1.15x); the strike-through draws across BRIDE on "refused" (~19.5)
-      const tcam = $("s09-tcam");
-      tl.set(tcam, { scale: 1, y: 0, transformOrigin: "960px 480px" }, 0);
-      tl.fromTo(tcam, { scale: 1.1 }, { scale: 1.15, duration: S7 - S6, ease: "none", immediateRender: false }, S6);
-      tl.fromTo($("s09-strike"), { scaleX: 0 }, { scaleX: 1, duration: 0.35, ease: "power2.inOut" }, 19.5);
-
-      // ---- shot 7: the struck title shrinks to 88px at the top; the bubble rises 60px with its text on "So how" (21.148)
-      tl.fromTo(tcam, { scale: 1.15, y: 0 }, { scale: 0.55, y: -320, duration: 0.35, ease: "power2.inOut", immediateRender: false }, S7);
-      tl.fromTo($("s09-qb"), { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 21.148);
-      fo($("s09-qb"), 23.708);
+      // ---- shot 5: text fades up at 14.944; bubble pops on "who can answer it" (~15.91), then one slow 1 s pulse, empty
+      SK.push(tl, $("s09-push5"), S5, DUR - S5, 1.0, 1.03);
+      SK.textWindow(tl, $("s09-t5"), 14.944, DUR, "slide");
+      tl.fromTo($("s09-bub5"), { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(1.4)" }, 15.91);
+      tl.fromTo($("s09-bub5"), { scale: 1 }, { scale: 1.05, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 1, immediateRender: false }, 16.2);
 
       window.__timelines["s09"] = tl;
     })();

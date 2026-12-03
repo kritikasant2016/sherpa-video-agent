@@ -1,0 +1,218 @@
+<template>
+  <!-- Scene 14 · 7/10 One problem solved, a new one opens (The Royal Accident). Local 0–28.164 s (abs 223.288–251.452);
+       the clip runs +0.4 s so the last shot holds under scene 15's push. Item card = v1 scene04 template.
+       Shots 4–5 share one office layer (camera hard-cuts 1.0x -> 0.95x); shots 6–7 share one quote card (crop hard-cuts to 1.15x).
+       Word times inside VO lines are interpolated by character position; prose times re-anchored to the JSON. -->
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #s14-stage { position: absolute; inset: 0; background: var(--charcoal); }
+    #s14-stage .shot { position: absolute; inset: 0; opacity: 0; isolation: isolate; }
+
+    /* item-card template (v1 scene04); the name wraps to two lines at 96px */
+    #s14-title { position: absolute; inset: 0; z-index: 2; }
+    #s14-num { position: absolute; left: 0; top: 398px; width: 610px; text-align: right; font-size: 280px; }
+    #s14-dot { position: absolute; left: 662px; top: 510px; font-family: var(--display); font-size: 110px; line-height: .92; color: var(--paper); }
+    #s14-name { position: absolute; left: 760px; top: 510px; width: 1090px; font-size: 96px; text-transform: none; }
+    #s14-icon { position: absolute; left: 760px; top: 290px; width: 200px; height: 200px; z-index: 2; }
+    #s14-progress { font-size: 32px; color: var(--stone); background: rgba(30,27,26,.85); z-index: 6; text-transform: none; }
+
+    /* shot 2: two boxes and an arrow */
+    #s14-dg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; z-index: 2; }
+    #s14-breath { position: absolute; left: 0; width: 1920px; top: 760px; text-align: center; font-size: 80px; color: var(--charcoal); text-transform: none; }
+
+    /* show title card */
+    #s14-tc { position: absolute; inset: 0; z-index: 2; }
+    #s14-tc-text { position: absolute; left: 0; width: 1920px; top: 427px; font-family: var(--display); font-size: 140px; line-height: 1;
+      color: var(--paper); text-align: center; white-space: nowrap; }
+    #s14-tc-rule { position: absolute; left: 880px; top: 597px; width: 160px; height: 6px; background: var(--accent); }
+
+    /* shots 4–5: the office */
+    #s14-wall { position: absolute; inset: 0; background: #E9E0CF; }
+    #s14-ocam { position: absolute; inset: 0; z-index: 2; }
+    #s14-window { position: absolute; left: 1500px; top: 120px; width: 260px; height: 300px; border: 14px solid #C9B89E; background: #DCE3E8; }
+    #s14-amelia { position: absolute; left: 330px; top: 330px; width: 300px; height: 600px; overflow: visible; }
+    #s14-lawyer { position: absolute; left: 1290px; top: 330px; width: 300px; height: 600px; overflow: visible; }
+    #s14-table { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    #s14-contract { position: absolute; left: 1240px; top: 762px; width: 220px; height: 40px; overflow: visible; }
+    .s14-box { position: absolute; background: #F7F2EA; border: 6px solid var(--charcoal); border-radius: 10px; }
+    #s14-sup { left: 730px; top: 160px; width: 460px; height: 140px; }
+    #s14-sup-lab { position: absolute; left: 0; top: 0; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;
+      font-family: var(--display); font-size: 56px; line-height: 1; color: var(--charcoal); white-space: nowrap; }
+    #s14-tick { position: absolute; left: 410px; top: -70px; width: 100px; height: 100px; }
+    #s14-cus { left: 900px; top: 120px; width: 480px; height: 200px; }
+    #s14-cus-lab { position: absolute; left: 0; top: 0; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;
+      font-family: var(--display); font-size: 72px; line-height: 1; color: var(--accent); white-space: nowrap; }
+    #s14-cus-lid { position: absolute; left: -10px; top: -30px; width: 500px; height: 26px; border-radius: 6px; background: var(--charcoal); }
+
+    /* shots 6–7: the quote card (y 120–840), clause wipe overlay */
+    #s14-qcam { position: absolute; inset: 0; transform-origin: 960px 520px; }
+    #s14-q { top: 120px; height: 720px; }
+    #s14-qbody { position: relative; }
+    #s14-qhi { position: absolute; left: 0; top: 0; width: 100%; color: transparent; }
+  </style>
+
+  <div id="root" data-composition-id="s14" data-width="1920" data-height="1080">
+    <div id="s14-stage">
+
+      <!-- SHOT 1 · 0.000–4.362 · item card -->
+      <div id="s14-shot1" class="shot sk-charcoal sk-grain">
+        <div id="s14-title"><div id="s14-num" class="sk-item-num">7</div> <div id="s14-dot">·</div> <div id="s14-name" class="sk-item-name">One problem solved, <br>a new one opens</div></div>
+        <!-- tick-open-box icon inlined from the kit sprite so the tick can draw and the lid can open -->
+        <svg id="s14-icon" class="sk-icon accent" viewBox="0 0 100 100">
+          <rect x="6" y="38" width="32" height="32" rx="3"/>
+          <path id="s14-ic-tick" d="M12 54 L20 62 L32 46" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+          <path d="M48 46 H92 V88 H48 Z"/>
+          <g id="s14-ic-lid"><path d="M48 46 L56 28 H100"/><path d="M92 46 L100 28"/></g>
+        </svg>
+      </div>
+
+      <!-- SHOT 2 · 4.362–8.162 · small box closes + tick; arrow; bigger box springs open -->
+      <div id="s14-shot2" class="shot sk-paper sk-grain">
+        <svg id="s14-dg" viewBox="0 0 1920 1080" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="420" y="360" width="220" height="220" rx="10" fill="#F7F2EA" stroke="#1E1B1A" stroke-width="10"/>
+          <path id="s14-slid" d="M420 360 H640" stroke="#1E1B1A" stroke-width="16"/>
+          <path id="s14-stick" d="M462 470 L512 520 L600 414" stroke="#E8472B" stroke-width="22" opacity="0"/>
+          <path id="s14-arrow" d="M684 470 H1030" stroke="#1E1B1A" stroke-width="12" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+          <path id="s14-arrowh" d="M1004 446 L1032 470 L1004 494" stroke="#1E1B1A" stroke-width="12" opacity="0"/>
+          <rect x="1080" y="290" width="360" height="360" rx="12" fill="#F7F2EA" stroke="#1E1B1A" stroke-width="10"/>
+          <path id="s14-blidL" d="M1080 290 H1260" stroke="#E8472B" stroke-width="16"/>
+          <path id="s14-blidR" d="M1260 290 H1440" stroke="#E8472B" stroke-width="16"/>
+        </svg>
+        <div id="s14-breath" class="sk-h2">In the <span class="sk-accent">same breath</span></div>
+      </div>
+
+      <!-- SHOT 3 · 8.162–12.372 · show title card -->
+      <div id="s14-shot3" class="shot sk-charcoal sk-grain">
+        <div id="s14-tc">
+          <div id="s14-tc-text">THE ROYAL ACCIDENT <span class="sk-accent">· ROMANCE</span></div>
+          <div id="s14-tc-rule"></div>
+        </div>
+      </div>
+
+      <!-- SHOTS 4–5 · 12.372–20.542 · the office (shot 5 reframes to 0.95x) -->
+      <div id="s14-office" class="shot">
+        <div id="s14-wall"></div>
+        <div id="s14-ocam">
+          <div id="s14-window"></div>
+          <!-- Amelia: generic young woman, seated, facing right -->
+          <svg id="s14-amelia" class="sk-figure" viewBox="0 0 100 200">
+            <path d="M28 26 Q30 2 52 4 Q74 6 72 30 L76 74 H26 Z" fill="#4A3C35"/>
+            <circle cx="52" cy="30" r="18" fill="#C9A88E"/>
+            <path d="M22 66 Q50 50 78 66 L84 150 H16 Z" fill="#4F6D8A"/>
+            <rect x="60" y="80" width="40" height="14" rx="7" fill="#4F6D8A"/>
+          </svg>
+          <!-- lawyer in a dark suit, seated, facing left -->
+          <svg id="s14-lawyer" class="sk-figure" viewBox="0 0 100 200"><use href="assets/kit/icons.svg#fig-suit"/>
+            <rect x="0" y="80" width="40" height="14" rx="7" fill="#26211F"/></svg>
+          <svg id="s14-table" viewBox="0 0 1920 1080">
+            <rect x="120" y="770" width="1680" height="34" rx="6" fill="#6B4A33"/>
+            <rect x="180" y="804" width="1560" height="276" fill="#7E5A40"/>
+            <rect x="180" y="804" width="1560" height="14" fill="#5C3F2B"/>
+          </svg>
+          <svg id="s14-contract" viewBox="0 0 220 40">
+            <path d="M24 2 H218 L196 38 H2 Z" fill="#F7F2EA" stroke="#8C8279" stroke-width="2"/>
+            <path d="M40 12 H190 M34 22 H170 M28 31 H120" stroke="#B9AFA4" stroke-width="3"/>
+          </svg>
+          <!-- the small box from the diagram returns, labelled; ticked on "financial support" -->
+          <div id="s14-sup" class="s14-box">
+            <div id="s14-sup-lab">18 years of support</div>
+            <svg id="s14-tick" viewBox="0 0 100 100" fill="none" stroke="#E8472B" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" style="overflow:visible">
+              <path d="M14 52 L38 76 L88 22"/></svg>
+          </div>
+          <!-- shot 5: the bigger custody box rises from the contract -->
+          <div id="s14-cus" class="s14-box">
+            <div id="s14-cus-lid"></div>
+            <div id="s14-cus-lab">custody</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SHOTS 6–7 · 20.542–28.164 · quote card, then the emphasis crop -->
+      <div id="s14-shot6" class="shot sk-charcoal sk-grain">
+        <div id="s14-qcam">
+          <div id="s14-q" class="sk-quote">
+            <div id="s14-qbody" data-layout-allow-overlap>
+              <div id="s14-q-text" class="sk-quote-text">"...you agree to grant him immediate shared custody and you, along with the child, must reside in my client's home."</div>
+              <div id="s14-qhi" class="sk-quote-text" aria-hidden="true">"...you agree to grant him immediate shared custody and you, along with the child, <span class="sk-accent">must reside in my client's home.</span>"</div>
+            </div>
+            <div class="sk-quote-rule"></div>
+            <div id="s14-q-attr" class="sk-quote-attr">THE ROYAL ACCIDENT · EPISODE 2 · ROMANCE</div>
+          </div>
+        </div>
+      </div>
+
+      <div id="s14-progress" class="sk-progress">7/10</div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const $ = (id) => document.getElementById(id);
+      const tl = gsap.timeline({ paused: true });
+      const S2 = 4.362, S3 = 8.162, S4 = 12.372, S5 = 16.522, S6 = 20.542, S7 = 24.212;
+      const DUR = 28.164, END = DUR + 0.4; // last shot stays up under scene 15's push
+      const fo = (el, out, d = 0.18) => SK.fadeOut(tl, el, out - d - 1 / 30, d);
+
+      SK.transitionIn(tl, $("s14-stage"), "push-left", 0.4);
+
+      SK.shotWindow(tl, $("s14-shot1"), 0, S2);
+      SK.shotWindow(tl, $("s14-shot2"), S2, S3);
+      SK.shotWindow(tl, $("s14-shot3"), S3, S4);
+      SK.shotWindow(tl, $("s14-office"), S4, S6);
+      SK.shotWindow(tl, $("s14-shot6"), S6, END);
+
+      // progress tag "7/10": one continuous window from 0.252; held into the push (the frame leaves with it)
+      SK.blurIn(tl, $("s14-progress"), 0.252, 0.22);
+
+      // ---- shot 1: item-card entrance on "Number seven"; tick draws on "solved" (~2.31); lid opens on "a new one opens" (~3.3)
+      const IN = 0.252;
+      SK.slideIn(tl, $("s14-num"), IN, "left", 0.4, 80);
+      SK.textWindow(tl, $("s14-title"), IN, S2);
+      SK.pop(tl, $("s14-icon"), IN + 0.15, 0.3, 0.6);
+      SK.drawOn(tl, $("s14-ic-tick"), 2.31, 0.35);
+      tl.fromTo($("s14-ic-lid"), { scaleY: 0, svgOrigin: "70 46" }, { scaleY: 1, svgOrigin: "70 46", duration: 0.35, ease: "back.out(1.6)" }, 3.3);
+
+      // ---- shot 2: small lid closes on "closes" (~5.26), tick stamps on "problem" (~5.95);
+      //      arrow draws 0.3 s after, bigger box's flaps spring open on "opens a bigger one" (~6.35–6.75)
+      tl.fromTo($("s14-slid"), { rotation: -110, svgOrigin: "420 360" }, { rotation: 0, svgOrigin: "420 360", duration: 0.3, ease: "power3.in" }, 5.26);
+      tl.fromTo($("s14-stick"), { opacity: 0, scale: 1.3, svgOrigin: "530 470" }, { opacity: 1, scale: 1, svgOrigin: "530 470", duration: 0.15, ease: "power2.out" }, 5.95);
+      SK.drawOn(tl, $("s14-arrow"), 6.05, 0.3);
+      tl.fromTo($("s14-arrowh"), { opacity: 0 }, { opacity: 1, duration: 0.06, ease: "none" }, 6.32);
+      tl.fromTo($("s14-blidL"), { rotation: 0, svgOrigin: "1080 290" }, { rotation: -125, svgOrigin: "1080 290", duration: 0.4, ease: "back.out(1.8)" }, 6.35);
+      tl.fromTo($("s14-blidR"), { rotation: 0, svgOrigin: "1440 290" }, { rotation: 125, svgOrigin: "1440 290", duration: 0.4, ease: "back.out(1.8)" }, 6.35);
+      SK.textWindow(tl, $("s14-breath"), 5.272, S3);
+
+      // ---- shot 3: show title card; text fades up 0.25 s, rule draws 0.3 s after, slow push 1.0 -> 1.04
+      SK.push(tl, $("s14-tc"), S3, S4 - S3, 1.0, 1.04);
+      SK.fadeIn(tl, $("s14-tc-text"), 8.482, 0.25);
+      fo($("s14-tc-text"), S4);
+      tl.fromTo($("s14-tc-rule"), { scaleX: 0 }, { scaleX: 1, duration: 0.3, ease: "power2.inOut" }, 8.782);
+      fo($("s14-tc-rule"), S4);
+
+      // ---- shot 4: contract slides across on "is offered" (~12.54), label on "eighteen years" (13.802), tick on "financial support" (~14.9)
+      tl.fromTo($("s14-contract"), { x: 0 }, { x: -430, duration: 0.5, ease: "power3.out" }, 12.54);
+      SK.fadeIn(tl, $("s14-sup-lab"), 13.802, 0.25);
+      tl.fromTo($("s14-tick"), { opacity: 0, scale: 1.3 }, { opacity: 1, scale: 1, duration: 0.15, ease: "power2.out" }, 14.9);
+
+      // ---- shot 5 (hard cut, 0.95x): ticked box shifts left; custody box rises from the contract from shot start,
+      //      label on "the father wants in" (17.432), lid springs open on "within those eighteen years" (~18.95); Amelia leans back 5 deg
+      tl.set($("s14-ocam"), { scale: 1 }, 0);
+      tl.set($("s14-ocam"), { scale: 0.95 }, S5);
+      tl.set($("s14-sup"), { x: 0 }, 0);
+      tl.set($("s14-sup"), { x: -450 }, S5);
+      tl.fromTo($("s14-cus"), { opacity: 0, y: 470, scale: 0.3 }, { opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "power3.out" }, S5);
+      SK.fadeIn(tl, $("s14-cus-lab"), 17.432, 0.25);
+      tl.fromTo($("s14-cus-lid"), { rotation: 0, transformOrigin: "0% 100%" }, { rotation: -13, transformOrigin: "0% 100%", duration: 0.35, ease: "back.out(2.2)" }, 18.95);
+      tl.fromTo($("s14-amelia"), { rotation: 0, transformOrigin: "50% 100%" }, { rotation: -5, transformOrigin: "50% 100%", duration: 0.4, ease: "power2.out" }, 19.3);
+
+      // ---- shot 6: card snaps on with the whole clause on the first quoted word (20.592); drifts 1.0 -> 1.02
+      SK.snapOn(tl, $("s14-q"), 20.592);
+      tl.fromTo($("s14-qcam"), { scale: 1 }, { scale: 1.02, duration: S7 - S6 - 0.05, ease: "none" }, S6);
+      // ---- shot 7: hard cut to the 1.15x crop on the last clause, slow push to 1.2x; clause wipes to accent on "must reside" (~25.62)
+      tl.fromTo($("s14-qcam"), { scale: 1.15 }, { scale: 1.2, duration: END - S7, ease: "none", immediateRender: false }, S7);
+      tl.fromTo($("s14-qhi"), { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.6, ease: "power1.inOut" }, 25.62);
+
+      window.__timelines["s14"] = tl;
+    })();
+  </script>
+</template>

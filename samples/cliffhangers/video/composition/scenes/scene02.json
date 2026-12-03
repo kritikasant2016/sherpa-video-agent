@@ -1,6 +1,6 @@
 {
  "scene": 2,
- "name": "Promise: what a cliffhanger is, four steps and ten endings",
+ "name": "Context: what a cliffhanger is, and why it matters more on Pocket FM",
  "transition_in": {
   "type": "match-cut",
   "duration_s": 0.3,
@@ -9,45 +9,127 @@
  "shots": [
   {
    "start_s": 0.0,
-   "end_s": 3.69,
-   "visual": "Simple diagram on paper: the listener in profile. An accent question mark drops into their head. To the right, a horizontal speech strip of grey text-bars runs toward an outlined, empty answer bubble; flat scissors snip the strip just before the bubble, which never fills.",
-   "layout": "Listener left (x 200-560), head at 45% height. Strip from x 640 to x 1380 at y 520; answer bubble x 1440-1760; scissors above the cut point at x 1400. Text centred across the top, y 130.",
-   "motion": "Text slides up 30px and fades in at its in-time. Question mark drops on 'cliffhanger' (≈10.45 s), 0.35 s ease-in with a small bounce, settling inside the head outline. Text-bars write on left-to-right from 'stops' (≈10.85 s) over 0.4 s; scissors close on 'before' (≈11.25 s) and the strip's last bar falls 40px away. Answer bubble fades to 20% on 'want' (≈12.85 s).",
+   "end_s": 2.71,
+   "visual": "Simple diagram on paper: the headphone listener in profile. A large accent question mark drops from above the frame into their head.",
+   "layout": "Listener left (x 200-560), head at 45% height. Question mark starts above the frame over the head. Text centred across the top, y 130, two lines.",
+   "motion": "Text slides up 30px and fades in at its in-time. Question mark drops on 'question' (≈10.85 s), 0.35 s ease-in with a small bounce, settling inside the head outline on 'listener's head' (≈12.05 s); the head outline glows accent for 0.3 s.",
    "on_screen_text": [
     {
-     "text": "Cliffhanger: stop before the answer",
-     "in_s": 0.3,
-     "out_s": 3.69,
+     "text": "Cliffhanger: a question, then stop before the answer",
+     "in_s": 0.34,
+     "out_s": 2.71,
      "style": "H2 Bebas Neue 80px, charcoal on paper, 'stop' in accent"
     }
    ]
   },
   {
-   "start_s": 3.69,
-   "end_s": 8.142,
-   "visual": "Charcoal ground. A row of four paper step tiles (accent numerals 1-4 and the four step icons, no names) flashes in across the top; below it the 5 by 2 grid of ten numbered item tiles (template 'grid', dim state, icons only) flips in. Numerals on tiles are graphics, not captions.",
-   "layout": "Step row: four 260x160 paper tiles, 40px gutters, centred at y 120-280. Grid: ten 240x150 tiles, 24px gutters, centred at y 330-654. Text centred at y 760.",
-   "motion": "Hard cut. Text fades up at its in-time. Step tiles pop in left-to-right on 'four steps' (≈13.9 s), 0.08 s stagger, scale 0.8 to 1.0. Grid tiles flip in on a Y-axis flip (0.25 s each) on 'ten endings' (≈15.1 s), 0.06 s stagger in reading order, with the paper-slide SFX. Hold with a 1.0 to 1.03x drift to the cut.",
+   "start_s": 2.71,
+   "end_s": 5.41,
+   "visual": "Same diagram, wider: from the listener, a horizontal speech strip of grey text-bars runs toward an outlined, empty answer bubble; flat scissors snip the strip just before the bubble, which never fills.",
+   "layout": "Listener left (x 200-560). Strip from x 640 to x 1380 at y 520; answer bubble x 1440-1760; scissors above the cut point at x 1400. Definition stays across the top at y 130; subtitle centred at y 760.",
+   "motion": "Hard cut (reframe 1.0 to 0.92x so the strip fits). Text-bars write on left-to-right from shot start over 0.6 s; scissors close on 'stops before' (≈14.05 s) and the strip's last bar falls 40px away. Answer bubble fades to 20% on 'the answer' (≈14.85 s). Subtitle fades up at its in-time.",
    "on_screen_text": [
     {
-     "text": "4 steps · 10 endings from our biggest hits",
-     "in_s": 3.89,
-     "out_s": 8.14,
-     "style": "H2 Bebas Neue 72px, paper colour, '4' and '10' in accent"
+     "text": "Cliffhanger: a question, then stop before the answer",
+     "in_s": 2.71,
+     "out_s": 5.41,
+     "style": "H2 Bebas Neue 80px, charcoal on paper, 'stop' in accent"
+    },
+    {
+     "text": "Choose the question. Choose where to stop.",
+     "in_s": 3.14,
+     "out_s": 5.41,
+     "style": "Subtitle: Inter SemiBold 48px, warm grey"
     }
    ]
+  },
+  {
+   "start_s": 5.41,
+   "end_s": 9.34,
+   "visual": "Split screen on paper texture. Left: a generic cut-out reader in an armchair holding an open book. Right: the headphone listener holding the generic audio-player phone (no logo), its waveform gently playing.",
+   "layout": "Two equal panels split by a 4px charcoal divider at x 960. Reader centred in the left panel, listener centred in the right panel, both from floor to 70% height. No text.",
+   "motion": "Hard cut. Divider draws top-to-bottom over 0.3 s; reader slides in from the left edge and listener from the right (0.4 s ease-out). On 'Pocket FM' (≈16.3 s) the right panel brightens 10% and the phone screen lights. On 'stop' (≈17.1 s) the phone's waveform freezes mid-bounce. On 'book' (≈19.9 s) the reader turns a page.",
+   "on_screen_text": []
+  },
+  {
+   "start_s": 9.34,
+   "end_s": 12.16,
+   "visual": "The left panel widens to fill the frame: close on the reader. Their eyes flick to the right-hand page and the page corner lifts, showing the next page's first grey text-bars.",
+   "layout": "Reader's head and book centred-left (x 300-1100). Lifted page corner lower right of the book. Text in the right third, left-aligned at x 1180, vertically centred at y 440, two lines.",
+   "motion": "The divider slides right off frame over 0.35 s as the left panel widens (the right panel and its listener are carried off with it). Text fades up at its in-time. Eyes flick right on 'glance' (≈21.75 s); page corner lifts 25 degrees over 0.3 s on 'ahead' (≈22.15 s).",
+   "on_screen_text": [
+    {
+     "text": "A reader can glance at the next page.",
+     "in_s": 9.34,
+     "out_s": 12.16,
+     "style": "H2 Bebas Neue 72px, charcoal on paper"
+    }
+   ]
+  },
+  {
+   "start_s": 12.16,
+   "end_s": 14.56,
+   "visual": "Close on the headphone listener and the phone. The waveform is a flat slate-blue line. Nothing moves; the room around them fades to a near-empty paper ground.",
+   "layout": "Listener centre-left (x 360-900), phone held at chest height with the flat line visible. Text in the right third, left-aligned at x 1100, at y 440.",
+   "motion": "Push-left 0.35 s from the reader (the reader frame is carried off left). Text fades up at its in-time. On 'silence' (≈23.75 s) the background desaturates 20% over 0.5 s, then the frame holds completely still through the near-silence in the bed.",
+   "on_screen_text": [
+    {
+     "text": "A listener gets silence.",
+     "in_s": 12.16,
+     "out_s": 14.56,
+     "style": "H2 Bebas Neue 80px, charcoal on paper, 'silence' in slate blue"
+    }
+   ]
+  },
+  {
+   "start_s": 14.56,
+   "end_s": 17.93,
+   "visual": "Close on the phone screen: behind the round 'next episode' play button, a strip of small episode tiles (unlabelled, play-outline icons) runs out tile by tile. A flat accent coin drops onto the play button. No number of episodes is shown.",
+   "layout": "Phone screen fills the centre (x 560-1360). Button at y 360, episode strip at y 560 (x 620-1300). Text centred at y 800.",
+   "motion": "Hard cut. Episode tiles slide out to the left one by one from shot start, 0.12 s stagger, until the strip is empty (≈26.8 s). Text fades up at its in-time. Coin drops from the top on 'pay' (≈28.0 s), 0.3 s ease-in with a 6px bounce onto the button, and the button outline turns accent.",
+   "on_screen_text": [
+    {
+     "text": "What they pay to resolve",
+     "in_s": 14.91,
+     "out_s": 17.93,
+     "style": "H2 Bebas Neue 80px, charcoal on paper, 'pay' in accent"
+    }
+   ]
+  },
+  {
+   "start_s": 17.93,
+   "end_s": 21.708,
+   "visual": "A blank script page (paper with faint ruled lines, no text) slides in over a charcoal desk surface; a flat pencil rests beside it, ready. Nothing is written yet: no step names, no item names.",
+   "layout": "Page 900x860 centred at y 40-900, slightly rotated 2 degrees. Pencil diagonal at the lower right of the page. No text.",
+   "motion": "Push-left 0.4 s from the phone frame (carried off with its text). Page settles and straightens to 0 degrees on 'build one' (≈29.85-30.25 s). Pencil rolls 20px toward the page on 'the kinds you can choose from' (≈31.05-33.45 s). Slow push 1.0 to 1.05x; the page is held as the match-cut source for scene 3.",
+   "on_screen_text": []
   }
  ],
  "vo": [
   {
-   "line": "A cliffhanger stops before an answer they want.",
+   "line": "A cliffhanger puts a question in the listener's head and stops before the answer.",
    "start_s": 0.25,
-   "end_s": 3.538
+   "end_s": 5.074
   },
   {
-   "line": "Next: four steps, then ten endings from our biggest hits.",
-   "start_s": 3.788,
-   "end_s": 7.892
+   "line": "On Pocket FM, the stop matters more than in a book.",
+   "start_s": 5.324,
+   "end_s": 9.236
+  },
+  {
+   "line": "A reader can glance ahead. A listener gets silence.",
+   "start_s": 9.486,
+   "end_s": 13.254
+  },
+  {
+   "line": "Past your free episodes, your ending is what they pay to resolve.",
+   "start_s": 13.504,
+   "end_s": 17.728
+  },
+  {
+   "line": "Let's build one. Then, the kinds you can choose from.",
+   "start_s": 17.978,
+   "end_s": 21.458
   }
  ],
  "bgm": [
@@ -55,18 +137,23 @@
    "at_s": 0.0,
    "action": "continue",
    "level_db": -24,
-   "note": "Pulse stem (plucked arpeggio, muted kick) enters on the match cut: a light, steady pulse at the same level that carries the method and the list."
-  }
- ],
- "sfx": [
+   "note": "Piano-and-pad bed dips under the voice."
+  },
   {
-   "at_s": 5.43,
-   "sound": "Soft paper-slide whoosh, dry, 400 ms, gentle high-end swish, no tonal content",
-   "level_db": -20,
-   "note": "As the grid of ten flips in, on 'ten endings'."
+   "at_s": 13.25,
+   "action": "duck",
+   "level_db": -45,
+   "note": "About 1 s of near-silence right after 'A listener gets silence.' (0.1 s fade-down)."
+  },
+  {
+   "at_s": 14.16,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Bed resumes (0.3 s fade-up) with the pulse stem (plucked arpeggio, muted kick) entering: a steady, light pulse that carries the method."
   }
  ],
- "duration_s": 8.142,
+ "sfx": [],
+ "duration_s": 21.708,
  "start_s_abs": 10.72,
- "end_s_abs": 18.862
+ "end_s_abs": 32.428
 }

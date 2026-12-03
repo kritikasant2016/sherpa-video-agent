@@ -1,124 +1,261 @@
 <template>
-  <!-- Scene 12 · Recap: the four steps and the ten-ending grid (local 0–11.55 s; clip holds to 11.95 under the next push,
-       which carries the recap screen off with its text still on). Adapted from v1 scene 15.
-       Step-card beats come from the pauses in vo line s12_l01 (silencedetect): "name the question" 1.35,
-       "Let something change" 2.57, "Cut before anyone answers" 4.11, "Start the next episode" 6.27; s12_l02 "the ten" 10.16, "rotate" 10.49. -->
+  <!-- Scene 12 · 5/10 The emotional ending (Weakest Beast Tamer). Local 0–18.890 s (abs 183.588–202.478);
+       the clip runs +0.4 s so the last shot holds under scene 13's push. Adapted from v1 scene08 with the v1 QC
+       decision applied: no blank card lifts away; every card leaves by fading WITH its text.
+       Item card = v1 scene04 ITEM-CARD TEMPLATE. Word times inside VO lines are interpolated by character position. -->
   <style>
     #root { position: absolute; inset: 0; overflow: hidden; }
     #s12-stage { position: absolute; inset: 0; background: var(--charcoal); }
     #s12-stage .shot { position: absolute; inset: 0; opacity: 0; }
-    #s12-edge { position: absolute; left: 0; top: 0; width: 6px; height: 1080px; background: var(--accent); z-index: 5; }
 
-    #s12-content { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 960px 400px; z-index: 2; }
+    /* item-card template */
+    #s12-title { position: absolute; inset: 0; z-index: 2; }
+    #s12-num { position: absolute; left: 0; top: 398px; width: 610px; text-align: right; font-size: 280px; }
+    #s12-dot { position: absolute; left: 662px; top: 510px; font-family: var(--display); font-size: 110px; line-height: .92; color: var(--paper); }
+    #s12-name { position: absolute; left: 760px; top: 510px; width: 1090px; font-size: 110px; text-transform: none; }
+    #s12-icon { position: absolute; left: 760px; top: 290px; width: 200px; height: 200px; z-index: 2; }
+    #s12-progress { font-size: 32px; color: var(--stone); background: rgba(30,27,26,.85); z-index: 6; text-transform: none; }
 
-    /* step row: four 400x200 paper cards, 32px gutters, y 90-290 */
-    #s12-content .step { position: absolute; top: 90px; width: 400px; height: 200px; border-radius: 14px; background: var(--paper); }
-    #s12-content .step .ring { position: absolute; inset: 0; border-radius: 14px; border: 5px solid var(--accent); opacity: 0; }
-    #s12-content .step .sic { position: absolute; left: 168px; top: 14px; width: 64px; height: 64px; color: var(--charcoal); stroke-width: 7; }
-    #s12-content .step .name { position: absolute; left: 18px; right: 18px; top: 90px; height: 100px; display: flex; align-items: center; justify-content: center;
-      text-align: center; font-family: var(--display); font-size: 44px; line-height: 1; color: var(--charcoal); text-transform: uppercase; text-wrap: balance; }
-    #s12-content .step .name.small { font-size: 40px; }
+    /* shot 2: the feeling meter and the episode bar */
+    #s12-gauge { position: absolute; left: 410px; top: 200px; width: 700px; height: 380px; overflow: visible; z-index: 2; }
+    #s12-track { position: absolute; left: 360px; top: 714px; width: 1200px; height: 12px; border-radius: 6px; background: rgba(140,130,121,.45); z-index: 2; }
+    #s12-bar { position: absolute; left: 360px; top: 714px; width: 1200px; height: 12px; border-radius: 6px; background: var(--accent); transform-origin: 0% 50%; z-index: 2; }
+    #s12-notch { position: absolute; left: 1555px; top: 696px; width: 10px; height: 48px; border-radius: 3px; background: var(--paper); z-index: 3; }
 
-    /* grid: ten 260x150 tiles, 24px gutters, y 380-704, icons only, dim */
-    #s12-content .cell { position: absolute; width: 260px; height: 150px; }
-    #s12-content .tile { position: absolute; inset: 0; border-radius: 8px; background-color: #2B2624; }
-    #s12-content .num { position: absolute; left: 12px; top: 8px; font-family: var(--display); font-size: 40px; line-height: 1; color: var(--stone); }
-    #s12-content .ic { position: absolute; left: 90px; top: 35px; width: 80px; height: 80px; color: var(--stone); opacity: .45; }
+    /* shot 3: show title card */
+    #s12-tc { position: absolute; inset: 0; transform-origin: 50% 46%; z-index: 2; }
+    #s12-tc-text { position: absolute; left: 0; width: 1920px; top: 427px; font-family: var(--display); font-size: 140px; line-height: 1;
+      color: var(--paper); text-align: center; white-space: nowrap; }
+    #s12-tc-rule { position: absolute; left: 880px; top: 597px; width: 160px; height: 6px; background: var(--accent); transform-origin: 0% 50%; }
 
-    #s12-line-wrap { position: absolute; left: 0; right: 0; top: 800px; height: 0; display: flex; justify-content: center; align-items: center; z-index: 3; }
-    #s12-line { font-size: 64px; white-space: nowrap; }
+    /* shots 4-5: the temple altar (shared layer under both shots) */
+    #s12-illus { position: absolute; inset: 0; opacity: 0; }
+    #s12-world { position: absolute; inset: 0; transform-origin: 50% 60%; }
+    #s12-stage .bg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    #s12-stage .crowd { position: absolute; width: 160px; height: 340px; }
+    #s12-stage .crowd svg { width: 100%; height: 100%; overflow: visible; }
+    #s12-ren { position: absolute; left: 780px; top: 380px; width: 260px; height: 520px; overflow: visible; }
+    #s12-cloud { position: absolute; left: 980px; top: 540px; width: 120px; height: 80px; overflow: visible; }
+    #s12-dim4 { position: absolute; inset: 0; background: var(--charcoal); opacity: 0; }
+    #s12-q5 { top: 120px; height: 560px; padding: 0 160px; }
+
+    /* shot 6: Ren walks down the steps, card above, commentary below */
+    #s12-ren6w { position: absolute; left: 247px; top: 392px; width: 216px; height: 432px; }
+    #s12-ren6 { width: 100%; height: 100%; overflow: visible; }
+    #s12-dim6 { position: absolute; inset: 0; background: var(--charcoal); opacity: .6; }
+    #s12-cardpos { position: absolute; inset: 0; transform: scale(.75); transform-origin: 50% 0%; z-index: 3; }
+    #s12-q6 { top: 80px; height: 560px; padding: 0 160px; }
+    #s12-h6 { position: absolute; left: 0; width: 1920px; top: 748px; text-align: center; font-size: 64px; white-space: nowrap; text-transform: none; z-index: 3; }
   </style>
 
   <div id="root" data-composition-id="s12" data-width="1920" data-height="1080">
     <div id="s12-stage">
 
-      <!-- shot grounds (hard cuts; the recap screen persists above them) -->
-      <div id="s12-shot1" class="shot sk-charcoal sk-grain"></div>
-      <div id="s12-shot2" class="shot sk-charcoal sk-grain"></div>
-      <div id="s12-shot3" class="shot sk-charcoal sk-grain"></div>
-
-      <div id="s12-content">
-        <!-- step cards -->
-        <div id="s12-s1" class="step" style="left:112px"><div id="s12-sr1" class="ring"></div>
-          <svg class="sk-icon sic" viewBox="0 0 100 100"><path d="M58 12 L76 30 L38 68 L18 74 L24 54 Z"/><path d="M52 18 L70 36"/><path d="M62 62 Q64 52 74 52 Q84 53 83 62 Q82 68 75 71 V77"/><path d="M75 88 V89"/></svg>
-          <div class="name"><span><span class="sk-accent">1</span> Name the question</span></div></div>
-        <div id="s12-s2" class="step" style="left:544px"><div id="s12-sr2" class="ring"></div>
-          <svg class="sk-icon sic" viewBox="0 0 100 100"><path d="M18 42 Q50 10 82 42"/><path d="M84 24 L82 42 L64 40"/><path d="M82 60 Q50 92 18 60"/><path d="M16 78 L18 60 L36 62"/></svg>
-          <div class="name"><span><span class="sk-accent">2</span> Let something change</span></div></div>
-        <div id="s12-s3" class="step" style="left:976px"><div id="s12-sr3" class="ring"></div>
-          <svg class="sk-icon sic" viewBox="0 0 100 100"><circle cx="22" cy="30" r="11"/><circle cx="22" cy="70" r="11"/><path d="M31 37 L88 72"/><path d="M31 63 L88 28"/></svg>
-          <div class="name"><span><span class="sk-accent">3</span> Cut before anyone answers</span></div></div>
-        <div id="s12-s4" class="step" style="left:1408px"><div id="s12-sr4" class="ring"></div>
-          <svg class="sk-icon sic" viewBox="0 0 100 100"><path d="M20 16 L66 46 L20 76 Z"/><path d="M58 76 L70 88 L92 62"/></svg>
-          <div class="name small"><span><span class="sk-accent">4</span> Start the next episode on the answer</span></div></div>
-
-        <!-- grid tiles (icons only) -->
-        <div id="s12-c1" class="cell" style="left:262px;top:380px"><div id="s12-k1" class="tile"><div id="s12-n1" class="num">1</div><svg id="s12-i1" class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#flip-box"/></svg></div></div>
-        <div id="s12-c2" class="cell" style="left:546px;top:380px"><div id="s12-k2" class="tile"><div id="s12-n2" class="num">2</div><svg id="s12-i2" class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#question-bubble"/></svg></div></div>
-        <div id="s12-c3" class="cell" style="left:830px;top:380px"><div id="s12-k3" class="tile"><div id="s12-n3" class="num">3</div><svg id="s12-i3" class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#torn-page"/></svg></div></div>
-        <div id="s12-c4" class="cell" style="left:1114px;top:380px"><div id="s12-k4" class="tile"><div id="s12-n4" class="num">4</div><svg id="s12-i4" class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#heartbeat"/></svg></div></div>
-        <div id="s12-c5" class="cell" style="left:1398px;top:380px"><div id="s12-k5" class="tile"><div id="s12-n5" class="num">5</div><svg id="s12-i5" class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#meter"/></svg></div></div>
-        <div id="s12-c6" class="cell" style="left:262px;top:554px"><div id="s12-k6" class="tile"><div id="s12-n6" class="num">6</div><svg id="s12-i6" class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#curtain"/></svg></div></div>
-        <div id="s12-c7" class="cell" style="left:546px;top:554px"><div id="s12-k7" class="tile"><div id="s12-n7" class="num">7</div><svg id="s12-i7" class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#tick-open-box"/></svg></div></div>
-        <div id="s12-c8" class="cell" style="left:830px;top:554px"><div id="s12-k8" class="tile"><div id="s12-n8" class="num">8</div><svg id="s12-i8" class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#fork"/></svg></div></div>
-        <div id="s12-c9" class="cell" style="left:1114px;top:554px"><div id="s12-k9" class="tile"><div id="s12-n9" class="num">9</div><svg id="s12-i9" class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#hand-stop"/></svg></div></div>
-        <div id="s12-c10" class="cell" style="left:1398px;top:554px"><div id="s12-k10" class="tile"><div id="s12-n10" class="num">10</div><svg id="s12-i10" class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#card-down"/></svg></div></div>
+      <!-- SHOT 1 · 0.000–4.052 · item card -->
+      <div id="s12-shot1" class="shot sk-charcoal sk-grain">
+        <div id="s12-title">
+          <div id="s12-num" class="sk-item-num">5</div>
+          <div id="s12-dot">·</div>
+          <div id="s12-name" class="sk-item-name">The emotional ending</div>
+        </div>
+        <!-- feeling-meter icon (kit sprite, inlined so the needle can move); top mark = the right-hand tick -->
+        <svg id="s12-icon" class="sk-icon accent" viewBox="0 0 100 100">
+          <path d="M14 70 A36 36 0 0 1 86 70"/>
+          <path d="M22 70 H14 M50 34 V26 M78.5 60.7 L89.9 57"/>
+          <g id="s12-ic-needle"><path d="M50 70 V42"/></g>
+          <circle cx="50" cy="70" r="5"/>
+        </svg>
       </div>
 
-      <div id="s12-line-wrap"><div id="s12-line" class="sk-h2"><span class="sk-accent">10</span> endings · rotate them</div></div>
+      <!-- SHOT 2 · 4.052–6.842 · the needle hits the top mark as the episode bar hits its end -->
+      <div id="s12-shot2" class="shot sk-charcoal sk-grain">
+        <svg id="s12-gauge" viewBox="0 0 700 380">
+          <path d="M50 350 A300 300 0 0 1 650 350" fill="none" stroke="#4A423D" stroke-width="40"/>
+          <path id="s12-arc" d="M50 350 A300 300 0 0 1 635.3 257.3" fill="none" stroke="#E8472B" stroke-width="40" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0.444"/>
+          <path d="M50 350 A300 300 0 0 1 650 350" fill="none" stroke="#F2EBDD" stroke-width="6"/>
+          <g stroke="#F2EBDD" stroke-width="6" stroke-linecap="round">
+            <path d="M20 350 H64"/><path d="M137.9 137.9 L166.2 166.2"/><path d="M350 20 V64"/><path d="M562.1 137.9 L533.8 166.2"/>
+          </g>
+          <path id="s12-topmark" d="M665.3 247.6 L616.8 263.4" stroke="#E8472B" stroke-width="12" stroke-linecap="round"/>
+          <g id="s12-needle"><path d="M350 350 V100" stroke="#F2EBDD" stroke-width="12" stroke-linecap="round"/></g>
+          <circle cx="350" cy="350" r="22" fill="#F2EBDD"/>
+        </svg>
+        <div id="s12-track"></div>
+        <div id="s12-bar"></div>
+        <div id="s12-notch"></div>
+      </div>
 
+      <!-- SHOT 3 · 6.842–10.282 · show title card -->
+      <div id="s12-shot3" class="shot sk-charcoal sk-grain">
+        <div id="s12-tc">
+          <div id="s12-tc-text">WEAKEST BEAST TAMER <span class="sk-accent">· FANTASY</span></div>
+          <div id="s12-tc-rule"></div>
+        </div>
+      </div>
+
+      <!-- SHOTS 4-5 · 10.282–16.982 · Ren at the temple altar (shared illustration) -->
+      <div id="s12-illus" class="sk-paper">
+        <div id="s12-world">
+          <svg class="bg" viewBox="0 0 1920 1080">
+            <rect x="0" y="900" width="1920" height="180" fill="#E3D7C3"/>
+            <g fill="#C9B89E">
+              <rect x="0" y="120" width="1920" height="40"/>
+              <rect x="180" y="160" width="70" height="740"/><rect x="560" y="160" width="70" height="740"/>
+              <rect x="1290" y="160" width="70" height="740"/><rect x="1670" y="160" width="70" height="740"/>
+            </g>
+            <path d="M0 120 L960 20 L1920 120 Z" fill="#B9AA95"/>
+            <!-- stone altar -->
+            <g><rect x="1040" y="690" width="260" height="210" fill="#B9AA95"/><rect x="1010" y="664" width="320" height="34" rx="4" fill="#A89880"/></g>
+          </svg>
+          <!-- crowd silhouettes, left and right (pop in on "the crowd laughs") -->
+          <div class="crowd s12-c4" style="left:40px;top:560px"><svg viewBox="0 0 100 200"><g class="shake"><use href="assets/kit/icons.svg#fig-person" style="color:#6E655D"/><path d="M70 72 L112 52" stroke="#6E655D" stroke-width="12" stroke-linecap="round"/></g></svg></div>
+          <div class="crowd s12-c4" style="left:240px;top:590px"><svg viewBox="0 0 100 200"><g class="shake"><use href="assets/kit/icons.svg#fig-person" style="color:#8C8279"/></g></svg></div>
+          <div class="crowd s12-c4" style="left:420px;top:570px"><svg viewBox="0 0 100 200"><g class="shake"><use href="assets/kit/icons.svg#fig-person" style="color:#6E655D"/><path d="M70 72 L114 60" stroke="#6E655D" stroke-width="12" stroke-linecap="round"/></g></svg></div>
+          <div class="crowd s12-c4" style="left:1400px;top:580px"><svg viewBox="0 0 100 200"><g class="shake"><use href="assets/kit/icons.svg#fig-person" style="color:#8C8279"/><path d="M30 72 L-14 56" stroke="#8C8279" stroke-width="12" stroke-linecap="round"/></g></svg></div>
+          <div class="crowd s12-c4" style="left:1570px;top:560px"><svg viewBox="0 0 100 200"><g class="shake"><use href="assets/kit/icons.svg#fig-person" style="color:#6E655D"/></g></svg></div>
+          <div class="crowd s12-c4" style="left:1740px;top:590px"><svg viewBox="0 0 100 200"><g class="shake"><use href="assets/kit/icons.svg#fig-person" style="color:#8C8279"/><path d="M30 72 L-12 60" stroke="#8C8279" stroke-width="12" stroke-linecap="round"/></g></svg></div>
+          <!-- Ren: a boy, palm held out over the altar -->
+          <svg id="s12-ren" class="sk-figure" viewBox="0 0 100 200">
+            <rect x="32" y="146" width="12" height="52" rx="5" fill="#4A3C35"/><rect x="50" y="146" width="12" height="52" rx="5" fill="#4A3C35"/>
+            <path d="M26 64 Q47 54 68 64 L72 150 H22 Z" fill="#4F6D8A"/>
+            <path d="M62 70 L92 100" stroke="#4F6D8A" stroke-width="11" stroke-linecap="round"/>
+            <ellipse cx="96" cy="100" rx="8" ry="5" fill="#C9A88E"/>
+            <g id="s12-ren-head">
+              <circle cx="47" cy="38" r="17" fill="#C9A88E"/>
+              <path d="M30 36 Q30 18 47 18 Q64 18 64 36 Q56 26 47 27 Q38 26 30 36 Z" fill="#2B2522"/>
+              <circle cx="55" cy="40" r="2.4" fill="#1E1B1A"/>
+            </g>
+          </svg>
+          <!-- spore cloud over his palm -->
+          <svg id="s12-cloud" viewBox="0 0 120 80">
+            <g id="s12-cloud-g" fill="#9A938C">
+              <ellipse cx="34" cy="50" rx="26" ry="19"/><ellipse cx="62" cy="34" rx="30" ry="25"/><ellipse cx="90" cy="50" rx="24" ry="18"/><rect x="14" y="48" width="92" height="22" rx="11"/>
+              <circle cx="18" cy="20" r="4"/><circle cx="100" cy="16" r="3"/><circle cx="58" cy="4" r="3"/>
+            </g>
+          </svg>
+        </div>
+        <div id="s12-dim4"></div>
+      </div>
+
+      <!-- SHOT 5 · 15.062–16.982 · quote card over the dimmed altar -->
+      <div id="s12-shot5" class="shot">
+        <div id="s12-q5" class="sk-quote">
+          <div id="s12-q5-text" class="sk-quote-text">"He wouldn't give these brats the pleasure of seeing him cry."</div>
+          <div class="sk-quote-rule"></div>
+          <div id="s12-q5-attr" class="sk-quote-attr">WEAKEST BEAST TAMER · EPISODE 1 · FANTASY</div>
+        </div>
+      </div>
+
+      <!-- SHOT 6 · 16.982–18.890 · card already up; Ren walks down the steps, head high -->
+      <div id="s12-shot6" class="shot sk-paper">
+        <svg class="bg" viewBox="0 0 1920 1080">
+          <rect x="0" y="0" width="1920" height="1080" fill="#F2EBDD"/>
+          <g fill="#C9B89E"><rect x="1280" y="200" width="70" height="560"/><rect x="1560" y="200" width="70" height="560"/><rect x="1240" y="170" width="680" height="34"/></g>
+          <!-- temple steps descending to the lower left: tread 110, rise 60 -->
+          <path fill="#C9B89E" stroke="#A89880" stroke-width="6" stroke-linejoin="round"
+            d="M1930 700 H520 V760 H410 V820 H300 V880 H190 V940 H80 V1000 H-30 V1100 H1930 Z"/>
+        </svg>
+        <div class="crowd s12-c6" style="left:1060px;top:363px"><svg viewBox="0 0 100 200"><g class="shake"><use href="assets/kit/icons.svg#fig-person" style="color:#6E655D"/><path d="M30 72 L-14 56" stroke="#6E655D" stroke-width="12" stroke-linecap="round"/></g></svg></div>
+        <div class="crowd s12-c6" style="left:1400px;top:363px"><svg viewBox="0 0 100 200"><g class="shake"><use href="assets/kit/icons.svg#fig-person" style="color:#8C8279"/></g></svg></div>
+        <div class="crowd s12-c6" style="left:1700px;top:363px"><svg viewBox="0 0 100 200"><g class="shake"><use href="assets/kit/icons.svg#fig-person" style="color:#6E655D"/><path d="M30 72 L-12 60" stroke="#6E655D" stroke-width="12" stroke-linecap="round"/></g></svg></div>
+        <!-- Ren, small, facing left as he walks down -->
+        <div id="s12-ren6w">
+          <svg id="s12-ren6" class="sk-figure" viewBox="0 0 100 200">
+            <g transform="translate(100 0) scale(-1 1)">
+              <rect x="32" y="146" width="12" height="52" rx="5" fill="#4A3C35"/><rect x="50" y="146" width="12" height="52" rx="5" fill="#4A3C35"/>
+              <path d="M26 64 Q47 54 68 64 L72 150 H22 Z" fill="#4F6D8A"/>
+              <g id="s12-ren6-head">
+                <circle cx="47" cy="38" r="17" fill="#C9A88E"/>
+                <path d="M30 36 Q30 18 47 18 Q64 18 64 36 Q56 26 47 27 Q38 26 30 36 Z" fill="#2B2522"/>
+                <circle cx="55" cy="40" r="2.4" fill="#1E1B1A"/>
+              </g>
+            </g>
+          </svg>
+        </div>
+        <div id="s12-dim6"></div>
+        <div id="s12-cardpos">
+          <div id="s12-q6" class="sk-quote">
+            <div id="s12-q6-text" class="sk-quote-text">"He wouldn't give these brats the pleasure of seeing him cry."</div>
+            <div class="sk-quote-rule"></div>
+            <div id="s12-q6-attr" class="sk-quote-attr">WEAKEST BEAST TAMER · EPISODE 1 · FANTASY</div>
+          </div>
+        </div>
+        <div id="s12-h6" class="sk-h2">You come back to see him <span class="sk-accent">prove them wrong</span></div>
+      </div>
+
+      <div id="s12-progress" class="sk-progress">5/10</div>
     </div>
-    <div id="s12-edge"></div>
   </div>
 
   <script>
     (function () {
       const $ = (id) => document.getElementById(id);
       const tl = gsap.timeline({ paused: true });
-      const css = getComputedStyle(document.documentElement);
-      const pick = (v, d) => ((css.getPropertyValue(v) || "").trim() || d);
-      const ACCENT = pick("--accent", "#E8472B"), PAPER = pick("--paper", "#F2EBDD"), INK = pick("--charcoal", "#1E1B1A"), STONE = pick("--stone", "#8C8279");
-      const TILE = "#2B2624";
-      const END = 11.95; // clip end (scene 13 pushes in over the last 0.4 s, carrying this screen off with its text)
+      const S2 = 4.052, S3 = 6.842, S4 = 10.282, S5 = 15.062, S6 = 16.982, DUR = 18.89, END = DUR + 0.4;
+      const fo = (el, out, d = 0.18) => SK.fadeOut(tl, el, out - d - 1 / 30, d);
 
-      // wipe left to right with a 6px accent leading edge
-      SK.transitionIn(tl, $("s12-stage"), "wipe", 0.4);
-      tl.fromTo($("s12-edge"), { x: -6 }, { x: 1926, duration: 0.4, ease: "power2.inOut" }, 0);
+      SK.transitionIn(tl, $("s12-stage"), "push-left", 0.4);
 
-      SK.shotWindow(tl, $("s12-shot1"), 0, 3.482);
-      SK.shotWindow(tl, $("s12-shot2"), 3.482, 8.872);
-      SK.shotWindow(tl, $("s12-shot3"), 8.872, END);
+      SK.shotWindow(tl, $("s12-shot1"), 0, S2);
+      SK.shotWindow(tl, $("s12-shot2"), S2, S3);
+      SK.shotWindow(tl, $("s12-shot3"), S3, S4);
+      SK.shotWindow(tl, $("s12-illus"), S4, S6);
+      SK.shotWindow(tl, $("s12-shot5"), S5, S6);
+      SK.shotWindow(tl, $("s12-shot6"), S6, END); // last shot stays up under the next scene's push
 
-      // ---- assemble: step cards (with their text, in at 0.152) then tiles, slide up 40px + fade, 0.04 s stagger
-      const steps = [1, 2, 3, 4].map((j) => $("s12-s" + j));
-      const cells = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((i) => $("s12-c" + i));
-      tl.fromTo(steps, { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.3, ease: "expo.out", stagger: 0.04 }, 0.152);
-      tl.fromTo(cells, { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.3, ease: "expo.out", stagger: 0.02 }, 0.27);
+      // progress tag "5/10": one continuous window (0.252–18.892)
+      SK.textWindow(tl, $("s12-progress"), 0.252, 18.892);
 
-      // ---- step cards light as they are named: accent outline, scale 1.06 then settle; all hold lit
-      [1.35, 2.57, 4.11, 6.27].forEach((t, j) => {
-        const s = $("s12-s" + (j + 1));
-        tl.fromTo($("s12-sr" + (j + 1)), { opacity: 0 }, { opacity: 1, duration: 0.15, ease: "power2.out" }, t);
-        tl.fromTo(s, { scale: 1 }, { scale: 1.06, duration: 0.15, ease: "power3.out" }, t);
-        tl.fromTo(s, { scale: 1.06 }, { scale: 1, duration: 0.25, ease: "power2.inOut", immediateRender: false }, t + 0.3);
-      });
+      // ---- shot 1: item-card entrance on "Number five"; the needle settles at mid and holds
+      const IN = 0.252;
+      SK.slideIn(tl, $("s12-num"), IN, "left", 0.4, 80);
+      SK.textWindow(tl, $("s12-title"), IN, S2);
+      SK.pop(tl, $("s12-icon"), IN + 0.15, 0.3, 0.6);
+      tl.fromTo($("s12-ic-needle"), { rotation: -90, svgOrigin: "50 70" }, { rotation: 0, svgOrigin: "50 70", duration: 0.6, ease: "power2.out" }, 1.1);
 
-      // ---- shot 2: slow push 1.0 -> 1.04 (hard cut back to 1.0 at shot 3)
-      tl.set($("s12-content"), { scale: 1 }, 0);
-      tl.fromTo($("s12-content"), { scale: 1 }, { scale: 1.04, duration: 8.872 - 3.482, ease: "none", immediateRender: false }, 3.482);
-      tl.set($("s12-content"), { scale: 1 }, 8.872);
+      // ---- shot 2: needle climbs from "stops on a feeling" (~4.22) to the top mark on "at its peak" (~5.52);
+      //      the gauge fills accent and the episode bar reaches its end notch at the same instant; both freeze
+      tl.fromTo($("s12-needle"), { rotation: 0, svgOrigin: "350 350" }, { rotation: 72, svgOrigin: "350 350", duration: 1.3, ease: "power1.inOut" }, 4.22);
+      tl.fromTo($("s12-arc"), { strokeDashoffset: 0.444, opacity: 0.45 }, { strokeDashoffset: 0, opacity: 0.45, duration: 1.3, ease: "power1.inOut" }, 4.22);
+      tl.fromTo($("s12-arc"), { opacity: 0.45 }, { opacity: 1, duration: 0.12, ease: "power2.out", immediateRender: false }, 5.52);
+      tl.fromTo($("s12-bar"), { scaleX: 0 }, { scaleX: 1, duration: 5.52 - S2, ease: "none" }, S2);
+      tl.fromTo($("s12-notch"), { backgroundColor: "#F2EBDD", scaleY: 1 }, { backgroundColor: "#E8472B", scaleY: 1.3, duration: 0.12, ease: "power2.out" }, 5.52);
 
-      // ---- shot 3: grid line, all ten tiles lit on "the ten", accent ripple left to right on "rotate"
-      SK.blurIn(tl, $("s12-line"), 8.972);
-      const ids = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
-      const tiles = ids.map((i) => $("s12-k" + i));
-      tl.fromTo(tiles, { backgroundColor: TILE, scale: 1 }, { backgroundColor: ACCENT, scale: 1.06, duration: 0.2, ease: "power3.out", immediateRender: false }, 10.16);
-      tl.fromTo(ids.map((i) => $("s12-n" + i)), { color: STONE }, { color: INK, duration: 0.2, ease: "power3.out", immediateRender: false }, 10.16);
-      tl.fromTo(ids.map((i) => $("s12-i" + i)), { color: STONE, opacity: 0.45 }, { color: PAPER, opacity: 1, duration: 0.2, ease: "power3.out", immediateRender: false }, 10.16);
-      tl.fromTo(tiles, { scale: 1.06 }, { scale: 1, duration: 0.2, ease: "power2.inOut", immediateRender: false }, 10.3);
-      // ripple column by column (left to right), 0.03 s stagger
-      const colOrder = [1, 6, 2, 7, 3, 8, 4, 9, 5, 10].map((i) => $("s12-k" + i));
-      tl.fromTo(colOrder, { scale: 1 }, { scale: 1.08, duration: 0.12, ease: "power2.out", yoyo: true, repeat: 1, stagger: 0.03, immediateRender: false }, 10.52);
+      // ---- shot 3: title fades up 0.25 s at 6.942, rule draws 0.3 s after, slow push 1.0->1.04
+      SK.push(tl, $("s12-tc"), S3, S4 - S3, 1.0, 1.04);
+      SK.fadeIn(tl, $("s12-tc-text"), 6.942, 0.25);
+      fo($("s12-tc-text"), S4);
+      tl.fromTo($("s12-tc-rule"), { scaleX: 0 }, { scaleX: 1, duration: 0.3, ease: "power2.inOut" }, 7.242);
+      fo($("s12-tc-rule"), S4);
+
+      // ---- shot 4: slow push 1.0->1.05; spores puff over his palm on "weakest beast" (~11.22) and drift 6px;
+      //      the crowd pops in on "the crowd laughs" (~13.66), shoulders shaking; Ren's head drops 6deg
+      SK.push(tl, $("s12-world"), S4, S5 - S4, 1.0, 1.05);
+      tl.fromTo($("s12-cloud"), { opacity: 0, scale: 0.2, transformOrigin: "40% 100%" }, { opacity: 1, scale: 1, transformOrigin: "40% 100%", duration: 0.35, ease: "back.out(1.6)" }, 11.22);
+      tl.fromTo($("s12-cloud-g"), { y: 0 }, { y: -6, duration: 1.2, ease: "sine.inOut", yoyo: true, repeat: 3 }, 11.6);
+      const c4 = document.querySelectorAll(".s12-c4");
+      tl.fromTo(c4, { opacity: 0, scale: 0.6, transformOrigin: "50% 100%" }, { opacity: 1, scale: 1, transformOrigin: "50% 100%", duration: 0.22, ease: "back.out(1.6)", stagger: 0.05 }, 13.66);
+      tl.fromTo(document.querySelectorAll(".s12-c4 .shake"), { y: 0 }, { y: -6, duration: 0.15, ease: "sine.inOut", yoyo: true, repeat: 19 }, 13.95);
+      tl.fromTo($("s12-ren-head"), { rotation: 0, svgOrigin: "47 56" }, { rotation: 6, svgOrigin: "47 56", duration: 0.4, ease: "power2.out" }, 13.9);
+
+      // ---- shot 5: illustration dims 60%; card snaps on at the cut, quote at 15.162; drift 1.0->1.02
+      tl.set($("s12-dim4"), { opacity: 0 }, 0);
+      tl.set($("s12-dim4"), { opacity: 0.6 }, S5);
+      SK.snapOn(tl, $("s12-q5"), S5);
+      tl.set([$("s12-q5-text"), $("s12-q5-attr")], { opacity: 0 }, 0);
+      tl.set([$("s12-q5-text"), $("s12-q5-attr")], { opacity: 1 }, 15.162);
+      SK.push(tl, $("s12-q5"), S5 + 2 / 30, S6 - S5 - 2 / 30, 1.0, 1.02);
+
+      // ---- shot 6: hard cut with the card already up (0.75x); Ren walks down two steps with a bob,
+      //      chin lifts 6deg on "seeing him cry" (~17.69); commentary fades up at 17.062;
+      //      the card fades out WITH its text at its out time (no blank card ever moves)
+      tl.fromTo($("s12-ren6w"), { x: 0, y: 0 }, { x: -110, y: 60, duration: 0.3, ease: "power1.inOut" }, 17.02);
+      tl.fromTo($("s12-ren6w"), { x: -110, y: 60 }, { x: -220, y: 120, duration: 0.3, ease: "power1.inOut", immediateRender: false }, 17.38);
+      tl.fromTo($("s12-ren6"), { y: 0 }, { y: -10, duration: 0.15, ease: "sine.out", yoyo: true, repeat: 3 }, 17.02);
+      tl.fromTo($("s12-ren6-head"), { rotation: 0, svgOrigin: "47 56" }, { rotation: -6, svgOrigin: "47 56", duration: 0.3, ease: "power2.out" }, 17.69);
+      tl.fromTo(document.querySelectorAll(".s12-c6 .shake"), { y: 0 }, { y: -6, duration: 0.15, ease: "sine.inOut", yoyo: true, repeat: 11 }, S6);
+      fo($("s12-q6"), 18.892);
+      SK.textWindow(tl, $("s12-h6"), 17.062, 18.892, "slide");
 
       window.__timelines["s12"] = tl;
     })();

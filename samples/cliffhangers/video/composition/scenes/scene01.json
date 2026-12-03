@@ -9,44 +9,44 @@
  "shots": [
   {
    "start_s": 0.0,
-   "end_s": 4.63,
-   "visual": "Flat cut-out illustration on paper: the headphone listener sits on a plain couch holding a phone. Above the phone floats a large accent playback waveform (a row of 40 rounded bars) that is playing, then runs out and flattens into a single slate-blue line on 'Silence.'.",
+   "end_s": 4.73,
+   "visual": "Flat cut-out illustration on paper: the headphone listener sits on a plain couch holding a phone. Above the phone floats a large accent playback waveform (a row of 40 rounded bars) that is playing, then runs out and flattens into a single slate-blue line.",
    "layout": "Listener in the left-centre third (x 360-860), couch from floor to 60% height. Waveform 900px wide across the right half at 38% height (x 900-1800). Text centred under the waveform at y 560.",
-   "motion": "Fade from black over the first 0.5 s. Waveform bars bounce at speech rate while VO says 'Your episode ends.' (0.25-1.45 s), then collapse bar by bar right-to-left into a flat line over 0.3 s, landing exactly on 'Silence.' (≈1.45 s, synced with the low hit and the text in-time). Listener's head lifts 4 degrees as the line goes flat. Everything then stays still to the cut.",
+   "motion": "Fade from black over the first 0.5 s. Waveform bars bounce at speech rate under 'Your episode ends.' (0.25-1.05 s), then collapse bar by bar right-to-left into a flat line over 0.3 s, landing on 'Silence.' (≈1.45 s), synced with the low hit and the text in-time. Listener's head lifts 4 degrees as the line goes flat. Everything then holds still to the cut.",
    "on_screen_text": [
     {
      "text": "Silence.",
      "in_s": 2.32,
-     "out_s": 4.63,
+     "out_s": 4.73,
      "style": "H1 Bebas Neue 120px, charcoal on paper"
     }
    ]
   },
   {
-   "start_s": 4.63,
-   "end_s": 7.56,
-   "visual": "Close-up on the phone in the listener's hand: a generic dark audio-player screen (no Pocket FM logo, no cover art) with the flat waveform and a single round 'next episode' play button. The button glows accent; the listener's thumb hovers over it, trembling, never tapping.",
+   "start_s": 4.73,
+   "end_s": 7.85,
+   "visual": "Close-up on the phone in the listener's hand: a generic dark audio-player screen (no Pocket FM logo, no cover art) with the flat waveform and a single round 'next episode' play button. The button glows accent; the listener's thumb hovers over it, never tapping.",
    "layout": "Phone 520x1000 centred slightly left (x 560-1080, y 40-900 visible), button in the phone's lower third. Thumb enters from the lower right. Text in the right third, left-aligned at x 1200, vertically centred at y 460.",
-   "motion": "Hard cut. Text fades up 0.25 s at its in-time. Button glow pulses 1.0 to 1.06x on 'decides' (≈4.1 s). Thumb rises into frame on 'whether to tap' (≈4.5 s) and stops 20px above the button with a 1px tremble loop to the cut.",
+   "motion": "Hard cut. Text fades up 0.25 s at its in-time. Button glow pulses 1.0 to 1.06x on 'decides' (≈4.1 s). Thumb rises into frame on 'whether to tap' (≈4.5-5.3 s) and stops 20px above the button with a 1px tremble loop to the cut.",
    "on_screen_text": [
     {
      "text": "Tap, or not?",
      "in_s": 4.83,
-     "out_s": 7.56,
+     "out_s": 7.85,
      "style": "H2 Bebas Neue 96px, charcoal on paper, 'or not?' in accent"
     }
    ]
   },
   {
-   "start_s": 7.56,
+   "start_s": 7.85,
    "end_s": 10.72,
-   "visual": "Paper ground: a warm-grey stranger silhouette (no features) on the left walks toward the full-colour headphone listener on the right. As the stranger reaches them, headphones appear on the stranger, it fills with colour and merges into the listener: one figure, in profile, facing right.",
+   "visual": "Paper ground: a warm-grey stranger silhouette (no features) on the left walks toward the full-colour headphone listener on the right, whose finger still hovers over the phone's play button. As the stranger reaches them, headphones appear on the stranger, it fills with colour and merges into the listener: one figure, in profile, facing right.",
    "layout": "Stranger starts at x 300, listener stands at x 1250, both from floor to 75% height. Text centred at the top, y 140.",
-   "motion": "Hard cut. Text fades up at its in-time; its arrow draws on left-to-right 0.3 s later. Stranger walks left-to-right with a cut-out bob from shot start to 'listener' (≈9.15 s). Headphones pop on and colour floods the silhouette on 'becomes a listener' (≈8.35-9.15 s), then the two figures snap into one. Final pose (listener profile, facing right) is held as the match-cut source for scene 2.",
+   "motion": "Hard cut. Text fades up at its in-time; its arrow draws on left-to-right 0.3 s later. Stranger walks left-to-right with a cut-out bob from 'stranger' (≈7.95 s). Headphones pop on and colour floods the silhouette on 'becomes a listener' (≈8.35-9.55 s), then the two figures snap into one. Final pose (listener profile, facing right) is held as the match-cut source for scene 2.",
    "on_screen_text": [
     {
      "text": "Stranger → listener",
-     "in_s": 7.75,
+     "in_s": 8.04,
      "out_s": 10.72,
      "style": "H2 Bebas Neue 96px, charcoal on paper, 'listener' in accent"
     }

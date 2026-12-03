@@ -1,0 +1,482 @@
+{
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+0%",
+ "service": "edge-tts (Microsoft Edge online TTS)",
+ "lines": [
+  {
+   "scene": 1,
+   "line": 1,
+   "text": "Your episode ends. Silence.",
+   "file": "s01_l01.mp3",
+   "words": 4,
+   "duration_s": 2.76
+  },
+  {
+   "scene": 1,
+   "line": 2,
+   "text": "In that silence, your listener decides whether to tap.",
+   "file": "s01_l02.mp3",
+   "words": 9,
+   "duration_s": 3.528
+  },
+  {
+   "scene": 1,
+   "line": 3,
+   "text": "Your endings decide whether a stranger becomes a listener.",
+   "file": "s01_l03.mp3",
+   "words": 9,
+   "duration_s": 3.432
+  },
+  {
+   "scene": 2,
+   "line": 1,
+   "text": "A cliffhanger stops before an answer they want.",
+   "file": "s02_l01.mp3",
+   "words": 8,
+   "duration_s": 3.288
+  },
+  {
+   "scene": 2,
+   "line": 2,
+   "text": "Next: four steps, then ten endings from our biggest hits.",
+   "file": "s02_l02.mp3",
+   "words": 10,
+   "duration_s": 4.104
+  },
+  {
+   "scene": 3,
+   "line": 1,
+   "text": "On Pocket FM, the stop matters more than in a book.",
+   "file": "s03_l01.mp3",
+   "words": 11,
+   "duration_s": 3.912
+  },
+  {
+   "scene": 3,
+   "line": 2,
+   "text": "A reader can glance ahead. A listener gets silence.",
+   "file": "s03_l02.mp3",
+   "words": 9,
+   "duration_s": 3.768
+  },
+  {
+   "scene": 3,
+   "line": 3,
+   "text": "Past your free episodes, your ending is what they pay to resolve.",
+   "file": "s03_l03.mp3",
+   "words": 12,
+   "duration_s": 4.224
+  },
+  {
+   "scene": 4,
+   "line": 1,
+   "text": "Here's how to build one.",
+   "file": "s04_l01.mp3",
+   "words": 5,
+   "duration_s": 1.872
+  },
+  {
+   "scene": 4,
+   "line": 2,
+   "text": "In Signed & Bound, a Pocket FM romance show, Hazel is jilted at her own wedding.",
+   "file": "s04_l02.mp3",
+   "words": 15,
+   "duration_s": 6.288
+  },
+  {
+   "scene": 4,
+   "line": 3,
+   "text": "Step one. Name the question.",
+   "file": "s04_l03.mp3",
+   "words": 5,
+   "duration_s": 2.568
+  },
+  {
+   "scene": 4,
+   "line": 4,
+   "text": "In one sentence, what does the listener want to know when the episode ends?",
+   "file": "s04_l04.mp3",
+   "words": 14,
+   "duration_s": 4.152
+  },
+  {
+   "scene": 4,
+   "line": 5,
+   "text": "Step two. Let something change.",
+   "file": "s04_l05.mp3",
+   "words": 5,
+   "duration_s": 2.784
+  },
+  {
+   "scene": 4,
+   "line": 6,
+   "text": "Before you cut, something has to shift.",
+   "file": "s04_l06.mp3",
+   "words": 7,
+   "duration_s": 2.664
+  },
+  {
+   "scene": 4,
+   "line": 7,
+   "text": "Hazel walks up to the groom's uncle, Landon, and proposes.",
+   "file": "s04_l07.mp3",
+   "words": 10,
+   "duration_s": 4.296
+  },
+  {
+   "scene": 4,
+   "line": 8,
+   "text": "Now the question is: will Landon say yes?",
+   "file": "s04_l08.mp3",
+   "words": 8,
+   "duration_s": 3.216
+  },
+  {
+   "scene": 5,
+   "line": 1,
+   "text": "Step three. Cut before anyone answers.",
+   "file": "s05_l01.mp3",
+   "words": 6,
+   "duration_s": 3.312
+  },
+  {
+   "scene": 5,
+   "line": 2,
+   "text": "End on the line before the reply would land.",
+   "file": "s05_l02.mp3",
+   "words": 9,
+   "duration_s": 2.712
+  },
+  {
+   "scene": 5,
+   "line": 3,
+   "text": "\"Sir, would you like to get married?\"",
+   "file": "s05_l03.mp3",
+   "words": 7,
+   "duration_s": 2.616
+  },
+  {
+   "scene": 5,
+   "line": 4,
+   "text": "Landon doesn't get to speak.",
+   "file": "s05_l04.mp3",
+   "words": 5,
+   "duration_s": 1.896
+  },
+  {
+   "scene": 5,
+   "line": 5,
+   "text": "Step four. Start the next episode on the answer.",
+   "file": "s05_l05.mp3",
+   "words": 9,
+   "duration_s": 3.648
+  },
+  {
+   "scene": 5,
+   "line": 6,
+   "text": "Episode two opens: \"Miss Ellington, are you kidding me?\"",
+   "file": "s05_l06.mp3",
+   "words": 9,
+   "duration_s": 4.368
+  },
+  {
+   "scene": 5,
+   "line": 7,
+   "text": "Pay it off first, then open a new question.",
+   "file": "s05_l07.mp3",
+   "words": 9,
+   "duration_s": 2.88
+  },
+  {
+   "scene": 5,
+   "line": 8,
+   "text": "Now you want to know why he'd agree.",
+   "file": "s05_l08.mp3",
+   "words": 8,
+   "duration_s": 2.112
+  },
+  {
+   "scene": 6,
+   "line": 1,
+   "text": "That's one kind of ending: the unanswered question.",
+   "file": "s06_l01.mp3",
+   "words": 8,
+   "duration_s": 3.456
+  },
+  {
+   "scene": 6,
+   "line": 2,
+   "text": "Ten kinds keep turning up in our biggest hits.",
+   "file": "s06_l02.mp3",
+   "words": 9,
+   "duration_s": 2.688
+  },
+  {
+   "scene": 6,
+   "line": 3,
+   "text": "Here are three up close.",
+   "file": "s06_l03.mp3",
+   "words": 5,
+   "duration_s": 1.872
+  },
+  {
+   "scene": 7,
+   "line": 1,
+   "text": "Number three. Half a secret.",
+   "file": "s07_l01.mp3",
+   "words": 5,
+   "duration_s": 2.4
+  },
+  {
+   "scene": 7,
+   "line": 2,
+   "text": "The listener hears part of an answer, just enough to know it's big.",
+   "file": "s07_l02.mp3",
+   "words": 13,
+   "duration_s": 3.936
+  },
+  {
+   "scene": 7,
+   "line": 3,
+   "text": "In My Vampire System, a Pocket FM fantasy show, Quinn hears one message just before he passes out.",
+   "file": "s07_l03.mp3",
+   "words": 18,
+   "duration_s": 7.248
+  },
+  {
+   "scene": 7,
+   "line": 4,
+   "text": "\"Congratulations you have been granted the Va....\"",
+   "file": "s07_l04.mp3",
+   "words": 7,
+   "duration_s": 3.168
+  },
+  {
+   "scene": 7,
+   "line": 5,
+   "text": "Even if you guess it, you want to hear what it means for Quinn.",
+   "file": "s07_l05.mp3",
+   "words": 14,
+   "duration_s": 3.216
+  },
+  {
+   "scene": 8,
+   "line": 1,
+   "text": "Number eight. The dilemma.",
+   "file": "s08_l01.mp3",
+   "words": 4,
+   "duration_s": 2.232
+  },
+  {
+   "scene": 8,
+   "line": 2,
+   "text": "The lead must choose between two bad options, and the episode ends before they choose.",
+   "file": "s08_l02.mp3",
+   "words": 15,
+   "duration_s": 5.352
+  },
+  {
+   "scene": 8,
+   "line": 3,
+   "text": "In Insta Empire, a Pocket FM drama show, Lily's company is millions short.",
+   "file": "s08_l03.mp3",
+   "words": 13,
+   "duration_s": 6.048
+  },
+  {
+   "scene": 8,
+   "line": 4,
+   "text": "Say no, her company falls. Say yes, she takes a deal that already humiliated her family.",
+   "file": "s08_l04.mp3",
+   "words": 16,
+   "duration_s": 6.96
+  },
+  {
+   "scene": 8,
+   "line": 5,
+   "text": "\"What choice did Lily have?\"",
+   "file": "s08_l05.mp3",
+   "words": 5,
+   "duration_s": 1.896
+  },
+  {
+   "scene": 9,
+   "line": 1,
+   "text": "Number nine. The refusal.",
+   "file": "s09_l01.mp3",
+   "words": 4,
+   "duration_s": 2.424
+  },
+  {
+   "scene": 9,
+   "line": 2,
+   "text": "The lead flatly refuses the very thing the show promises.",
+   "file": "s09_l02.mp3",
+   "words": 10,
+   "duration_s": 3.888
+  },
+  {
+   "scene": 9,
+   "line": 3,
+   "text": "In The Alpha's Bride, a Pocket FM romantasy show, the Elders want Damon married.",
+   "file": "s09_l03.mp3",
+   "words": 14,
+   "duration_s": 5.88
+  },
+  {
+   "scene": 9,
+   "line": 4,
+   "text": "\"Watch me,\" Damon spat.",
+   "file": "s09_l04.mp3",
+   "words": 4,
+   "duration_s": 2.304
+  },
+  {
+   "scene": 9,
+   "line": 5,
+   "text": "The show is called The Alpha's Bride, and its hero just refused to take one.",
+   "file": "s09_l05.mp3",
+   "words": 15,
+   "duration_s": 5.112
+  },
+  {
+   "scene": 9,
+   "line": 6,
+   "text": "So how does he end up married?",
+   "file": "s09_l06.mp3",
+   "words": 7,
+   "duration_s": 2.352
+  },
+  {
+   "scene": 10,
+   "line": 1,
+   "text": "The other seven, fast.",
+   "file": "s10_l01.mp3",
+   "words": 4,
+   "duration_s": 1.872
+  },
+  {
+   "scene": 10,
+   "line": 2,
+   "text": "The sudden twist: a new fact turns everything upside down.",
+   "file": "s10_l02.mp3",
+   "words": 10,
+   "duration_s": 4.248
+  },
+  {
+   "scene": 10,
+   "line": 3,
+   "text": "The unanswered question: the episode ends before the answer.",
+   "file": "s10_l03.mp3",
+   "words": 9,
+   "duration_s": 4.104
+  },
+  {
+   "scene": 10,
+   "line": 4,
+   "text": "Life or death: someone left in real danger.",
+   "file": "s10_l04.mp3",
+   "words": 8,
+   "duration_s": 3.48
+  },
+  {
+   "scene": 10,
+   "line": 5,
+   "text": "The emotional ending: a feeling at its peak.",
+   "file": "s10_l05.mp3",
+   "words": 8,
+   "duration_s": 3.312
+  },
+  {
+   "scene": 10,
+   "line": 6,
+   "text": "The teased reveal: something hinted at, then held back.",
+   "file": "s10_l06.mp3",
+   "words": 9,
+   "duration_s": 4.248
+  },
+  {
+   "scene": 10,
+   "line": 7,
+   "text": "One problem solved, a new one opens, in the same breath.",
+   "file": "s10_l07.mp3",
+   "words": 11,
+   "duration_s": 4.056
+  },
+  {
+   "scene": 10,
+   "line": 8,
+   "text": "And the hidden card: the underdog lead decides to use secret power.",
+   "file": "s10_l08.mp3",
+   "words": 12,
+   "duration_s": 4.584
+  },
+  {
+   "scene": 11,
+   "line": 1,
+   "text": "Rotate your endings.",
+   "file": "s11_l01.mp3",
+   "words": 3,
+   "duration_s": 1.872
+  },
+  {
+   "scene": 11,
+   "line": 2,
+   "text": "Ten life-or-death endings in a row, and listeners stop believing anyone is in danger.",
+   "file": "s11_l02.mp3",
+   "words": 14,
+   "duration_s": 5.256
+  },
+  {
+   "scene": 11,
+   "line": 3,
+   "text": "And never close the night with someone going to sleep.",
+   "file": "s11_l03.mp3",
+   "words": 10,
+   "duration_s": 2.904
+  },
+  {
+   "scene": 12,
+   "line": 1,
+   "text": "So: name the question. Let something change. Cut before anyone answers. Start the next episode on the answer.",
+   "file": "s12_l01.mp3",
+   "words": 18,
+   "duration_s": 8.472
+  },
+  {
+   "scene": 12,
+   "line": 2,
+   "text": "Then pick from the ten, and rotate.",
+   "file": "s12_l02.mp3",
+   "words": 7,
+   "duration_s": 2.328
+  },
+  {
+   "scene": 13,
+   "line": 1,
+   "text": "Try it on your next episode.",
+   "file": "s13_l01.mp3",
+   "words": 6,
+   "duration_s": 1.872
+  },
+  {
+   "scene": 13,
+   "line": 2,
+   "text": "Find the question, find the line where the answer lands, and cut just before it.",
+   "file": "s13_l02.mp3",
+   "words": 15,
+   "duration_s": 5.304
+  },
+  {
+   "scene": 13,
+   "line": 3,
+   "text": "Open your draft in Sherpa, and pick an ending type.",
+   "file": "s13_l03.mp3",
+   "words": 10,
+   "duration_s": 3.312
+  }
+ ],
+ "words": 543,
+ "speech_s": 214.06,
+ "wpm": 152.2
+}

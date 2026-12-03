@@ -1,84 +1,131 @@
 <template>
-  <!-- Scene 10 · Fast recap of the other seven: 1, 2, 4, 5, 6, 7, 10 (local 0–32.154 s; clip holds to 32.554 under the next match cut).
-       Tile beats come from the pauses in vo lines s10_l02..l08 (silencedetect), re-anchored from the storyboard prose times. -->
+  <!-- Scene 10 · 3/10 Half a secret (My Vampire System). Local 0–17.594 s (abs 142.030–159.624);
+       the clip runs +0.4 s so the last shot holds under scene 11's push. Adapted from v2 scene07.
+       Item card = v1 scene04 ITEM-CARD TEMPLATE. Word times inside VO lines are interpolated by character position. -->
   <style>
     #root { position: absolute; inset: 0; overflow: hidden; }
     #s10-stage { position: absolute; inset: 0; background: var(--charcoal); }
     #s10-stage .shot { position: absolute; inset: 0; opacity: 0; }
 
-    /* grid template: ten 300x220 tiles, 32px gutters, 8px radius, centred at y 140-612 */
-    #s10-grid { position: absolute; left: 146px; top: 140px; width: 1628px; height: 472px; transform-origin: 50% 50%; z-index: 2; }
-    #s10-grid .cell { position: absolute; width: 300px; height: 220px; }
-    #s10-grid .tile { position: absolute; inset: 0; border-radius: 8px; background-color: #2B2624; }
-    #s10-grid .ring { position: absolute; inset: 0; border-radius: 8px; border: 3px solid var(--accent); opacity: 0; }
-    #s10-grid .num { position: absolute; left: 18px; top: 14px; font-family: var(--display); font-size: 64px; line-height: 1; color: var(--stone); }
-    #s10-grid .tick { position: absolute; right: 14px; top: 14px; width: 40px; height: 40px; stroke-width: 12; opacity: 0; }
-    #s10-grid .ic { position: absolute; left: 102px; top: 62px; width: 96px; height: 96px; color: var(--stone); opacity: .45; }
+    /* item-card template */
+    #s10-title { position: absolute; inset: 0; z-index: 2; }
+    #s10-num { position: absolute; left: 0; top: 398px; width: 610px; text-align: right; font-size: 280px; }
+    #s10-dot { position: absolute; left: 662px; top: 510px; font-family: var(--display); font-size: 110px; line-height: .92; color: var(--paper); }
+    #s10-name { position: absolute; left: 760px; top: 510px; width: 1090px; font-size: 110px; text-transform: none; }
+    #s10-icon { position: absolute; left: 760px; top: 290px; width: 200px; height: 200px; z-index: 2; }
+    #s10-progress { font-size: 32px; color: var(--stone); background: rgba(30,27,26,.85); z-index: 6; text-transform: none; }
 
-    /* phrase band: 1600x170 at y 690-860, warm-grey 2px outline */
-    #s10-band { position: absolute; left: 160px; top: 690px; width: 1600px; height: 170px; border: 2px solid var(--stone);
-      border-radius: 10px; background: var(--charcoal); z-index: 2; }
-    .s10-phrase { position: absolute; left: 160px; top: 690px; width: 1600px; height: 170px; padding: 0 70px; z-index: 3;
-      display: flex; align-items: center; justify-content: center; text-align: center; opacity: 0;
-      font-family: var(--display); font-size: 64px; line-height: 1; color: var(--paper); text-transform: uppercase; }
-    .s10-phrase.two { font-size: 56px; line-height: 1.08; text-wrap: balance; }
+    /* shot 2: torn page */
+    #s10-page { position: absolute; left: 280px; top: 100px; width: 600px; height: 760px; overflow: visible; z-index: 2; }
+    #s10-glowfx { filter: drop-shadow(0 0 10px #E8472B) drop-shadow(0 0 22px #E8472B); }
+    #s10-sub2 { position: absolute; left: 1040px; top: 343px; width: 800px; font-family: var(--body); font-weight: 600;
+      font-size: 52px; line-height: 1.25; color: var(--paper); z-index: 2; }
+
+    /* shot 3: show title card */
+    #s10-tc { position: absolute; inset: 0; transform-origin: 50% 46%; z-index: 2; }
+    #s10-tc-text { position: absolute; left: 0; width: 1920px; top: 427px; font-family: var(--display); font-size: 140px; line-height: 1;
+      color: var(--paper); text-align: center; white-space: nowrap; }
+    #s10-tc-rule { position: absolute; left: 880px; top: 597px; width: 160px; height: 6px; background: var(--accent); transform-origin: 0% 50%; }
+
+    /* shot 4: the dim room */
+    #s10-room { position: absolute; inset: 0; }
+    #s10-wall { position: absolute; inset: 0; background: #2A2624; }
+    #s10-floor { position: absolute; left: 0; right: 0; bottom: 0; height: 250px; background: #171413; }
+    #s10-quinn { position: absolute; left: 520px; top: 430px; width: 200px; height: 400px; color: var(--stone); }
+    #s10-panel { position: absolute; left: 1000px; top: 160px; width: 600px; height: 220px; border-radius: 10px;
+      background: rgba(79,109,138,.55); border: 3px solid #7F9BB6; box-shadow: 0 0 40px rgba(79,109,138,.8); opacity: .2; }
+    #s10-panel i { position: absolute; left: 50px; height: 14px; border-radius: 7px; background: rgba(242,235,221,.35); }
+    #s10-vig { position: absolute; inset: 0; opacity: 0; z-index: 3;
+      background: radial-gradient(ellipse at 45% 60%, rgba(0,0,0,0) 40%, rgba(0,0,0,.9) 100%); }
+
+    /* shot 5: system message on black */
+    #s10-sys { position: absolute; left: 310px; top: 220px; width: 1300px; height: 300px; border-radius: 14px;
+      background: #24384C; border: 3px solid var(--slate); box-shadow: 0 0 70px 10px rgba(79,109,138,.7);
+      display: flex; align-items: center; justify-content: center; padding: 0 70px; z-index: 2; }
+    #s10-msg { font-family: var(--script); font-size: 54px; line-height: 1.3; color: var(--paper); text-align: center;
+      text-shadow: 0 0 18px #4F6D8A, 0 0 6px #4F6D8A; }
+    #s10-slot { position: relative; display: inline-block; width: 96px; height: 54px; margin: 0 4px; vertical-align: baseline; }
+    #s10-slot-line { position: absolute; left: 0; right: 0; bottom: -8px; height: 6px; border-radius: 3px; background: var(--accent); }
+    #s10-cursor { position: absolute; left: 6px; bottom: -2px; width: 6px; height: 56px; background: var(--paper); }
+    #s10-attr5 { position: absolute; left: 310px; top: 560px; width: 1300px; text-transform: none; z-index: 2; }
+    #s10-h5 { position: absolute; left: 0; width: 1920px; top: 728px; text-align: center; font-size: 64px; text-transform: none; white-space: nowrap; }
   </style>
 
   <div id="root" data-composition-id="s10" data-width="1920" data-height="1080">
     <div id="s10-stage">
 
-      <!-- shot grounds (hard cuts; the grid and band persist above them) -->
-      <div id="s10-shot1" class="shot sk-charcoal sk-grain"></div>
-      <div id="s10-shot2" class="shot sk-charcoal sk-grain"></div>
-      <div id="s10-shot3" class="shot sk-charcoal sk-grain"></div>
-      <div id="s10-shot4" class="shot sk-charcoal sk-grain"></div>
-      <div id="s10-shot5" class="shot sk-charcoal sk-grain"></div>
-      <div id="s10-shot6" class="shot sk-charcoal sk-grain"></div>
-      <div id="s10-shot7" class="shot sk-charcoal sk-grain"></div>
-      <div id="s10-shot8" class="shot sk-charcoal sk-grain"></div>
-
-      <div id="s10-grid">
-        <div id="s10-c1" class="cell" style="left:0px;top:0px"><div id="s10-k1" class="tile"><div id="s10-r1" class="ring"></div><div id="s10-n1" class="num">1</div>
-          <svg id="s10-tk1" class="sk-icon accent tick" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#check"/></svg>
-          <svg id="s10-i1" class="sk-icon ic" viewBox="0 0 100 100"><rect id="s10-i1box" x="30" y="44" width="40" height="40" rx="3"/><path d="M22 34 A30 30 0 0 1 74 22"/><path d="M66 12 L76 22 L64 30"/></svg></div></div>
-        <div id="s10-c2" class="cell" style="left:332px;top:0px"><div id="s10-k2" class="tile"><div id="s10-r2" class="ring"></div><div id="s10-n2" class="num">2</div>
-          <svg id="s10-tk2" class="sk-icon accent tick" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#check"/></svg>
-          <svg id="s10-i2" class="sk-icon ic" viewBox="0 0 100 100"><path d="M10 18 H62 V54 H34 L20 66 V54 H10 Z"/><path d="M30 30 Q36 24 42 30 Q44 36 36 40 V44"/><path d="M36 49 V50"/><path id="s10-i2rep" d="M70 46 H90 V74 H82 V84 L72 74 H70" stroke-dasharray="6 7"/></svg></div></div>
-        <div id="s10-c3" class="cell" style="left:664px;top:0px"><div id="s10-k3" class="tile"><div id="s10-r3" class="ring"></div><div id="s10-n3" class="num">3</div>
-          <svg id="s10-tk3" class="sk-icon accent tick" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#check"/></svg>
-          <svg id="s10-i3" class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#torn-page"/></svg></div></div>
-        <div id="s10-c4" class="cell" style="left:996px;top:0px"><div id="s10-k4" class="tile"><div id="s10-r4" class="ring"></div><div id="s10-n4" class="num">4</div>
-          <svg id="s10-tk4" class="sk-icon accent tick" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#check"/></svg>
-          <svg id="s10-i4" class="sk-icon ic" viewBox="0 0 100 100"><path id="s10-i4line" d="M6 54 H30 L38 34 L50 74 L60 22 L68 54 H94"/></svg></div></div>
-        <div id="s10-c5" class="cell" style="left:1328px;top:0px"><div id="s10-k5" class="tile"><div id="s10-r5" class="ring"></div><div id="s10-n5" class="num">5</div>
-          <svg id="s10-tk5" class="sk-icon accent tick" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#check"/></svg>
-          <svg id="s10-i5" class="sk-icon ic" viewBox="0 0 100 100"><path d="M14 70 A36 36 0 0 1 86 70"/><path d="M22 70 H14 M78 70 H86 M50 34 V26"/><path id="s10-i5ndl" d="M50 70 L50 40"/><circle cx="50" cy="70" r="5"/></svg></div></div>
-        <div id="s10-c6" class="cell" style="left:0px;top:252px"><div id="s10-k6" class="tile"><div id="s10-r6" class="ring"></div><div id="s10-n6" class="num">6</div>
-          <svg id="s10-tk6" class="sk-icon accent tick" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#check"/></svg>
-          <svg id="s10-i6" class="sk-icon ic" viewBox="0 0 100 100"><path d="M10 12 H90"/><path id="s10-i6L" d="M14 12 Q22 50 14 88 H46 Q40 50 46 12"/><path d="M86 12 Q80 50 86 88 H70 Q76 50 70 12" stroke-dasharray="5 6"/></svg></div></div>
-        <div id="s10-c7" class="cell" style="left:332px;top:252px"><div id="s10-k7" class="tile"><div id="s10-r7" class="ring"></div><div id="s10-n7" class="num">7</div>
-          <svg id="s10-tk7" class="sk-icon accent tick" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#check"/></svg>
-          <svg id="s10-i7" class="sk-icon ic" viewBox="0 0 100 100"><rect x="6" y="38" width="32" height="32" rx="3"/><path id="s10-i7tick" d="M12 54 L20 62 L32 46" pathLength="1" stroke-dasharray="1"/><path d="M48 46 H92 V88 H48 Z"/><path id="s10-i7lid" d="M48 46 H96"/></svg></div></div>
-        <div id="s10-c8" class="cell" style="left:664px;top:252px"><div id="s10-k8" class="tile"><div id="s10-r8" class="ring"></div><div id="s10-n8" class="num">8</div>
-          <svg id="s10-tk8" class="sk-icon accent tick" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#check"/></svg>
-          <svg id="s10-i8" class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#fork"/></svg></div></div>
-        <div id="s10-c9" class="cell" style="left:996px;top:252px"><div id="s10-k9" class="tile"><div id="s10-r9" class="ring"></div><div id="s10-n9" class="num">9</div>
-          <svg id="s10-tk9" class="sk-icon accent tick" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#check"/></svg>
-          <svg id="s10-i9" class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#hand-stop"/></svg></div></div>
-        <div id="s10-c10" class="cell" style="left:1328px;top:252px"><div id="s10-k10" class="tile"><div id="s10-r10" class="ring"></div><div id="s10-n10" class="num">10</div>
-          <svg id="s10-tk10" class="sk-icon accent tick" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#check"/></svg>
-          <svg id="s10-i10" class="sk-icon ic" viewBox="0 0 100 100"><g id="s10-i10card"><rect id="s10-i10glow" x="24" y="10" width="52" height="80" rx="6" stroke-width="16" opacity="0"/><rect x="24" y="10" width="52" height="80" rx="6"/><path d="M34 22 L66 78 M66 22 L34 78" stroke-dasharray="4 6"/><rect x="34" y="20" width="32" height="60" rx="3"/></g></svg></div></div>
+      <!-- SHOT 1 · 0.000–3.690 · item card -->
+      <div id="s10-shot1" class="shot sk-charcoal sk-grain">
+        <div id="s10-title">
+          <div id="s10-num" class="sk-item-num">3</div>
+          <div id="s10-dot">·</div>
+          <div id="s10-name" class="sk-item-name">Half a secret</div>
+        </div>
+        <!-- torn-page icon inlined from the kit sprite so the halves can part -->
+        <svg id="s10-icon" class="sk-icon accent" viewBox="0 0 100 100">
+          <path id="s10-ic-top" d="M22 10 H62 L78 26 V48 L68 54 L58 46 L48 56 L38 48 L22 56 Z"/>
+          <path id="s10-ic-bot" d="M22 66 L38 58 L48 68 L58 58 L68 66 L78 60 V90 H22 Z"/>
+        </svg>
       </div>
 
-      <div id="s10-band"></div>
-      <div id="s10-p1" class="s10-phrase"><span>1 · <span class="sk-accent">The sudden twist</span> · a new fact flips everything</span></div>
-      <div id="s10-p2" class="s10-phrase"><span>2 · <span class="sk-accent">The unanswered question</span> · ends before the answer</span></div>
-      <div id="s10-p4" class="s10-phrase"><span>4 · <span class="sk-accent">Life or death</span> · someone in real danger</span></div>
-      <div id="s10-p5" class="s10-phrase"><span>5 · <span class="sk-accent">The emotional ending</span> · a feeling at its peak</span></div>
-      <div id="s10-p6" class="s10-phrase"><span>6 · <span class="sk-accent">The teased reveal</span> · hinted, then held back</span></div>
-      <div id="s10-p7" class="s10-phrase two"><span>7 · <span class="sk-accent">One problem solved, a new one opens</span> · in the same breath</span></div>
-      <div id="s10-p10" class="s10-phrase two"><span>10 · <span class="sk-accent">The hidden card</span> · the lead everyone looks down on holds real power</span></div>
+      <!-- SHOT 2 · 3.690–6.990 · the page tears -->
+      <div id="s10-shot2" class="shot sk-charcoal sk-grain">
+        <svg id="s10-page" viewBox="0 0 600 760">
+          <defs>
+            <clipPath id="s10-clipL"><polygon points="0,0 300,0 290,50 310,100 292,150 308,200 290,250 310,300 292,350 308,400 300,450 288,500 310,550 292,600 308,650 290,700 300,760 0,760"/></clipPath>
+            <clipPath id="s10-clipR"><polygon points="600,0 300,0 290,50 310,100 292,150 308,200 290,250 310,300 292,350 308,400 300,450 288,500 310,550 292,600 308,650 290,700 300,760 600,760"/></clipPath>
+          </defs>
+          <g id="s10-halfL">
+            <g clip-path="url(#s10-clipL)">
+              <rect width="600" height="760" rx="6" fill="#F2EBDD"/>
+              <g fill="#B9AFA4"><rect x="60" y="130" width="480" height="22" rx="11"/><rect x="60" y="220" width="430" height="22" rx="11"/><rect x="60" y="310" width="460" height="22" rx="11"/></g>
+              <rect x="60" y="441" width="480" height="30" rx="8" fill="#1E1B1A"/>
+              <g fill="#D8CFC2"><rect x="60" y="570" width="360" height="16" rx="8"/><rect x="60" y="630" width="300" height="16" rx="8"/></g>
+            </g>
+            <!-- the surviving half of the answer line, glowing at its torn edge -->
+            <g id="s10-glow" opacity="0"><g id="s10-glowfx" clip-path="url(#s10-clipL)"><rect x="230" y="441" width="90" height="30" fill="#E8472B"/></g></g>
+          </g>
+          <g id="s10-halfR">
+            <g clip-path="url(#s10-clipR)">
+              <rect width="600" height="760" rx="6" fill="#F2EBDD"/>
+              <g fill="#B9AFA4"><rect x="60" y="130" width="480" height="22" rx="11"/><rect x="60" y="220" width="430" height="22" rx="11"/><rect x="60" y="310" width="460" height="22" rx="11"/></g>
+              <rect x="60" y="441" width="480" height="30" rx="8" fill="#1E1B1A"/>
+              <g fill="#D8CFC2"><rect x="60" y="570" width="360" height="16" rx="8"/><rect x="60" y="630" width="300" height="16" rx="8"/></g>
+            </g>
+          </g>
+          <polyline id="s10-tear" points="300,0 290,50 310,100 292,150 308,200 290,250 310,300 292,350 308,400 300,450 288,500 310,550 292,600 308,650 290,700 300,760"
+            fill="none" stroke="#8C8279" stroke-width="4" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+        </svg>
+        <div id="s10-sub2">Part of an answer, <br>just enough to know <br><span class="sk-accent">it's big</span></div>
+      </div>
 
+      <!-- SHOT 3 · 6.990–10.610 · show title card -->
+      <div id="s10-shot3" class="shot sk-charcoal sk-grain">
+        <div id="s10-tc">
+          <div id="s10-tc-text">MY VAMPIRE SYSTEM <span class="sk-accent">· FANTASY</span></div>
+          <div id="s10-tc-rule"></div>
+        </div>
+      </div>
+
+      <!-- SHOT 4 · 10.610–14.130 · Quinn passes out under a flickering panel -->
+      <div id="s10-shot4" class="shot sk-charcoal">
+        <div id="s10-room">
+          <div id="s10-wall"></div>
+          <div id="s10-floor"></div>
+          <div id="s10-panel"><i style="top:60px;width:420px"></i><i style="top:103px;width:500px"></i><i style="top:146px;width:300px"></i></div>
+          <svg id="s10-quinn" class="sk-figure" viewBox="0 0 100 200"><use href="assets/kit/icons.svg#fig-person"/><rect x="30" y="6" width="40" height="10" rx="5" fill="#6E655D"/></svg>
+        </div>
+        <div id="s10-vig"></div>
+      </div>
+
+      <!-- SHOT 5 · 14.130–17.594 · the system message cuts off mid-word -->
+      <div id="s10-shot5" class="shot" style="background:#000">
+        <div id="s10-sys"><div id="s10-msg"><span id="s10-typed">&lt;Congratulations you have been granted the Va</span><span id="s10-slot"><span id="s10-slot-line"></span><span id="s10-cursor"></span></span><span id="s10-tail">....&gt;</span></div></div>
+        <div id="s10-attr5" class="sk-quote-attr">MY VAMPIRE SYSTEM · EPISODE 1 · FANTASY</div>
+        <div id="s10-h5" class="sk-h2">One <span class="sk-accent">missing word</span> carries the episode</div>
+      </div>
+
+      <div id="s10-progress" class="sk-progress">3/10</div>
     </div>
   </div>
 
@@ -86,86 +133,77 @@
     (function () {
       const $ = (id) => document.getElementById(id);
       const tl = gsap.timeline({ paused: true });
-      const css = getComputedStyle(document.documentElement);
-      const pick = (v, d) => ((css.getPropertyValue(v) || "").trim() || d);
-      const ACCENT = pick("--accent", "#E8472B"), PAPER = pick("--paper", "#F2EBDD"), INK = pick("--charcoal", "#1E1B1A"), STONE = pick("--stone", "#8C8279");
-      const TILE = "#2B2624";
-      const SCENE_END = 32.154;
-      const END = 32.554; // clip end (scene 11 match-cuts in over the last 0.4 s)
+      const S2 = 3.69, S3 = 6.99, S4 = 10.61, S5 = 14.13, DUR = 17.594, END = DUR + 0.4;
+      const fo = (el, out, d = 0.18) => SK.fadeOut(tl, el, out - d - 1 / 30, d);
 
-      // push-left: the grid slides in already full
       SK.transitionIn(tl, $("s10-stage"), "push-left", 0.4);
 
-      // shots (hard cuts); the last shot holds to the clip end under the match cut
-      const SHOTS = [0, 2.248, 6.748, 11.098, 14.828, 18.388, 22.888, 27.198, END];
-      for (let k = 0; k < 8; k++) SK.shotWindow(tl, $("s10-shot" + (k + 1)), SHOTS[k], SHOTS[k + 1]);
-      // every cut nudges the grid 1.0 <-> 1.01 so the cut reads
-      for (let k = 0; k < 8; k++) tl.set($("s10-grid"), { scale: k % 2 ? 1.01 : 1.0 }, SHOTS[k]);
+      SK.shotWindow(tl, $("s10-shot1"), 0, S2);
+      SK.shotWindow(tl, $("s10-shot2"), S2, S3);
+      SK.shotWindow(tl, $("s10-shot3"), S3, S4);
+      SK.shotWindow(tl, $("s10-shot4"), S4, S5);
+      SK.shotWindow(tl, $("s10-shot5"), S5, END); // last shot stays up under the next scene's push
 
-      // ---- shot 1: 3, 8, 9 already covered (done state); ticks pop on "The other seven"
-      [3, 8, 9].forEach((i, j) => {
-        tl.set($("s10-r" + i), { opacity: 1 }, 0);
-        tl.set($("s10-n" + i), { color: ACCENT }, 0);
-        tl.set($("s10-i" + i), { color: PAPER, opacity: 1 }, 0);
-        SK.pop(tl, $("s10-tk" + i), 0.25 + j * 0.05, 0.22);
+      // progress tag "3/10": one continuous window (0.25–17.59)
+      SK.textWindow(tl, $("s10-progress"), 0.25, 17.59);
+
+      // ---- shot 1: item-card entrance on "Number three"; the icon's halves part 12px on "hears" (~3.35)
+      const IN = 0.25;
+      SK.slideIn(tl, $("s10-num"), IN, "left", 0.4, 80);
+      SK.textWindow(tl, $("s10-title"), IN, S2);
+      SK.pop(tl, $("s10-icon"), IN + 0.15, 0.3, 0.6);
+      tl.fromTo($("s10-ic-top"), { y: 0 }, { y: -3, duration: 0.3, ease: "power2.out" }, 3.35);
+      tl.fromTo($("s10-ic-bot"), { y: 0 }, { y: 3, duration: 0.3, ease: "power2.out" }, 3.35);
+
+      // ---- shot 2: text fades up at 3.77; tear on "just enough" (~5.07), right half drops (0.5 s, 6deg),
+      //      torn edge glows on "know it's big" (~6.13, 0.6 s)
+      SK.textWindow(tl, $("s10-sub2"), 3.77, S3, "slide");
+      SK.drawOn(tl, $("s10-tear"), 5.07, 0.4);
+      tl.fromTo($("s10-tear"), { opacity: 1 }, { opacity: 0, duration: 0.1, ease: "none" }, 5.47);
+      tl.fromTo($("s10-halfR"), { y: 0, rotation: 0, svgOrigin: "300 760" },
+        { y: 1000, rotation: 6, svgOrigin: "300 760", duration: 0.5, ease: "power2.in" }, 5.47);
+      tl.fromTo($("s10-glow"), { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power2.out" }, 6.13);
+
+      // ---- shot 3: title fades up 0.25 s at 7.29, rule draws on 0.3 s after, slow push 1.0->1.04
+      SK.push(tl, $("s10-tc"), S3, S4 - S3, 1.0, 1.04);
+      SK.fadeIn(tl, $("s10-tc-text"), 7.29, 0.25);
+      fo($("s10-tc-text"), S4);
+      tl.fromTo($("s10-tc-rule"), { scaleX: 0 }, { scaleX: 1, duration: 0.3, ease: "power2.inOut" }, 7.59);
+      fo($("s10-tc-rule"), S4);
+
+      // ---- shot 4: panel flickers 20%<->50% three times on "hears this" (~11.15-11.95);
+      //      Quinn slumps on "passes out" (~13.10, 0.8 s); edge vignette closes in 30%
+      [[11.15, .5], [11.23, .2], [11.48, .5], [11.56, .25], [11.86, .5], [11.95, .2]].forEach(([t, o], i, a) => {
+        const prev = i === 0 ? .2 : a[i - 1][1];
+        tl.fromTo($("s10-panel"), { opacity: prev }, { opacity: o, duration: 0.06, ease: "none", immediateRender: false }, t);
       });
+      tl.fromTo($("s10-quinn"), { rotation: 0, y: 0, transformOrigin: "50% 100%" },
+        { rotation: 84, y: 10, transformOrigin: "50% 100%", duration: 0.8, ease: "power2.in" }, 13.1);
+      tl.fromTo($("s10-vig"), { opacity: 0, scale: 1.3 }, { opacity: 1, scale: 1, duration: 0.6, ease: "power1.out" }, 13.3);
 
-      // ---- each of the seven: flip + lit on its vo onset, icon beat on its keyword, settle to done before the cut
-      const ITEMS = [
-        { i: 1, lit: 2.372, done: 6.748 },
-        { i: 2, lit: 6.870, done: 11.098 },
-        { i: 4, lit: 11.224, done: 14.828 },
-        { i: 5, lit: 14.954, done: 18.388 },
-        { i: 6, lit: 18.516, done: 22.888 },
-        { i: 7, lit: 23.014, done: 27.198 },
-        { i: 10, lit: 27.770, done: 31.800 },
-      ];
-      ITEMS.forEach(({ i, lit, done }) => {
-        const c = $("s10-c" + i), k = $("s10-k" + i), n = $("s10-n" + i), ic = $("s10-i" + i);
-        tl.fromTo(c, { rotationY: -90, transformPerspective: 900 }, { rotationY: 0, duration: 0.25, ease: "power3.out", immediateRender: false }, lit);
-        tl.fromTo(k, { backgroundColor: TILE, scale: 1 }, { backgroundColor: ACCENT, scale: 1.06, duration: 0.2, ease: "power3.out", immediateRender: false }, lit);
-        tl.fromTo(n, { color: STONE }, { color: INK, duration: 0.15, ease: "power2.out", immediateRender: false }, lit);
-        tl.fromTo(ic, { color: STONE, opacity: 0.45 }, { color: PAPER, opacity: 1, duration: 0.15, ease: "power2.out", immediateRender: false }, lit);
-        // settle to done: accent outline + tick, fill back to tile, numeral accent
-        const s = done - 0.35;
-        tl.fromTo(k, { backgroundColor: ACCENT, scale: 1.06 }, { backgroundColor: TILE, scale: 1, duration: 0.25, ease: "power2.inOut", immediateRender: false }, s);
-        tl.fromTo(n, { color: INK }, { color: ACCENT, duration: 0.25, ease: "power2.inOut", immediateRender: false }, s);
-        tl.fromTo($("s10-r" + i), { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power1.out", immediateRender: false }, s);
-        SK.pop(tl, $("s10-tk" + i), s + 0.05, 0.2);
+      // ---- shot 5: panel + attribution snap on; message types from 14.18 to "Va" (~16.95) as the VO speaks;
+      //      the trailing dots fade in, an empty accent slot with a blinking cursor follows "Va".
+      //      The panel leaves WITH its message (whole panel fades at the text's out time).
+      SK.snapOn(tl, $("s10-sys"), S5);
+      SK.snapOn(tl, $("s10-attr5"), 14.18);
+      fo($("s10-attr5"), 17.59);
+      const typed = $("s10-typed");
+      const full = typed.textContent;
+      typed.textContent = "";
+      const spans = [];
+      for (const ch of full) { const s = document.createElement("span"); s.textContent = ch; typed.appendChild(s); spans.push(s); }
+      const t0 = 14.18, t1 = 16.95, step = (t1 - t0) / (spans.length - 1);
+      spans.forEach((s, i) => {
+        tl.set(s, { opacity: 0 }, 0);
+        tl.set(s, { opacity: 1 }, +(t0 + i * step).toFixed(3));
       });
-
-      // icon beats (keyword times from the vo pauses)
-      tl.fromTo($("s10-i1box"), { rotation: 0, svgOrigin: "50 64" }, { rotation: 180, svgOrigin: "50 64", duration: 0.45, ease: "power2.inOut" }, 5.55);          // "upside down"
-      tl.fromTo($("s10-i2rep"), { opacity: 1 }, { opacity: 0.1, duration: 0.12, ease: "none", yoyo: true, repeat: 3 }, 9.67);                                      // "before the answer"
-      tl.fromTo($("s10-i4line"), { scaleY: 1, svgOrigin: "50 54" }, { scaleY: 1.6, svgOrigin: "50 54", duration: 0.16, ease: "power2.out", yoyo: true, repeat: 1 }, 13.76); // "real danger"
-      tl.fromTo($("s10-i5ndl"), { rotation: -70, svgOrigin: "50 70" }, { rotation: 0, svgOrigin: "50 70", duration: 0.5, ease: "back.out(1.6)" }, 17.09);         // "at its peak"
-      tl.fromTo($("s10-i6L"), { scaleX: 1, svgOrigin: "14 50" }, { scaleX: 0.86, svgOrigin: "14 50", duration: 0.2, ease: "power2.out" }, 20.72);                // "hinted"
-      tl.fromTo($("s10-i6L"), { scaleX: 0.86, svgOrigin: "14 50" }, { scaleX: 1, svgOrigin: "14 50", duration: 0.25, ease: "power2.inOut", immediateRender: false }, 21.82); // "held back"
-      tl.fromTo($("s10-i7tick"), { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.3, ease: "power2.out" }, 23.96);                                   // "solved"
-      tl.fromTo($("s10-i7lid"), { rotation: 0, svgOrigin: "48 46" }, { rotation: -38, svgOrigin: "48 46", duration: 1.0, ease: "power2.out" }, 24.39);            // "a new one opens"
-      tl.fromTo($("s10-i10card"), { rotation: 0, svgOrigin: "24 90" }, { rotation: -5, svgOrigin: "24 90", duration: 0.3, ease: "power2.out" }, 29.97);          // "decides to use"
-      tl.fromTo($("s10-i10glow"), { opacity: 0 }, { opacity: 0.35, duration: 0.3, ease: "power2.out" }, 29.97);
-
-      // ---- phrases: slide up 20px + fade in at in_s; 0.15 s fade before out_s (the last one is carried into the match cut)
-      const PH = [
-        ["s10-p1", 2.368, 6.748], ["s10-p2", 6.868, 11.098], ["s10-p4", 11.228, 14.828], ["s10-p5", 14.958, 18.388],
-        ["s10-p6", 18.518, 22.888], ["s10-p7", 23.018, 27.198], ["s10-p10", 27.318, null],
-      ];
-      PH.forEach(([id, a, b]) => {
-        tl.fromTo($(id), { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.15, ease: "power2.out" }, a);
-        if (b !== null) SK.fadeOut(tl, $(id), b - 0.15 - 1 / 30, 0.15);
-      });
-
-      // ---- end: all ten outlines pulse once together at the line's end, then the icons begin to lift toward the wheel
-      const all = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
-      tl.fromTo(all.map((i) => $("s10-r" + i)), { scale: 1 }, { scale: 1.05, duration: 0.15, ease: "power2.out", yoyo: true, repeat: 1 }, 31.80);
-      all.forEach((i) => {
-        const c = (i - 1) % 5, r = Math.floor((i - 1) / 5);
-        const tx = 146 + c * 332 + 150, ty = 140 + r * 252 + 110;
-        const th = ((i % 10) * 36) * Math.PI / 180;
-        const wx = 960 + 320 * Math.sin(th), wy = 470 - 320 * Math.cos(th);
-        tl.fromTo($("s10-i" + i), { x: 0, y: 0 }, { x: 0.4 * (wx - tx), y: 0.4 * (wy - ty), duration: END - (SCENE_END - 0.25), ease: "power2.in" }, SCENE_END - 0.25);
-      });
+      tl.set([$("s10-slot-line"), $("s10-cursor")], { opacity: 0 }, 0);
+      tl.fromTo($("s10-tail"), { opacity: 0 }, { opacity: 1, duration: 0.15, ease: "power1.out" }, 17.0);
+      tl.fromTo($("s10-slot-line"), { opacity: 0, scaleX: 0 }, { opacity: 1, scaleX: 1, duration: 0.12, ease: "power2.out" }, 17.0);
+      // cursor: blinks 0.25 on / 0.25 off from "Va" to the end of the shot
+      for (let k = 0, t = 17.0; t < END - 0.01; k++, t = 17.0 + k * 0.25) tl.set($("s10-cursor"), { opacity: k % 2 ? 0 : 1 }, +t.toFixed(3));
+      fo($("s10-sys"), 17.59);
+      SK.textWindow(tl, $("s10-h5"), 15.31, 17.59, "slide");
 
       window.__timelines["s10"] = tl;
     })();

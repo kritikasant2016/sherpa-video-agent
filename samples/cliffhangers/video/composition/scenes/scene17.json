@@ -1,0 +1,221 @@
+{
+ "scene": 17,
+ "name": "Ending 10 of 10: The hidden card (Insta Empire, Episode 3)",
+ "transition_in": {
+  "type": "push-left",
+  "duration_s": 0.4,
+  "note": "Item-card entrance; the bubble frame is carried off left with its text."
+ },
+ "shots": [
+  {
+   "start_s": 0.0,
+   "end_s": 3.804,
+   "visual": "Item card (template): numeral '10', icon of a playing card held face down, name 'The hidden card'.",
+   "layout": "Item card template (two-digit numeral at 260px to fit the left third), progress tag top-right.",
+   "motion": "Template entrance landing on 'Number ten'. On 'The hidden card' the icon's card corner lifts 5 degrees, then drops back before the cut.",
+   "on_screen_text": [
+    {
+     "text": "10 · The hidden card",
+     "in_s": 0.254,
+     "out_s": 3.804,
+     "style": "Item name: Bebas Neue 110px, paper colour, with the numeral '10' as a 260px accent glyph"
+    },
+    {
+     "text": "10/10",
+     "in_s": 0.254,
+     "out_s": 3.804,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 3.804,
+   "end_s": 7.134,
+   "visual": "Diagram on paper: a small generic figure stands among taller grey figures who look down at them. The small figure holds a playing card face down against their chest. Three tiny outline icons float by the card: a coin, a crown, a family crest.",
+   "layout": "Small figure centre (220px), four taller grey figures around them (380px). Card 80px at the small figure's chest. Icons in a row at y 220 above the figure. Text centred at y 790. Progress tag top-right.",
+   "motion": "Hard cut. Taller figures tilt heads down on 'looks down on' (≈304.6-305.4 s). Card glows faintly on 'secretly holds' (≈305.8-306.6 s). Text fades up at its in-time; coin, crown and crest pop in one by one with it, 0.25 s apart.",
+   "on_screen_text": [
+    {
+     "text": "Money, a title, a family name",
+     "in_s": 3.994,
+     "out_s": 7.134,
+     "style": "H2 Bebas Neue 72px, charcoal on paper"
+    },
+    {
+     "text": "10/10",
+     "in_s": 3.804,
+     "out_s": 7.134,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 7.134,
+   "end_s": 10.184,
+   "visual": "Same diagram: the small figure's hand moves to turn the card over; a thin episode progress bar along the bottom hits its end notch at that exact moment, before the card is shown.",
+   "layout": "As before, scaled 1.05x. Progress bar x 360-1560 at y 820. Progress tag top-right.",
+   "motion": "Hard cut. Progress bar fills from 'The episode ends' (≈307.65 s) and hits its end notch on 'decide to use it' (≈310.45-311.65 s) just as the card starts to lift; everything freezes with the card half raised.",
+   "on_screen_text": [
+    {
+     "text": "10/10",
+     "in_s": 7.134,
+     "out_s": 10.184,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 10.184,
+   "end_s": 12.664,
+   "visual": "Insta Empire show title card (template) returns briefly: show name and genre on charcoal, no cover art.",
+   "layout": "Title line centred at 46% height, accent rule beneath. Progress tag top-right.",
+   "motion": "Hard cut. Text fades up 0.25 s on 'Insta Empire' (≈312.3 s); rule draws on 0.3 s after. Slow push 1.0 to 1.04x.",
+   "on_screen_text": [
+    {
+     "text": "INSTA EMPIRE · DRAMA",
+     "in_s": 10.284,
+     "out_s": 12.664,
+     "style": "Show title card: Bebas Neue 140px, show name paper colour, '· DRAMA' in accent"
+    },
+    {
+     "text": "10/10",
+     "in_s": 10.184,
+     "out_s": 12.664,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 12.664,
+   "end_s": 15.044,
+   "visual": "Flat illustration: a young man (Kevin) sits at the end of a family dinner table; the in-laws around it have turned their backs or shoulders to him.",
+   "layout": "Long table across the lower half in perspective; Kevin at the near-left end, four in-law figures along the far side, turned away. Progress tag top-right.",
+   "motion": "Hard cut. In-laws turn their shoulders away one by one on 'treat him as a broke failure' (≈314.7-316.7 s), 0.15 s stagger. Kevin's head lowers 5 degrees.",
+   "on_screen_text": [
+    {
+     "text": "10/10",
+     "in_s": 12.664,
+     "out_s": 15.044,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 15.044,
+   "end_s": 17.364,
+   "visual": "Kevin alone in a dim hallway, holding a phone to his ear (left). Beside him, the quote card (template) with his line and the show name in small caps.",
+   "layout": "Kevin in the left 35% (x 120-640), chest up. Quote card 1100x620 at x 720-1820, y 140-760. Progress tag top-right.",
+   "motion": "Hard cut. Quote card snaps on (2 frames) on the first quoted word (316.95 s); quote all at once. Kevin's posture straightens 4 degrees on 'I can help' (≈319.35 s).",
+   "on_screen_text": [
+    {
+     "text": "\"I'm calling to let you know that I can help solve the crisis of Williams Family with my money.\"",
+     "in_s": 15.094,
+     "out_s": 17.364,
+     "style": "Quote card: Courier Prime 48px charcoal on paper"
+    },
+    {
+     "text": "INSTA EMPIRE · EPISODE 3 · DRAMA",
+     "in_s": 15.094,
+     "out_s": 17.364,
+     "style": "Quote attribution: Inter SemiBold small caps 26px, accent, under a 60px accent rule"
+    },
+    {
+     "text": "10/10",
+     "in_s": 15.044,
+     "out_s": 17.364,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 17.364,
+   "end_s": 20.076,
+   "visual": "Full quote card (template), centred. Below it, the face-down playing card from the item icon flips to show a gold card, visible only to the viewer, with one line of commentary.",
+   "layout": "Quote card 1440x500 centred at y 80-580. Playing card 140x200 at x 520, y 620-820. Commentary left-aligned at x 720, y 720. Progress tag top-right.",
+   "motion": "Hard cut. Last clause 'with my money' turns accent on 'money' (≈324.15 s). Commentary fades up at its in-time; the face-down card flips on its Y axis (0.3 s) at the same moment, revealing a gold face with a thin accent glow.",
+   "on_screen_text": [
+    {
+     "text": "\"I'm calling to let you know that I can help solve the crisis of Williams Family with my money.\"",
+     "in_s": 17.364,
+     "out_s": 20.074,
+     "style": "Quote card: Courier Prime 52px charcoal on paper, 'with my money' in accent from ≈324.15 s"
+    },
+    {
+     "text": "INSTA EMPIRE · EPISODE 3 · DRAMA",
+     "in_s": 17.364,
+     "out_s": 20.074,
+     "style": "Quote attribution: Inter SemiBold small caps 26px, accent"
+    },
+    {
+     "text": "Nobody in his life knows. You do.",
+     "in_s": 18.424,
+     "out_s": 20.074,
+     "style": "H2 Bebas Neue 64px, paper colour on charcoal, 'You do.' in accent"
+    },
+    {
+     "text": "10/10",
+     "in_s": 17.364,
+     "out_s": 20.074,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  }
+ ],
+ "vo": [
+  {
+   "line": "Number ten. The hidden card.",
+   "start_s": 0.25,
+   "end_s": 2.77
+  },
+  {
+   "line": "The lead everyone looks down on secretly holds real power.",
+   "start_s": 3.02,
+   "end_s": 6.932
+  },
+  {
+   "line": "The episode ends the moment they decide to use it.",
+   "start_s": 7.182,
+   "end_s": 10.038
+  },
+  {
+   "line": "Back in Insta Empire, Kevin's in-laws treat him as a broke failure.",
+   "start_s": 10.288,
+   "end_s": 14.848
+  },
+  {
+   "line": "\"I'm calling to let you know that I can help solve the crisis of Williams Family with my money.\"",
+   "start_s": 15.098,
+   "end_s": 19.826
+  }
+ ],
+ "bgm": [
+  {
+   "at_s": 0.004,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Steady pulse with a small lift (pad opens up) for the last item."
+  },
+  {
+   "at_s": 14.994,
+   "action": "duck",
+   "level_db": -60,
+   "note": "Fully ducked under the quoted line (0.1 s fade)."
+  },
+  {
+   "at_s": 19.874,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Back up into the transition (0.2 s fade); hi-hat stem out from here."
+  }
+ ],
+ "sfx": [
+  {
+   "at_s": 0.004,
+   "sound": "ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms (same file)",
+   "level_db": -18
+  }
+ ],
+ "duration_s": 20.076,
+ "start_s_abs": 300.676,
+ "end_s_abs": 320.752
+}

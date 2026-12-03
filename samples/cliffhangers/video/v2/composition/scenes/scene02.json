@@ -1,0 +1,72 @@
+{
+ "scene": 2,
+ "name": "Promise: what a cliffhanger is, four steps and ten endings",
+ "transition_in": {
+  "type": "match-cut",
+  "duration_s": 0.3,
+  "note": "On the listener's profile: the merged figure from scene 1 holds position while the background swaps to a cleaner paper diagram ground."
+ },
+ "shots": [
+  {
+   "start_s": 0.0,
+   "end_s": 3.69,
+   "visual": "Simple diagram on paper: the listener in profile. An accent question mark drops into their head. To the right, a horizontal speech strip of grey text-bars runs toward an outlined, empty answer bubble; flat scissors snip the strip just before the bubble, which never fills.",
+   "layout": "Listener left (x 200-560), head at 45% height. Strip from x 640 to x 1380 at y 520; answer bubble x 1440-1760; scissors above the cut point at x 1400. Text centred across the top, y 130.",
+   "motion": "Text slides up 30px and fades in at its in-time. Question mark drops on 'cliffhanger' (≈10.45 s), 0.35 s ease-in with a small bounce, settling inside the head outline. Text-bars write on left-to-right from 'stops' (≈10.85 s) over 0.4 s; scissors close on 'before' (≈11.25 s) and the strip's last bar falls 40px away. Answer bubble fades to 20% on 'want' (≈12.85 s).",
+   "on_screen_text": [
+    {
+     "text": "Cliffhanger: stop before the answer",
+     "in_s": 0.3,
+     "out_s": 3.69,
+     "style": "H2 Bebas Neue 80px, charcoal on paper, 'stop' in accent"
+    }
+   ]
+  },
+  {
+   "start_s": 3.69,
+   "end_s": 8.142,
+   "visual": "Charcoal ground. A row of four paper step tiles (accent numerals 1-4 and the four step icons, no names) flashes in across the top; below it the 5 by 2 grid of ten numbered item tiles (template 'grid', dim state, icons only) flips in. Numerals on tiles are graphics, not captions.",
+   "layout": "Step row: four 260x160 paper tiles, 40px gutters, centred at y 120-280. Grid: ten 240x150 tiles, 24px gutters, centred at y 330-654. Text centred at y 760.",
+   "motion": "Hard cut. Text fades up at its in-time. Step tiles pop in left-to-right on 'four steps' (≈13.9 s), 0.08 s stagger, scale 0.8 to 1.0. Grid tiles flip in on a Y-axis flip (0.25 s each) on 'ten endings' (≈15.1 s), 0.06 s stagger in reading order, with the paper-slide SFX. Hold with a 1.0 to 1.03x drift to the cut.",
+   "on_screen_text": [
+    {
+     "text": "4 steps · 10 endings from our biggest hits",
+     "in_s": 3.89,
+     "out_s": 8.14,
+     "style": "H2 Bebas Neue 72px, paper colour, '4' and '10' in accent"
+    }
+   ]
+  }
+ ],
+ "vo": [
+  {
+   "line": "A cliffhanger stops before an answer they want.",
+   "start_s": 0.25,
+   "end_s": 3.538
+  },
+  {
+   "line": "Next: four steps, then ten endings from our biggest hits.",
+   "start_s": 3.788,
+   "end_s": 7.892
+  }
+ ],
+ "bgm": [
+  {
+   "at_s": 0.0,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Pulse stem (plucked arpeggio, muted kick) enters on the match cut: a light, steady pulse at the same level that carries the method and the list."
+  }
+ ],
+ "sfx": [
+  {
+   "at_s": 5.43,
+   "sound": "Soft paper-slide whoosh, dry, 400 ms, gentle high-end swish, no tonal content",
+   "level_db": -20,
+   "note": "As the grid of ten flips in, on 'ten endings'."
+  }
+ ],
+ "duration_s": 8.142,
+ "start_s_abs": 10.72,
+ "end_s_abs": 18.862
+}

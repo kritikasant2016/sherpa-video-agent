@@ -1,0 +1,327 @@
+{
+ "scene": 19,
+ "name": "Recap: the four steps and all ten endings",
+ "transition_in": {
+  "type": "wipe",
+  "duration_s": 0.4,
+  "note": "Left-to-right wipe with a 6px accent leading edge; the queue frame is wiped off with its label."
+ },
+ "shots": [
+  {
+   "start_s": 0.0,
+   "end_s": 3.026,
+   "visual": "One recap screen on charcoal: the four step cards (paper, accent numeral, step icon, step name) in a row across the top; below, the first appearance of the full 5 by 2 grid of the ten ending tiles (template 'grid', dim state), each with its icon and name. Step cards light as they are named.",
+   "layout": "Step row: four 400x170 paper cards, 32px gutters, centred at y 60-230, names on up to two lines. Grid: ten 300x170 tiles, 28px gutters, centred at y 300-668. 'Rotate types' line (shot 3) centred at y 790.",
+   "motion": "Cards and tiles slide up 40px and fade in, staggered 0.04 s, over the first 0.5 s. Step card 1 lights (accent outline, scale 1.06 then settle) on 'Name the question' (≈356.8 s); card 2 on 'let something change' (≈358.0 s); card 3 on 'cut before anyone answers' (≈359.2 s).",
+   "on_screen_text": [
+    {
+     "text": "1 Name the question",
+     "in_s": 0.096,
+     "out_s": 3.026,
+     "style": "Step card: Bebas Neue 44px charcoal on paper, numeral in accent"
+    },
+    {
+     "text": "2 Let something change",
+     "in_s": 0.096,
+     "out_s": 3.026,
+     "style": "Step card: Bebas Neue 44px charcoal on paper, numeral in accent"
+    },
+    {
+     "text": "3 Cut before anyone answers",
+     "in_s": 0.096,
+     "out_s": 3.026,
+     "style": "Step card: Bebas Neue 40px (two lines) charcoal on paper, numeral in accent"
+    },
+    {
+     "text": "4 Start the next episode on the answer",
+     "in_s": 0.096,
+     "out_s": 3.026,
+     "style": "Step card: Bebas Neue 40px (two lines) charcoal on paper, numeral in accent"
+    },
+    {
+     "text": "1 The sudden twist",
+     "in_s": 0.096,
+     "out_s": 3.026,
+     "style": "Tile name: Bebas Neue 32px, paper colour"
+    },
+    {
+     "text": "2 The unanswered question",
+     "in_s": 0.096,
+     "out_s": 3.026,
+     "style": "Tile name: Bebas Neue 32px, paper colour"
+    },
+    {
+     "text": "3 Half a secret",
+     "in_s": 0.096,
+     "out_s": 3.026,
+     "style": "Tile name: Bebas Neue 32px, paper colour"
+    },
+    {
+     "text": "4 Life or death",
+     "in_s": 0.096,
+     "out_s": 3.026,
+     "style": "Tile name: Bebas Neue 32px, paper colour"
+    },
+    {
+     "text": "5 The emotional ending",
+     "in_s": 0.096,
+     "out_s": 3.026,
+     "style": "Tile name: Bebas Neue 32px, paper colour"
+    },
+    {
+     "text": "6 The teased reveal",
+     "in_s": 0.096,
+     "out_s": 3.026,
+     "style": "Tile name: Bebas Neue 32px, paper colour"
+    },
+    {
+     "text": "7 One problem solved, a new one opens",
+     "in_s": 0.096,
+     "out_s": 3.026,
+     "style": "Tile name: Bebas Neue 28px (two lines), paper colour"
+    },
+    {
+     "text": "8 The dilemma",
+     "in_s": 0.096,
+     "out_s": 3.026,
+     "style": "Tile name: Bebas Neue 32px, paper colour"
+    },
+    {
+     "text": "9 The refusal",
+     "in_s": 0.096,
+     "out_s": 3.026,
+     "style": "Tile name: Bebas Neue 32px, paper colour"
+    },
+    {
+     "text": "10 The hidden card",
+     "in_s": 0.096,
+     "out_s": 3.026,
+     "style": "Tile name: Bebas Neue 32px, paper colour"
+    }
+   ]
+  },
+  {
+   "start_s": 3.026,
+   "end_s": 7.096,
+   "visual": "Same recap screen; step card 4 lights, then all four step cards hold lit.",
+   "layout": "As the previous shot, with a slow push from 1.0 to 1.04x.",
+   "motion": "Hard cut. Card 4 lights on 'start the next episode on the answer' (≈360.8-363.6 s). All four hold lit; grid stays dim.",
+   "on_screen_text": [
+    {
+     "text": "1 Name the question",
+     "in_s": 3.026,
+     "out_s": 7.096,
+     "style": "Step card: Bebas Neue 44px charcoal on paper, numeral in accent"
+    },
+    {
+     "text": "2 Let something change",
+     "in_s": 3.026,
+     "out_s": 7.096,
+     "style": "Step card: Bebas Neue 44px charcoal on paper, numeral in accent"
+    },
+    {
+     "text": "3 Cut before anyone answers",
+     "in_s": 3.026,
+     "out_s": 7.096,
+     "style": "Step card: Bebas Neue 40px (two lines) charcoal on paper, numeral in accent"
+    },
+    {
+     "text": "4 Start the next episode on the answer",
+     "in_s": 3.026,
+     "out_s": 7.096,
+     "style": "Step card: Bebas Neue 40px (two lines) charcoal on paper, numeral in accent"
+    },
+    {
+     "text": "1 The sudden twist",
+     "in_s": 3.026,
+     "out_s": 7.096,
+     "style": "Tile name: Bebas Neue 32px, paper colour"
+    },
+    {
+     "text": "2 The unanswered question",
+     "in_s": 3.026,
+     "out_s": 7.096,
+     "style": "Tile name: Bebas Neue 32px, paper colour"
+    },
+    {
+     "text": "3 Half a secret",
+     "in_s": 3.026,
+     "out_s": 7.096,
+     "style": "Tile name: Bebas Neue 32px, paper colour"
+    },
+    {
+     "text": "4 Life or death",
+     "in_s": 3.026,
+     "out_s": 7.096,
+     "style": "Tile name: Bebas Neue 32px, paper colour"
+    },
+    {
+     "text": "5 The emotional ending",
+     "in_s": 3.026,
+     "out_s": 7.096,
+     "style": "Tile name: Bebas Neue 32px, paper colour"
+    },
+    {
+     "text": "6 The teased reveal",
+     "in_s": 3.026,
+     "out_s": 7.096,
+     "style": "Tile name: Bebas Neue 32px, paper colour"
+    },
+    {
+     "text": "7 One problem solved, a new one opens",
+     "in_s": 3.026,
+     "out_s": 7.096,
+     "style": "Tile name: Bebas Neue 28px (two lines), paper colour"
+    },
+    {
+     "text": "8 The dilemma",
+     "in_s": 3.026,
+     "out_s": 7.096,
+     "style": "Tile name: Bebas Neue 32px, paper colour"
+    },
+    {
+     "text": "9 The refusal",
+     "in_s": 3.026,
+     "out_s": 7.096,
+     "style": "Tile name: Bebas Neue 32px, paper colour"
+    },
+    {
+     "text": "10 The hidden card",
+     "in_s": 3.026,
+     "out_s": 7.096,
+     "style": "Tile name: Bebas Neue 32px, paper colour"
+    }
+   ]
+  },
+  {
+   "start_s": 7.096,
+   "end_s": 10.014,
+   "visual": "Same recap screen; all ten grid tiles light together, then the grid turns one notch like a wheel (each tile's lit accent passes one place along), and the 'Rotate types' line appears beneath.",
+   "layout": "As above; 'Rotate types' centred at y 790.",
+   "motion": "Hard cut. All ten tiles go lit together on 'the ten' (≈365.05-365.85 s). Text fades up at its in-time. On 'rotate' (≈366.25 s) an accent highlight steps one tile along the grid in reading order (0.3 s ease-in-out), like a wheel turning one notch.",
+   "on_screen_text": [
+    {
+     "text": "1 Name the question",
+     "in_s": 7.096,
+     "out_s": 10.016,
+     "style": "Step card: Bebas Neue 44px charcoal on paper, numeral in accent"
+    },
+    {
+     "text": "2 Let something change",
+     "in_s": 7.096,
+     "out_s": 10.016,
+     "style": "Step card: Bebas Neue 44px charcoal on paper, numeral in accent"
+    },
+    {
+     "text": "3 Cut before anyone answers",
+     "in_s": 7.096,
+     "out_s": 10.016,
+     "style": "Step card: Bebas Neue 40px (two lines) charcoal on paper, numeral in accent"
+    },
+    {
+     "text": "4 Start the next episode on the answer",
+     "in_s": 7.096,
+     "out_s": 10.016,
+     "style": "Step card: Bebas Neue 40px (two lines) charcoal on paper, numeral in accent"
+    },
+    {
+     "text": "1 The sudden twist",
+     "in_s": 7.096,
+     "out_s": 10.016,
+     "style": "Tile name: Bebas Neue 32px, paper colour"
+    },
+    {
+     "text": "2 The unanswered question",
+     "in_s": 7.096,
+     "out_s": 10.016,
+     "style": "Tile name: Bebas Neue 32px, paper colour"
+    },
+    {
+     "text": "3 Half a secret",
+     "in_s": 7.096,
+     "out_s": 10.016,
+     "style": "Tile name: Bebas Neue 32px, paper colour"
+    },
+    {
+     "text": "4 Life or death",
+     "in_s": 7.096,
+     "out_s": 10.016,
+     "style": "Tile name: Bebas Neue 32px, paper colour"
+    },
+    {
+     "text": "5 The emotional ending",
+     "in_s": 7.096,
+     "out_s": 10.016,
+     "style": "Tile name: Bebas Neue 32px, paper colour"
+    },
+    {
+     "text": "6 The teased reveal",
+     "in_s": 7.096,
+     "out_s": 10.016,
+     "style": "Tile name: Bebas Neue 32px, paper colour"
+    },
+    {
+     "text": "7 One problem solved, a new one opens",
+     "in_s": 7.096,
+     "out_s": 10.016,
+     "style": "Tile name: Bebas Neue 28px (two lines), paper colour"
+    },
+    {
+     "text": "8 The dilemma",
+     "in_s": 7.096,
+     "out_s": 10.016,
+     "style": "Tile name: Bebas Neue 32px, paper colour"
+    },
+    {
+     "text": "9 The refusal",
+     "in_s": 7.096,
+     "out_s": 10.016,
+     "style": "Tile name: Bebas Neue 32px, paper colour"
+    },
+    {
+     "text": "10 The hidden card",
+     "in_s": 7.096,
+     "out_s": 10.016,
+     "style": "Tile name: Bebas Neue 32px, paper colour"
+    },
+    {
+     "text": "Rotate types",
+     "in_s": 7.286,
+     "out_s": 10.016,
+     "style": "H2 Bebas Neue 72px, paper colour, 'Rotate' in accent"
+    }
+   ]
+  }
+ ],
+ "vo": [
+  {
+   "line": "Name the question, let something change, cut before anyone answers, start the next episode on the answer.",
+   "start_s": 0.25,
+   "end_s": 6.994
+  },
+  {
+   "line": "Then choose from the ten, and rotate.",
+   "start_s": 7.244,
+   "end_s": 9.764
+  }
+ ],
+ "bgm": [
+  {
+   "at_s": -0.004,
+   "action": "change",
+   "level_db": -24,
+   "note": "The single track change: cut on the wipe to the brighter variation of the same theme (glockenspiel plus lifted pad), which runs to the end."
+  }
+ ],
+ "sfx": [
+  {
+   "at_s": 0.096,
+   "sound": "Soft paper slide, a single longer slide, 500 ms, slightly brighter than the item whoosh",
+   "level_db": -20,
+   "note": "As the full recap screen assembles. No sound per card or tile."
+  }
+ ],
+ "duration_s": 10.014,
+ "start_s_abs": 351.974,
+ "end_s_abs": 361.988
+}

@@ -1,0 +1,224 @@
+{
+ "scene": 18,
+ "name": "Mistakes to avoid, in the article's order",
+ "transition_in": {
+  "type": "push-left",
+  "duration_s": 0.4,
+  "note": "The quote-card frame is carried off left with its text."
+ },
+ "shots": [
+  {
+   "start_s": 0.0,
+   "end_s": 4.548,
+   "visual": "'Watch out' card on dark paper: a large accent warning triangle with '!' at the top. Under it, the first small mistake card slides up: paper card with the mistake name and an accent cross in its corner.",
+   "layout": "Warning triangle 220px centred at y 140-360. Heading centred at y 440. Mistake card 900x160 centred at y 560-720 with the name inside. Cross 60px at the card's top-right corner.",
+   "motion": "Triangle draws on 0.4 s from shot start, with the heading at its in-time on 'Mistakes to avoid' (325.05 s). Mistake card slides up 40px and fades in on 'Closing the night' (326.5 s); the cross stamps 0.3 s later.",
+   "on_screen_text": [
+    {
+     "text": "Mistakes to avoid",
+     "in_s": 0.248,
+     "out_s": 4.548,
+     "style": "H1 Bebas Neue 96px, paper colour on charcoal"
+    },
+    {
+     "text": "Closing the night",
+     "in_s": 2.368,
+     "out_s": 4.548,
+     "style": "Mistake card: Bebas Neue 72px, charcoal on paper"
+    }
+   ]
+  },
+  {
+   "start_s": 4.548,
+   "end_s": 7.848,
+   "visual": "Flat illustration of a bedroom at night: two figures who were arguing shake hands; one climbs into bed and pulls up the blanket, and the lamp goes out. A large accent cross stamps over the scene, then a pair of scissors snips earlier along a timeline strip at the top (move the cut).",
+   "layout": "Bed lower centre, window with moon upper left. Timeline strip 1200x40 at y 120 with a cut marker at its right end. Mistake label top-left on a paper tab at x 96, y 200. Cross 640px centred over the bed.",
+   "motion": "Hard cut. The two hands release at the start of the shot. The character climbs into bed on 'goes to sleep' and the lamp goes off (light dims 40%). A cross stamps on 'Move' (scale 1.3 to 1.0, 0.15 s). A cut marker slides left along the timeline on 'the cut'.",
+   "on_screen_text": [
+    {
+     "text": "Closing the night",
+     "in_s": 4.548,
+     "out_s": 7.848,
+     "style": "Mistake label: Bebas Neue 56px, charcoal on paper tab"
+    }
+   ]
+  },
+  {
+   "start_s": 7.848,
+   "end_s": 10.828,
+   "visual": "Second mistake card on charcoal. Below it, a thought cloud labelled 'dream' hangs over a sleeping figure; it pops like a bubble.",
+   "layout": "Mistake card 1100x160 centred at y 120-280. Thought cloud 420x260 at x 960-1380, y 360-620; sleeping figure lower left. Cross at the card's corner.",
+   "motion": "Hard cut. Card slides up and fades in at its in-time; cross stamps 0.3 s later. Cloud pops (scale 1.0 to 1.2 then bursts into 8 dots, 0.25 s) on 'dream' (≈334.35 s).",
+   "on_screen_text": [
+    {
+     "text": "The cheat: only a dream or a misunderstanding",
+     "in_s": 8.048,
+     "out_s": 10.828,
+     "style": "Mistake card: Bebas Neue 64px, charcoal on paper, 'The cheat' in accent"
+    },
+    {
+     "text": "dream",
+     "in_s": 8.598,
+     "out_s": 10.218,
+     "style": "Cloud label: Bebas Neue 56px, slate blue"
+    }
+   ]
+  },
+  {
+   "start_s": 10.828,
+   "end_s": 14.078,
+   "visual": "A row of five headphone-listener icons. Thought clouds pop above them again and again; one by one the listeners take off their headphones and turn grey.",
+   "layout": "Five 180px listener icons across x 240-1680 at y 420-600. Mistake label top-left on a paper tab at x 96, y 120.",
+   "motion": "Hard cut. A new cloud pops every 0.5 s from 'Do it often' (≈334.75 s, from shot start). From 'stop trusting' (≈336.75 s) listeners remove headphones left to right, 0.25 s apart, each fading to warm grey.",
+   "on_screen_text": [
+    {
+     "text": "The cheat: only a dream or a misunderstanding",
+     "in_s": 10.828,
+     "out_s": 14.078,
+     "style": "Mistake label: Bebas Neue 44px, charcoal on paper tab"
+    }
+   ]
+  },
+  {
+   "start_s": 14.078,
+   "end_s": 16.528,
+   "visual": "Third mistake card. Below it, a quiet two-figure confession scene; a flat car icon swerves in from off-frame with no build-up and an accent cross stamps on it.",
+   "layout": "Mistake card 900x160 centred at y 120-280. Two seated figures centre at y 420-760; car enters from the right edge at y 640.",
+   "motion": "Hard cut. Card slides up at its in-time; cross stamps 0.3 s later. Car swerves in 0.3 s ease-in on 'from nowhere' (≈339.4-340.2 s) and an accent cross stamps on it 0.2 s later.",
+   "on_screen_text": [
+    {
+     "text": "The shock from nowhere",
+     "in_s": 14.258,
+     "out_s": 16.528,
+     "style": "Mistake card: Bebas Neue 72px, charcoal on paper"
+    }
+   ]
+  },
+  {
+   "start_s": 16.528,
+   "end_s": 18.748,
+   "visual": "Same confession scene without the car: a thin accent line grows out of the two figures' conversation (a branching vine shape) and ends on a question-mark bubble: the ending grows from the scene.",
+   "layout": "Figures centre-left; vine grows from them to a bubble at x 1400, y 300. Mistake label top-left on a paper tab at x 96, y 120.",
+   "motion": "Hard cut. Vine grows over 1.2 s on 'grow out of the scene' (≈341.8-343.4 s); bubble pops at its end on 'instead' (≈343.4 s).",
+   "on_screen_text": [
+    {
+     "text": "The shock from nowhere",
+     "in_s": 16.528,
+     "out_s": 18.748,
+     "style": "Mistake label: Bebas Neue 44px, charcoal on paper tab"
+    }
+   ]
+  },
+  {
+   "start_s": 18.748,
+   "end_s": 21.108,
+   "visual": "Fourth mistake card. Below it, a row of seven identical heartbeat-line icons (the item 4 icon), all accent, fading to grey one by one.",
+   "layout": "Mistake card 900x160 centred at y 120-280. Row of seven 140px icons across x 240-1680 at y 480.",
+   "motion": "Hard cut. Card slides up at its in-time; cross stamps 0.3 s later. Icons draw on left-to-right over 0.4 s, then desaturate accent to warm grey one after another from 'every week' (≈345.25 s), 0.12 s apart.",
+   "on_screen_text": [
+    {
+     "text": "The same ending every week",
+     "in_s": 18.848,
+     "out_s": 21.108,
+     "style": "Mistake card: Bebas Neue 72px, charcoal on paper"
+    }
+   ]
+  },
+  {
+   "start_s": 21.108,
+   "end_s": 25.638,
+   "visual": "The grey icons gather into a wheel of the ten different item icons (all ten already covered); the wheel turns one notch. Then the slot at the top holds a quiet flat line that ends in a small open question-mark bubble.",
+   "layout": "Wheel radius 300px centred at (960, 470), icons 96px at 36-degree spacing; top slot accent. Mistake label top-left on a paper tab at x 96, y 120. 'Quiet' line icon 220px in the wheel hub.",
+   "motion": "Hard cut. Icons settle into the wheel over 0.3 s. Wheel turns one notch (36 degrees, 0.3 s ease-in-out) on 'Rotate types' (≈346.45-347.25 s); the new top icon turns accent. A quiet flat line draws into the hub on 'A quiet ending' (≈347.25-348.05 s); its small '?' bubble pops on 'still open' (≈350.05-350.85 s).",
+   "on_screen_text": [
+    {
+     "text": "The same ending every week",
+     "in_s": 21.108,
+     "out_s": 25.638,
+     "style": "Mistake label: Bebas Neue 44px, charcoal on paper tab"
+    }
+   ]
+  },
+  {
+   "start_s": 25.638,
+   "end_s": 28.458,
+   "visual": "Fifth mistake card. Below it, an answer bubble stuck at the far end of a long queue of episode tiles that keeps growing.",
+   "layout": "Mistake card 900x160 centred at y 120-280. Queue of 60px episode tiles from x 200 to x 1500 at y 560; answer bubble 200x150 at x 1560-1760, y 485-635.",
+   "motion": "Hard cut. Card slides up at its in-time; cross stamps 0.3 s later. Episode tiles keep adding to the queue from the left, 0.15 s apart, pushing the answer bubble to the frame edge on 'too long' (≈352.7-353.5 s).",
+   "on_screen_text": [
+    {
+     "text": "Holding the answer too long",
+     "in_s": 25.838,
+     "out_s": 28.458,
+     "style": "Mistake card: Bebas Neue 72px, charcoal on paper"
+    }
+   ]
+  },
+  {
+   "start_s": 28.458,
+   "end_s": 31.222,
+   "visual": "Same queue: the answer bubble slides forward toward the front, and meanwhile a small accent gift icon is handed along the queue to the headphone listener at the front.",
+   "layout": "Queue as before, shortened; listener icon 160px at x 120-280, y 480-640; gift icon 80px travelling along the queue at y 460. Mistake label top-left on a paper tab at x 96, y 120.",
+   "motion": "Hard cut. Answer bubble slides forward 400px on 'Answer soon' (≈353.5-354.3 s, from shot start). Gift icon travels to the listener on 'something else meanwhile' (≈355.1-356.3 s), 0.8 s ease-in-out, and the listener icon brightens.",
+   "on_screen_text": [
+    {
+     "text": "Holding the answer too long",
+     "in_s": 28.458,
+     "out_s": 31.218,
+     "style": "Mistake label: Bebas Neue 44px, charcoal on paper tab"
+    }
+   ]
+  }
+ ],
+ "vo": [
+  {
+   "line": "Mistakes to avoid.",
+   "start_s": 0.25,
+   "end_s": 2.122
+  },
+  {
+   "line": "Closing the night: the fight's settled, someone goes to sleep. Move the cut.",
+   "start_s": 2.372,
+   "end_s": 7.748
+  },
+  {
+   "line": "The cheat: it was only a dream. Do it often, and listeners stop trusting your endings.",
+   "start_s": 7.998,
+   "end_s": 13.926
+  },
+  {
+   "line": "The shock from nowhere: let your ending grow out of the scene instead.",
+   "start_s": 14.176,
+   "end_s": 18.544
+  },
+  {
+   "line": "The same ending every week. Rotate types. A quiet ending is fine, if something is still open.",
+   "start_s": 18.794,
+   "end_s": 25.49
+  },
+  {
+   "line": "Holding the answer too long. Answer soon, or give them something else meanwhile.",
+   "start_s": 25.74,
+   "end_s": 30.972
+  }
+ ],
+ "bgm": [
+  {
+   "at_s": -0.002,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Steady bed, no change (hi-hat stem out). Crosses get no sound."
+  }
+ ],
+ "sfx": [
+  {
+   "at_s": -0.002,
+   "sound": "Soft paper slide, dry, 300 ms (same file as the step-card entrance)",
+   "level_db": -18,
+   "note": "On the 'watch out' card entrance only."
+  }
+ ],
+ "duration_s": 31.222,
+ "start_s_abs": 320.752,
+ "end_s_abs": 351.974
+}

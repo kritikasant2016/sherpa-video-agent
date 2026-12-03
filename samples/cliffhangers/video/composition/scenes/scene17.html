@@ -1,0 +1,283 @@
+<template>
+  <!-- Scene 17 · 10/10 The hidden card (local 0–20.076 s; clip holds the last shot to 20.476 under scene 18's push,
+       which carries the quote card off with its text). Item card = v1 scene04 template (two-digit numeral at 260px).
+       Beats from silencedetect on vo lines s17_l01..l05: "The hidden card" 1.58, "looks down on" 4.1, "secretly holds" 4.95,
+       "decide to use it" 8.95, "treat him" 12.8, "failure" 13.9, "I can help" 16.88, "money" 19.2. -->
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #s17-stage { position: absolute; inset: 0; background: var(--charcoal); }
+    #s17-stage .shot { position: absolute; inset: 0; opacity: 0; }
+
+    /* ---- item card template (scene04) ---- */
+    #s17-stage .ic-title { position: absolute; inset: 0; z-index: 2; }
+    #s17-stage .ic-num { position: absolute; left: 0; top: 414px; width: 610px; text-align: right; font-size: 260px; }
+    #s17-stage .ic-dot { position: absolute; left: 662px; top: 510px; font-family: var(--display); font-size: 110px; line-height: .92; color: var(--paper); }
+    #s17-stage .ic-name { position: absolute; left: 760px; top: 510px; width: 1090px; font-size: 110px; text-transform: none; }
+    #s17-stage .ic-icon { position: absolute; left: 760px; top: 290px; width: 200px; height: 200px; z-index: 2; }
+    #s17-prog { font-size: 32px; color: var(--stone); background: rgba(30,27,26,.85); z-index: 6; }
+
+    /* ---- shots 2-3: looked down on (one diagram layer, 1.05x in shot 3) ---- */
+    #s17-diag { position: absolute; inset: 0; transform-origin: 960px 540px; z-index: 2; }
+    #s17-floor { position: absolute; left: 0; right: 0; top: 720px; bottom: 0; background: #E3D7C3; }
+    .s17-tall { position: absolute; top: 340px; width: 190px; height: 380px; overflow: visible; }
+    #s17-small { position: absolute; left: 905px; top: 500px; width: 110px; height: 220px; color: var(--charcoal); overflow: visible; }
+    #s17-glow { position: absolute; left: 900px; top: 540px; width: 120px; height: 140px; border-radius: 50%; background: var(--accent);
+      filter: blur(22px); opacity: 0; }
+    #s17-card2 { position: absolute; left: 935px; top: 566px; width: 50px; height: 80px; overflow: visible; }
+    .s17-sym { position: absolute; top: 175px; width: 90px; height: 90px; stroke-width: 6; }
+    #s17-money-wrap { position: absolute; left: 0; right: 0; top: 790px; height: 0; display: flex; justify-content: center; align-items: center; z-index: 3; }
+    #s17-money { white-space: nowrap; }
+    #s17-bar { position: absolute; left: 360px; top: 816px; width: 1200px; height: 8px; border-radius: 4px; background: var(--stone); opacity: .5; z-index: 3; }
+    #s17-barfill { position: absolute; left: 360px; top: 816px; width: 1200px; height: 8px; border-radius: 4px; background: var(--accent); transform-origin: 0% 50%; z-index: 3; }
+    #s17-notch { position: absolute; left: 1554px; top: 796px; width: 12px; height: 48px; border-radius: 4px; background: var(--charcoal); z-index: 3; }
+
+    /* ---- shot 4: show title card ---- */
+    #s17-tcard { position: absolute; inset: 0; transform-origin: 960px 497px; z-index: 2; }
+    #s17-show-wrap { position: absolute; left: 0; right: 0; top: 497px; height: 0; display: flex; justify-content: center; align-items: center; }
+    #s17-show { font-family: var(--display); font-size: 140px; line-height: 1; color: var(--paper); white-space: nowrap; }
+    #s17-rule { position: absolute; left: 900px; top: 580px; width: 120px; height: 6px; background: var(--accent); transform-origin: 0% 50%; }
+
+    /* ---- shot 5: the dinner table ---- */
+    #s17-tcam { position: absolute; inset: 0; z-index: 2; }
+    #s17-tfloor { position: absolute; left: 0; right: 0; top: 440px; bottom: 0; background: #DDD1BC; }
+    #s17-table { position: absolute; left: 300px; top: 530px; width: 1500px; height: 230px; background: var(--paper);
+      border: 12px solid #9C6B45; border-radius: 16px; transform: rotate(-16deg); }
+    .s17-inlaw { position: absolute; width: 130px; height: 190px; overflow: visible; }
+    #s17-plates { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; }
+    #s17-kevin { position: absolute; left: 150px; top: 560px; width: 200px; height: 320px; overflow: visible; }
+
+    /* ---- shot 6: hallway call ---- */
+    #s17-hall { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    #s17-kev6 { position: absolute; left: 120px; top: 330px; width: 520px; height: 760px; overflow: visible; z-index: 2; }
+    #s17-q6 { left: 720px; top: 140px; width: 1100px; height: 620px; padding: 0 90px; }
+    #s17-q6 .sk-quote-text { font-size: 48px; }
+    #s17-q6 .sk-quote-attr { font-size: 26px; }
+
+    /* ---- shot 7: full quote card, the card turns to us ---- */
+    #s17-q7 { left: 240px; top: 80px; width: 1440px; height: 500px; padding: 0 150px; }
+    #s17-q7 .sk-quote-text { font-size: 52px; }
+    #s17-q7 .sk-quote-rule { margin: 30px auto 14px; }
+    #s17-q7 .sk-quote-attr { font-size: 26px; }
+    #s17-c7 { position: absolute; left: 520px; top: 620px; width: 140px; height: 200px; z-index: 3; }
+    #s17-c7glow { position: absolute; left: -20px; top: -20px; width: 180px; height: 240px; border-radius: 26px; background: var(--accent);
+      filter: blur(18px); opacity: 0; }
+    #s17-c7back, #s17-c7front { position: absolute; left: 0; top: 0; width: 140px; height: 200px; }
+    #s17-know { position: absolute; left: 720px; top: 686px; font-size: 64px; white-space: nowrap; }
+  </style>
+
+  <div id="root" data-composition-id="s17" data-width="1920" data-height="1080">
+    <div id="s17-stage">
+      <svg width="0" height="0" style="position:absolute">
+        <defs>
+          <clipPath id="s17-cardclip"><rect x="0" y="0" width="360" height="500" rx="22"/></clipPath>
+          <!-- face-down card back: accent with a paper lattice -->
+          <g id="s17-cardback">
+            <rect x="0" y="0" width="360" height="500" rx="22" fill="#E8472B"/>
+            <g clip-path="url(#s17-cardclip)" stroke="#F2EBDD" stroke-width="6" opacity=".35">
+              <path d="M-100 0 L400 500 M-20 -80 L480 420 M60 -160 L560 340 M-180 80 L320 580 M-260 160 L240 660"/>
+              <path d="M460 0 L-40 500 M380 -80 L-120 420 M300 -160 L-200 340 M540 80 L40 580 M620 160 L120 660"/>
+            </g>
+            <rect x="22" y="22" width="316" height="456" rx="12" fill="none" stroke="#F2EBDD" stroke-width="8"/>
+          </g>
+          <!-- tall onlooker, arms crossed (head drawn separately so it can tilt) -->
+          <g id="s17-tallbody">
+            <path d="M44 100 Q100 80 156 100 L168 290 H32 Z"/>
+            <rect x="50" y="282" width="36" height="116" rx="10"/><rect x="114" y="282" width="36" height="116" rx="10"/>
+          </g>
+        </defs>
+      </svg>
+
+      <!-- SHOT 1 · 0.000–3.804 · item card -->
+      <div id="s17-shot1" class="shot sk-charcoal sk-grain">
+        <svg id="s17-icon" class="sk-icon accent ic-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#card-down"/></svg>
+        <div id="s17-title" class="ic-title">
+          <div id="s17-num" class="sk-item-num ic-num">10</div>
+          <div id="s17-dot" class="ic-dot">·</div>
+          <div id="s17-name" class="sk-item-name ic-name">The hidden card</div>
+        </div>
+      </div>
+
+      <!-- SHOTS 2-3 · 3.804–10.184 · the small figure among taller onlookers -->
+      <div id="s17-shot2" class="shot sk-paper sk-grain">
+        <div id="s17-diag">
+          <div id="s17-floor"></div>
+          <svg class="s17-tall" viewBox="0 0 200 400" style="left:420px"><use href="#s17-tallbody" fill="#6F665E"/><rect x="36" y="150" width="128" height="34" rx="17" fill="#5A524B"/><circle id="s17-h1" cx="100" cy="48" r="36" fill="#6F665E"/></svg>
+          <svg class="s17-tall" viewBox="0 0 200 400" style="left:640px"><use href="#s17-tallbody" fill="#8C8279"/><rect x="36" y="150" width="128" height="34" rx="17" fill="#6F665E"/><circle id="s17-h2" cx="100" cy="48" r="36" fill="#8C8279"/></svg>
+          <svg class="s17-tall" viewBox="0 0 200 400" style="left:1090px"><use href="#s17-tallbody" fill="#8C8279"/><rect x="36" y="150" width="128" height="34" rx="17" fill="#6F665E"/><circle id="s17-h3" cx="100" cy="48" r="36" fill="#8C8279"/></svg>
+          <svg class="s17-tall" viewBox="0 0 200 400" style="left:1310px"><use href="#s17-tallbody" fill="#6F665E"/><rect x="36" y="150" width="128" height="34" rx="17" fill="#5A524B"/><circle id="s17-h4" cx="100" cy="48" r="36" fill="#6F665E"/></svg>
+          <svg id="s17-small" class="sk-figure" viewBox="0 0 100 200"><use href="assets/kit/icons.svg#fig-person"/></svg>
+          <div id="s17-glow"></div>
+          <svg id="s17-card2" viewBox="0 0 60 96">
+            <g transform="scale(0.1667)"><use href="#s17-cardback"/></g>
+            <ellipse cx="30" cy="86" rx="16" ry="10" fill="#B48C70"/>
+          </svg>
+          <!-- coin, crown, family crest -->
+          <svg id="s17-coin" class="sk-icon ink s17-sym" style="left:745px" viewBox="0 0 100 100"><circle cx="50" cy="50" r="38"/><circle cx="50" cy="50" r="24"/><path d="M50 38 V62"/></svg>
+          <svg id="s17-crown" class="sk-icon ink s17-sym" style="left:915px" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#crown"/></svg>
+          <svg id="s17-crest" class="sk-icon ink s17-sym" style="left:1085px" viewBox="0 0 100 100"><path d="M18 14 H82 V48 Q82 78 50 92 Q18 78 18 48 Z"/><path d="M50 14 V88 M18 44 H82"/></svg>
+          <div id="s17-money-wrap"><div id="s17-money" class="sk-h2 sk-ink">Money, a title, a family name</div></div>
+        </div>
+        <div id="s17-bar"></div>
+        <div id="s17-barfill"></div>
+        <div id="s17-notch"></div>
+      </div>
+
+      <!-- SHOT 4 · 10.184–12.664 · show title card -->
+      <div id="s17-shot4" class="shot sk-charcoal sk-grain">
+        <div id="s17-tcard">
+          <div id="s17-show-wrap"><div id="s17-show">INSTA EMPIRE <span class="sk-accent">· DRAMA</span></div></div>
+          <div id="s17-rule"></div>
+        </div>
+      </div>
+
+      <!-- SHOT 5 · 12.664–15.044 · the family dinner -->
+      <div id="s17-shot5" class="shot sk-paper sk-grain">
+        <div id="s17-tcam">
+          <div id="s17-tfloor"></div>
+          <svg id="s17-in1" class="s17-inlaw" viewBox="0 0 130 190" style="left:680px;top:473px;color:#1E1B1A"><path class="bd" d="M15 190 L22 100 Q65 78 108 100 L115 190 Z" fill="currentColor"/><circle class="hd" cx="65" cy="50" r="32" fill="currentColor"/></svg>
+          <svg id="s17-in2" class="s17-inlaw" viewBox="0 0 130 190" style="left:960px;top:393px;color:#4F6D8A"><path class="bd" d="M15 190 L22 100 Q65 78 108 100 L115 190 Z" fill="currentColor"/><circle class="hd" cx="65" cy="50" r="32" fill="currentColor"/></svg>
+          <svg id="s17-in3" class="s17-inlaw" viewBox="0 0 130 190" style="left:1240px;top:312px;color:#1E1B1A"><path class="bd" d="M15 190 L22 100 Q65 78 108 100 L115 190 Z" fill="currentColor"/><circle class="hd" cx="65" cy="50" r="32" fill="currentColor"/></svg>
+          <svg id="s17-in4" class="s17-inlaw" viewBox="0 0 130 190" style="left:1520px;top:232px;color:#4F6D8A"><path class="bd" d="M15 190 L22 100 Q65 78 108 100 L115 190 Z" fill="currentColor"/><circle class="hd" cx="65" cy="50" r="32" fill="currentColor"/></svg>
+          <div id="s17-table"></div>
+          <svg id="s17-plates" viewBox="0 0 1920 1080">
+            <g fill="#FFFFFF" stroke="#CFC5B6" stroke-width="4">
+              <ellipse cx="763" cy="672" rx="44" ry="22"/><ellipse cx="1043" cy="591" rx="44" ry="22"/><ellipse cx="1323" cy="511" rx="44" ry="22"/>
+              <ellipse cx="1603" cy="430" rx="44" ry="22"/><ellipse cx="440" cy="800" rx="56" ry="28"/>
+            </g>
+            <g fill="#E8472B"><circle cx="757" cy="670" r="12"/><circle cx="1049" cy="588" r="12"/><circle cx="1319" cy="509" r="12"/><circle cx="1607" cy="428" r="12"/></g>
+            <g fill="#8C8279"><circle cx="775" cy="676" r="8"/><circle cx="1033" cy="594" r="8"/><circle cx="1335" cy="515" r="8"/><circle cx="1593" cy="433" r="8"/></g>
+          </svg>
+          <svg id="s17-kevin" viewBox="0 0 200 320">
+            <path d="M30 320 L40 150 Q100 122 160 150 L172 320 Z" fill="#8C8279"/>
+            <path d="M88 132 L100 160 L112 132 Z" fill="#F2EBDD"/>
+            <circle id="s17-khead" cx="100" cy="80" r="44" fill="#1E1B1A"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- SHOT 6 · 15.044–17.364 · the hallway call -->
+      <div id="s17-shot6" class="shot sk-charcoal sk-grain">
+        <svg id="s17-hall" viewBox="0 0 1920 1080">
+          <rect x="0" y="0" width="1920" height="1080" fill="#2B2624"/>
+          <rect x="0" y="860" width="1920" height="220" fill="#3A3431"/>
+          <rect x="60" y="150" width="300" height="710" fill="#4F6D8A" opacity=".35"/>
+          <rect x="60" y="150" width="300" height="710" fill="none" stroke="#8C8279" stroke-opacity=".4" stroke-width="12"/>
+        </svg>
+        <svg id="s17-kev6" viewBox="0 0 520 760">
+          <path d="M60 760 L82 440 Q260 370 438 440 L460 760 Z" fill="#8C8279"/>
+          <path d="M232 400 L260 470 L288 400 Z" fill="#F2EBDD"/>
+          <circle cx="250" cy="250" r="112" fill="#1E1B1A"/>
+          <path d="M410 470 Q480 360 400 286" fill="none" stroke="#8C8279" stroke-width="74" stroke-linecap="round"/>
+          <rect x="352" y="186" width="54" height="120" rx="12" fill="#4F6D8A" stroke="#F2EBDD" stroke-width="5"/>
+        </svg>
+        <div id="s17-q6" class="sk-quote">
+          <div class="sk-quote-text">"I'm calling to let you know that I can help solve the crisis of Williams Family with my money."</div>
+          <div class="sk-quote-rule"></div>
+          <div class="sk-quote-attr">INSTA EMPIRE · EPISODE 3 · DRAMA</div>
+        </div>
+      </div>
+
+      <!-- SHOT 7 · 17.364–20.076 (held to 20.476 under the push) · the card turns to us -->
+      <div id="s17-shot7" class="shot sk-charcoal sk-grain">
+        <div id="s17-q7" class="sk-quote">
+          <div class="sk-quote-text">"I'm calling to let you know that I can help solve the crisis of Williams Family <span id="s17-wmm">with my money</span>."</div>
+          <div class="sk-quote-rule"></div>
+          <div class="sk-quote-attr">INSTA EMPIRE · EPISODE 3 · DRAMA</div>
+        </div>
+        <div id="s17-c7">
+          <div id="s17-c7glow"></div>
+          <svg id="s17-c7back" viewBox="0 0 360 500"><use href="#s17-cardback"/></svg>
+          <svg id="s17-c7front" viewBox="0 0 360 500">
+            <rect x="0" y="0" width="360" height="500" rx="22" fill="#E8472B"/>
+            <rect x="22" y="22" width="316" height="456" rx="12" fill="none" stroke="#F2EBDD" stroke-width="8"/>
+            <path d="M180 140 L208 214 L286 216 L224 264 L246 340 L180 296 L114 340 L136 264 L74 216 L152 214 Z" fill="#F2EBDD"/>
+          </svg>
+        </div>
+        <div id="s17-know" class="sk-h2">Nobody in his life knows. <span class="sk-accent">You do.</span></div>
+      </div>
+
+      <!-- persistent progress tag -->
+      <div id="s17-prog" class="sk-progress">10/10</div>
+
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const $ = (id) => document.getElementById(id);
+      const tl = gsap.timeline({ paused: true });
+      const css = getComputedStyle(document.documentElement);
+      const pick = (v, d) => ((css.getPropertyValue(v) || "").trim() || d);
+      const ACCENT = pick("--accent", "#E8472B"), INK = pick("--charcoal", "#1E1B1A");
+      const S2 = 3.804, S3 = 7.134, S4 = 10.184, S5 = 12.664, S6 = 15.044, S7 = 17.364, DUR = 20.076, END = DUR + 0.4;
+
+      SK.transitionIn(tl, $("s17-stage"), "push-left", 0.4);
+
+      SK.shotWindow(tl, $("s17-shot1"), 0, S2);
+      SK.shotWindow(tl, $("s17-shot2"), S2, S4);   // shots 2 and 3 share the diagram layer
+      SK.shotWindow(tl, $("s17-shot4"), S4, S5);
+      SK.shotWindow(tl, $("s17-shot5"), S5, S6);
+      SK.shotWindow(tl, $("s17-shot6"), S6, S7);
+      SK.shotWindow(tl, $("s17-shot7"), S7, END);  // last shot holds under scene 18's push, text still on
+
+      // progress tag: one window across every shot, carried off with the frame
+      SK.blurIn(tl, $("s17-prog"), 0.254);
+
+      // ---- shot 1: item-card entrance (template); the card's corner lifts 5 degrees on "The hidden card", then settles
+      const IN = 0.254;
+      SK.textWindow(tl, $("s17-title"), IN, S2);
+      SK.slideIn(tl, $("s17-num"), IN, "left", 0.4, 80);
+      SK.pop(tl, $("s17-icon"), IN + 0.15, 0.3, 0.6);
+      SK.fadeOut(tl, $("s17-icon"), S2 - 0.18 - 1 / 30, 0.18);
+      tl.fromTo($("s17-icon"), { rotation: 0, transformOrigin: "30% 90%" }, { rotation: -5, transformOrigin: "30% 90%", duration: 0.25, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, 1.6);
+
+      // ---- shot 2: text with coin, crown and crest popping 0.25 s apart; heads tilt down; the card glows
+      SK.textWindow(tl, $("s17-money"), 3.994, S3);
+      SK.pop(tl, $("s17-coin"), 3.994, 0.25, 0.4);
+      SK.pop(tl, $("s17-crown"), 4.244, 0.25, 0.4);
+      SK.pop(tl, $("s17-crest"), 4.494, 0.25, 0.4);
+      [["s17-h1", 10], ["s17-h2", 8], ["s17-h3", -8], ["s17-h4", -10]].forEach(([id, dx]) => {
+        tl.fromTo($(id), { x: 0, y: 0 }, { x: dx, y: 12, duration: 0.35, ease: "power2.out" }, 4.1);
+      });
+      tl.fromTo($("s17-glow"), { opacity: 0 }, { opacity: 0.7, duration: 0.4, ease: "power1.out" }, 4.95);
+
+      // ---- shot 3 (hard cut to 1.05x): the episode bar fills and hits its notch as the card starts to lift; freeze half raised
+      tl.set($("s17-diag"), { scale: 1 }, 0);
+      tl.set($("s17-diag"), { scale: 1.05 }, S3);
+      tl.set([$("s17-bar"), $("s17-notch")], { opacity: 0 }, 0);
+      tl.set($("s17-bar"), { opacity: 0.5 }, S3);
+      tl.set($("s17-notch"), { opacity: 1 }, S3);
+      tl.fromTo($("s17-barfill"), { scaleX: 0, opacity: 0 }, { scaleX: 0, opacity: 1, duration: 0.01, ease: "none" }, S3);
+      tl.fromTo($("s17-barfill"), { scaleX: 0 }, { scaleX: 1, duration: 8.95 - 7.3, ease: "none", immediateRender: false }, 7.3);
+      tl.fromTo($("s17-notch"), { scaleY: 1 }, { scaleY: 1.35, duration: 0.12, ease: "power2.out" }, 8.95);
+      tl.fromTo($("s17-card2"), { y: 0, rotation: 0, transformOrigin: "50% 100%" }, { y: -34, rotation: -24, transformOrigin: "50% 100%", duration: 0.45, ease: "power2.out" }, 8.95);
+
+      // ---- shot 4: show title fades up, rule draws on 0.3 s after, slow push 1.0 -> 1.04
+      SK.textWindow(tl, $("s17-show"), 10.284, S5);
+      tl.fromTo($("s17-rule"), { scaleX: 0 }, { scaleX: 1, duration: 0.3, ease: "power2.out" }, 10.584);
+      SK.fadeOut(tl, $("s17-rule"), S5 - 0.18 - 1 / 30, 0.18);
+      SK.push(tl, $("s17-tcard"), S4, S5 - S4, 1.0, 1.04);
+
+      // ---- shot 5: in-laws turn their shoulders away on "treat him as a broke failure", 0.15 s stagger; Kevin's head lowers
+      ["s17-in1", "s17-in2", "s17-in3", "s17-in4"].forEach((id, i) => {
+        const el = $(id);
+        tl.fromTo(el.querySelector(".bd"), { scaleX: 1, svgOrigin: "65 190" }, { scaleX: 0.72, svgOrigin: "65 190", duration: 0.3, ease: "power2.inOut" }, 12.8 + i * 0.15);
+        tl.fromTo(el.querySelector(".hd"), { x: 0 }, { x: 14, duration: 0.3, ease: "power2.inOut" }, 12.8 + i * 0.15);
+      });
+      tl.fromTo($("s17-khead"), { y: 0, x: 0 }, { y: 10, x: 4, duration: 0.35, ease: "power2.out" }, 13.9);
+
+      // ---- shot 6: quote card snaps on (2 frames) on the first quoted word; Kevin straightens 4 degrees on "I can help"
+      SK.snapOn(tl, $("s17-q6"), 15.094);
+      tl.fromTo($("s17-kev6"), { rotation: -4, transformOrigin: "50% 100%" }, { rotation: 0, transformOrigin: "50% 100%", duration: 0.3, ease: "power2.out" }, 16.88);
+
+      // ---- shot 7: "with my money" turns accent on "money"; commentary fades up as the card flips to face us
+      tl.fromTo($("s17-wmm"), { color: INK }, { color: ACCENT, duration: 0.2, ease: "power2.out" }, 19.2);
+      SK.blurIn(tl, $("s17-know"), 18.424, 0.25);
+      tl.fromTo($("s17-c7back"), { rotationY: 0, transformPerspective: 800 }, { rotationY: 90, transformPerspective: 800, duration: 0.15, ease: "power2.in" }, 18.424);
+      tl.fromTo($("s17-c7front"), { rotationY: -90, transformPerspective: 800 }, { rotationY: 0, transformPerspective: 800, duration: 0.15, ease: "power2.out" }, 18.574);
+      tl.fromTo($("s17-c7glow"), { opacity: 0 }, { opacity: 0.55, duration: 0.3, ease: "power1.out" }, 18.6);
+
+      window.__timelines["s17"] = tl;
+    })();
+  </script>
+</template>

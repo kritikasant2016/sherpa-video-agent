@@ -1,0 +1,173 @@
+<template>
+  <!-- Scene 10 · Fast recap of the other seven: 1, 2, 4, 5, 6, 7, 10 (local 0–32.154 s; clip holds to 32.554 under the next match cut).
+       Tile beats come from the pauses in vo lines s10_l02..l08 (silencedetect), re-anchored from the storyboard prose times. -->
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #s10-stage { position: absolute; inset: 0; background: var(--charcoal); }
+    #s10-stage .shot { position: absolute; inset: 0; opacity: 0; }
+
+    /* grid template: ten 300x220 tiles, 32px gutters, 8px radius, centred at y 140-612 */
+    #s10-grid { position: absolute; left: 146px; top: 140px; width: 1628px; height: 472px; transform-origin: 50% 50%; z-index: 2; }
+    #s10-grid .cell { position: absolute; width: 300px; height: 220px; }
+    #s10-grid .tile { position: absolute; inset: 0; border-radius: 8px; background-color: #2B2624; }
+    #s10-grid .ring { position: absolute; inset: 0; border-radius: 8px; border: 3px solid var(--accent); opacity: 0; }
+    #s10-grid .num { position: absolute; left: 18px; top: 14px; font-family: var(--display); font-size: 64px; line-height: 1; color: var(--stone); }
+    #s10-grid .tick { position: absolute; right: 14px; top: 14px; width: 40px; height: 40px; stroke-width: 12; opacity: 0; }
+    #s10-grid .ic { position: absolute; left: 102px; top: 62px; width: 96px; height: 96px; color: var(--stone); opacity: .45; }
+
+    /* phrase band: 1600x170 at y 690-860, warm-grey 2px outline */
+    #s10-band { position: absolute; left: 160px; top: 690px; width: 1600px; height: 170px; border: 2px solid var(--stone);
+      border-radius: 10px; background: var(--charcoal); z-index: 2; }
+    .s10-phrase { position: absolute; left: 160px; top: 690px; width: 1600px; height: 170px; padding: 0 70px; z-index: 3;
+      display: flex; align-items: center; justify-content: center; text-align: center; opacity: 0;
+      font-family: var(--display); font-size: 64px; line-height: 1; color: var(--paper); text-transform: uppercase; }
+    .s10-phrase.two { font-size: 56px; line-height: 1.08; text-wrap: balance; }
+  </style>
+
+  <div id="root" data-composition-id="s10" data-width="1920" data-height="1080">
+    <div id="s10-stage">
+
+      <!-- shot grounds (hard cuts; the grid and band persist above them) -->
+      <div id="s10-shot1" class="shot sk-charcoal sk-grain"></div>
+      <div id="s10-shot2" class="shot sk-charcoal sk-grain"></div>
+      <div id="s10-shot3" class="shot sk-charcoal sk-grain"></div>
+      <div id="s10-shot4" class="shot sk-charcoal sk-grain"></div>
+      <div id="s10-shot5" class="shot sk-charcoal sk-grain"></div>
+      <div id="s10-shot6" class="shot sk-charcoal sk-grain"></div>
+      <div id="s10-shot7" class="shot sk-charcoal sk-grain"></div>
+      <div id="s10-shot8" class="shot sk-charcoal sk-grain"></div>
+
+      <div id="s10-grid">
+        <div id="s10-c1" class="cell" style="left:0px;top:0px"><div id="s10-k1" class="tile"><div id="s10-r1" class="ring"></div><div id="s10-n1" class="num">1</div>
+          <svg id="s10-tk1" class="sk-icon accent tick" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#check"/></svg>
+          <svg id="s10-i1" class="sk-icon ic" viewBox="0 0 100 100"><rect id="s10-i1box" x="30" y="44" width="40" height="40" rx="3"/><path d="M22 34 A30 30 0 0 1 74 22"/><path d="M66 12 L76 22 L64 30"/></svg></div></div>
+        <div id="s10-c2" class="cell" style="left:332px;top:0px"><div id="s10-k2" class="tile"><div id="s10-r2" class="ring"></div><div id="s10-n2" class="num">2</div>
+          <svg id="s10-tk2" class="sk-icon accent tick" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#check"/></svg>
+          <svg id="s10-i2" class="sk-icon ic" viewBox="0 0 100 100"><path d="M10 18 H62 V54 H34 L20 66 V54 H10 Z"/><path d="M30 30 Q36 24 42 30 Q44 36 36 40 V44"/><path d="M36 49 V50"/><path id="s10-i2rep" d="M70 46 H90 V74 H82 V84 L72 74 H70" stroke-dasharray="6 7"/></svg></div></div>
+        <div id="s10-c3" class="cell" style="left:664px;top:0px"><div id="s10-k3" class="tile"><div id="s10-r3" class="ring"></div><div id="s10-n3" class="num">3</div>
+          <svg id="s10-tk3" class="sk-icon accent tick" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#check"/></svg>
+          <svg id="s10-i3" class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#torn-page"/></svg></div></div>
+        <div id="s10-c4" class="cell" style="left:996px;top:0px"><div id="s10-k4" class="tile"><div id="s10-r4" class="ring"></div><div id="s10-n4" class="num">4</div>
+          <svg id="s10-tk4" class="sk-icon accent tick" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#check"/></svg>
+          <svg id="s10-i4" class="sk-icon ic" viewBox="0 0 100 100"><path id="s10-i4line" d="M6 54 H30 L38 34 L50 74 L60 22 L68 54 H94"/></svg></div></div>
+        <div id="s10-c5" class="cell" style="left:1328px;top:0px"><div id="s10-k5" class="tile"><div id="s10-r5" class="ring"></div><div id="s10-n5" class="num">5</div>
+          <svg id="s10-tk5" class="sk-icon accent tick" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#check"/></svg>
+          <svg id="s10-i5" class="sk-icon ic" viewBox="0 0 100 100"><path d="M14 70 A36 36 0 0 1 86 70"/><path d="M22 70 H14 M78 70 H86 M50 34 V26"/><path id="s10-i5ndl" d="M50 70 L50 40"/><circle cx="50" cy="70" r="5"/></svg></div></div>
+        <div id="s10-c6" class="cell" style="left:0px;top:252px"><div id="s10-k6" class="tile"><div id="s10-r6" class="ring"></div><div id="s10-n6" class="num">6</div>
+          <svg id="s10-tk6" class="sk-icon accent tick" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#check"/></svg>
+          <svg id="s10-i6" class="sk-icon ic" viewBox="0 0 100 100"><path d="M10 12 H90"/><path id="s10-i6L" d="M14 12 Q22 50 14 88 H46 Q40 50 46 12"/><path d="M86 12 Q80 50 86 88 H70 Q76 50 70 12" stroke-dasharray="5 6"/></svg></div></div>
+        <div id="s10-c7" class="cell" style="left:332px;top:252px"><div id="s10-k7" class="tile"><div id="s10-r7" class="ring"></div><div id="s10-n7" class="num">7</div>
+          <svg id="s10-tk7" class="sk-icon accent tick" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#check"/></svg>
+          <svg id="s10-i7" class="sk-icon ic" viewBox="0 0 100 100"><rect x="6" y="38" width="32" height="32" rx="3"/><path id="s10-i7tick" d="M12 54 L20 62 L32 46" pathLength="1" stroke-dasharray="1"/><path d="M48 46 H92 V88 H48 Z"/><path id="s10-i7lid" d="M48 46 H96"/></svg></div></div>
+        <div id="s10-c8" class="cell" style="left:664px;top:252px"><div id="s10-k8" class="tile"><div id="s10-r8" class="ring"></div><div id="s10-n8" class="num">8</div>
+          <svg id="s10-tk8" class="sk-icon accent tick" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#check"/></svg>
+          <svg id="s10-i8" class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#fork"/></svg></div></div>
+        <div id="s10-c9" class="cell" style="left:996px;top:252px"><div id="s10-k9" class="tile"><div id="s10-r9" class="ring"></div><div id="s10-n9" class="num">9</div>
+          <svg id="s10-tk9" class="sk-icon accent tick" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#check"/></svg>
+          <svg id="s10-i9" class="sk-icon ic" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#hand-stop"/></svg></div></div>
+        <div id="s10-c10" class="cell" style="left:1328px;top:252px"><div id="s10-k10" class="tile"><div id="s10-r10" class="ring"></div><div id="s10-n10" class="num">10</div>
+          <svg id="s10-tk10" class="sk-icon accent tick" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#check"/></svg>
+          <svg id="s10-i10" class="sk-icon ic" viewBox="0 0 100 100"><g id="s10-i10card"><rect id="s10-i10glow" x="24" y="10" width="52" height="80" rx="6" stroke-width="16" opacity="0"/><rect x="24" y="10" width="52" height="80" rx="6"/><path d="M34 22 L66 78 M66 22 L34 78" stroke-dasharray="4 6"/><rect x="34" y="20" width="32" height="60" rx="3"/></g></svg></div></div>
+      </div>
+
+      <div id="s10-band"></div>
+      <div id="s10-p1" class="s10-phrase"><span>1 · <span class="sk-accent">The sudden twist</span> · a new fact flips everything</span></div>
+      <div id="s10-p2" class="s10-phrase"><span>2 · <span class="sk-accent">The unanswered question</span> · ends before the answer</span></div>
+      <div id="s10-p4" class="s10-phrase"><span>4 · <span class="sk-accent">Life or death</span> · someone in real danger</span></div>
+      <div id="s10-p5" class="s10-phrase"><span>5 · <span class="sk-accent">The emotional ending</span> · a feeling at its peak</span></div>
+      <div id="s10-p6" class="s10-phrase"><span>6 · <span class="sk-accent">The teased reveal</span> · hinted, then held back</span></div>
+      <div id="s10-p7" class="s10-phrase two"><span>7 · <span class="sk-accent">One problem solved, a new one opens</span> · in the same breath</span></div>
+      <div id="s10-p10" class="s10-phrase two"><span>10 · <span class="sk-accent">The hidden card</span> · the lead everyone looks down on holds real power</span></div>
+
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const $ = (id) => document.getElementById(id);
+      const tl = gsap.timeline({ paused: true });
+      const css = getComputedStyle(document.documentElement);
+      const pick = (v, d) => ((css.getPropertyValue(v) || "").trim() || d);
+      const ACCENT = pick("--accent", "#E8472B"), PAPER = pick("--paper", "#F2EBDD"), INK = pick("--charcoal", "#1E1B1A"), STONE = pick("--stone", "#8C8279");
+      const TILE = "#2B2624";
+      const SCENE_END = 32.154;
+      const END = 32.554; // clip end (scene 11 match-cuts in over the last 0.4 s)
+
+      // push-left: the grid slides in already full
+      SK.transitionIn(tl, $("s10-stage"), "push-left", 0.4);
+
+      // shots (hard cuts); the last shot holds to the clip end under the match cut
+      const SHOTS = [0, 2.248, 6.748, 11.098, 14.828, 18.388, 22.888, 27.198, END];
+      for (let k = 0; k < 8; k++) SK.shotWindow(tl, $("s10-shot" + (k + 1)), SHOTS[k], SHOTS[k + 1]);
+      // every cut nudges the grid 1.0 <-> 1.01 so the cut reads
+      for (let k = 0; k < 8; k++) tl.set($("s10-grid"), { scale: k % 2 ? 1.01 : 1.0 }, SHOTS[k]);
+
+      // ---- shot 1: 3, 8, 9 already covered (done state); ticks pop on "The other seven"
+      [3, 8, 9].forEach((i, j) => {
+        tl.set($("s10-r" + i), { opacity: 1 }, 0);
+        tl.set($("s10-n" + i), { color: ACCENT }, 0);
+        tl.set($("s10-i" + i), { color: PAPER, opacity: 1 }, 0);
+        SK.pop(tl, $("s10-tk" + i), 0.25 + j * 0.05, 0.22);
+      });
+
+      // ---- each of the seven: flip + lit on its vo onset, icon beat on its keyword, settle to done before the cut
+      const ITEMS = [
+        { i: 1, lit: 2.372, done: 6.748 },
+        { i: 2, lit: 6.870, done: 11.098 },
+        { i: 4, lit: 11.224, done: 14.828 },
+        { i: 5, lit: 14.954, done: 18.388 },
+        { i: 6, lit: 18.516, done: 22.888 },
+        { i: 7, lit: 23.014, done: 27.198 },
+        { i: 10, lit: 27.770, done: 31.800 },
+      ];
+      ITEMS.forEach(({ i, lit, done }) => {
+        const c = $("s10-c" + i), k = $("s10-k" + i), n = $("s10-n" + i), ic = $("s10-i" + i);
+        tl.fromTo(c, { rotationY: -90, transformPerspective: 900 }, { rotationY: 0, duration: 0.25, ease: "power3.out", immediateRender: false }, lit);
+        tl.fromTo(k, { backgroundColor: TILE, scale: 1 }, { backgroundColor: ACCENT, scale: 1.06, duration: 0.2, ease: "power3.out", immediateRender: false }, lit);
+        tl.fromTo(n, { color: STONE }, { color: INK, duration: 0.15, ease: "power2.out", immediateRender: false }, lit);
+        tl.fromTo(ic, { color: STONE, opacity: 0.45 }, { color: PAPER, opacity: 1, duration: 0.15, ease: "power2.out", immediateRender: false }, lit);
+        // settle to done: accent outline + tick, fill back to tile, numeral accent
+        const s = done - 0.35;
+        tl.fromTo(k, { backgroundColor: ACCENT, scale: 1.06 }, { backgroundColor: TILE, scale: 1, duration: 0.25, ease: "power2.inOut", immediateRender: false }, s);
+        tl.fromTo(n, { color: INK }, { color: ACCENT, duration: 0.25, ease: "power2.inOut", immediateRender: false }, s);
+        tl.fromTo($("s10-r" + i), { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power1.out", immediateRender: false }, s);
+        SK.pop(tl, $("s10-tk" + i), s + 0.05, 0.2);
+      });
+
+      // icon beats (keyword times from the vo pauses)
+      tl.fromTo($("s10-i1box"), { rotation: 0, svgOrigin: "50 64" }, { rotation: 180, svgOrigin: "50 64", duration: 0.45, ease: "power2.inOut" }, 5.55);          // "upside down"
+      tl.fromTo($("s10-i2rep"), { opacity: 1 }, { opacity: 0.1, duration: 0.12, ease: "none", yoyo: true, repeat: 3 }, 9.67);                                      // "before the answer"
+      tl.fromTo($("s10-i4line"), { scaleY: 1, svgOrigin: "50 54" }, { scaleY: 1.6, svgOrigin: "50 54", duration: 0.16, ease: "power2.out", yoyo: true, repeat: 1 }, 13.76); // "real danger"
+      tl.fromTo($("s10-i5ndl"), { rotation: -70, svgOrigin: "50 70" }, { rotation: 0, svgOrigin: "50 70", duration: 0.5, ease: "back.out(1.6)" }, 17.09);         // "at its peak"
+      tl.fromTo($("s10-i6L"), { scaleX: 1, svgOrigin: "14 50" }, { scaleX: 0.86, svgOrigin: "14 50", duration: 0.2, ease: "power2.out" }, 20.72);                // "hinted"
+      tl.fromTo($("s10-i6L"), { scaleX: 0.86, svgOrigin: "14 50" }, { scaleX: 1, svgOrigin: "14 50", duration: 0.25, ease: "power2.inOut", immediateRender: false }, 21.82); // "held back"
+      tl.fromTo($("s10-i7tick"), { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.3, ease: "power2.out" }, 23.96);                                   // "solved"
+      tl.fromTo($("s10-i7lid"), { rotation: 0, svgOrigin: "48 46" }, { rotation: -38, svgOrigin: "48 46", duration: 1.0, ease: "power2.out" }, 24.39);            // "a new one opens"
+      tl.fromTo($("s10-i10card"), { rotation: 0, svgOrigin: "24 90" }, { rotation: -5, svgOrigin: "24 90", duration: 0.3, ease: "power2.out" }, 29.97);          // "decides to use"
+      tl.fromTo($("s10-i10glow"), { opacity: 0 }, { opacity: 0.35, duration: 0.3, ease: "power2.out" }, 29.97);
+
+      // ---- phrases: slide up 20px + fade in at in_s; 0.15 s fade before out_s (the last one is carried into the match cut)
+      const PH = [
+        ["s10-p1", 2.368, 6.748], ["s10-p2", 6.868, 11.098], ["s10-p4", 11.228, 14.828], ["s10-p5", 14.958, 18.388],
+        ["s10-p6", 18.518, 22.888], ["s10-p7", 23.018, 27.198], ["s10-p10", 27.318, null],
+      ];
+      PH.forEach(([id, a, b]) => {
+        tl.fromTo($(id), { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.15, ease: "power2.out" }, a);
+        if (b !== null) SK.fadeOut(tl, $(id), b - 0.15 - 1 / 30, 0.15);
+      });
+
+      // ---- end: all ten outlines pulse once together at the line's end, then the icons begin to lift toward the wheel
+      const all = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+      tl.fromTo(all.map((i) => $("s10-r" + i)), { scale: 1 }, { scale: 1.05, duration: 0.15, ease: "power2.out", yoyo: true, repeat: 1 }, 31.80);
+      all.forEach((i) => {
+        const c = (i - 1) % 5, r = Math.floor((i - 1) / 5);
+        const tx = 146 + c * 332 + 150, ty = 140 + r * 252 + 110;
+        const th = ((i % 10) * 36) * Math.PI / 180;
+        const wx = 960 + 320 * Math.sin(th), wy = 470 - 320 * Math.cos(th);
+        tl.fromTo($("s10-i" + i), { x: 0, y: 0 }, { x: 0.4 * (wx - tx), y: 0.4 * (wy - ty), duration: END - (SCENE_END - 0.25), ease: "power2.in" }, SCENE_END - 0.25);
+      });
+
+      window.__timelines["s10"] = tl;
+    })();
+  </script>
+</template>

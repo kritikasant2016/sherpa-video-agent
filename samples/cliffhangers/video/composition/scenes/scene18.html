@@ -1,0 +1,446 @@
+<template>
+  <!-- Scene 18 · Mistakes to avoid, in the article's order (local 0–31.222 s; clip holds the last shot to 31.622 under
+       scene 19's wipe, which wipes the queue frame off with its label). Bedroom, heartbeats and wheel adapted from v2 scene 11.
+       Beats from silencedetect on vo lines s18_l02..l06: "goes to sleep" 5.5-6.2, "Move" 6.72, "the cut" 6.95, "dream" 9.9,
+       "Do it often" 10.64, "stop trusting" 12.5, "from nowhere" 14.9, "grow out of the scene" 16.7-17.8, "instead" 17.85,
+       "every week" 19.85, "Rotate types" 20.95-21.8, "A quiet ending" 22.25, "still open" 24.65, "too long" 26.9,
+       "something else meanwhile" 29.6-30.5. -->
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #s18-stage { position: absolute; inset: 0; background: var(--charcoal); }
+    #s18-stage .shot { position: absolute; inset: 0; opacity: 0; }
+
+    /* mistake card: paper, name inside, accent cross on its top-right corner */
+    #s18-stage .mcard { position: absolute; height: 160px; border-radius: 12px; background: var(--paper); z-index: 4;
+      display: flex; align-items: center; justify-content: center; box-shadow: 0 18px 40px rgba(0,0,0,.35); }
+    #s18-stage .mcard .mname { font-family: var(--display); font-size: 72px; line-height: 1; color: var(--charcoal); white-space: nowrap; }
+    #s18-stage .mcard .mx { position: absolute; right: -26px; top: -26px; width: 60px; height: 60px; stroke-width: 12; }
+    /* mistake label on a paper tab, top-left */
+    #s18-stage .tab { position: absolute; left: 96px; top: 120px; padding: 10px 22px 6px; border-radius: 8px; background: var(--paper);
+      font-family: var(--display); font-size: 44px; line-height: 1; color: var(--charcoal); white-space: nowrap; z-index: 4; }
+
+    /* shot 1 */
+    #s18-tri { position: absolute; left: 850px; top: 140px; width: 220px; height: 220px; stroke-width: 7; }
+    #s18-head-wrap { position: absolute; left: 0; right: 0; top: 440px; height: 0; display: flex; justify-content: center; align-items: center; }
+
+    /* shot 2: bedroom at night */
+    #s18-room { position: absolute; inset: 0; z-index: 2; }
+    #s18-room-svg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    .s18-fig { position: absolute; top: 440px; width: 140px; height: 280px; }
+    .s18-fig svg { position: absolute; left: 0; top: 0; width: 140px; height: 280px; overflow: visible; }
+    .s18-arm { position: absolute; top: 96px; width: 72px; height: 18px; border-radius: 9px; }
+    #s18-armA { left: 104px; background: var(--stone); transform-origin: 0% 50%; }
+    #s18-armB { left: -36px; background: var(--slate); transform-origin: 100% 50%; }
+    #s18-blanket { position: absolute; left: 830px; top: 560px; width: 490px; height: 90px; border-radius: 18px 18px 6px 6px;
+      background: var(--slate); transform-origin: 100% 50%; }
+    #s18-dim { position: absolute; inset: 0; background: var(--charcoal); opacity: 0; }
+    #s18-bigx { position: absolute; left: 660px; top: 270px; width: 640px; height: 640px; opacity: 0; stroke-width: 7; }
+    #s18-strip { position: absolute; left: 360px; top: 100px; width: 1200px; height: 40px; z-index: 3; overflow: visible; }
+    #s18-cutm { position: absolute; left: 1534px; top: 84px; width: 12px; height: 72px; border-radius: 4px; background: var(--accent); z-index: 3; }
+    #s18-tab2 { top: 200px; font-size: 56px; }
+
+    /* shot 3: the dream cloud */
+    #s18-sleeper3 { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    #s18-cloud { position: absolute; left: 960px; top: 360px; width: 420px; height: 260px; overflow: visible; z-index: 2; }
+    #s18-dots { position: absolute; left: 1170px; top: 490px; width: 0; height: 0; z-index: 2; }
+    #s18-dots .dot { position: absolute; left: -12px; top: -12px; width: 24px; height: 24px; border-radius: 50%; background: var(--paper); opacity: 0; }
+    #s18-dream-wrap { position: absolute; left: 960px; top: 470px; width: 420px; height: 0; display: flex; justify-content: center; align-items: center; z-index: 3; }
+    #s18-dream { font-family: var(--display); font-size: 56px; line-height: 1; color: var(--slate); }
+
+    /* shot 4: listeners */
+    .s18-lis { position: absolute; top: 420px; width: 180px; height: 180px; overflow: visible; z-index: 2; }
+    .s18-tc { position: absolute; top: 250px; width: 170px; height: 110px; overflow: visible; z-index: 2; opacity: 0; }
+
+    /* shots 5-6: the confession scene */
+    #s18-conf { position: absolute; inset: 0; z-index: 1; }
+    #s18-conf-svg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    #s18-car { position: absolute; left: 1290px; top: 590px; width: 300px; height: 130px; overflow: visible; z-index: 3; }
+    #s18-carx { position: absolute; left: 1340px; top: 555px; width: 200px; height: 200px; opacity: 0; stroke-width: 10; z-index: 4; }
+    #s18-vine { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; z-index: 2; }
+    #s18-qb { position: absolute; left: 1330px; top: 220px; width: 150px; height: 140px; overflow: visible; z-index: 3; }
+
+    /* shot 7: heartbeat row */
+    .s18-beat { position: absolute; top: 410px; width: 140px; height: 140px; color: var(--accent); z-index: 2; }
+
+    /* shot 8: the wheel, radius 300 centred at (960, 470), 96px icons */
+    #s18-wheel { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 960px 470px; z-index: 2; }
+    #s18-ring { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    #s18-wheel .slot { position: absolute; width: 96px; height: 96px; }
+    #s18-wheel .slot svg { width: 96px; height: 96px; display: block; color: var(--paper); }
+    #s18-quiet { position: absolute; left: 850px; top: 410px; width: 220px; height: 120px; overflow: visible; z-index: 3; }
+
+    /* shots 9-10: the queue */
+    #s18-q9 { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; z-index: 2; }
+    #s18-stage .ep { position: absolute; top: 530px; width: 60px; height: 60px; border-radius: 10px; background: var(--slate); }
+    #s18-stage .ep::after { content: ""; position: absolute; left: 23px; top: 19px; border-left: 18px solid var(--paper); border-top: 11px solid transparent; border-bottom: 11px solid transparent; }
+    .s18-ans { position: absolute; top: 485px; width: 200px; height: 150px; overflow: visible; z-index: 3; }
+    #s18-lis10 { position: absolute; left: 120px; top: 480px; width: 160px; height: 160px; overflow: visible; z-index: 2; }
+    #s18-gift { position: absolute; left: 1180px; top: 420px; width: 80px; height: 80px; overflow: visible; z-index: 4; }
+  </style>
+
+  <div id="root" data-composition-id="s18" data-width="1920" data-height="1080">
+    <div id="s18-stage">
+      <svg width="0" height="0" style="position:absolute">
+        <defs>
+          <!-- headphone listener: paper figure, accent headphones -->
+          <g id="s18-lisbody"><circle cx="50" cy="40" r="17"/><path d="M16 100 Q16 66 50 63 Q84 66 84 100 Z"/></g>
+          <g id="s18-phones" fill="none" stroke="#E8472B" stroke-width="6" stroke-linecap="round"><path d="M28 44 V36 A22 22 0 0 1 72 36 V44"/><rect x="22" y="38" width="10" height="16" rx="4" fill="#E8472B"/><rect x="68" y="38" width="10" height="16" rx="4" fill="#E8472B"/></g>
+          <!-- small thought cloud -->
+          <path id="s18-tcloud" d="M30 80 Q8 80 10 60 Q10 40 34 42 Q38 18 66 22 Q84 6 108 22 Q136 14 146 40 Q168 44 162 66 Q160 86 136 82 Q120 98 96 88 Q74 100 56 88 Q40 94 30 80 Z"/>
+          <!-- answer bubble: accent with a paper tick -->
+          <g id="s18-ansg"><path d="M20 0 H180 Q200 0 200 20 V100 Q200 120 180 120 H70 L36 150 L44 120 H20 Q0 120 0 100 V20 Q0 0 20 0 Z" fill="#E8472B"/>
+            <path d="M62 62 L90 88 L140 34" fill="none" stroke="#F2EBDD" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></g>
+        </defs>
+      </svg>
+
+      <!-- SHOT 1 · 0.000–4.548 · watch out -->
+      <div id="s18-shot1" class="shot sk-charcoal sk-grain">
+        <svg id="s18-tri" class="sk-icon accent" viewBox="0 0 100 100">
+          <path id="s18-tri1" d="M50 12 L92 86 H8 Z" pathLength="1" stroke-dasharray="1"/>
+          <path id="s18-tri2" d="M50 40 V62" pathLength="1" stroke-dasharray="1"/>
+          <path id="s18-tri3" d="M50 74 V75" pathLength="1" stroke-dasharray="1"/>
+        </svg>
+        <div id="s18-head-wrap"><div id="s18-head" class="sk-h1">Mistakes to avoid</div></div>
+        <div id="s18-m1" class="mcard" style="left:510px;top:560px;width:900px">
+          <div class="mname">Closing the night</div>
+          <svg id="s18-m1x" class="sk-icon accent mx" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#cross"/></svg>
+        </div>
+      </div>
+
+      <!-- SHOT 2 · 4.548–7.848 · the bedroom: settle, sleep, cross, move the cut -->
+      <div id="s18-shot2" class="shot sk-charcoal sk-grain">
+        <div id="s18-room">
+          <svg id="s18-room-svg" viewBox="0 0 1920 1080">
+            <rect x="0" y="0" width="1920" height="1080" fill="#1E1B1A"/>
+            <rect x="0" y="720" width="1920" height="360" fill="#8C8279" opacity=".22"/>
+            <!-- window with moon, upper left -->
+            <rect x="150" y="330" width="270" height="250" rx="8" fill="#4F6D8A"/>
+            <circle cx="350" cy="405" r="44" fill="#F2EBDD"/><circle cx="371" cy="391" r="39" fill="#4F6D8A"/>
+            <circle cx="210" cy="520" r="4" fill="#F2EBDD"/><circle cx="195" cy="390" r="3" fill="#F2EBDD"/>
+            <path d="M285 330 V580 M150 455 H420" stroke="#1E1B1A" stroke-width="10"/>
+            <rect x="140" y="320" width="290" height="270" rx="10" fill="none" stroke="#8C8279" stroke-width="10"/>
+            <!-- lamp glow, bedside table, lamp -->
+            <circle id="s18-glow" cx="530" cy="545" r="170" fill="#F2EBDD" opacity=".14"/>
+            <rect x="470" y="630" width="120" height="90" rx="6" fill="#8C8279" opacity=".7"/>
+            <rect x="525" y="565" width="10" height="65" fill="#8C8279"/>
+            <path id="s18-shade" d="M500 510 H560 L578 568 H482 Z" fill="#F2EBDD"/>
+            <!-- bed -->
+            <rect x="612" y="500" width="36" height="220" rx="8" fill="#8C8279" opacity=".75"/>
+            <rect x="1300" y="600" width="30" height="120" rx="8" fill="#8C8279" opacity=".75"/>
+            <rect x="630" y="640" width="690" height="60" rx="10" fill="#F2EBDD"/>
+            <rect x="630" y="700" width="690" height="18" fill="#8C8279" opacity=".75"/>
+            <rect x="680" y="600" width="140" height="44" rx="20" fill="#F2EBDD" stroke="#8C8279" stroke-width="4"/>
+          </svg>
+          <div id="s18-figB" class="s18-fig" style="left:1720px"><div id="s18-armB" class="s18-arm"></div>
+            <svg viewBox="0 0 100 200" style="color:#4F6D8A"><use href="assets/kit/icons.svg#fig-person"/></svg></div>
+          <div id="s18-figA" class="s18-fig" style="left:1500px"><div id="s18-armA" class="s18-arm"></div>
+            <svg viewBox="0 0 100 200" style="color:#8C8279"><use href="assets/kit/icons.svg#fig-person"/></svg></div>
+          <div id="s18-blanket"></div>
+          <div id="s18-dim"></div>
+          <svg id="s18-bigx" class="sk-icon accent" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#cross"/></svg>
+        </div>
+        <!-- timeline strip with the cut marker at its right end -->
+        <svg id="s18-strip" viewBox="0 0 1200 40">
+          <rect x="0" y="0" width="1200" height="40" rx="8" fill="#4F6D8A"/>
+          <g stroke="#F2EBDD" stroke-opacity=".5" stroke-width="4"><path d="M150 8 V32 M300 8 V32 M450 8 V32 M600 8 V32 M750 8 V32 M900 8 V32 M1050 8 V32"/></g>
+        </svg>
+        <div id="s18-cutm"></div>
+        <div id="s18-tab2" class="tab">Closing the night</div>
+      </div>
+
+      <!-- SHOT 3 · 7.848–10.828 · it was only a dream -->
+      <div id="s18-shot3" class="shot sk-charcoal sk-grain">
+        <svg id="s18-sleeper3" viewBox="0 0 1920 1080">
+          <rect x="0" y="780" width="1920" height="300" fill="#8C8279" opacity=".22"/>
+          <rect x="240" y="740" width="620" height="56" rx="12" fill="#F2EBDD"/>
+          <rect x="250" y="790" width="600" height="18" fill="#8C8279" opacity=".75"/>
+          <rect x="270" y="700" width="130" height="44" rx="20" fill="#F2EBDD" stroke="#8C8279" stroke-width="4"/>
+          <circle cx="340" cy="688" r="34" fill="#8C8279"/>
+          <path d="M380 744 Q400 690 470 690 H820 Q850 690 850 744 Z" fill="#4F6D8A"/>
+          <circle cx="560" cy="610" r="12" fill="#F2EBDD" opacity=".7"/><circle cx="690" cy="560" r="18" fill="#F2EBDD" opacity=".8"/>
+          <circle cx="840" cy="520" r="26" fill="#F2EBDD" opacity=".9"/>
+        </svg>
+        <svg id="s18-cloud" viewBox="0 0 170 104"><use href="#s18-tcloud" fill="#F2EBDD"/></svg>
+        <div id="s18-dots">
+          <div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+          <div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+        </div>
+        <div id="s18-dream-wrap"><div id="s18-dream">dream</div></div>
+        <div id="s18-m2" class="mcard" style="left:360px;top:120px;width:1200px">
+          <div class="mname" style="font-size:64px"><span class="sk-accent">The cheat</span>: only a dream or a misunderstanding</div>
+          <svg id="s18-m2x" class="sk-icon accent mx" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#cross"/></svg>
+        </div>
+      </div>
+
+      <!-- SHOT 4 · 10.828–14.078 · do it often and listeners stop trusting -->
+      <div id="s18-shot4" class="shot sk-charcoal sk-grain">
+        <svg id="s18-tc0" class="s18-tc" style="left:245px" viewBox="0 0 170 104"><use href="#s18-tcloud" fill="#F2EBDD"/></svg>
+        <svg id="s18-tc1" class="s18-tc" style="left:560px" viewBox="0 0 170 104"><use href="#s18-tcloud" fill="#F2EBDD"/></svg>
+        <svg id="s18-tc2" class="s18-tc" style="left:875px" viewBox="0 0 170 104"><use href="#s18-tcloud" fill="#F2EBDD"/></svg>
+        <svg id="s18-tc3" class="s18-tc" style="left:1190px" viewBox="0 0 170 104"><use href="#s18-tcloud" fill="#F2EBDD"/></svg>
+        <svg id="s18-tc4" class="s18-tc" style="left:1505px" viewBox="0 0 170 104"><use href="#s18-tcloud" fill="#F2EBDD"/></svg>
+        <svg id="s18-l0" class="s18-lis" style="left:240px" viewBox="0 0 100 100"><use class="lb" href="#s18-lisbody" fill="#F2EBDD"/><g class="ph"><use href="#s18-phones"/></g></svg>
+        <svg id="s18-l1" class="s18-lis" style="left:555px" viewBox="0 0 100 100"><use class="lb" href="#s18-lisbody" fill="#F2EBDD"/><g class="ph"><use href="#s18-phones"/></g></svg>
+        <svg id="s18-l2" class="s18-lis" style="left:870px" viewBox="0 0 100 100"><use class="lb" href="#s18-lisbody" fill="#F2EBDD"/><g class="ph"><use href="#s18-phones"/></g></svg>
+        <svg id="s18-l3" class="s18-lis" style="left:1185px" viewBox="0 0 100 100"><use class="lb" href="#s18-lisbody" fill="#F2EBDD"/><g class="ph"><use href="#s18-phones"/></g></svg>
+        <svg id="s18-l4" class="s18-lis" style="left:1500px" viewBox="0 0 100 100"><use class="lb" href="#s18-lisbody" fill="#F2EBDD"/><g class="ph"><use href="#s18-phones"/></g></svg>
+        <div id="s18-tab4" class="tab">The cheat: only a dream or a misunderstanding</div>
+      </div>
+
+      <!-- SHOTS 5-6 ground · 14.078–18.748 · a quiet two-figure confession -->
+      <div id="s18-conf" class="shot sk-charcoal sk-grain">
+        <svg id="s18-conf-svg" viewBox="0 0 1920 1080">
+          <rect x="0" y="720" width="1920" height="360" fill="#8C8279" opacity=".22"/>
+          <!-- bench -->
+          <rect x="660" y="620" width="600" height="34" rx="10" fill="#8C8279"/>
+          <rect x="690" y="654" width="24" height="70" fill="#8C8279"/><rect x="1206" y="654" width="24" height="70" fill="#8C8279"/>
+          <!-- left figure, seated, facing right -->
+          <g fill="#4F6D8A"><circle cx="820" cy="450" r="42"/><path d="M766 620 L772 512 Q820 490 866 512 L872 620 Z"/>
+            <rect x="790" y="596" width="140" height="34" rx="14"/><rect x="900" y="596" width="32" height="128" rx="12"/></g>
+          <!-- right figure, seated, facing left -->
+          <g fill="#F2EBDD"><circle cx="1100" cy="450" r="42"/><path d="M1046 620 L1052 512 Q1100 490 1146 512 L1152 620 Z"/>
+            <rect x="990" y="596" width="140" height="34" rx="14"/><rect x="988" y="596" width="32" height="128" rx="12"/></g>
+        </svg>
+      </div>
+      <div id="s18-shot5" class="shot">
+        <svg id="s18-car" viewBox="0 0 300 130">
+          <path d="M20 90 V64 Q20 52 34 50 L80 46 L112 14 Q120 6 134 6 H210 Q226 6 236 18 L262 48 Q290 52 292 70 V90 Z" fill="#E8472B"/>
+          <path d="M124 20 H170 V46 H98 Z M182 20 H214 L240 46 H182 Z" fill="#F2EBDD" opacity=".85"/>
+          <circle cx="80" cy="96" r="26" fill="#1E1B1A" stroke="#8C8279" stroke-width="8"/><circle cx="230" cy="96" r="26" fill="#1E1B1A" stroke="#8C8279" stroke-width="8"/>
+        </svg>
+        <svg id="s18-carx" class="sk-icon accent" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#cross"/></svg>
+        <div id="s18-m3" class="mcard" style="left:510px;top:120px;width:900px">
+          <div class="mname">The shock from nowhere</div>
+          <svg id="s18-m3x" class="sk-icon accent mx" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#cross"/></svg>
+        </div>
+      </div>
+      <div id="s18-shot6" class="shot">
+        <svg id="s18-vine" viewBox="0 0 1920 1080" fill="none" stroke="#E8472B" stroke-width="7" stroke-linecap="round">
+          <path id="s18-v1" d="M960 420 Q980 330 1080 330 Q1180 330 1200 270 Q1230 200 1330 290" pathLength="1" stroke-dasharray="1"/>
+          <path id="s18-v2" d="M1080 330 Q1100 280 1060 250" pathLength="1" stroke-dasharray="1"/>
+          <path id="s18-v3" d="M1200 270 Q1250 300 1250 350" pathLength="1" stroke-dasharray="1"/>
+        </svg>
+        <svg id="s18-qb" viewBox="0 0 150 140">
+          <path d="M20 0 H130 Q150 0 150 20 V90 Q150 110 130 110 H50 L24 136 L30 110 H20 Q0 110 0 90 V20 Q0 0 20 0 Z" fill="#E8472B"/>
+          <path d="M58 40 Q58 22 76 22 Q94 22 94 38 Q94 50 76 56 V64" fill="none" stroke="#F2EBDD" stroke-width="10" stroke-linecap="round"/>
+          <circle cx="76" cy="84" r="6" fill="#F2EBDD"/>
+        </svg>
+        <div id="s18-tab6" class="tab">The shock from nowhere</div>
+      </div>
+
+      <!-- SHOT 7 · 18.748–21.108 · the same ending every week -->
+      <div id="s18-shot7" class="shot sk-charcoal sk-grain">
+        <svg id="s18-b0" class="sk-icon s18-beat" style="left:240px" viewBox="0 0 100 100"><path id="s18-hb0" d="M6 54 H30 L38 34 L50 74 L60 22 L68 54 H94" pathLength="1" stroke-dasharray="1"/></svg>
+        <svg id="s18-b1" class="sk-icon s18-beat" style="left:456.67px" viewBox="0 0 100 100"><path id="s18-hb1" d="M6 54 H30 L38 34 L50 74 L60 22 L68 54 H94" pathLength="1" stroke-dasharray="1"/></svg>
+        <svg id="s18-b2" class="sk-icon s18-beat" style="left:673.33px" viewBox="0 0 100 100"><path id="s18-hb2" d="M6 54 H30 L38 34 L50 74 L60 22 L68 54 H94" pathLength="1" stroke-dasharray="1"/></svg>
+        <svg id="s18-b3" class="sk-icon s18-beat" style="left:890px" viewBox="0 0 100 100"><path id="s18-hb3" d="M6 54 H30 L38 34 L50 74 L60 22 L68 54 H94" pathLength="1" stroke-dasharray="1"/></svg>
+        <svg id="s18-b4" class="sk-icon s18-beat" style="left:1106.67px" viewBox="0 0 100 100"><path id="s18-hb4" d="M6 54 H30 L38 34 L50 74 L60 22 L68 54 H94" pathLength="1" stroke-dasharray="1"/></svg>
+        <svg id="s18-b5" class="sk-icon s18-beat" style="left:1323.33px" viewBox="0 0 100 100"><path id="s18-hb5" d="M6 54 H30 L38 34 L50 74 L60 22 L68 54 H94" pathLength="1" stroke-dasharray="1"/></svg>
+        <svg id="s18-b6" class="sk-icon s18-beat" style="left:1540px" viewBox="0 0 100 100"><path id="s18-hb6" d="M6 54 H30 L38 34 L50 74 L60 22 L68 54 H94" pathLength="1" stroke-dasharray="1"/></svg>
+        <div id="s18-m4" class="mcard" style="left:510px;top:120px;width:900px">
+          <div class="mname">The same ending every week</div>
+          <svg id="s18-m4x" class="sk-icon accent mx" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#cross"/></svg>
+        </div>
+      </div>
+
+      <!-- SHOT 8 · 21.108–25.638 · rotate types: the wheel of all ten -->
+      <div id="s18-shot8" class="shot sk-charcoal sk-grain">
+        <div id="s18-wheel">
+          <svg id="s18-ring" viewBox="0 0 1920 1080"><circle cx="960" cy="470" r="300" fill="none" stroke="#8C8279" stroke-opacity=".35" stroke-width="3"/></svg>
+          <!-- item i sits at (i mod 10) x 36 degrees clockwise from the top -->
+          <div id="s18-slot10" class="slot" style="left:912px;top:122px"><svg id="s18-ic10" class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#card-down"/></svg></div>
+          <div id="s18-slot1" class="slot" style="left:1088.3px;top:179.3px"><svg id="s18-ic1" class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#flip-box"/></svg></div>
+          <div id="s18-slot2" class="slot" style="left:1197.3px;top:329.3px"><svg id="s18-ic2" class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#question-bubble"/></svg></div>
+          <div id="s18-slot3" class="slot" style="left:1197.3px;top:514.7px"><svg id="s18-ic3" class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#torn-page"/></svg></div>
+          <div id="s18-slot4" class="slot" style="left:1088.3px;top:664.7px"><svg id="s18-ic4" class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#heartbeat"/></svg></div>
+          <div id="s18-slot5" class="slot" style="left:912px;top:722px"><svg id="s18-ic5" class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#meter"/></svg></div>
+          <div id="s18-slot6" class="slot" style="left:735.7px;top:664.7px"><svg id="s18-ic6" class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#curtain"/></svg></div>
+          <div id="s18-slot7" class="slot" style="left:626.7px;top:514.7px"><svg id="s18-ic7" class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#tick-open-box"/></svg></div>
+          <div id="s18-slot8" class="slot" style="left:626.7px;top:329.3px"><svg id="s18-ic8" class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#fork"/></svg></div>
+          <div id="s18-slot9" class="slot" style="left:735.7px;top:179.3px"><svg id="s18-ic9" class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#hand-stop"/></svg></div>
+        </div>
+        <!-- hub: a quiet flat line ending in a small open "?" bubble -->
+        <svg id="s18-quiet" viewBox="0 0 220 120" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <path id="s18-qline" d="M4 60 H150" stroke="#F2EBDD" stroke-width="7" pathLength="1" stroke-dasharray="1"/>
+          <g id="s18-qbub" stroke="#E8472B" stroke-width="6">
+            <path d="M160 34 H212 V74 H186 L172 88 V74 H160 Z"/>
+            <path d="M178 46 Q186 38 194 46 Q196 54 186 57 V60"/><path d="M186 67 V68"/>
+          </g>
+        </svg>
+        <div id="s18-tab8" class="tab">The same ending every week</div>
+      </div>
+
+      <!-- SHOT 9 · 25.638–28.458 · the answer stuck at the back of a growing queue -->
+      <div id="s18-shot9" class="shot sk-charcoal sk-grain">
+        <div id="s18-q9">
+          <div class="ep" style="left:720px"></div><div class="ep" style="left:800px"></div><div class="ep" style="left:880px"></div>
+          <div class="ep" style="left:960px"></div><div class="ep" style="left:1040px"></div><div class="ep" style="left:1120px"></div>
+          <div class="ep" style="left:1200px"></div><div class="ep" style="left:1280px"></div><div class="ep" style="left:1360px"></div>
+          <div class="ep" style="left:1440px"></div>
+          <div id="s18-n1" class="ep" style="left:640px"></div><div id="s18-n2" class="ep" style="left:560px"></div>
+          <div id="s18-n3" class="ep" style="left:480px"></div><div id="s18-n4" class="ep" style="left:400px"></div>
+          <div id="s18-n5" class="ep" style="left:320px"></div><div id="s18-n6" class="ep" style="left:240px"></div>
+          <svg class="s18-ans" style="left:1560px" viewBox="0 0 200 150"><use href="#s18-ansg"/></svg>
+        </div>
+        <div id="s18-m5" class="mcard" style="left:510px;top:120px;width:900px">
+          <div class="mname">Holding the answer too long</div>
+          <svg id="s18-m5x" class="sk-icon accent mx" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#cross"/></svg>
+        </div>
+      </div>
+
+      <!-- SHOT 10 · 28.458–31.222 (held to 31.622 under the wipe) · answer soon, or give them something meanwhile -->
+      <div id="s18-shot10" class="shot sk-charcoal sk-grain">
+        <svg id="s18-lis10" viewBox="0 0 100 100"><use id="s18-lis10b" href="#s18-lisbody" fill="#8C8279"/><use href="#s18-phones"/></svg>
+        <div class="ep" style="left:320px"></div><div class="ep" style="left:400px"></div><div class="ep" style="left:480px"></div>
+        <div class="ep" style="left:560px"></div><div class="ep" style="left:640px"></div><div class="ep" style="left:720px"></div>
+        <div class="ep" style="left:800px"></div>
+        <div id="s18-back" style="position:absolute;left:0;top:0;width:0;height:0">
+          <div class="ep" style="left:880px"></div><div class="ep" style="left:960px"></div><div class="ep" style="left:1040px"></div>
+          <div class="ep" style="left:1120px"></div><div class="ep" style="left:1200px"></div>
+        </div>
+        <svg id="s18-ans10" class="s18-ans" style="left:1320px" viewBox="0 0 200 150"><use href="#s18-ansg"/></svg>
+        <svg id="s18-gift" viewBox="0 0 80 80">
+          <rect x="8" y="30" width="64" height="44" rx="4" fill="#E8472B"/><rect x="4" y="20" width="72" height="16" rx="4" fill="#E8472B"/>
+          <rect x="35" y="20" width="10" height="54" fill="#F2EBDD"/>
+          <path d="M40 20 Q26 2 18 12 Q14 20 40 20 Q66 20 62 12 Q54 2 40 20 Z" fill="none" stroke="#F2EBDD" stroke-width="5"/>
+        </svg>
+        <div id="s18-tab10" class="tab">Holding the answer too long</div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const $ = (id) => document.getElementById(id);
+      const tl = gsap.timeline({ paused: true });
+      const css = getComputedStyle(document.documentElement);
+      const pick = (v, d) => ((css.getPropertyValue(v) || "").trim() || d);
+      const ACCENT = pick("--accent", "#E8472B"), PAPER = pick("--paper", "#F2EBDD"), STONE = pick("--stone", "#8C8279");
+      const S = [0, 4.548, 7.848, 10.828, 14.078, 16.528, 18.748, 21.108, 25.638, 28.458];
+      const DUR = 31.222, END = DUR + 0.4; // last shot holds under scene 19's wipe, label still on
+      const OUT = (t) => t - 0.18 - 1 / 30;
+
+      SK.transitionIn(tl, $("s18-stage"), "push-left", 0.4);
+
+      SK.shotWindow(tl, $("s18-shot1"), S[0], S[1]);
+      SK.shotWindow(tl, $("s18-shot2"), S[1], S[2]);
+      SK.shotWindow(tl, $("s18-shot3"), S[2], S[3]);
+      SK.shotWindow(tl, $("s18-shot4"), S[3], S[4]);
+      SK.shotWindow(tl, $("s18-conf"), S[4], S[6]);   // shared ground for shots 5 and 6
+      SK.shotWindow(tl, $("s18-shot5"), S[4], S[5]);
+      SK.shotWindow(tl, $("s18-shot6"), S[5], S[6]);
+      SK.shotWindow(tl, $("s18-shot7"), S[6], S[7]);
+      SK.shotWindow(tl, $("s18-shot8"), S[7], S[8]);
+      SK.shotWindow(tl, $("s18-shot9"), S[8], S[9]);
+      SK.shotWindow(tl, $("s18-shot10"), S[9], END);
+
+      // mistake card: slides up 40px and fades in with its name; cross stamps 0.3 s later; card and name fade out together
+      const card = (id, inAt, outAt) => {
+        tl.fromTo($(id), { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.4, ease: "expo.out" }, inAt);
+        tl.fromTo($(id + "x"), { opacity: 0, scale: 1.6 }, { opacity: 1, scale: 1, duration: 0.15, ease: "power3.out" }, inAt + 0.3);
+        SK.fadeOut(tl, $(id), OUT(outAt), 0.18);
+      };
+      // label tab: blurs in at the shot start, fades before the cut (unless it is carried off)
+      const tab = (id, inAt, outAt) => { SK.blurIn(tl, $(id), inAt); if (outAt) SK.fadeOut(tl, $(id), OUT(outAt), 0.18); };
+
+      // ---- shot 1: triangle draws on, heading, first mistake card
+      SK.drawOn(tl, $("s18-tri1"), 0, 0.4);
+      SK.drawOn(tl, $("s18-tri2"), 0.25, 0.15);
+      SK.drawOn(tl, $("s18-tri3"), 0.38, 0.05);
+      SK.textWindow(tl, $("s18-head"), 0.248, S[1]);
+      card("s18-m1", 2.368, S[1]);
+
+      // ---- shot 2: hands release; one climbs into bed on "goes to sleep"; lamp off; cross on "Move"; the cut moves earlier
+      tab("s18-tab2", S[1], S[2]);
+      tl.fromTo($("s18-armA"), { rotation: 0 }, { rotation: 70, duration: 0.3, ease: "power2.inOut" }, 4.6);
+      tl.fromTo($("s18-armB"), { rotation: 0 }, { rotation: -70, duration: 0.3, ease: "power2.inOut" }, 4.6);
+      tl.fromTo($("s18-figA"), { x: 0, y: 0, rotation: 0 }, { x: -330, y: 0, rotation: 0, duration: 0.4, ease: "power2.inOut" }, 5.4);
+      tl.fromTo($("s18-figA"), { x: -330, y: 0, rotation: 0 }, { x: -670, y: 12, rotation: -90, duration: 0.5, ease: "power2.inOut", immediateRender: false }, 5.8);
+      tl.fromTo($("s18-blanket"), { scaleX: 0.12 }, { scaleX: 1, duration: 0.35, ease: "power2.out" }, 6.1);
+      tl.fromTo($("s18-glow"), { opacity: 0.14 }, { opacity: 0, duration: 0.15, ease: "power2.in" }, 6.25);
+      tl.fromTo($("s18-shade"), { fill: PAPER }, { fill: STONE, duration: 0.15, ease: "power2.in" }, 6.25);
+      tl.fromTo($("s18-dim"), { opacity: 0 }, { opacity: 0.4, duration: 0.15, ease: "power2.in" }, 6.25);
+      tl.fromTo($("s18-bigx"), { opacity: 0, scale: 1.3 }, { opacity: 1, scale: 1, duration: 0.15, ease: "power3.out" }, 6.72);
+      tl.fromTo($("s18-cutm"), { x: 0 }, { x: -420, duration: 0.45, ease: "power2.inOut" }, 6.95);
+
+      // ---- shot 3: second card; cloud pops in, then bursts into 8 dots on "dream"
+      card("s18-m2", 8.048, S[3]);
+      SK.pop(tl, $("s18-cloud"), 8.5, 0.25, 0.6);
+      SK.textWindow(tl, $("s18-dream"), 8.598, 10.218);
+      tl.fromTo($("s18-cloud"), { scale: 1 }, { scale: 1.2, duration: 0.12, ease: "power2.out", immediateRender: false }, 9.9);
+      tl.fromTo($("s18-cloud"), { opacity: 1 }, { opacity: 0, duration: 0.08, ease: "none", immediateRender: false }, 10.02);
+      document.querySelectorAll("#s18-dots .dot").forEach((d, k) => {
+        const a = k * Math.PI / 4;
+        tl.fromTo(d, { x: 0, y: 0, opacity: 1 }, { x: 260 * Math.cos(a), y: 170 * Math.sin(a), opacity: 0, duration: 0.4, ease: "power2.out" }, 10.02);
+      });
+
+      // ---- shot 4: a cloud pops every 0.5 s from "Do it often"; from "stop trusting" listeners take off their headphones and grey out
+      tab("s18-tab4", S[3], S[4]);
+      for (let k = 0; k < 5; k++) {
+        const c = $("s18-tc" + k), at = 10.9 + k * 0.5;
+        tl.fromTo(c, { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(1.6)" }, at);
+        tl.fromTo(c, { opacity: 1, scale: 1 }, { opacity: 0, scale: 1.25, duration: 0.15, ease: "power2.in", immediateRender: false }, at + 0.4);
+        const l = $("s18-l" + k), t2 = 12.55 + k * 0.25;
+        tl.fromTo(l.querySelector(".ph"), { y: 0, opacity: 1 }, { y: -30, opacity: 0, duration: 0.25, ease: "power2.in" }, t2);
+        tl.fromTo(l.querySelector(".lb"), { fill: PAPER }, { fill: STONE, duration: 0.3, ease: "power1.inOut" }, t2);
+      }
+
+      // ---- shot 5: third card; a car swerves in from nowhere, then a cross stamps on it
+      card("s18-m3", 14.258, S[5]);
+      tl.fromTo($("s18-car"), { x: 700, rotation: 8 }, { x: 0, rotation: 0, duration: 0.3, ease: "power2.in" }, 14.95);
+      tl.fromTo($("s18-carx"), { opacity: 0, scale: 1.3 }, { opacity: 1, scale: 1, duration: 0.15, ease: "power3.out" }, 15.45);
+
+      // ---- shot 6: the ending grows out of the scene and ends on a question bubble
+      tab("s18-tab6", S[5], S[6]);
+      SK.drawOn(tl, $("s18-v1"), 16.7, 1.1);
+      SK.drawOn(tl, $("s18-v2"), 17.0, 0.4);
+      SK.drawOn(tl, $("s18-v3"), 17.4, 0.4);
+      tl.fromTo($("s18-qb"), { opacity: 0, scale: 0.5, transformOrigin: "15% 95%" }, { opacity: 1, scale: 1, transformOrigin: "15% 95%", duration: 0.25, ease: "back.out(1.6)" }, 17.85);
+
+      // ---- shot 7: fourth card; seven heartbeats draw on, then grey out one after another from "every week"
+      card("s18-m4", 18.848, S[7]);
+      for (let j = 0; j < 7; j++) {
+        tl.fromTo($("s18-hb" + j), { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.16, ease: "power2.out" }, 18.95 + j * 0.04);
+        tl.fromTo($("s18-b" + j), { color: ACCENT }, { color: STONE, duration: 0.3, ease: "power2.inOut", immediateRender: false }, 19.85 + j * 0.12);
+      }
+
+      // ---- shot 8: the ten icons settle into a wheel; one notch on "Rotate types"; quiet line on "A quiet ending"; "?" on "still open"
+      tab("s18-tab8", S[7], S[8]);
+      const ids = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+      ids.forEach((i) => {
+        const th = ((i % 10) * 36) * Math.PI / 180;
+        const wx = 960 + 300 * Math.sin(th), wy = 470 - 300 * Math.cos(th);
+        const rx = 960 + ((i % 10) - 4.5) * 150, ry = 480;
+        tl.fromTo($("s18-ic" + i), { x: rx - wx, y: ry - wy }, { x: 0, y: 0, duration: 0.3, ease: "power3.out" }, S[7]);
+      });
+      tl.fromTo(ids.map((i) => $("s18-ic" + i)), { color: STONE }, { color: PAPER, duration: 0.3, ease: "power1.out" }, S[7]);
+      tl.fromTo($("s18-ic10"), { color: PAPER }, { color: ACCENT, duration: 0.15, ease: "power1.out", immediateRender: false }, S[7] + 0.3);
+      const slots = ids.map((i) => $("s18-slot" + i));
+      tl.fromTo($("s18-wheel"), { rotation: 0 }, { rotation: -36, duration: 0.3, ease: "power2.inOut" }, 21.45);
+      tl.fromTo(slots, { rotation: 0 }, { rotation: 36, duration: 0.3, ease: "power2.inOut" }, 21.45);
+      tl.fromTo($("s18-ic10"), { color: ACCENT }, { color: PAPER, duration: 0.2, ease: "power1.out", immediateRender: false }, 21.45);
+      tl.fromTo($("s18-ic1"), { color: PAPER }, { color: ACCENT, duration: 0.2, ease: "power1.out", immediateRender: false }, 21.6);
+      SK.drawOn(tl, $("s18-qline"), 22.25, 0.6);
+      tl.fromTo($("s18-qbub"), { opacity: 0, scale: 0.4, svgOrigin: "172 88" }, { opacity: 1, scale: 1, svgOrigin: "172 88", duration: 0.25, ease: "back.out(1.7)" }, 24.65);
+
+      // ---- shot 9: fifth card; tiles keep joining the queue from the left, pushing the answer to the frame edge by "too long"
+      card("s18-m5", 25.838, S[9]);
+      for (let j = 1; j <= 6; j++) {
+        const at = 26.1 + (j - 1) * 0.15;
+        SK.pop(tl, $("s18-n" + j), at, 0.15, 0.3);
+        tl.fromTo($("s18-q9"), { x: (j - 1) * 160 / 6 }, { x: j * 160 / 6, duration: 0.12, ease: "power2.out", immediateRender: j === 1 }, at);
+      }
+
+      // ---- shot 10: the answer slides 400px forward; a gift travels to the listener at the front, who brightens
+      tab("s18-tab10", S[9], 0);
+      tl.fromTo($("s18-ans10"), { x: 0 }, { x: -400, duration: 0.6, ease: "power2.inOut" }, 28.55);
+      tl.fromTo($("s18-back"), { x: 0 }, { x: 260, duration: 0.5, ease: "power2.inOut" }, 28.55);
+      tl.fromTo($("s18-gift"), { x: 0, y: 0 }, { x: -930, y: 40, duration: 0.8, ease: "power2.inOut" }, 29.6);
+      tl.fromTo($("s18-lis10b"), { fill: STONE }, { fill: PAPER, duration: 0.25, ease: "power2.out" }, 30.35);
+      tl.fromTo($("s18-lis10"), { scale: 1 }, { scale: 1.08, duration: 0.15, ease: "power2.out", yoyo: true, repeat: 1 }, 30.35);
+
+      window.__timelines["s18"] = tl;
+    })();
+  </script>
+</template>

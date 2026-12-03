@@ -2,9 +2,9 @@
  "source": "measured edge-tts audio",
  "voice": "en-US-AvaMultilingualNeural",
  "rate": "+0%",
- "wpm": 152.2,
- "total_words": 543,
- "total_s": 234.056,
+ "wpm": 152.7,
+ "total_words": 881,
+ "total_s": 373.354,
  "scenes": [
   {
    "scene": 1,
@@ -35,432 +35,620 @@
   {
    "scene": 2,
    "start_s": 10.72,
-   "end_s": 18.862,
-   "duration_s": 8.142,
+   "end_s": 32.428,
+   "duration_s": 21.708,
    "vo": [
     {
-     "line": "A cliffhanger stops before an answer they want.",
-     "words": 8,
+     "line": "A cliffhanger puts a question in the listener's head and stops before the answer.",
+     "words": 14,
      "start_s": 10.97,
-     "end_s": 14.258
+     "end_s": 15.794
     },
     {
-     "line": "Next: four steps, then ten endings from our biggest hits.",
+     "line": "On Pocket FM, the stop matters more than in a book.",
+     "words": 11,
+     "start_s": 16.044,
+     "end_s": 19.956
+    },
+    {
+     "line": "A reader can glance ahead. A listener gets silence.",
+     "words": 9,
+     "start_s": 20.206,
+     "end_s": 23.974
+    },
+    {
+     "line": "Past your free episodes, your ending is what they pay to resolve.",
+     "words": 12,
+     "start_s": 24.224,
+     "end_s": 28.448
+    },
+    {
+     "line": "Let's build one. Then, the kinds you can choose from.",
      "words": 10,
-     "start_s": 14.508,
-     "end_s": 18.612
+     "start_s": 28.698,
+     "end_s": 32.178
     }
    ]
   },
   {
    "scene": 3,
-   "start_s": 18.862,
-   "end_s": 31.766,
-   "duration_s": 12.904,
+   "start_s": 32.428,
+   "end_s": 55.514,
+   "duration_s": 23.086,
    "vo": [
     {
-     "line": "On Pocket FM, the stop matters more than in a book.",
-     "words": 11,
-     "start_s": 19.112,
-     "end_s": 23.024
+     "line": "Here's how, in four steps.",
+     "words": 5,
+     "start_s": 32.678,
+     "end_s": 34.646
     },
     {
-     "line": "A reader can glance ahead. A listener gets silence.",
-     "words": 9,
-     "start_s": 23.274,
-     "end_s": 27.042
+     "line": "Take Signed & Bound, a Pocket FM romance show.",
+     "words": 8,
+     "start_s": 34.896,
+     "end_s": 38.88
     },
     {
-     "line": "Past your free episodes, your ending is what they pay to resolve.",
+     "line": "Hazel's wedding is called off. She proposes to the groom's uncle, Landon.",
      "words": 12,
-     "start_s": 27.292,
-     "end_s": 31.516
+     "start_s": 39.13,
+     "end_s": 44.506
+    },
+    {
+     "line": "Step one. Name the question.",
+     "words": 5,
+     "start_s": 44.756,
+     "end_s": 47.324
+    },
+    {
+     "line": "What does the listener want to know when the episode ends? Say it in one sentence.",
+     "words": 16,
+     "start_s": 47.574,
+     "end_s": 52.206
+    },
+    {
+     "line": "For Hazel: will Landon say yes?",
+     "words": 6,
+     "start_s": 52.456,
+     "end_s": 55.264
     }
    ]
   },
   {
    "scene": 4,
-   "start_s": 31.766,
-   "end_s": 61.856,
-   "duration_s": 30.09,
+   "start_s": 55.514,
+   "end_s": 70.122,
+   "duration_s": 14.608,
    "vo": [
-    {
-     "line": "Here's how to build one.",
-     "words": 5,
-     "start_s": 32.016,
-     "end_s": 33.888
-    },
-    {
-     "line": "In Signed & Bound, a Pocket FM romance show, Hazel is jilted at her own wedding.",
-     "words": 15,
-     "start_s": 34.138,
-     "end_s": 40.426
-    },
-    {
-     "line": "Step one. Name the question.",
-     "words": 5,
-     "start_s": 40.676,
-     "end_s": 43.244
-    },
-    {
-     "line": "In one sentence, what does the listener want to know when the episode ends?",
-     "words": 14,
-     "start_s": 43.494,
-     "end_s": 47.646
-    },
     {
      "line": "Step two. Let something change.",
      "words": 5,
-     "start_s": 47.896,
-     "end_s": 50.68
+     "start_s": 55.764,
+     "end_s": 58.548
     },
     {
-     "line": "Before you cut, something has to shift.",
-     "words": 7,
-     "start_s": 50.93,
-     "end_s": 53.594
+     "line": "Before you cut, something has to shift: a proposal, a reveal, a threat, a choice.",
+     "words": 15,
+     "start_s": 58.798,
+     "end_s": 65.254
     },
     {
-     "line": "Hazel walks up to the groom's uncle, Landon, and proposes.",
+     "line": "Jilted at her own wedding, Hazel proposes. That's the shift.",
      "words": 10,
-     "start_s": 53.844,
-     "end_s": 58.14
-    },
-    {
-     "line": "Now the question is: will Landon say yes?",
-     "words": 8,
-     "start_s": 58.39,
-     "end_s": 61.606
+     "start_s": 65.504,
+     "end_s": 69.872
     }
    ]
   },
   {
    "scene": 5,
-   "start_s": 61.856,
-   "end_s": 87.65,
-   "duration_s": 25.794,
+   "start_s": 70.122,
+   "end_s": 84.884,
+   "duration_s": 14.762,
    "vo": [
     {
      "line": "Step three. Cut before anyone answers.",
      "words": 6,
-     "start_s": 62.106,
-     "end_s": 65.418
+     "start_s": 70.372,
+     "end_s": 73.684
     },
     {
-     "line": "End on the line before the reply would land.",
-     "words": 9,
-     "start_s": 65.668,
-     "end_s": 68.38
+     "line": "Find where the reply would land, and end on the line before it.",
+     "words": 13,
+     "start_s": 73.934,
+     "end_s": 78.11
     },
     {
      "line": "\"Sir, would you like to get married?\"",
      "words": 7,
-     "start_s": 68.63,
-     "end_s": 71.246
+     "start_s": 78.36,
+     "end_s": 80.976
     },
     {
-     "line": "Landon doesn't get to speak.",
-     "words": 5,
-     "start_s": 71.496,
-     "end_s": 73.392
-    },
-    {
-     "line": "Step four. Start the next episode on the answer.",
-     "words": 9,
-     "start_s": 73.642,
-     "end_s": 77.29
-    },
-    {
-     "line": "Episode two opens: \"Miss Ellington, are you kidding me?\"",
-     "words": 9,
-     "start_s": 77.54,
-     "end_s": 81.908
-    },
-    {
-     "line": "Pay it off first, then open a new question.",
-     "words": 9,
-     "start_s": 82.158,
-     "end_s": 85.038
-    },
-    {
-     "line": "Now you want to know why he'd agree.",
+     "line": "The episode ends. Landon doesn't get to speak.",
      "words": 8,
-     "start_s": 85.288,
-     "end_s": 87.4
+     "start_s": 81.226,
+     "end_s": 84.634
     }
    ]
   },
   {
    "scene": 6,
-   "start_s": 87.65,
-   "end_s": 96.666,
-   "duration_s": 9.016,
+   "start_s": 84.884,
+   "end_s": 99.454,
+   "duration_s": 14.57,
    "vo": [
     {
-     "line": "That's one kind of ending: the unanswered question.",
-     "words": 8,
-     "start_s": 87.9,
-     "end_s": 91.356
-    },
-    {
-     "line": "Ten kinds keep turning up in our biggest hits.",
+     "line": "Step four. Start the next episode on the answer.",
      "words": 9,
-     "start_s": 91.606,
-     "end_s": 94.294
+     "start_s": 85.134,
+     "end_s": 88.782
     },
     {
-     "line": "Here are three up close.",
-     "words": 5,
-     "start_s": 94.544,
-     "end_s": 96.416
+     "line": "Episode two opens: \"Miss Ellington, are you kidding me?\"",
+     "words": 9,
+     "start_s": 89.032,
+     "end_s": 93.4
+    },
+    {
+     "line": "Pay off the question first, then open a new one.",
+     "words": 10,
+     "start_s": 93.65,
+     "end_s": 96.842
+    },
+    {
+     "line": "Now you want to know why he'd agree.",
+     "words": 8,
+     "start_s": 97.092,
+     "end_s": 99.204
     }
    ]
   },
   {
    "scene": 7,
-   "start_s": 96.666,
-   "end_s": 118.134,
-   "duration_s": 21.468,
+   "start_s": 99.454,
+   "end_s": 103.266,
+   "duration_s": 3.812,
    "vo": [
     {
-     "line": "Number three. Half a secret.",
-     "words": 5,
-     "start_s": 96.916,
-     "end_s": 99.316
-    },
-    {
-     "line": "The listener hears part of an answer, just enough to know it's big.",
-     "words": 13,
-     "start_s": 99.566,
-     "end_s": 103.502
-    },
-    {
-     "line": "In My Vampire System, a Pocket FM fantasy show, Quinn hears one message just before he passes out.",
-     "words": 18,
-     "start_s": 103.752,
-     "end_s": 111.0
-    },
-    {
-     "line": "\"Congratulations you have been granted the Va....\"",
-     "words": 7,
-     "start_s": 111.25,
-     "end_s": 114.418
-    },
-    {
-     "line": "Even if you guess it, you want to hear what it means for Quinn.",
-     "words": 14,
-     "start_s": 114.668,
-     "end_s": 117.884
+     "line": "Ten kinds of ending keep turning up in our biggest hits.",
+     "words": 11,
+     "start_s": 99.704,
+     "end_s": 103.016
     }
    ]
   },
   {
    "scene": 8,
-   "start_s": 118.134,
-   "end_s": 142.122,
-   "duration_s": 23.988,
+   "start_s": 103.266,
+   "end_s": 124.676,
+   "duration_s": 21.41,
    "vo": [
     {
-     "line": "Number eight. The dilemma.",
-     "words": 4,
-     "start_s": 118.384,
-     "end_s": 120.616
-    },
-    {
-     "line": "The lead must choose between two bad options, and the episode ends before they choose.",
-     "words": 15,
-     "start_s": 120.866,
-     "end_s": 126.218
-    },
-    {
-     "line": "In Insta Empire, a Pocket FM drama show, Lily's company is millions short.",
-     "words": 13,
-     "start_s": 126.468,
-     "end_s": 132.516
-    },
-    {
-     "line": "Say no, her company falls. Say yes, she takes a deal that already humiliated her family.",
-     "words": 16,
-     "start_s": 132.766,
-     "end_s": 139.726
-    },
-    {
-     "line": "\"What choice did Lily have?\"",
+     "line": "Number one. The sudden twist.",
      "words": 5,
-     "start_s": 139.976,
-     "end_s": 141.872
+     "start_s": 103.516,
+     "end_s": 106.156
+    },
+    {
+     "line": "A new fact turns everything the listener believed upside down.",
+     "words": 10,
+     "start_s": 106.406,
+     "end_s": 110.222
+    },
+    {
+     "line": "In My Dragon Princess, a Pocket FM fantasy show, an old man tells college student Jacob:",
+     "words": 16,
+     "start_s": 110.472,
+     "end_s": 117.48
+    },
+    {
+     "line": "\"From now on, you are not only a student of the university but also the dragon king's son-in-law.\"",
+     "words": 18,
+     "start_s": 117.73,
+     "end_s": 124.426
     }
    ]
   },
   {
    "scene": 9,
-   "start_s": 142.122,
-   "end_s": 165.832,
-   "duration_s": 23.71,
+   "start_s": 124.676,
+   "end_s": 142.03,
+   "duration_s": 17.354,
    "vo": [
     {
-     "line": "Number nine. The refusal.",
-     "words": 4,
-     "start_s": 142.372,
-     "end_s": 144.796
+     "line": "Number two. The unanswered question.",
+     "words": 5,
+     "start_s": 124.926,
+     "end_s": 127.902
     },
     {
-     "line": "The lead flatly refuses the very thing the show promises.",
-     "words": 10,
-     "start_s": 145.046,
-     "end_s": 148.934
+     "line": "Someone asks a question that matters, and the episode ends before the answer.",
+     "words": 13,
+     "start_s": 128.152,
+     "end_s": 132.88
     },
     {
-     "line": "In The Alpha's Bride, a Pocket FM romantasy show, the Elders want Damon married.",
-     "words": 14,
-     "start_s": 149.184,
-     "end_s": 155.064
+     "line": "You've already seen the best version: Hazel's proposal.",
+     "words": 8,
+     "start_s": 133.13,
+     "end_s": 136.898
     },
     {
-     "line": "\"Watch me,\" Damon spat.",
-     "words": 4,
-     "start_s": 155.314,
-     "end_s": 157.618
-    },
-    {
-     "line": "The show is called The Alpha's Bride, and its hero just refused to take one.",
+     "line": "It's asked out loud, by the lead, to the one person who can answer it.",
      "words": 15,
-     "start_s": 157.868,
-     "end_s": 162.98
-    },
-    {
-     "line": "So how does he end up married?",
-     "words": 7,
-     "start_s": 163.23,
-     "end_s": 165.582
+     "start_s": 137.148,
+     "end_s": 141.78
     }
    ]
   },
   {
    "scene": 10,
-   "start_s": 165.832,
-   "end_s": 197.986,
-   "duration_s": 32.154,
+   "start_s": 142.03,
+   "end_s": 159.624,
+   "duration_s": 17.594,
    "vo": [
     {
-     "line": "The other seven, fast.",
-     "words": 4,
-     "start_s": 166.082,
-     "end_s": 167.954
+     "line": "Number three. Half a secret.",
+     "words": 5,
+     "start_s": 142.28,
+     "end_s": 144.68
     },
     {
-     "line": "The sudden twist: a new fact turns everything upside down.",
-     "words": 10,
-     "start_s": 168.204,
-     "end_s": 172.452
+     "line": "The listener hears part of an answer, just enough to know it's big.",
+     "words": 13,
+     "start_s": 144.93,
+     "end_s": 148.866
     },
     {
-     "line": "The unanswered question: the episode ends before the answer.",
-     "words": 9,
-     "start_s": 172.702,
-     "end_s": 176.806
+     "line": "In My Vampire System, a Pocket FM fantasy show, Quinn hears this just before he passes out:",
+     "words": 17,
+     "start_s": 149.116,
+     "end_s": 155.956
     },
     {
-     "line": "Life or death: someone left in real danger.",
-     "words": 8,
-     "start_s": 177.056,
-     "end_s": 180.536
-    },
-    {
-     "line": "The emotional ending: a feeling at its peak.",
-     "words": 8,
-     "start_s": 180.786,
-     "end_s": 184.098
-    },
-    {
-     "line": "The teased reveal: something hinted at, then held back.",
-     "words": 9,
-     "start_s": 184.348,
-     "end_s": 188.596
-    },
-    {
-     "line": "One problem solved, a new one opens, in the same breath.",
-     "words": 11,
-     "start_s": 188.846,
-     "end_s": 192.902
-    },
-    {
-     "line": "And the hidden card: the underdog lead decides to use secret power.",
-     "words": 12,
-     "start_s": 193.152,
-     "end_s": 197.736
+     "line": "\"Congratulations you have been granted the Va....\"",
+     "words": 7,
+     "start_s": 156.206,
+     "end_s": 159.374
     }
    ]
   },
   {
    "scene": 11,
-   "start_s": 197.986,
-   "end_s": 209.018,
-   "duration_s": 11.032,
+   "start_s": 159.624,
+   "end_s": 183.588,
+   "duration_s": 23.964,
    "vo": [
     {
-     "line": "Rotate your endings.",
-     "words": 3,
-     "start_s": 198.236,
-     "end_s": 200.108
+     "line": "Number four. Life or death.",
+     "words": 5,
+     "start_s": 159.874,
+     "end_s": 162.73
     },
     {
-     "line": "Ten life-or-death endings in a row, and listeners stop believing anyone is in danger.",
-     "words": 14,
-     "start_s": 200.358,
-     "end_s": 205.614
+     "line": "The ending leaves someone in real danger.",
+     "words": 7,
+     "start_s": 162.98,
+     "end_s": 165.524
     },
     {
-     "line": "And never close the night with someone going to sleep.",
-     "words": 10,
-     "start_s": 205.864,
-     "end_s": 208.768
+     "line": "In The Duke's Masked Bride, a Pocket FM romance show, Desmond tells his future son-in-law's servant:",
+     "words": 16,
+     "start_s": 165.774,
+     "end_s": 172.83
+    },
+    {
+     "line": "\"I will be your master's father-in-law. You can never harm me.\"",
+     "words": 11,
+     "start_s": 173.08,
+     "end_s": 177.136
+    },
+    {
+     "line": "The servant replies: \"I remember these very words when I killed his first wife's father.\"",
+     "words": 15,
+     "start_s": 177.386,
+     "end_s": 183.338
     }
    ]
   },
   {
    "scene": 12,
-   "start_s": 209.018,
-   "end_s": 220.568,
-   "duration_s": 11.55,
+   "start_s": 183.588,
+   "end_s": 202.478,
+   "duration_s": 18.89,
    "vo": [
     {
-     "line": "So: name the question. Let something change. Cut before anyone answers. Start the next episode on the answer.",
-     "words": 18,
-     "start_s": 209.268,
-     "end_s": 217.74
+     "line": "Number five. The emotional ending.",
+     "words": 5,
+     "start_s": 183.838,
+     "end_s": 186.742
     },
     {
-     "line": "Then pick from the ten, and rotate.",
-     "words": 7,
-     "start_s": 217.99,
-     "end_s": 220.318
+     "line": "The episode stops on a feeling at its peak.",
+     "words": 9,
+     "start_s": 186.992,
+     "end_s": 189.92
+    },
+    {
+     "line": "In Weakest Beast Tamer, a Pocket FM fantasy show, Ren gets the weakest beast ever recorded, and the crowd laughs.",
+     "words": 20,
+     "start_s": 190.17,
+     "end_s": 198.498
+    },
+    {
+     "line": "\"He wouldn't give these brats the pleasure of seeing him cry.\"",
+     "words": 11,
+     "start_s": 198.748,
+     "end_s": 202.228
     }
    ]
   },
   {
    "scene": 13,
-   "start_s": 220.568,
-   "end_s": 234.056,
-   "duration_s": 13.488,
+   "start_s": 202.478,
+   "end_s": 223.288,
+   "duration_s": 20.81,
    "vo": [
     {
-     "line": "Try it on your next episode.",
-     "words": 6,
-     "start_s": 220.818,
-     "end_s": 222.69
+     "line": "Number six. The teased reveal.",
+     "words": 5,
+     "start_s": 202.728,
+     "end_s": 205.44
     },
+    {
+     "line": "The episode hints at something coming and holds it back.",
+     "words": 10,
+     "start_s": 205.69,
+     "end_s": 208.978
+    },
+    {
+     "line": "In The Eclipse Princess, a Pocket FM romantasy show, the narrator says:",
+     "words": 12,
+     "start_s": 209.228,
+     "end_s": 214.508
+    },
+    {
+     "line": "\"Had she known then that she would never see them again, that she would not return alive from this trip, perhaps Neveah never would have left.\"",
+     "words": 26,
+     "start_s": 214.758,
+     "end_s": 223.038
+    }
+   ]
+  },
+  {
+   "scene": 14,
+   "start_s": 223.288,
+   "end_s": 251.452,
+   "duration_s": 28.164,
+   "vo": [
+    {
+     "line": "Number seven. One problem solved, a new one opens.",
+     "words": 9,
+     "start_s": 223.538,
+     "end_s": 227.498
+    },
+    {
+     "line": "The episode closes one problem and opens a bigger one.",
+     "words": 10,
+     "start_s": 227.748,
+     "end_s": 231.348
+    },
+    {
+     "line": "In The Royal Accident, a Pocket FM romance show, Amelia is offered eighteen years of financial support.",
+     "words": 17,
+     "start_s": 231.598,
+     "end_s": 239.374
+    },
+    {
+     "line": "The catch: if the father wants in within those eighteen years,",
+     "words": 11,
+     "start_s": 239.624,
+     "end_s": 243.632
+    },
+    {
+     "line": "\"...you agree to grant him immediate shared custody and you, along with the child, must reside in my client's home.\"",
+     "words": 20,
+     "start_s": 243.882,
+     "end_s": 251.202
+    }
+   ]
+  },
+  {
+   "scene": 15,
+   "start_s": 251.452,
+   "end_s": 275.704,
+   "duration_s": 24.252,
+   "vo": [
+    {
+     "line": "Number eight. The dilemma.",
+     "words": 4,
+     "start_s": 251.702,
+     "end_s": 253.934
+    },
+    {
+     "line": "The lead must choose between two bad options, and the episode ends before they choose.",
+     "words": 15,
+     "start_s": 254.184,
+     "end_s": 259.536
+    },
+    {
+     "line": "In Insta Empire, a Pocket FM drama show, Lily's company is millions short.",
+     "words": 13,
+     "start_s": 259.786,
+     "end_s": 265.834
+    },
+    {
+     "line": "Say no, her company falls. Say yes, she takes on a deal that already humiliated her family.",
+     "words": 17,
+     "start_s": 266.084,
+     "end_s": 273.308
+    },
+    {
+     "line": "\"What choice did Lily have?\"",
+     "words": 5,
+     "start_s": 273.558,
+     "end_s": 275.454
+    }
+   ]
+  },
+  {
+   "scene": 16,
+   "start_s": 275.704,
+   "end_s": 300.676,
+   "duration_s": 24.972,
+   "vo": [
+    {
+     "line": "Number nine. The refusal.",
+     "words": 4,
+     "start_s": 275.954,
+     "end_s": 278.378
+    },
+    {
+     "line": "The lead flatly refuses the very thing the show promises.",
+     "words": 10,
+     "start_s": 278.628,
+     "end_s": 282.516
+    },
+    {
+     "line": "In The Alpha's Bride, a Pocket FM romantasy show, the Elders want Damon married.",
+     "words": 14,
+     "start_s": 282.766,
+     "end_s": 288.646
+    },
+    {
+     "line": "His Beta warns, \"You can't avoid Elders, Damon.\" \"Watch me,\" Damon spat.",
+     "words": 12,
+     "start_s": 288.896,
+     "end_s": 295.064
+    },
+    {
+     "line": "The show is called The Alpha's Bride, and its hero just refused to take one.",
+     "words": 15,
+     "start_s": 295.314,
+     "end_s": 300.426
+    }
+   ]
+  },
+  {
+   "scene": 17,
+   "start_s": 300.676,
+   "end_s": 320.752,
+   "duration_s": 20.076,
+   "vo": [
+    {
+     "line": "Number ten. The hidden card.",
+     "words": 5,
+     "start_s": 300.926,
+     "end_s": 303.446
+    },
+    {
+     "line": "The lead everyone looks down on secretly holds real power.",
+     "words": 10,
+     "start_s": 303.696,
+     "end_s": 307.608
+    },
+    {
+     "line": "The episode ends the moment they decide to use it.",
+     "words": 10,
+     "start_s": 307.858,
+     "end_s": 310.714
+    },
+    {
+     "line": "Back in Insta Empire, Kevin's in-laws treat him as a broke failure.",
+     "words": 12,
+     "start_s": 310.964,
+     "end_s": 315.524
+    },
+    {
+     "line": "\"I'm calling to let you know that I can help solve the crisis of Williams Family with my money.\"",
+     "words": 19,
+     "start_s": 315.774,
+     "end_s": 320.502
+    }
+   ]
+  },
+  {
+   "scene": 18,
+   "start_s": 320.752,
+   "end_s": 351.974,
+   "duration_s": 31.222,
+   "vo": [
+    {
+     "line": "Mistakes to avoid.",
+     "words": 3,
+     "start_s": 321.002,
+     "end_s": 322.874
+    },
+    {
+     "line": "Closing the night: the fight's settled, someone goes to sleep. Move the cut.",
+     "words": 13,
+     "start_s": 323.124,
+     "end_s": 328.5
+    },
+    {
+     "line": "The cheat: it was only a dream. Do it often, and listeners stop trusting your endings.",
+     "words": 16,
+     "start_s": 328.75,
+     "end_s": 334.678
+    },
+    {
+     "line": "The shock from nowhere: let your ending grow out of the scene instead.",
+     "words": 13,
+     "start_s": 334.928,
+     "end_s": 339.296
+    },
+    {
+     "line": "The same ending every week. Rotate types. A quiet ending is fine, if something is still open.",
+     "words": 17,
+     "start_s": 339.546,
+     "end_s": 346.242
+    },
+    {
+     "line": "Holding the answer too long. Answer soon, or give them something else meanwhile.",
+     "words": 13,
+     "start_s": 346.492,
+     "end_s": 351.724
+    }
+   ]
+  },
+  {
+   "scene": 19,
+   "start_s": 351.974,
+   "end_s": 361.988,
+   "duration_s": 10.014,
+   "vo": [
+    {
+     "line": "Name the question, let something change, cut before anyone answers, start the next episode on the answer.",
+     "words": 17,
+     "start_s": 352.224,
+     "end_s": 358.968
+    },
+    {
+     "line": "Then choose from the ten, and rotate.",
+     "words": 7,
+     "start_s": 359.218,
+     "end_s": 361.738
+    }
+   ]
+  },
+  {
+   "scene": 20,
+   "start_s": 361.988,
+   "end_s": 373.354,
+   "duration_s": 11.366,
+   "vo": [
     {
      "line": "Find the question, find the line where the answer lands, and cut just before it.",
      "words": 15,
-     "start_s": 222.94,
-     "end_s": 228.244
+     "start_s": 362.238,
+     "end_s": 367.542
     },
     {
      "line": "Open your draft in Sherpa, and pick an ending type.",
      "words": 10,
-     "start_s": 228.494,
-     "end_s": 231.806
+     "start_s": 367.792,
+     "end_s": 371.104
     }
    ]
   }

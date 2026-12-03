@@ -1,108 +1,209 @@
 <template>
-  <!-- Scene 11 · Rotate your endings, and never close the night (local 0–11.032 s; clip holds the last shot to 11.432 under the next wipe).
-       Adapted from v1 scene 14. Beats from the pauses in vo lines s11_l01..l03 (silencedetect). -->
+  <!-- Scene 11 · 4/10 Life or death (The Duke's Masked Bride). Local 0–23.964 s (abs 159.624–183.588);
+       the clip runs +0.4 s so the last shot holds under scene 12's push. Adapted from v1 scene07.
+       Item card = v1 scene04 ITEM-CARD TEMPLATE. Word times inside VO lines are interpolated by character position. -->
   <style>
     #root { position: absolute; inset: 0; overflow: hidden; }
     #s11-stage { position: absolute; inset: 0; background: var(--charcoal); }
     #s11-stage .shot { position: absolute; inset: 0; opacity: 0; }
 
-    /* shot 1: icon wheel, radius 320 centred at (960, 470), 100px icons */
-    #s11-wheel { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 960px 470px; z-index: 2; }
-    #s11-ring { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
-    #s11-wheel .slot { position: absolute; width: 100px; height: 100px; }
-    #s11-wheel .slot svg { width: 100px; height: 100px; display: block; color: var(--paper); }
-    #s11-title-wrap { position: absolute; left: 0; right: 0; top: 470px; height: 0; display: flex; justify-content: center; align-items: center; z-index: 2; }
-    #s11-title { width: 420px; font-size: 84px; text-align: center; }
+    /* item-card template */
+    #s11-title { position: absolute; inset: 0; z-index: 2; }
+    #s11-num { position: absolute; left: 0; top: 398px; width: 610px; text-align: right; font-size: 280px; }
+    #s11-dot { position: absolute; left: 662px; top: 510px; font-family: var(--display); font-size: 110px; line-height: .92; color: var(--paper); }
+    #s11-name { position: absolute; left: 760px; top: 510px; width: 1090px; font-size: 110px; text-transform: none; }
+    #s11-icon { position: absolute; left: 760px; top: 290px; width: 200px; height: 200px; z-index: 2; }
+    #s11-progress { font-size: 32px; color: var(--stone); background: rgba(30,27,26,.85); z-index: 6; text-transform: none; }
 
-    /* shot 2: heartbeat row, ten 120px icons across x 200-1720 at y 380 */
-    #s11-row .beat { position: absolute; top: 320px; width: 120px; height: 120px; color: var(--accent); z-index: 2; }
-    #s11-sub-wrap { position: absolute; left: 0; right: 0; top: 640px; height: 0; display: flex; justify-content: center; align-items: center; z-index: 2; }
-    #s11-sub { font-family: var(--body); font-weight: 600; font-size: 44px; line-height: 1.2; color: var(--paper); text-align: center; white-space: nowrap; }
+    /* shot 2: scrolling heartbeat, one-sentence fuse */
+    #s11-ecg-clip { position: absolute; left: 160px; top: 280px; width: 1600px; height: 200px; overflow: hidden; z-index: 2; }
+    #s11-ecg { position: absolute; left: 0; top: 0; width: 3400px; height: 200px; overflow: visible; }
+    #s11-fuse { position: absolute; left: 760px; top: 508px; width: 400px; height: 24px; border-radius: 12px; background: var(--stone); z-index: 2; }
+    #s11-t2 { position: absolute; left: 0; width: 1920px; top: 724px; text-align: center; white-space: nowrap; text-transform: none; }
 
-    /* shot 3: bedroom at night */
-    #s11-room { position: absolute; inset: 0; z-index: 2; }
-    #s11-room-svg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
-    #s11-sleeper { position: absolute; left: 1500px; top: 440px; width: 140px; height: 280px; color: var(--stone); }
-    #s11-blanket { position: absolute; left: 830px; top: 560px; width: 490px; height: 90px; border-radius: 18px 18px 6px 6px;
-      background: var(--slate); transform-origin: 100% 50%; }
-    #s11-dim { position: absolute; inset: 0; background: var(--charcoal); opacity: 0; }
-    #s11-cross { position: absolute; left: 660px; top: 290px; width: 640px; height: 640px; opacity: 0; stroke-width: 7; }
-    #s11-bar-wrap { position: absolute; left: 0; right: 0; top: 740px; height: 120px; display: flex; justify-content: center; z-index: 3; }
-    #s11-bar { height: 120px; padding: 0 44px; display: flex; align-items: center; background: rgba(30,27,26,.6); }
+    /* shot 3: show title card */
+    #s11-tc { position: absolute; inset: 0; transform-origin: 50% 46%; z-index: 2; }
+    #s11-tc-text { position: absolute; left: 0; width: 1920px; top: 437px; font-family: var(--display); font-size: 120px; line-height: 1;
+      color: var(--paper); text-align: center; white-space: nowrap; }
+    #s11-tc-rule { position: absolute; left: 880px; top: 592px; width: 160px; height: 6px; background: var(--accent); transform-origin: 0% 50%; }
+
+    /* shots 4 and 6: carriage interior */
+    #s11-cab4, #s11-cab6 { position: absolute; left: -60px; top: -60px; width: 2040px; height: 1200px; transform-origin: 50% 80%; }
+    #s11-stage .wallc { position: absolute; inset: 0; background: #2B2522; }
+    #s11-stage .win { position: absolute; left: 720px; top: 160px; width: 600px; height: 340px; border-radius: 40px; overflow: hidden;
+      background: var(--slate); border: 18px solid #3A322E; }
+    #s11-stage .trees { position: absolute; left: 0; top: 0; width: 1800px; height: 340px; }
+    #s11-stage .seat { position: absolute; top: 380px; width: 520px; height: 820px; background: #4A3C35; border-radius: 30px 30px 0 0; }
+    #s11-desm { position: absolute; left: 330px; top: 360px; width: 400px; height: 800px; overflow: visible; }
+    #s11-serv { position: absolute; left: 1310px; top: 400px; width: 400px; height: 800px; overflow: visible; }
+    #s11-push6 { position: absolute; inset: 0; transform-origin: 62% 45%; }
+    #s11-serv6 { position: absolute; left: 1020px; top: 200px; width: 560px; height: 1120px; overflow: visible; }
+    #s11-desm6 { position: absolute; left: -260px; top: 330px; width: 640px; height: 1280px; overflow: visible; filter: blur(10px); opacity: .9; }
+
+    /* shots 5, 7, 8: quote cards */
+    #s11-qwrap5, #s11-qwrap7, #s11-crop8 { position: absolute; inset: 0; transform-origin: 50% 50%; }
+    #s11-qset7, #s11-qset8 { position: absolute; inset: 0; }
+    #s11-stage .hb { position: absolute; left: 1500px; top: 150px; width: 120px; height: 120px; z-index: 3; }
   </style>
 
   <div id="root" data-composition-id="s11" data-width="1920" data-height="1080">
     <div id="s11-stage">
 
-      <!-- SHOT 1 · 0.000–3.924 -->
+      <!-- SHOT 1 · 0.000–4.176 · item card -->
       <div id="s11-shot1" class="shot sk-charcoal sk-grain">
-        <div id="s11-wheel">
-          <svg id="s11-ring" viewBox="0 0 1920 1080"><circle cx="960" cy="470" r="320" fill="none" stroke="#8C8279" stroke-opacity=".35" stroke-width="3"/></svg>
-          <!-- item i sits at (i mod 10) x 36 degrees clockwise from the top -->
-          <div id="s11-slot10" class="slot" style="left:910px;top:100px"><svg id="s11-ic10" class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#card-down"/></svg></div>
-          <div id="s11-slot1" class="slot" style="left:1098.1px;top:161.1px"><svg id="s11-ic1" class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#flip-box"/></svg></div>
-          <div id="s11-slot2" class="slot" style="left:1214.4px;top:321.1px"><svg id="s11-ic2" class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#question-bubble"/></svg></div>
-          <div id="s11-slot3" class="slot" style="left:1214.4px;top:518.9px"><svg id="s11-ic3" class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#torn-page"/></svg></div>
-          <div id="s11-slot4" class="slot" style="left:1098.1px;top:678.9px"><svg id="s11-ic4" class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#heartbeat"/></svg></div>
-          <div id="s11-slot5" class="slot" style="left:910px;top:740px"><svg id="s11-ic5" class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#meter"/></svg></div>
-          <div id="s11-slot6" class="slot" style="left:721.9px;top:678.9px"><svg id="s11-ic6" class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#curtain"/></svg></div>
-          <div id="s11-slot7" class="slot" style="left:605.6px;top:518.9px"><svg id="s11-ic7" class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#tick-open-box"/></svg></div>
-          <div id="s11-slot8" class="slot" style="left:605.6px;top:321.1px"><svg id="s11-ic8" class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#fork"/></svg></div>
-          <div id="s11-slot9" class="slot" style="left:721.9px;top:161.1px"><svg id="s11-ic9" class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#hand-stop"/></svg></div>
+        <div id="s11-title">
+          <div id="s11-num" class="sk-item-num">4</div>
+          <div id="s11-dot">·</div>
+          <div id="s11-name" class="sk-item-name">Life or death</div>
         </div>
-        <div id="s11-title-wrap"><div id="s11-title" class="sk-h1">Rotate your endings</div></div>
+        <!-- heartbeat icon inlined from the kit sprite so it can draw on and spike -->
+        <svg id="s11-icon" class="sk-icon accent" viewBox="0 0 100 100">
+          <path id="s11-ic-line" d="M6 54 H30 L38 34 L50 74 L60 22 L68 54 H94" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+        </svg>
       </div>
 
-      <!-- SHOT 2 · 3.924–7.774 -->
+      <!-- SHOT 2 · 4.176–7.526 · heartbeat spikes; danger as small as one sentence -->
       <div id="s11-shot2" class="shot sk-charcoal sk-grain">
-        <div id="s11-row">
-          <svg id="s11-b0" class="sk-icon beat" style="left:200px" viewBox="0 0 100 100"><path id="s11-h0" d="M6 54 H30 L38 34 L50 74 L60 22 L68 54 H94" pathLength="1" stroke-dasharray="1"/></svg>
-          <svg id="s11-b1" class="sk-icon beat" style="left:355.56px" viewBox="0 0 100 100"><path id="s11-h1" d="M6 54 H30 L38 34 L50 74 L60 22 L68 54 H94" pathLength="1" stroke-dasharray="1"/></svg>
-          <svg id="s11-b2" class="sk-icon beat" style="left:511.11px" viewBox="0 0 100 100"><path id="s11-h2" d="M6 54 H30 L38 34 L50 74 L60 22 L68 54 H94" pathLength="1" stroke-dasharray="1"/></svg>
-          <svg id="s11-b3" class="sk-icon beat" style="left:666.67px" viewBox="0 0 100 100"><path id="s11-h3" d="M6 54 H30 L38 34 L50 74 L60 22 L68 54 H94" pathLength="1" stroke-dasharray="1"/></svg>
-          <svg id="s11-b4" class="sk-icon beat" style="left:822.22px" viewBox="0 0 100 100"><path id="s11-h4" d="M6 54 H30 L38 34 L50 74 L60 22 L68 54 H94" pathLength="1" stroke-dasharray="1"/></svg>
-          <svg id="s11-b5" class="sk-icon beat" style="left:977.78px" viewBox="0 0 100 100"><path id="s11-h5" d="M6 54 H30 L38 34 L50 74 L60 22 L68 54 H94" pathLength="1" stroke-dasharray="1"/></svg>
-          <svg id="s11-b6" class="sk-icon beat" style="left:1133.33px" viewBox="0 0 100 100"><path id="s11-h6" d="M6 54 H30 L38 34 L50 74 L60 22 L68 54 H94" pathLength="1" stroke-dasharray="1"/></svg>
-          <svg id="s11-b7" class="sk-icon beat" style="left:1288.89px" viewBox="0 0 100 100"><path id="s11-h7" d="M6 54 H30 L38 34 L50 74 L60 22 L68 54 H94" pathLength="1" stroke-dasharray="1"/></svg>
-          <svg id="s11-b8" class="sk-icon beat" style="left:1444.44px" viewBox="0 0 100 100"><path id="s11-h8" d="M6 54 H30 L38 34 L50 74 L60 22 L68 54 H94" pathLength="1" stroke-dasharray="1"/></svg>
-          <svg id="s11-b9" class="sk-icon beat" style="left:1600px" viewBox="0 0 100 100"><path id="s11-h9" d="M6 54 H30 L38 34 L50 74 L60 22 L68 54 H94" pathLength="1" stroke-dasharray="1"/></svg>
-        </div>
-        <div id="s11-sub-wrap"><div id="s11-sub">A quiet ending is fine, if something is <span class="sk-accent">still open</span></div></div>
-      </div>
-
-      <!-- SHOT 3 · 7.774–11.032 (held to clip end 11.432) -->
-      <div id="s11-shot3" class="shot sk-charcoal sk-grain">
-        <div id="s11-room">
-          <svg id="s11-room-svg" viewBox="0 0 1920 1080">
-            <rect x="0" y="0" width="1920" height="1080" fill="#1E1B1A"/>
-            <rect x="0" y="720" width="1920" height="360" fill="#8C8279" opacity=".22"/>
-            <!-- window with moon, upper left -->
-            <rect x="160" y="120" width="320" height="300" rx="8" fill="#4F6D8A"/>
-            <circle cx="400" cy="210" r="52" fill="#F2EBDD"/>
-            <circle cx="425" cy="194" r="46" fill="#4F6D8A"/>
-            <circle cx="240" cy="350" r="4" fill="#F2EBDD"/><circle cx="220" cy="190" r="3" fill="#F2EBDD"/><circle cx="330" cy="290" r="3" fill="#F2EBDD"/>
-            <path d="M320 120 V420 M160 270 H480" stroke="#1E1B1A" stroke-width="12"/>
-            <rect x="150" y="110" width="340" height="320" rx="10" fill="none" stroke="#8C8279" stroke-width="10"/>
-            <!-- lamp glow, bedside table and lamp -->
-            <circle id="s11-glow" cx="530" cy="545" r="170" fill="#F2EBDD" opacity=".14"/>
-            <rect x="470" y="630" width="120" height="90" rx="6" fill="#8C8279" opacity=".7"/>
-            <rect x="525" y="565" width="10" height="65" fill="#8C8279"/>
-            <path id="s11-shade" d="M500 510 H560 L578 568 H482 Z" fill="#F2EBDD"/>
-            <!-- bed -->
-            <rect x="612" y="500" width="36" height="220" rx="8" fill="#8C8279" opacity=".75"/>
-            <rect x="1300" y="600" width="30" height="120" rx="8" fill="#8C8279" opacity=".75"/>
-            <rect x="630" y="640" width="690" height="60" rx="10" fill="#F2EBDD"/>
-            <rect x="630" y="700" width="690" height="18" fill="#8C8279" opacity=".75"/>
-            <rect x="680" y="600" width="140" height="44" rx="20" fill="#F2EBDD" stroke="#8C8279" stroke-width="4"/>
+        <div id="s11-ecg-clip">
+          <svg id="s11-ecg" viewBox="0 0 3400 200">
+            <path fill="none" stroke="#F2EBDD" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"
+              d="M0 100 H220 L240 80 L262 128 L284 60 L302 100 H620 L640 80 L662 128 L684 60 L702 100 H1020 L1040 80 L1062 128 L1084 60 L1102 100 H1700 L1720 80 L1742 128 L1764 60 L1782 100 H2100 L2120 80 L2142 128 L2164 60 L2182 100 H2500 L2520 80 L2542 128 L2564 60 L2582 100 H2900 L2920 80 L2942 128 L2964 60 L2982 100 H3400"/>
+            <!-- the one sharp spike (accent), flat until "real danger" -->
+            <g id="s11-spike">
+              <path d="M1300 100 L1330 70 L1360 190 L1400 6 L1430 100" fill="none" stroke="#E8472B" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+            </g>
           </svg>
-          <svg id="s11-sleeper" class="sk-figure" viewBox="0 0 100 200"><use href="assets/kit/icons.svg#fig-person"/></svg>
-          <div id="s11-blanket"></div>
-          <div id="s11-dim"></div>
-          <svg id="s11-cross" class="sk-icon accent" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#cross"/></svg>
         </div>
-        <div id="s11-bar-wrap"><div id="s11-bar" class="sk-h2">Don't close the night</div></div>
+        <div id="s11-fuse"></div>
+        <div id="s11-t2" class="sk-h2">The danger can be as small as <span class="sk-accent">one sentence</span></div>
       </div>
 
+      <!-- SHOT 3 · 7.526–10.726 · show title card -->
+      <div id="s11-shot3" class="shot sk-charcoal sk-grain">
+        <div id="s11-tc">
+          <div id="s11-tc-text">THE DUKE'S MASKED BRIDE <span class="sk-accent">· ROMANCE</span></div>
+          <div id="s11-tc-rule"></div>
+        </div>
+      </div>
+
+      <!-- SHOT 4 · 10.726–13.356 · carriage: Desmond opposite the servant -->
+      <div id="s11-shot4" class="shot sk-charcoal">
+        <div id="s11-cab4">
+          <div class="wallc"></div>
+          <div class="win">
+            <svg id="s11-trees4" class="trees" viewBox="0 0 1800 340">
+              <g fill="#1E1B1A">
+                <path d="M40 340 L110 120 L180 340 Z"/><path d="M220 340 L300 60 L380 340 Z"/><path d="M430 340 L490 160 L550 340 Z"/>
+                <path d="M600 340 L690 90 L780 340 Z"/><path d="M820 340 L880 150 L940 340 Z"/>
+                <path d="M940 340 L1010 120 L1080 340 Z"/><path d="M1120 340 L1200 60 L1280 340 Z"/><path d="M1330 340 L1390 160 L1450 340 Z"/>
+                <path d="M1500 340 L1590 90 L1680 340 Z"/><path d="M1720 340 L1780 150 L1840 340 Z"/>
+              </g>
+            </svg>
+          </div>
+          <div class="seat" style="left:270px"></div>
+          <div class="seat" style="left:1250px"></div>
+          <!-- Desmond: older man, grey hair and moustache, high-collared coat; leans forward -->
+          <svg id="s11-desm" class="sk-figure" viewBox="0 0 200 400">
+            <g id="s11-desm-body">
+              <path d="M30 180 Q100 140 170 180 L186 400 H14 Z" fill="#4F6D8A"/>
+              <path d="M62 150 L70 196 L100 214 L130 196 L138 150 Z" fill="#3D566E"/>
+              <rect x="88" y="128" width="24" height="34" fill="#C9A88E"/>
+              <circle cx="100" cy="96" r="46" fill="#C9A88E"/>
+              <path d="M54 92 Q56 46 100 44 Q144 46 146 92 Q138 70 100 68 Q62 70 54 92 Z" fill="#B9AFA4"/>
+              <path d="M84 116 Q100 108 116 116 Q100 124 84 116 Z" fill="#B9AFA4"/>
+              <circle cx="84" cy="94" r="4" fill="#1E1B1A"/><circle cx="116" cy="94" r="4" fill="#1E1B1A"/>
+              <path d="M76 82 L90 86 M124 82 L110 86" stroke="#8C8279" stroke-width="4" stroke-linecap="round"/>
+            </g>
+          </svg>
+          <!-- the servant: young, calm, plain livery; smiles -->
+          <svg id="s11-serv" class="sk-figure" viewBox="0 0 200 400">
+            <path d="M34 180 Q100 146 166 180 L180 400 H20 Z" fill="#8C8279"/>
+            <path d="M80 156 L100 200 L120 156 Z" fill="#F2EBDD"/>
+            <rect x="88" y="128" width="24" height="34" fill="#B48C70"/>
+            <circle cx="100" cy="96" r="44" fill="#B48C70"/>
+            <path d="M56 90 Q58 48 100 48 Q142 48 144 90 Q132 64 100 64 Q68 64 56 90 Z" fill="#2B2522"/>
+            <circle cx="84" cy="94" r="4" fill="#1E1B1A"/><circle cx="116" cy="94" r="4" fill="#1E1B1A"/>
+            <path id="s11-smile" d="M88 116 Q100 124 112 116" fill="none" stroke="#1E1B1A" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- SHOT 5 · 13.356–16.866 · quote card: Desmond's line -->
+      <div id="s11-shot5" class="shot sk-charcoal sk-grain">
+        <div id="s11-qwrap5">
+          <div id="s11-qset5" class="sk-quote">
+            <div id="s11-q5-text" class="sk-quote-text">"I will be your master's father-in-law. You can never harm me."</div>
+            <div class="sk-quote-rule"></div>
+            <div id="s11-q5-attr" class="sk-quote-attr">THE DUKE'S MASKED BRIDE · EPISODE 26 · ROMANCE</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SHOT 6 · 16.866–18.906 · closer on the servant, hand to his mouth -->
+      <div id="s11-shot6" class="shot sk-charcoal">
+        <div id="s11-cab6">
+          <div id="s11-push6">
+            <div class="wallc"></div>
+            <div class="win" style="left:860px">
+              <svg id="s11-trees6" class="trees" viewBox="0 0 1800 340">
+                <g fill="#1E1B1A">
+                  <path d="M40 340 L110 120 L180 340 Z"/><path d="M220 340 L300 60 L380 340 Z"/><path d="M430 340 L490 160 L550 340 Z"/>
+                  <path d="M600 340 L690 90 L780 340 Z"/><path d="M820 340 L880 150 L940 340 Z"/>
+                  <path d="M940 340 L1010 120 L1080 340 Z"/><path d="M1120 340 L1200 60 L1280 340 Z"/><path d="M1330 340 L1390 160 L1450 340 Z"/>
+                </g>
+              </svg>
+            </div>
+            <div class="seat" style="left:960px;top:420px;width:680px"></div>
+            <svg id="s11-serv6" class="sk-figure" viewBox="0 0 200 400">
+              <path d="M34 180 Q100 146 166 180 L180 400 H20 Z" fill="#8C8279"/>
+              <path d="M80 156 L100 200 L120 156 Z" fill="#F2EBDD"/>
+              <rect x="88" y="128" width="24" height="34" fill="#B48C70"/>
+              <circle cx="100" cy="96" r="44" fill="#B48C70"/>
+              <path d="M56 90 Q58 48 100 48 Q142 48 144 90 Q132 64 100 64 Q68 64 56 90 Z" fill="#2B2522"/>
+              <path d="M78 94 Q84 89 90 94 M110 94 Q116 89 122 94" fill="none" stroke="#1E1B1A" stroke-width="4" stroke-linecap="round"/>
+              <path d="M86 114 Q100 128 114 114" fill="none" stroke="#1E1B1A" stroke-width="4" stroke-linecap="round"/>
+              <!-- hand rises from the chest to cover the mouth -->
+              <g id="s11-hand"><rect x="78" y="106" width="44" height="26" rx="13" fill="#A57E63"/><rect x="104" y="128" width="16" height="80" rx="8" fill="#8C8279"/></g>
+            </svg>
+          </div>
+          <!-- Desmond's shoulder, out of focus, sitting back -->
+          <svg id="s11-desm6" class="sk-figure" viewBox="0 0 200 400">
+            <path d="M30 180 Q100 140 170 180 L186 400 H14 Z" fill="#4F6D8A"/>
+            <circle cx="100" cy="96" r="46" fill="#C9A88E"/>
+            <path d="M54 92 Q56 46 100 44 Q144 46 146 92 Q138 70 100 68 Q62 70 54 92 Z" fill="#B9AFA4"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- SHOT 7 · 18.906–21.586 · quote card: the servant's reply, heartbeat in the corner -->
+      <div id="s11-shot7" class="shot sk-charcoal sk-grain">
+        <div id="s11-qwrap7">
+          <div id="s11-qset7">
+            <div class="sk-quote">
+              <div id="s11-q7-text" class="sk-quote-text">"I remember these very words when I killed his first wife's father."</div>
+              <div class="sk-quote-rule"></div>
+              <div id="s11-q7-attr" class="sk-quote-attr">THE DUKE'S MASKED BRIDE · EPISODE 26 · ROMANCE</div>
+            </div>
+            <svg id="s11-hb7" class="sk-icon accent hb" viewBox="0 0 100 100"><path d="M6 54 H30 L38 34 L50 74 L60 22 L68 54 H94"/></svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- SHOT 8 · 21.586–23.964 · crop on the last clause; the heartbeat flatlines -->
+      <div id="s11-shot8" class="shot sk-charcoal sk-grain">
+        <div id="s11-crop8">
+          <div id="s11-qset8">
+            <div class="sk-quote">
+              <div id="s11-q8-text" class="sk-quote-text">"I remember these very words <span class="c">when</span> <span class="c">I</span> <span class="c">killed</span> <span class="c">his</span> <span class="c">first</span> <span class="c">wife's</span> <span class="c">father."</span></div>
+              <div class="sk-quote-rule"></div>
+              <div id="s11-q8-attr" class="sk-quote-attr">THE DUKE'S MASKED BRIDE · EPISODE 26 · ROMANCE</div>
+            </div>
+            <svg id="s11-hb8" class="sk-icon accent hb" viewBox="0 0 100 100"><path id="s11-hb8-line" d="M6 54 H30 L38 34 L50 74 L60 22 L68 54 H94"/></svg>
+          </div>
+        </div>
+      </div>
+
+      <div id="s11-progress" class="sk-progress">4/10</div>
     </div>
   </div>
 
@@ -110,61 +211,87 @@
     (function () {
       const $ = (id) => document.getElementById(id);
       const tl = gsap.timeline({ paused: true });
-      const css = getComputedStyle(document.documentElement);
-      const pick = (v, d) => ((css.getPropertyValue(v) || "").trim() || d);
-      const ACCENT = pick("--accent", "#E8472B"), PAPER = pick("--paper", "#F2EBDD"), STONE = pick("--stone", "#8C8279");
-      const END = 11.432; // clip end (scene 12 wipes in over the last 0.4 s)
+      const S2 = 4.176, S3 = 7.526, S4 = 10.726, S5 = 13.356, S6 = 16.866, S7 = 18.906, S8 = 21.586;
+      const DUR = 23.964, END = DUR + 0.4;
+      const fo = (el, out, d = 0.18) => SK.fadeOut(tl, el, out - d - 1 / 30, d);
 
-      // match cut: the ten grid icons of scene 10 fly into the wheel
-      SK.transitionIn(tl, $("s11-stage"), "match-cut", 0.4);
+      SK.transitionIn(tl, $("s11-stage"), "push-left", 0.4);
 
-      SK.shotWindow(tl, $("s11-shot1"), 0, 3.924);
-      SK.shotWindow(tl, $("s11-shot2"), 3.924, 7.774);
-      SK.shotWindow(tl, $("s11-shot3"), 7.774, END);
+      SK.shotWindow(tl, $("s11-shot1"), 0, S2);
+      SK.shotWindow(tl, $("s11-shot2"), S2, S3);
+      SK.shotWindow(tl, $("s11-shot3"), S3, S4);
+      SK.shotWindow(tl, $("s11-shot4"), S4, S5);
+      SK.shotWindow(tl, $("s11-shot5"), S5, S6);
+      SK.shotWindow(tl, $("s11-shot6"), S6, S7);
+      SK.shotWindow(tl, $("s11-shot7"), S7, S8);
+      SK.shotWindow(tl, $("s11-shot8"), S8, END); // last shot stays up under the next scene's push
 
-      // ---- shot 1: icons settle from where scene 10 left them (40% of the way from tile to slot)
-      const ids = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
-      ids.forEach((i) => {
-        const c = (i - 1) % 5, r = Math.floor((i - 1) / 5);
-        const tx = 146 + c * 332 + 150, ty = 140 + r * 252 + 110;
-        const th = ((i % 10) * 36) * Math.PI / 180;
-        const wx = 960 + 320 * Math.sin(th), wy = 470 - 320 * Math.cos(th);
-        tl.fromTo($("s11-ic" + i), { x: 0.6 * (tx - wx), y: 0.6 * (ty - wy) }, { x: 0, y: 0, duration: 0.4, ease: "power3.out" }, 0);
+      // progress tag "4/10": one continuous window (0.246–23.966)
+      SK.textWindow(tl, $("s11-progress"), 0.246, DUR);
+
+      // ---- shot 1: item-card entrance on "Number four"; heartbeat draws on, spikes once on "leaves someone" (~3.6)
+      const IN = 0.246;
+      SK.slideIn(tl, $("s11-num"), IN, "left", 0.4, 80);
+      SK.textWindow(tl, $("s11-title"), IN, S2);
+      SK.pop(tl, $("s11-icon"), IN + 0.15, 0.3, 0.6);
+      SK.drawOn(tl, $("s11-ic-line"), IN + 0.15, 0.6);
+      tl.fromTo($("s11-ic-line"), { scaleY: 1, svgOrigin: "50 50" }, { scaleY: 1.4, svgOrigin: "50 50", duration: 0.12, ease: "power2.out", yoyo: true, repeat: 1 }, 3.6);
+
+      // ---- shot 2: line scrolls right-to-left the whole shot; one sharp accent spike on "real danger" (~5.16);
+      //      text fades up at 4.266, the sentence bar glows accent 0.3 s later
+      tl.fromTo($("s11-ecg"), { x: 0 }, { x: -1600, duration: S3 - S2, ease: "none" }, S2);
+      tl.fromTo($("s11-spike"), { opacity: 0, scaleY: 0, svgOrigin: "1365 100" }, { opacity: 1, scaleY: 1, svgOrigin: "1365 100", duration: 0.14, ease: "power3.out" }, 5.16);
+      SK.textWindow(tl, $("s11-t2"), 4.266, S3, "slide");
+      tl.fromTo($("s11-fuse"), { backgroundColor: "#8C8279", boxShadow: "0 0 0px rgba(232,71,43,0)" },
+        { backgroundColor: "#E8472B", boxShadow: "0 0 26px rgba(232,71,43,.9)", duration: 0.3, ease: "power2.out" }, 4.566);
+
+      // ---- shot 3: title fades up 0.25 s at 7.636, rule draws 0.3 s after, slow push 1.0->1.04
+      SK.push(tl, $("s11-tc"), S3, S4 - S3, 1.0, 1.04);
+      SK.fadeIn(tl, $("s11-tc-text"), 7.636, 0.25);
+      fo($("s11-tc-text"), S4);
+      tl.fromTo($("s11-tc-rule"), { scaleX: 0 }, { scaleX: 1, duration: 0.3, ease: "power2.inOut" }, 7.936);
+      fo($("s11-tc-rule"), S4);
+
+      // ---- shot 4: carriage sways 1deg (1.2 s cycle), trees scroll; Desmond leans in just after the cut
+      //      ("tells" falls before the cut), the servant's smile widens on "servant" (~12.64)
+      tl.fromTo($("s11-trees4"), { x: 0 }, { x: -800, duration: S5 - S4, ease: "none" }, S4);
+      tl.fromTo($("s11-cab4"), { rotation: -1 }, { rotation: 1, duration: 0.6, ease: "sine.inOut", yoyo: true, repeat: 3 }, S4);
+      tl.fromTo($("s11-desm-body"), { rotation: 0, svgOrigin: "100 400" }, { rotation: 7, svgOrigin: "100 400", duration: 0.4, ease: "power2.out" }, 11.0);
+      tl.fromTo($("s11-smile"), { attr: { d: "M88 116 Q100 124 112 116" } }, { attr: { d: "M82 112 Q100 132 118 112" }, duration: 0.3, ease: "power2.out" }, 12.64);
+
+      // ---- shot 5: card + quote snap on (13.356 / 13.406), drift 1.0->1.02; card leaves with its text
+      SK.snapOn(tl, $("s11-qset5"), S5);
+      tl.set([$("s11-q5-text"), $("s11-q5-attr")], { opacity: 0 }, 0);
+      tl.set([$("s11-q5-text"), $("s11-q5-attr")], { opacity: 1 }, 13.406);
+      SK.push(tl, $("s11-qwrap5"), S5, S6 - S5, 1.0, 1.02);
+      fo($("s11-qset5"), S6);
+
+      // ---- shot 6: hand rises to cover his mouth on "The servant replies" (~17.9, 0.4 s); slow push 1.0->1.06
+      SK.push(tl, $("s11-push6"), S6, S7 - S6, 1.0, 1.06);
+      tl.fromTo($("s11-trees6"), { x: 0 }, { x: -500, duration: S7 - S6, ease: "none" }, S6);
+      tl.fromTo($("s11-hand"), { y: 110, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "power2.out" }, 17.9);
+
+      // ---- shot 7: card snaps on at the cut, quote on "I" (18.956); heartbeat icon beats steadily; card leaves with its text
+      SK.snapOn(tl, $("s11-qset7"), S7);
+      tl.set([$("s11-q7-text"), $("s11-q7-attr")], { opacity: 0 }, 0);
+      tl.set([$("s11-q7-text"), $("s11-q7-attr")], { opacity: 1 }, 18.956);
+      SK.push(tl, $("s11-qwrap7"), S7, S8 - S7, 1.0, 1.02);
+      [19.1, 19.8, 20.5, 21.2].forEach((t) => {
+        tl.fromTo($("s11-hb7"), { scale: 1 }, { scale: 1.18, duration: 0.1, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, t);
       });
-      tl.set(ids.map((i) => $("s11-ic" + i)), { color: PAPER }, 0);
-      tl.set($("s11-ic10"), { color: ACCENT }, 0);
-      const slots = ids.map((i) => $("s11-slot" + i));
-      tl.set($("s11-wheel"), { rotation: 0 }, 0);
-      tl.set(slots, { rotation: 0 }, 0);
-      SK.textWindow(tl, $("s11-title"), 0.254, 3.924);
-      // one 36-degree notch (0.3 s) every 0.6 s from "endings"; each new top icon turns accent
-      const order = [10, 1, 2, 3, 4, 5];
-      for (let k = 0; k < 5; k++) {
-        const at = 1.15 + k * 0.6;
-        tl.fromTo($("s11-wheel"), { rotation: -36 * k }, { rotation: -36 * (k + 1), duration: 0.3, ease: "power2.inOut", immediateRender: false }, at);
-        tl.fromTo(slots, { rotation: 36 * k }, { rotation: 36 * (k + 1), duration: 0.3, ease: "power2.inOut", immediateRender: false }, at);
-        tl.fromTo($("s11-ic" + order[k]), { color: ACCENT }, { color: PAPER, duration: 0.2, ease: "power1.out", immediateRender: false }, at);
-        tl.fromTo($("s11-ic" + order[k + 1]), { color: PAPER }, { color: ACCENT, duration: 0.2, ease: "power1.out", immediateRender: false }, at + 0.15);
-      }
+      fo($("s11-qset7"), S8);
 
-      // ---- shot 2: ten heartbeats draw on left to right, then grey out and flatten one after another from "listeners"
-      for (let j = 0; j < 10; j++) {
-        tl.fromTo($("s11-h" + j), { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.24, ease: "power2.out" }, 3.924 + j * 0.028);
-        tl.fromTo($("s11-b" + j), { color: ACCENT }, { color: STONE, duration: 0.35, ease: "power2.inOut", immediateRender: false }, 4.97 + j * 0.2);
-        tl.fromTo($("s11-h" + j), { scaleY: 1, svgOrigin: "50 54" }, { scaleY: 0.55, svgOrigin: "50 54", duration: 0.35, ease: "power2.inOut", immediateRender: false }, 4.97 + j * 0.2);
-      }
-      SK.textWindow(tl, $("s11-sub"), 4.574, 7.774, "slide");
-
-      // ---- shot 3: climb into bed on "someone going to sleep", blanket up, lamp off, cross stamps on "sleep"
-      SK.textWindow(tl, $("s11-bar"), 8.454, 11.034, "slide");
-      tl.fromTo($("s11-sleeper"), { x: 0, y: 0, rotation: 0 }, { x: -330, y: 0, rotation: 0, duration: 0.4, ease: "power2.inOut" }, 9.2);
-      tl.fromTo($("s11-sleeper"), { x: -330, y: 0, rotation: 0 }, { x: -670, y: 12, rotation: -90, duration: 0.5, ease: "power2.inOut", immediateRender: false }, 9.6);
-      tl.fromTo($("s11-blanket"), { scaleX: 0.12 }, { scaleX: 1, duration: 0.4, ease: "power2.out" }, 9.95);
-      tl.fromTo($("s11-glow"), { opacity: 0.14 }, { opacity: 0, duration: 0.15, ease: "power2.in" }, 10.05);
-      tl.fromTo($("s11-shade"), { fill: PAPER }, { fill: STONE, duration: 0.15, ease: "power2.in" }, 10.05);
-      tl.fromTo($("s11-dim"), { opacity: 0 }, { opacity: 0.4, duration: 0.15, ease: "power2.in" }, 10.05);
-      tl.fromTo($("s11-cross"), { opacity: 0, scale: 1.3 }, { opacity: 1, scale: 1, duration: 0.15, ease: "power3.out" }, 10.2);
-      tl.fromTo($("s11-room"), { x: 0 }, { x: 10, duration: 0.035, ease: "none", yoyo: true, repeat: 3 }, 10.35);
+      // ---- shot 8: hard cut to 1.15x (push to 1.18x); clause wipes to accent on "killed" (~21.75, 0.5 s);
+      //      heartbeat beats, then flatlines on "father" (~23.31) and holds flat; the card leaves with its text
+      tl.fromTo($("s11-crop8"), { scale: 1.15 }, { scale: 1.18, duration: DUR - S8, ease: "none" }, S8);
+      tl.fromTo(document.querySelectorAll("#s11-q8-text .c"), { color: "#1E1B1A" },
+        { color: "#E8472B", duration: 0.12, ease: "none", stagger: 0.063 }, 21.75);
+      [21.9, 22.6].forEach((t) => {
+        tl.fromTo($("s11-hb8"), { scale: 1 }, { scale: 1.18, duration: 0.1, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, t);
+      });
+      tl.fromTo($("s11-hb8-line"), { attr: { d: "M6 54 H30 L38 34 L50 74 L60 22 L68 54 H94" } },
+        { attr: { d: "M6 54 H30 L38 54 L50 54 L60 54 L68 54 H94" }, duration: 0.15, ease: "power2.out" }, 23.31);
+      fo($("s11-qset8"), 23.966);
 
       window.__timelines["s11"] = tl;
     })();

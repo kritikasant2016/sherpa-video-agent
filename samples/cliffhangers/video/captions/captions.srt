@@ -3,15 +3,15 @@
 Your episode ends.
 
 2
-00:00:02,020 --> 00:00:02,820
+00:00:02,060 --> 00:00:02,860
 Silence.
 
 3
-00:00:03,385 --> 00:00:04,290
+00:00:03,385 --> 00:00:04,270
 In that silence,
 
 4
-00:00:04,580 --> 00:00:06,450
+00:00:04,600 --> 00:00:06,450
 your listener decides whether to tap.
 
 5
@@ -23,457 +23,773 @@ Your endings decide whether a
 stranger becomes a listener.
 
 7
-00:00:11,060 --> 00:00:12,520
-A cliffhanger stops before
+00:00:11,111 --> 00:00:12,380
+A cliffhanger puts a question
 
 8
-00:00:12,560 --> 00:00:13,970
-an answer they want.
+00:00:12,420 --> 00:00:13,420
+in the listener's head
 
 9
-00:00:14,608 --> 00:00:15,850
-Next: four steps,
+00:00:13,460 --> 00:00:15,430
+and stops before the answer.
 
 10
-00:00:16,152 --> 00:00:18,270
-then ten endings from our biggest hits.
-
-11
-00:00:19,255 --> 00:00:20,230
+00:00:16,187 --> 00:00:17,150
 On Pocket FM,
 
-12
-00:00:20,600 --> 00:00:22,670
+11
+00:00:17,500 --> 00:00:19,610
 the stop matters more than in a book.
 
-13
-00:00:23,419 --> 00:00:24,770
+12
+00:00:20,351 --> 00:00:21,690
 A reader can glance ahead.
 
-14
-00:00:25,232 --> 00:00:26,510
+13
+00:00:22,164 --> 00:00:23,450
 A listener gets silence.
 
-15
-00:00:27,433 --> 00:00:28,850
+14
+00:00:24,365 --> 00:00:25,730
 Past your free episodes,
 
-16
-00:00:29,100 --> 00:00:31,190
+15
+00:00:26,020 --> 00:00:28,070
 your ending is what they pay to resolve.
 
+16
+00:00:28,803 --> 00:00:29,710
+Let's build one.
+
 17
-00:00:32,147 --> 00:00:33,390
-Here's how to build one.
+00:00:30,063 --> 00:00:31,850
+Then, the kinds you can choose from.
 
 18
-00:00:34,284 --> 00:00:35,510
-In Signed & Bound,
+00:00:32,821 --> 00:00:34,310
+Here's how, in four steps.
 
 19
-00:00:35,901 --> 00:00:37,650
-a Pocket FM romance show,
+00:00:35,020 --> 00:00:36,310
+Take Signed & Bound,
 
 20
-00:00:38,080 --> 00:00:40,050
-Hazel is jilted at her own wedding.
+00:00:36,724 --> 00:00:38,590
+a Pocket FM romance show.
 
 21
-00:00:40,800 --> 00:00:41,898
-Step one.
+00:00:39,260 --> 00:00:40,990
+Hazel's wedding is called off.
 
 22
-00:00:41,938 --> 00:00:42,810
-Name the question.
+00:00:41,380 --> 00:00:44,210
+She proposes to the groom's uncle, Landon.
 
 23
-00:00:43,635 --> 00:00:44,470
-In one sentence,
+00:00:44,840 --> 00:00:45,650
+Step one.
 
 24
-00:00:45,170 --> 00:00:45,920
-what does the listener want
+00:00:46,020 --> 00:00:46,890
+Name the question.
 
 25
-00:00:45,960 --> 00:00:47,250
-to know when the episode ends?
+00:00:47,705 --> 00:00:48,500
+What does the listener want
 
 26
-00:00:48,080 --> 00:00:49,125
-Step two.
+00:00:48,540 --> 00:00:49,870
+to know when the episode ends?
 
 27
-00:00:49,165 --> 00:00:50,250
-Let something change.
+00:00:50,300 --> 00:00:51,650
+Say it in one sentence.
 
 28
-00:00:51,053 --> 00:00:53,210
-Before you cut, something has to shift.
+00:00:52,602 --> 00:00:53,402
+For Hazel:
 
 29
-00:00:54,015 --> 00:00:55,810
-Hazel walks up to the groom's uncle,
-
-30
-00:00:56,180 --> 00:00:57,610
-Landon, and proposes.
-
-31
-00:00:58,531 --> 00:00:59,630
-Now the question is:
-
-32
-00:01:00,083 --> 00:01:01,330
+00:00:53,652 --> 00:00:54,970
 will Landon say yes?
 
-33
-00:01:02,540 --> 00:01:03,429
-Step three.
-
-34
-00:01:03,469 --> 00:01:05,030
-Cut before anyone answers.
-
-35
-00:01:05,811 --> 00:01:06,820
-End on the line before
-
-36
-00:01:06,860 --> 00:01:08,030
-the reply would land.
-
-37
-00:01:08,785 --> 00:01:10,910
-"Sir, would you like to get married?"
-
-38
-00:01:11,627 --> 00:01:12,990
-Landon doesn't get to speak.
-
-39
-00:01:13,740 --> 00:01:14,900
-Step four.
-
-40
-00:01:14,940 --> 00:01:16,930
-Start the next episode on the answer.
-
-41
-00:01:17,679 --> 00:01:18,930
-Episode two opens:
-
-42
-00:01:19,742 --> 00:01:21,310
-"Miss Ellington, are you kidding me?"
-
-43
-00:01:22,289 --> 00:01:23,250
-Pay it off first,
-
-44
-00:01:23,463 --> 00:01:24,630
-then open a new question.
-
-45
-00:01:25,423 --> 00:01:27,110
-Now you want to know why he'd agree.
-
-46
-00:01:28,035 --> 00:01:29,410
-That's one kind of ending:
-
-47
-00:01:29,860 --> 00:01:30,950
-the unanswered question.
-
-48
-00:01:31,728 --> 00:01:32,600
-Ten kinds keep turning
-
-49
-00:01:32,640 --> 00:01:33,930
-up in our biggest hits.
-
-50
-00:01:34,696 --> 00:01:35,710
-Here are three up close.
-
-51
-00:01:37,026 --> 00:01:38,160
-Number three.
-
-52
-00:01:38,200 --> 00:01:39,000
-Half a secret.
-
-53
-00:01:39,718 --> 00:01:41,530
-The listener hears part of an answer,
-
-54
-00:01:41,882 --> 00:01:43,210
-just enough to know it's big.
-
-55
-00:01:43,887 --> 00:01:45,210
-In My Vampire System,
-
-56
-00:01:45,591 --> 00:01:47,470
-a Pocket FM fantasy show,
-
-57
-00:01:47,880 --> 00:01:49,020
-Quinn hears one message
-
-58
-00:01:49,060 --> 00:01:50,710
-just before he passes out.
-
-59
-00:01:51,399 --> 00:01:52,199
-"Congratulations
-
-60
-00:01:52,320 --> 00:01:53,770
-you have been granted the Va...."
-
-61
-00:01:54,763 --> 00:01:55,790
-Even if you guess it,
-
-62
-00:01:55,938 --> 00:01:57,550
-you want to hear what it means for Quinn.
-
-63
-00:01:58,700 --> 00:01:59,640
-Number eight.
-
-64
-00:01:59,680 --> 00:02:00,480
-The dilemma.
-
-65
-00:02:01,013 --> 00:02:01,880
-The lead must choose
-
-66
-00:02:01,920 --> 00:02:03,350
-between two bad options,
-
-67
-00:02:03,520 --> 00:02:05,770
-and the episode ends before they choose.
-
-68
-00:02:06,602 --> 00:02:07,530
-In Insta Empire,
-
-69
-00:02:08,101 --> 00:02:09,690
-a Pocket FM drama show,
-
-70
-00:02:10,080 --> 00:02:12,170
-Lily's company is millions short.
-
-71
-00:02:12,880 --> 00:02:14,790
-Say no, her company falls.
-
-72
-00:02:15,280 --> 00:02:17,520
-Say yes, she takes a deal that
-
-73
-00:02:17,560 --> 00:02:19,330
-already humiliated her family.
-
-74
-00:02:20,138 --> 00:02:21,550
-"What choice did Lily have?"
-
-75
-00:02:22,500 --> 00:02:23,720
-Number nine.
-
-76
-00:02:23,760 --> 00:02:24,560
-The refusal.
-
-77
-00:02:25,187 --> 00:02:26,780
-The lead flatly refuses the
-
-78
-00:02:26,820 --> 00:02:28,430
-very thing the show promises.
-
-79
-00:02:29,330 --> 00:02:30,490
-In The Alpha's Bride,
-
-80
-00:02:30,838 --> 00:02:32,870
-a Pocket FM romantasy show,
-
-81
-00:02:33,080 --> 00:02:34,670
-the Elders want Damon married.
-
-82
-00:02:35,453 --> 00:02:37,250
-"Watch me," Damon spat.
-
-83
-00:02:38,003 --> 00:02:40,060
-The show is called The Alpha's Bride,
-
-84
-00:02:40,100 --> 00:02:42,710
-and its hero just refused to take one.
-
-85
-00:02:43,373 --> 00:02:45,210
-So how does he end up married?
-
-86
-00:02:46,210 --> 00:02:47,490
-The other seven, fast.
-
-87
-00:02:48,354 --> 00:02:49,230
-The sudden twist:
-
-88
-00:02:49,683 --> 00:02:52,130
-a new fact turns everything upside down.
-
-89
-00:02:52,833 --> 00:02:54,050
-The unanswered question:
-
-90
-00:02:54,568 --> 00:02:56,470
-the episode ends before the answer.
-
-91
-00:02:57,160 --> 00:02:58,310
-Life or death:
-
-92
-00:02:58,745 --> 00:03:00,150
-someone left in real danger.
-
-93
-00:03:00,902 --> 00:03:02,050
-The emotional ending:
-
-94
-00:03:02,460 --> 00:03:03,750
-a feeling at its peak.
-
-95
-00:03:04,440 --> 00:03:05,410
-The teased reveal:
-
-96
-00:03:06,040 --> 00:03:07,170
-something hinted at,
-
-97
-00:03:07,340 --> 00:03:08,140
-then held back.
-
-98
-00:03:08,993 --> 00:03:10,150
-One problem solved,
-
-99
-00:03:10,220 --> 00:03:11,170
-a new one opens,
-
-100
-00:03:11,542 --> 00:03:12,490
-in the same breath.
-
-101
-00:03:13,303 --> 00:03:14,390
-And the hidden card:
-
-102
-00:03:14,840 --> 00:03:16,060
-the underdog lead decides
-
-103
-00:03:16,100 --> 00:03:17,370
-to use secret power.
-
-104
-00:03:18,341 --> 00:03:19,410
-Rotate your endings.
-
-105
-00:03:20,493 --> 00:03:22,430
-Ten life-or-death endings in a row,
-
-106
-00:03:22,842 --> 00:03:23,900
-and listeners stop believing
-
-107
-00:03:23,940 --> 00:03:25,290
-anyone is in danger.
-
-108
-00:03:26,011 --> 00:03:27,120
-And never close the night
-
-109
-00:03:27,160 --> 00:03:28,410
-with someone going to sleep.
-
-110
-00:03:29,417 --> 00:03:31,130
-So: name the question.
-
-111
-00:03:31,584 --> 00:03:32,590
+30
+00:00:55,900 --> 00:00:56,710
+Step two.
+
+31
+00:00:57,033 --> 00:00:58,110
 Let something change.
 
-112
-00:03:33,127 --> 00:03:34,750
+32
+00:00:58,921 --> 00:00:59,790
+Before you cut,
+
+33
+00:01:00,173 --> 00:01:01,370
+something has to shift:
+
+34
+00:01:01,880 --> 00:01:03,330
+a proposal, a reveal,
+
+35
+00:01:03,650 --> 00:01:04,810
+a threat, a choice.
+
+36
+00:01:05,700 --> 00:01:06,970
+Jilted at her own wedding,
+
+37
+00:01:07,200 --> 00:01:08,110
+Hazel proposes.
+
+38
+00:01:08,653 --> 00:01:09,550
+That's the shift.
+
+39
+00:01:10,502 --> 00:01:11,310
+Step three.
+
+40
+00:01:11,740 --> 00:01:13,250
 Cut before anyone answers.
 
-113
-00:03:35,279 --> 00:03:37,330
+41
+00:01:14,120 --> 00:01:15,620
+Find where the reply would land,
+
+42
+00:01:15,660 --> 00:01:17,890
+and end on the line before it.
+
+43
+00:01:18,515 --> 00:01:20,630
+"Sir, would you like to get married?"
+
+44
+00:01:21,341 --> 00:01:22,370
+The episode ends.
+
+45
+00:01:22,900 --> 00:01:24,230
+Landon doesn't get to speak.
+
+46
+00:01:25,253 --> 00:01:26,090
+Step four.
+
+47
+00:01:26,443 --> 00:01:28,430
 Start the next episode on the answer.
 
+48
+00:01:29,171 --> 00:01:30,450
+Episode two opens:
+
+49
+00:01:31,234 --> 00:01:32,810
+"Miss Ellington, are you kidding me?"
+
+50
+00:01:33,798 --> 00:01:35,090
+Pay off the question first,
+
+51
+00:01:35,303 --> 00:01:36,590
+then open a new one.
+
+52
+00:01:37,227 --> 00:01:38,910
+Now you want to know why he'd agree.
+
+53
+00:01:39,838 --> 00:01:40,960
+Ten kinds of ending keep
+
+54
+00:01:41,000 --> 00:01:42,710
+turning up in our biggest hits.
+
+55
+00:01:43,643 --> 00:01:44,443
+Number one.
+
+56
+00:01:44,840 --> 00:01:45,710
+The sudden twist.
+
+57
+00:01:46,528 --> 00:01:48,360
+A new fact turns everything the
+
+58
+00:01:48,400 --> 00:01:49,910
+listener believed upside down.
+
+59
+00:01:50,618 --> 00:01:51,830
+In My Dragon Princess,
+
+60
+00:01:52,352 --> 00:01:54,370
+a Pocket FM fantasy show,
+
+61
+00:01:54,640 --> 00:01:57,150
+an old man tells college student Jacob:
+
+62
+00:01:57,906 --> 00:01:58,870
+"From now on,
+
+63
+00:01:59,220 --> 00:02:00,080
+you are not only a
+
+64
+00:02:00,120 --> 00:02:01,290
+student of the university
+
+65
+00:02:01,763 --> 00:02:04,576
+but also the dragon king's son-in-law."
+
+66
+00:02:05,030 --> 00:02:05,830
+Number two.
+
+67
+00:02:06,180 --> 00:02:07,490
+The unanswered question.
+
+68
+00:02:08,297 --> 00:02:10,090
+Someone asks a question that matters,
+
+69
+00:02:10,180 --> 00:02:12,510
+and the episode ends before the answer.
+
+70
+00:02:13,266 --> 00:02:15,030
+You've already seen the best version:
+
+71
+00:02:15,533 --> 00:02:16,430
+Hazel's proposal.
+
+72
+00:02:17,291 --> 00:02:18,410
+It's asked out loud,
+
+73
+00:02:18,682 --> 00:02:19,482
+by the lead,
+
+74
+00:02:19,580 --> 00:02:21,630
+to the one person who can answer it.
+
+75
+00:02:22,360 --> 00:02:23,160
+Number three.
+
+76
+00:02:23,540 --> 00:02:24,340
+Half a secret.
+
+77
+00:02:25,082 --> 00:02:26,870
+The listener hears part of an answer,
+
+78
+00:02:27,246 --> 00:02:28,570
+just enough to know it's big.
+
+79
+00:02:29,262 --> 00:02:30,630
+In My Vampire System,
+
+80
+00:02:31,016 --> 00:02:32,910
+a Pocket FM fantasy show,
+
+81
+00:02:33,360 --> 00:02:34,380
+Quinn hears this just
+
+82
+00:02:34,420 --> 00:02:35,710
+before he passes out:
+
+83
+00:02:36,355 --> 00:02:37,155
+"Congratulations
+
+84
+00:02:37,280 --> 00:02:38,750
+you have been granted the Va...."
+
+85
+00:02:40,007 --> 00:02:40,807
+Number four.
+
+86
+00:02:41,320 --> 00:02:42,350
+Life or death.
+
+87
+00:02:43,108 --> 00:02:45,130
+The ending leaves someone in real danger.
+
+88
+00:02:45,904 --> 00:02:47,350
+In The Duke's Masked Bride,
+
+89
+00:02:47,620 --> 00:02:49,510
+a Pocket FM romance show,
+
+90
+00:02:49,960 --> 00:02:51,180
+Desmond tells his future
+
+91
+00:02:51,220 --> 00:02:52,410
+son-in-law's servant:
+
+92
+00:02:53,260 --> 00:02:55,302
+"I will be your master's father-in-law.
+
+93
+00:02:55,342 --> 00:02:56,670
+You can never harm me."
+
+94
+00:02:57,532 --> 00:02:58,430
+The servant replies:
+
+95
+00:02:59,160 --> 00:03:00,860
+"I remember these very words when
+
+96
+00:03:00,900 --> 00:03:02,750
+I killed his first wife's father."
+
+97
+00:03:03,960 --> 00:03:04,790
+Number five.
+
+98
+00:03:05,240 --> 00:03:06,350
+The emotional ending.
+
+99
+00:03:07,115 --> 00:03:08,260
+The episode stops on
+
+100
+00:03:08,300 --> 00:03:09,550
+a feeling at its peak.
+
+101
+00:03:10,307 --> 00:03:11,710
+In Weakest Beast Tamer,
+
+102
+00:03:12,020 --> 00:03:13,890
+a Pocket FM fantasy show,
+
+103
+00:03:14,275 --> 00:03:16,470
+Ren gets the weakest beast ever recorded,
+
+104
+00:03:16,740 --> 00:03:18,070
+and the crowd laughs.
+
+105
+00:03:18,941 --> 00:03:19,940
+"He wouldn't give these brats
+
+106
+00:03:19,980 --> 00:03:21,670
+the pleasure of seeing him cry."
+
+107
+00:03:22,860 --> 00:03:23,660
+Number six.
+
+108
+00:03:24,040 --> 00:03:25,030
+The teased reveal.
+
+109
+00:03:25,818 --> 00:03:27,020
+The episode hints at something
+
+110
+00:03:27,060 --> 00:03:28,610
+coming and holds it back.
+
+111
+00:03:29,365 --> 00:03:30,370
+In The Eclipse Princess,
+
+112
+00:03:30,956 --> 00:03:33,030
+a Pocket FM romantasy show,
+
+113
+00:03:33,220 --> 00:03:34,130
+the narrator says:
+
 114
-00:03:38,133 --> 00:03:39,890
-Then pick from the ten, and rotate.
+00:03:34,929 --> 00:03:36,120
+"Had she known then that she
 
 115
-00:03:40,941 --> 00:03:42,350
-Try it on your next episode.
+00:03:36,160 --> 00:03:37,490
+would never see them again,
 
 116
-00:03:43,153 --> 00:03:43,953
-Find the question,
+00:03:37,910 --> 00:03:38,880
+that she would not return
 
 117
-00:03:44,472 --> 00:03:46,190
-find the line where the answer lands,
+00:03:38,920 --> 00:03:40,110
+alive from this trip,
 
 118
-00:03:46,360 --> 00:03:48,010
-and cut just before it.
+00:03:40,560 --> 00:03:42,550
+perhaps Neveah never would have left."
 
 119
-00:03:48,630 --> 00:03:49,930
-Open your draft in Sherpa,
+00:03:43,660 --> 00:03:44,470
+Number seven.
 
 120
-00:03:50,300 --> 00:03:51,470
+00:03:44,913 --> 00:03:46,040
+One problem solved,
+
+121
+00:03:46,080 --> 00:03:46,950
+a new one opens.
+
+122
+00:03:47,881 --> 00:03:49,540
+The episode closes one problem
+
+123
+00:03:49,580 --> 00:03:51,110
+and opens a bigger one.
+
+124
+00:03:51,734 --> 00:03:52,950
+In The Royal Accident,
+
+125
+00:03:53,371 --> 00:03:55,190
+a Pocket FM romance show,
+
+126
+00:03:55,560 --> 00:03:57,140
+Amelia is offered eighteen
+
+127
+00:03:57,180 --> 00:03:58,990
+years of financial support.
+
+128
+00:03:59,744 --> 00:04:00,540
+The catch:
+
+129
+00:04:00,580 --> 00:04:01,700
+if the father wants in
+
+130
+00:04:01,740 --> 00:04:03,210
+within those eighteen years,
+
+131
+00:04:04,038 --> 00:04:05,220
+"...you agree to grant him
+
+132
+00:04:05,260 --> 00:04:07,150
+immediate shared custody and you,
+
+133
+00:04:07,400 --> 00:04:08,530
+along with the child,
+
+134
+00:04:08,908 --> 00:04:10,730
+must reside in my client's home."
+
+135
+00:04:11,821 --> 00:04:12,621
+Number eight.
+
+136
+00:04:12,940 --> 00:04:13,740
+The dilemma.
+
+137
+00:04:14,340 --> 00:04:15,180
+The lead must choose
+
+138
+00:04:15,220 --> 00:04:16,480
+between two bad options,
+
+139
+00:04:16,520 --> 00:04:19,110
+and the episode ends before they choose.
+
+140
+00:04:19,920 --> 00:04:20,870
+In Insta Empire,
+
+141
+00:04:21,419 --> 00:04:23,010
+a Pocket FM drama show,
+
+142
+00:04:23,400 --> 00:04:25,490
+Lily's company is millions short.
+
+143
+00:04:26,200 --> 00:04:28,290
+Say no, her company falls.
+
+144
+00:04:28,820 --> 00:04:31,140
+Say yes, she takes on a deal that
+
+145
+00:04:31,180 --> 00:04:32,890
+already humiliated her family.
+
+146
+00:04:33,720 --> 00:04:35,050
+"What choice did Lily have?"
+
+147
+00:04:36,067 --> 00:04:36,910
+Number nine.
+
+148
+00:04:37,340 --> 00:04:38,140
+The refusal.
+
+149
+00:04:38,769 --> 00:04:40,380
+The lead flatly refuses the
+
+150
+00:04:40,420 --> 00:04:42,010
+very thing the show promises.
+
+151
+00:04:42,912 --> 00:04:44,070
+In The Alpha's Bride,
+
+152
+00:04:44,420 --> 00:04:46,450
+a Pocket FM romantasy show,
+
+153
+00:04:46,652 --> 00:04:48,270
+the Elders want Damon married.
+
+154
+00:04:49,063 --> 00:04:50,110
+His Beta warns,
+
+155
+00:04:50,440 --> 00:04:51,650
+"You can't avoid Elders,
+
+156
+00:04:51,760 --> 00:04:55,214
+Damon." "Watch me," Damon spat.
+
+157
+00:04:55,449 --> 00:04:57,490
+The show is called The Alpha's Bride,
+
+158
+00:04:57,540 --> 00:05:00,150
+and its hero just refused to take one.
+
+159
+00:05:01,032 --> 00:05:02,200
+Number ten.
+
+160
+00:05:02,240 --> 00:05:03,070
+The hidden card.
+
+161
+00:05:03,831 --> 00:05:05,260
+The lead everyone looks down
+
+162
+00:05:05,300 --> 00:05:07,270
+on secretly holds real power.
+
+163
+00:05:07,991 --> 00:05:09,220
+The episode ends the moment
+
+164
+00:05:09,260 --> 00:05:10,470
+they decide to use it.
+
+165
+00:05:11,106 --> 00:05:12,330
+Back in Insta Empire,
+
+166
+00:05:12,740 --> 00:05:13,740
+Kevin's in-laws treat
+
+167
+00:05:13,780 --> 00:05:15,150
+him as a broke failure.
+
+168
+00:05:15,900 --> 00:05:17,060
+"I'm calling to let you know that
+
+169
+00:05:17,100 --> 00:05:18,620
+I can help solve the crisis of
+
+170
+00:05:18,660 --> 00:05:20,190
+Williams Family with my money."
+
+171
+00:05:21,109 --> 00:05:22,230
+Mistakes to avoid.
+
+172
+00:05:23,271 --> 00:05:24,150
+Closing the night:
+
+173
+00:05:24,670 --> 00:05:25,550
+the fight's settled,
+
+174
+00:05:25,840 --> 00:05:27,010
+someone goes to sleep.
+
+175
+00:05:27,466 --> 00:05:28,266
+Move the cut.
+
+176
+00:05:28,865 --> 00:05:29,665
+The cheat:
+
+177
+00:05:29,840 --> 00:05:30,910
+it was only a dream.
+
+178
+00:05:31,387 --> 00:05:32,740
+Do it often, and listeners
+
+179
+00:05:32,780 --> 00:05:34,150
+stop trusting your endings.
+
+180
+00:05:35,064 --> 00:05:36,150
+The shock from nowhere:
+
+181
+00:05:36,680 --> 00:05:37,820
+let your ending grow out
+
+182
+00:05:37,860 --> 00:05:38,910
+of the scene instead.
+
+183
+00:05:39,640 --> 00:05:41,390
+The same ending every week.
+
+184
+00:05:41,700 --> 00:05:42,550
+Rotate types.
+
+185
+00:05:42,998 --> 00:05:44,370
+A quiet ending is fine,
+
+186
+00:05:44,537 --> 00:05:45,870
+if something is still open.
+
+187
+00:05:46,628 --> 00:05:48,090
+Holding the answer too long.
+
+188
+00:05:48,464 --> 00:05:49,880
+Answer soon, or give them
+
+189
+00:05:49,920 --> 00:05:51,110
+something else meanwhile.
+
+190
+00:05:52,360 --> 00:05:53,160
+Name the question,
+
+191
+00:05:53,657 --> 00:05:54,730
+let something change,
+
+192
+00:05:55,004 --> 00:05:56,470
+cut before anyone answers,
+
+193
+00:05:56,700 --> 00:05:58,570
+start the next episode on the answer.
+
+194
+00:05:59,354 --> 00:06:01,270
+Then choose from the ten, and rotate.
+
+195
+00:06:02,451 --> 00:06:03,251
+Find the question,
+
+196
+00:06:03,764 --> 00:06:05,490
+find the line where the answer lands,
+
+197
+00:06:05,660 --> 00:06:07,310
+and cut just before it.
+
+198
+00:06:07,928 --> 00:06:09,230
+Open your draft in Sherpa,
+
+199
+00:06:09,502 --> 00:06:10,770
 and pick an ending type.

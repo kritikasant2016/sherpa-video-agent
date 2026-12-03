@@ -1,153 +1,80 @@
 {
  "scene": 4,
- "name": "The method, steps 1-2: name the question, let something change (Signed & Bound)",
+ "name": "Step 2: Let something change",
  "transition_in": {
   "type": "push-left",
   "duration_s": 0.4,
-  "note": "The phone frame is pushed off with its text still on."
+  "note": "Step-card entrance; the question-bubble frame is carried off left with its text."
  },
  "shots": [
   {
    "start_s": 0.0,
-   "end_s": 2.794,
-   "visual": "Charcoal ground: the row of four paper step tiles from scene 2 (numerals 1-4 and step icons, no names) returns large and centred; tile 1 lifts and brightens, tiles 2-4 dim to 50%.",
-   "layout": "Four 360x220 paper tiles, 40px gutters, centred at y 430-650. No text.",
-   "motion": "Tiles slide up 40px and fade in, staggered 0.06 s, with 'Here's how' (31.8 s). On 'build one' (≈33.0 s) tile 1 scales to 1.1x and the others dim over 0.3 s. Hold.",
-   "on_screen_text": []
-  },
-  {
-   "start_s": 2.794,
-   "end_s": 5.984,
-   "visual": "Show title card (template): the show name and genre on charcoal, no cover art.",
-   "layout": "Title line centred at 46% height; accent rule beneath.",
-   "motion": "Hard cut on 'Signed & Bound' (≈34.45 s). Text fades up 0.25 s at its in-time; rule draws on 0.3 s after. Slow push 1.0 to 1.04x.",
-   "on_screen_text": [
-    {
-     "text": "SIGNED & BOUND · ROMANCE",
-     "in_s": 2.894,
-     "out_s": 5.984,
-     "style": "Show title card: Bebas Neue 140px, show name paper colour, '· ROMANCE' in accent"
-    }
-   ]
-  },
-  {
-   "start_s": 5.984,
-   "end_s": 8.864,
-   "visual": "Flat cut-out illustration on paper (reused from v1 scene 1): an emptying wedding hall with rows of chairs, a floral arch and scattered petals. A generic bride in a white dress and veil stands alone at the arch; the last two guest silhouettes walk out of frame.",
-   "layout": "Wide shot. Arch centred in the background, bride centred under it from floor to 65% height. Guests exiting at the right edge. No text.",
-   "motion": "Hard cut just after 'Hazel' (≈37.25 s). Guests walk out right with a cut-out bob; on 'jilted' (≈38.05 s) the bride's veil droops and the hall lighting dims 15%. Slow push 1.0 to 1.06x toward the bride.",
-   "on_screen_text": []
-  },
-  {
-   "start_s": 8.864,
-   "end_s": 13.174,
-   "visual": "Step card (template), step 1: numeral '1', icon of a pencil writing a '?', name 'Name the question'.",
-   "layout": "Step card template: numeral left third, icon above the name at x 760, name at 52% height, tracker top-right.",
-   "motion": "Template entrance (push-left 0.4 s) landing on 'Step one' (40.3 s); the hall frame is carried off left. The pencil in the icon writes its '?' over 0.5 s on 'Name the question' (≈41.1 s). Hold.",
-   "on_screen_text": [
-    {
-     "text": "1 · Name the question",
-     "in_s": 8.974,
-     "out_s": 13.174,
-     "style": "Step name: Bebas Neue 110px, charcoal on paper, with the numeral '1' as a 280px accent glyph"
-    },
-    {
-     "text": "STEP 1/4",
-     "in_s": 8.974,
-     "out_s": 13.174,
-     "style": "Step tracker: Inter SemiBold 32px, warm grey, top-right"
-    }
-   ]
-  },
-  {
-   "start_s": 13.174,
-   "end_s": 16.034,
-   "visual": "A single script-page strip on paper: a one-line sentence of grey text-bars types out left to right and ends in an accent question mark. Above it, a small framed thumbnail of the emptied wedding hall (same asset) for context.",
-   "layout": "Hall thumbnail 480x270 centred at y 150-420. Sentence strip 1100px wide centred at y 560. Text centred at y 740. Tracker top-right.",
-   "motion": "Hard cut. Text fades up at its in-time. Text-bars type on over 1.6 s from 'listener' (≈44.95 s); the accent '?' pops (scale 0.6 to 1.0, 0.2 s) on 'when the episode ends' (≈46.55 s). Hold.",
-   "on_screen_text": [
-    {
-     "text": "Say it in one sentence",
-     "in_s": 13.244,
-     "out_s": 16.034,
-     "style": "H2 Bebas Neue 80px, charcoal on paper, 'one sentence' in accent"
-    },
-    {
-     "text": "STEP 1/4",
-     "in_s": 13.174,
-     "out_s": 16.034,
-     "style": "Step tracker: Inter SemiBold 32px, warm grey, top-right"
-    }
-   ]
-  },
-  {
-   "start_s": 16.034,
-   "end_s": 20.064,
+   "end_s": 4.196,
    "visual": "Step card (template), step 2: numeral '2', icon of two curved arrows swapping places, name 'Let something change'.",
    "layout": "Step card template, tracker top-right.",
-   "motion": "Template entrance (push-left 0.4 s) landing on 'Step two' (48.4 s); the sentence strip is carried off with its text. The icon's arrows rotate 180 degrees once on 'Before you cut' (≈50.65 s), 0.4 s ease-in-out.",
+   "motion": "Template entrance landing on 'Step two' (56.5 s). The icon's arrows rotate 180 degrees once on 'Before you cut' (≈58.75 s), 0.4 s ease-in-out.",
    "on_screen_text": [
     {
      "text": "2 · Let something change",
-     "in_s": 16.134,
-     "out_s": 20.064,
+     "in_s": 0.246,
+     "out_s": 4.196,
      "style": "Step name: Bebas Neue 110px, charcoal on paper, with the numeral '2' as a 280px accent glyph"
     },
     {
      "text": "STEP 2/4",
-     "in_s": 16.134,
-     "out_s": 20.064,
+     "in_s": 0.246,
+     "out_s": 4.196,
      "style": "Step tracker: Inter SemiBold 32px, warm grey, top-right"
     }
    ]
   },
   {
-   "start_s": 20.064,
-   "end_s": 23.794,
-   "visual": "Back in the wedding hall (same assets): the bride, slumped at the arch, straightens and turns. A tall, faceless figure in a dark suit (the groom's uncle) stands at the right side of the hall. She starts walking toward him.",
-   "layout": "Bride lower-left third at the arch, suited figure right third, both from floor to 70% height. Tracker top-right.",
-   "motion": "Hard cut. On 'shift' (≈53.05 s) the hall light swings warm (accent rim light on the bride, 0.4 s) and she straightens. On 'Hazel walks up' (53.7 s) she walks left-to-right with a cut-out bob, covering 30% of the frame width by the end of the shot.",
+   "start_s": 4.196,
+   "end_s": 7.426,
+   "visual": "Paper ground: the step-2 swap-arrows icon large at the left; to its right a vertical list of four empty slots. The first two slots fill with small charcoal icons: a ring (proposal), then a lifted curtain (reveal).",
+   "layout": "Swap icon 260px at x 220-480, y 330-590. Four 140px slots stacked at x 760, y 140, 330, 520, 710. Tracker top-right.",
+   "motion": "Hard cut. Swap arrows turn once on 'shift' (≈60.75 s). Ring pops into slot 1 on 'a proposal' (≈61.15 s), lifted curtain into slot 2 on 'a reveal' (≈61.95 s), each scale 0.6 to 1.0, 0.2 s.",
    "on_screen_text": [
     {
      "text": "STEP 2/4",
-     "in_s": 20.064,
-     "out_s": 23.794,
+     "in_s": 4.196,
+     "out_s": 7.426,
      "style": "Step tracker: Inter SemiBold 32px, warm grey, top-right"
     }
    ]
   },
   {
-   "start_s": 23.794,
-   "end_s": 26.874,
-   "visual": "Medium two-shot: the bride stops in front of the tall suited uncle and holds her hand out, palm up. His head tilts down toward her.",
-   "layout": "Bride left third, uncle right third, hand reaching into the centre at 50% height. Tracker top-right.",
-   "motion": "Hard cut. Her arm extends on 'proposes' (≈57.3 s), 0.5 s ease-out, then holds. His head tilts 8 degrees 0.3 s later.",
+   "start_s": 7.426,
+   "end_s": 10.976,
+   "visual": "Same list: a warning sign (threat) fills slot 3, then a fork (choice) fills slot 4. Then all four icons dim and a flat line with no question mark appears beside an accent-crossed empty bubble (no change, no question).",
+   "layout": "List as before at x 760. Crossed empty bubble 200px at x 1300, y 420. Text centred at y 800. Tracker top-right.",
+   "motion": "Hard cut (1.0 to 1.03x). Warning sign pops on 'a threat' (≈62.75 s), fork on 'a choice' (≈63.55 s). Text fades up at its in-time; the empty bubble draws on with it and an accent cross stamps over it 0.4 s later.",
    "on_screen_text": [
     {
-     "text": "STEP 2/4",
-     "in_s": 23.794,
-     "out_s": 26.874,
-     "style": "Step tracker: Inter SemiBold 32px, warm grey, top-right"
-    }
-   ]
-  },
-  {
-   "start_s": 26.874,
-   "end_s": 30.09,
-   "visual": "Same two-shot, wider. An accent question-mark bubble rises above the pair carrying the new question; the uncle's mouth stays shut.",
-   "layout": "Pair in the lower 55% (y 480-900). Question bubble 900x200 centred at y 140-340 with the text inside. Tracker top-right.",
-   "motion": "Hard cut to the wide. Bubble rises 60px and fades in (0.3 s ease-out) with the text's in-time, just ahead of 'will Landon say yes?' (≈59.55 s). Bubble bobs 4px in a 1 s loop to the cut.",
-   "on_screen_text": [
-    {
-     "text": "\"Will Landon say yes?\"",
-     "in_s": 27.884,
-     "out_s": 30.094,
-     "style": "H2 Bebas Neue 80px, paper colour inside an accent bubble"
+     "text": "No change, no question to leave open",
+     "in_s": 8.396,
+     "out_s": 10.976,
+     "style": "H2 Bebas Neue 72px, charcoal on paper, 'No change' in accent"
     },
     {
      "text": "STEP 2/4",
-     "in_s": 26.874,
-     "out_s": 30.094,
+     "in_s": 7.426,
+     "out_s": 10.976,
+     "style": "Step tracker: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 10.976,
+   "end_s": 14.608,
+   "visual": "Back in the wedding hall (same assets): the bride holds her hand out to the tall suited uncle. The ring icon from the list floats above her and glows accent.",
+   "layout": "Bride left third, uncle right third, hand reaching into the centre at 50% height. Ring icon 160px above the bride at y 200. Tracker top-right.",
+   "motion": "Hard cut. Ring icon flies in from the upper right to above the bride on 'Hazel proposes' (≈67.0-67.4 s), 0.4 s ease-out. It glows accent and pulses 1.0 to 1.12 to 1.0x on 'That's the shift' (≈67.8-68.6 s). Slow push 1.0 to 1.05x.",
+   "on_screen_text": [
+    {
+     "text": "STEP 2/4",
+     "in_s": 10.976,
+     "out_s": 14.606,
      "style": "Step tracker: Inter SemiBold 32px, warm grey, top-right"
     }
    ]
@@ -155,69 +82,38 @@
  ],
  "vo": [
   {
-   "line": "Here's how to build one.",
-   "start_s": 0.25,
-   "end_s": 2.122
-  },
-  {
-   "line": "In Signed & Bound, a Pocket FM romance show, Hazel is jilted at her own wedding.",
-   "start_s": 2.372,
-   "end_s": 8.66
-  },
-  {
-   "line": "Step one. Name the question.",
-   "start_s": 8.91,
-   "end_s": 11.478
-  },
-  {
-   "line": "In one sentence, what does the listener want to know when the episode ends?",
-   "start_s": 11.728,
-   "end_s": 15.88
-  },
-  {
    "line": "Step two. Let something change.",
-   "start_s": 16.13,
-   "end_s": 18.914
+   "start_s": 0.25,
+   "end_s": 3.034
   },
   {
-   "line": "Before you cut, something has to shift.",
-   "start_s": 19.164,
-   "end_s": 21.828
+   "line": "Before you cut, something has to shift: a proposal, a reveal, a threat, a choice.",
+   "start_s": 3.284,
+   "end_s": 9.74
   },
   {
-   "line": "Hazel walks up to the groom's uncle, Landon, and proposes.",
-   "start_s": 22.078,
-   "end_s": 26.374
-  },
-  {
-   "line": "Now the question is: will Landon say yes?",
-   "start_s": 26.624,
-   "end_s": 29.84
+   "line": "Jilted at her own wedding, Hazel proposes. That's the shift.",
+   "start_s": 9.99,
+   "end_s": 14.358
   }
  ],
  "bgm": [
   {
-   "at_s": 0.004,
+   "at_s": -0.004,
    "action": "continue",
    "level_db": -24,
-   "note": "Steady pulse bed under the voice."
+   "note": "Steady pulse bed."
   }
  ],
  "sfx": [
   {
-   "at_s": 8.864,
-   "sound": "STEP-CARD ENTRANCE: soft paper slide, dry, 300 ms, slightly lower and warmer than the item-card whoosh, no tonal content",
-   "level_db": -18,
-   "note": "Step 1 card entrance. The same file for all four step cards."
-  },
-  {
-   "at_s": 16.034,
+   "at_s": -0.004,
    "sound": "STEP-CARD ENTRANCE: soft paper slide, dry, 300 ms (same file)",
    "level_db": -18,
    "note": "Step 2 card entrance."
   }
  ],
- "duration_s": 30.09,
- "start_s_abs": 31.766,
- "end_s_abs": 61.856
+ "duration_s": 14.608,
+ "start_s_abs": 55.514,
+ "end_s_abs": 70.122
 }

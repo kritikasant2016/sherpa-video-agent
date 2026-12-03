@@ -1,0 +1,176 @@
+<template>
+  <!-- Scene 20 · Call to action: try it on your next episode in Sherpa (local 0–11.366 s). Last scene: the final 0.6 s fade to black.
+       Adapted from v2 scene 13. Beats from silencedetect on vo lines s20_l01..l02: "the question" 1.0, "find the line" 1.79,
+       "where the answer lands" 2.5-3.46, "cut" 4.0, "before it" 4.7; click SFX 7.132 ("Sherpa"). -->
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #s20-stage { position: absolute; inset: 0; background: var(--charcoal); }
+    #s20-stage .shot { position: absolute; inset: 0; opacity: 0; }
+
+    /* shot 1: heading on a charcoal band; writer at a laptop, over the shoulder */
+    #s20-band { position: absolute; left: 0; right: 0; top: 60px; height: 140px; background: var(--charcoal); z-index: 3;
+      display: flex; justify-content: center; align-items: center; }
+    #s20-head { white-space: nowrap; }
+    #s20-laptop { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    #s20-screen { position: absolute; left: 672px; top: 272px; width: 1096px; height: 576px; overflow: hidden; background: var(--paper); }
+    #s20-page { position: absolute; left: 0; top: 0; width: 1096px; height: 900px; }
+    #s20-stage .ln { position: absolute; height: 14px; border-radius: 7px; background: #B5ABA0; }
+    #s20-marker { position: absolute; left: 34px; top: 166px; width: 76px; height: 76px; overflow: visible; }
+    #s20-writer { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; z-index: 2; }
+
+    /* shot 2: page x 360-1560, y 120-900; cut at y 575; highlighted line at y 600 */
+    #s20-upper { position: absolute; left: 360px; top: 120px; width: 1200px; height: 455px; background: var(--paper); border-radius: 6px 6px 0 0; z-index: 2; }
+    #s20-lower { position: absolute; left: 360px; top: 575px; width: 1200px; height: 325px; background: var(--paper); border-radius: 0 0 6px 6px; z-index: 2; }
+    #s20-hl { position: absolute; left: 90px; top: 10px; width: 760px; height: 30px; border-radius: 4px; background: var(--accent); opacity: .5; transform-origin: 0% 50%; }
+    #s20-gap { position: absolute; left: 360px; top: 573px; width: 1200px; height: 4px; background: var(--charcoal); transform-origin: 0% 50%; z-index: 2; }
+    #s20-scissors { position: absolute; left: 102px; top: 495px; width: 260px; height: 160px; overflow: visible; z-index: 4; }
+
+    /* shot 3: two flat UI-style buttons on paper, 760x128, centred at y 470 */
+    #s20-stage .btn { position: absolute; top: 406px; width: 760px; height: 128px; border-radius: 64px; display: flex; align-items: center; justify-content: center;
+      font-family: var(--body); font-weight: 600; font-size: 46px; box-shadow: 0 12px 24px rgba(30,27,26,.18); z-index: 2; }
+    #s20-btn1 { left: 160px; background: var(--accent); color: var(--paper); }
+    #s20-btn2 { left: 1000px; background: var(--paper); color: var(--charcoal); border: 4px solid var(--accent); }
+    #s20-cursor { position: absolute; left: 1400px; top: 820px; width: 52px; height: 76px; overflow: visible; z-index: 3; }
+  </style>
+
+  <div id="root" data-composition-id="s20" data-width="1920" data-height="1080">
+    <div id="s20-stage">
+
+      <!-- SHOT 1 · 0.000–2.332 -->
+      <div id="s20-shot1" class="shot sk-paper sk-grain">
+        <svg id="s20-laptop" viewBox="0 0 1920 1080">
+          <rect x="0" y="900" width="1920" height="180" fill="#8C8279" opacity=".45"/>
+          <rect x="640" y="240" width="1160" height="640" rx="22" fill="#2B2624"/>
+          <path d="M600 880 H1840 L1800 928 H640 Z" fill="#3A3431"/>
+        </svg>
+        <div id="s20-screen">
+          <div id="s20-page">
+            <div class="ln" style="left:160px;top:40px;width:860px"></div>
+            <div class="ln" style="left:160px;top:86px;width:780px"></div>
+            <div class="ln" style="left:470px;top:132px;width:170px"></div>
+            <div class="ln" style="left:300px;top:178px;width:560px"></div>
+            <div class="ln" style="left:300px;top:224px;width:480px"></div>
+            <div class="ln" style="left:160px;top:270px;width:880px"></div>
+            <div class="ln" style="left:160px;top:316px;width:620px"></div>
+            <div class="ln" style="left:470px;top:362px;width:150px"></div>
+            <div class="ln" style="left:300px;top:408px;width:590px"></div>
+            <div class="ln" style="left:300px;top:454px;width:520px"></div>
+            <div class="ln" style="left:160px;top:502px;width:640px"></div>
+            <div class="ln" style="left:160px;top:546px;width:820px"></div>
+            <div class="ln" style="left:470px;top:592px;width:180px"></div>
+            <div class="ln" style="left:300px;top:638px;width:540px"></div>
+            <div class="ln" style="left:300px;top:684px;width:600px"></div>
+            <div class="ln" style="left:160px;top:730px;width:840px"></div>
+            <svg id="s20-marker" viewBox="-38 -38 76 76">
+              <circle r="36" fill="#E8472B"/>
+              <path d="M-11 -9 Q-11 -22 0 -22 Q12 -22 12 -10 Q12 -2 0 3 V9" fill="none" stroke="#F2EBDD" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="0" cy="20" r="4.5" fill="#F2EBDD"/>
+            </svg>
+          </div>
+        </div>
+        <!-- writer: generic, faceless, gender-neutral silhouette; head and shoulder in the left foreground -->
+        <svg id="s20-writer" viewBox="0 0 1920 1080">
+          <path d="M-160 1080 Q-120 820 340 810 Q740 804 860 1080 Z" fill="#4F6D8A"/>
+          <rect x="320" y="720" width="110" height="120" rx="40" fill="#4F6D8A"/>
+          <circle cx="390" cy="620" r="150" fill="#4F6D8A"/>
+          <path d="M252 570 Q290 450 410 462 Q520 474 538 590 Q460 530 370 536 Q290 542 252 570 Z" fill="#1E1B1A" opacity=".55"/>
+        </svg>
+        <div id="s20-band"><div id="s20-head" class="sk-h1">Try it on your <span class="sk-accent">next episode</span></div></div>
+      </div>
+
+      <!-- SHOT 2 · 2.332–5.702 · highlight, snip, the answer falls away -->
+      <div id="s20-shot2" class="shot sk-charcoal sk-grain">
+        <div id="s20-lower">
+          <div id="s20-hl"></div>
+          <div class="ln" style="left:110px;top:18px;width:700px"></div>
+          <div class="ln" style="left:110px;top:66px;width:860px"></div>
+          <div class="ln" style="left:480px;top:114px;width:170px"></div>
+          <div class="ln" style="left:280px;top:162px;width:600px"></div>
+          <div class="ln" style="left:280px;top:210px;width:520px"></div>
+          <div class="ln" style="left:110px;top:258px;width:840px"></div>
+        </div>
+        <div id="s20-upper">
+          <div class="ln" style="left:110px;top:40px;width:880px"></div>
+          <div class="ln" style="left:480px;top:88px;width:180px"></div>
+          <div class="ln" style="left:280px;top:136px;width:600px"></div>
+          <div class="ln" style="left:280px;top:184px;width:540px"></div>
+          <div class="ln" style="left:110px;top:232px;width:920px"></div>
+          <div class="ln" style="left:110px;top:280px;width:760px"></div>
+          <div class="ln" style="left:480px;top:328px;width:160px"></div>
+          <div class="ln" style="left:280px;top:376px;width:580px"></div>
+          <div id="s20-last" class="ln" style="left:280px;top:424px;width:620px"></div>
+        </div>
+        <div id="s20-gap"></div>
+        <svg id="s20-scissors" viewBox="0 0 260 160">
+          <g id="s20-bladeA">
+            <path d="M120 80 L258 75 L246 86 Z" fill="#8C8279"/>
+            <path d="M120 80 L82 58" stroke="#E8472B" stroke-width="12" stroke-linecap="round"/>
+            <circle cx="62" cy="46" r="26" fill="none" stroke="#E8472B" stroke-width="12"/>
+          </g>
+          <g id="s20-bladeB">
+            <path d="M120 80 L258 85 L246 74 Z" fill="#6E655D"/>
+            <path d="M120 80 L82 102" stroke="#E8472B" stroke-width="12" stroke-linecap="round"/>
+            <circle cx="62" cy="114" r="26" fill="none" stroke="#E8472B" stroke-width="12"/>
+          </g>
+          <circle cx="120" cy="80" r="6" fill="#1E1B1A"/>
+        </svg>
+      </div>
+
+      <!-- SHOT 3 · 5.702–11.366 · the two buttons, held to the end -->
+      <div id="s20-shot3" class="shot sk-paper sk-grain">
+        <div id="s20-btn1" class="btn">Open your draft in Sherpa</div>
+        <div id="s20-btn2" class="btn">Pick an ending type</div>
+        <svg id="s20-cursor" viewBox="0 0 52 76">
+          <path d="M3 3 L3 60 L17 47 L27 71 L37 67 L27 43 L46 43 Z" fill="#1E1B1A" stroke="#F2EBDD" stroke-width="4" stroke-linejoin="round"/>
+        </svg>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const $ = (id) => document.getElementById(id);
+      const tl = gsap.timeline({ paused: true });
+      const css = getComputedStyle(document.documentElement);
+      const pick = (v, d) => ((css.getPropertyValue(v) || "").trim() || d);
+      const ACCENT = pick("--accent", "#E8472B"), GREY = "#B5ABA0";
+      const S2 = 2.332, S3 = 5.702, END = 11.366;
+
+      SK.transitionIn(tl, $("s20-stage"), "push-left", 0.4);
+
+      SK.shotWindow(tl, $("s20-shot1"), 0, S2);
+      SK.shotWindow(tl, $("s20-shot2"), S2, S3);
+      SK.shotWindow(tl, $("s20-shot3"), S3, END);
+
+      // ---- shot 1: heading slides up 40px and fades in (0.3 s); marker pops on "the question"; page scrolls 3 lines on "find the line"
+      tl.fromTo($("s20-head"), { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 0.102);
+      SK.fadeOut(tl, $("s20-head"), S2 - 0.18 - 1 / 30, 0.18);
+      tl.fromTo($("s20-marker"), { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(1.6)" }, 1.0);
+      tl.fromTo($("s20-page"), { y: 0 }, { y: -138, duration: 0.5, ease: "power2.inOut" }, 1.75);
+
+      // ---- shot 2: highlighter sweeps the answer line; scissors cross along y 575 and snip on "cut";
+      //      the answer and everything below it drop 300px and fade, still carrying their text-bars; the new last line pulses on "before it"
+      tl.fromTo($("s20-hl"), { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "power1.inOut" }, 2.5);
+      tl.fromTo($("s20-scissors"), { x: -500, opacity: 1 }, { x: 1200, duration: 0.82, ease: "none" }, 3.18);
+      tl.fromTo($("s20-bladeA"), { rotation: -14, svgOrigin: "120 80" }, { rotation: 0, svgOrigin: "120 80", duration: 0.1, ease: "power1.inOut", yoyo: true, repeat: 7 }, 3.18);
+      tl.fromTo($("s20-bladeB"), { rotation: 14, svgOrigin: "120 80" }, { rotation: 0, svgOrigin: "120 80", duration: 0.1, ease: "power1.inOut", yoyo: true, repeat: 7 }, 3.18);
+      tl.fromTo($("s20-gap"), { scaleX: 0 }, { scaleX: 1, duration: 4.0 - 3.42, ease: "none" }, 3.42);
+      tl.fromTo($("s20-scissors"), { x: 1200, opacity: 1 }, { x: 1500, opacity: 0, duration: 0.3, ease: "power2.in", immediateRender: false }, 4.02);
+      tl.fromTo($("s20-lower"), { y: 0, opacity: 1 }, { y: 300, opacity: 0, duration: 0.5, ease: "power2.in" }, 4.0);
+      tl.fromTo($("s20-last"), { backgroundColor: GREY }, { backgroundColor: ACCENT, duration: 0.2, ease: "power2.out", yoyo: true, repeat: 1 }, 4.7);
+
+      // ---- shot 3: primary pops on "Open your draft"; cursor glides and presses on the click SFX; secondary pops at its in-time; both hold
+      tl.fromTo($("s20-btn1"), { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(1.7)" }, 5.802);
+      tl.fromTo($("s20-cursor"), { x: 0, y: 0 }, { x: -640, y: -312, duration: 0.6, ease: "power2.inOut" }, 6.45);
+      tl.fromTo($("s20-btn1"), { scale: 1, filter: "brightness(1)" }, { scale: 0.96, filter: "brightness(0.9)", duration: 0.075, ease: "power1.out", yoyo: true, repeat: 1, immediateRender: false }, 7.132);
+      tl.fromTo($("s20-cursor"), { scale: 1 }, { scale: 0.86, duration: 0.075, ease: "power1.out", yoyo: true, repeat: 1, immediateRender: false }, 7.132);
+      tl.fromTo($("s20-btn2"), { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(1.7)" }, 7.622);
+
+      // the video's final fade to black over the last 0.6 s (buttons and labels fade together)
+      SK.fadeToBlack(tl, $("s20-stage"), END - 0.6, 0.6);
+
+      window.__timelines["s20"] = tl;
+    })();
+  </script>
+</template>

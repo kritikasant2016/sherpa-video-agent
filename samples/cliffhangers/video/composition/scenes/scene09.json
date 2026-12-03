@@ -1,167 +1,107 @@
 {
  "scene": 9,
- "name": "In depth 3 of 3: item 9, The refusal (The Alpha's Bride)",
+ "name": "Ending 2 of 10: The unanswered question (Signed & Bound callback)",
  "transition_in": {
   "type": "push-left",
   "duration_s": 0.4,
-  "note": "Item-card entrance; the quote card is carried off left with its text."
+  "note": "Item-card entrance; the quote crop is carried off left with its text."
  },
  "shots": [
   {
    "start_s": 0.0,
-   "end_s": 4.138,
-   "visual": "Item card (template): numeral '9', icon of a hand raised in a stop gesture, name 'The refusal'. Adapted from v1 scene 12.",
-   "layout": "Item card template, progress tag top-right.",
-   "motion": "Template entrance landing on 'Number nine' (145.5 s). The icon's hand pushes forward 8px on 'flatly refuses' (≈148.15 s).",
+   "end_s": 4.294,
+   "visual": "Item card (template): numeral '2', icon of a speech bubble with '?' beside an empty reply bubble, name 'The unanswered question'.",
+   "layout": "Item card template (name wraps to two lines at 96px), progress tag top-right.",
+   "motion": "Template entrance landing on 'Number two' (125.75 s). The icon's empty reply bubble blinks once on 'asks a question' (≈128.4 s).",
    "on_screen_text": [
     {
-     "text": "9 · The refusal",
-     "in_s": 0.248,
-     "out_s": 4.138,
-     "style": "Item name: Bebas Neue 110px, paper colour, with the numeral '9' as a 280px accent glyph"
+     "text": "2 · The unanswered question",
+     "in_s": 0.254,
+     "out_s": 4.294,
+     "style": "Item name: Bebas Neue 96px (two lines), paper colour, with the numeral '2' as a 280px accent glyph"
     },
     {
-     "text": "9/10",
-     "in_s": 0.248,
-     "out_s": 4.138,
+     "text": "2/10",
+     "in_s": 0.254,
+     "out_s": 4.294,
      "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
     }
    ]
   },
   {
-   "start_s": 4.138,
-   "end_s": 7.268,
-   "visual": "A large cut-out hand raised in a stop gesture on charcoal. A plain accent ring outline (the promised marriage) floats toward it and halts in mid-air.",
-   "layout": "Hand 500px in the right half, palm facing left. Ring 160px entering from the left at y 420. Text centred at y 780. Progress tag top-right.",
-   "motion": "Hard cut. Text fades up at its in-time. Ring drifts in from the left from shot start and stops dead 80px short of the palm on 'the show promises' (≈150.55 s), wobbling once.",
+   "start_s": 4.294,
+   "end_s": 8.304,
+   "visual": "Diagram on paper: two generic figures face each other; an accent speech bubble with '?' leaves the left figure; an outlined empty reply bubble waits over the right figure. A thin episode progress bar runs along the bottom and hits its end notch before the reply bubble fills.",
+   "layout": "Figures at x 360 and x 1560, floor to 60% height. '?' bubble at x 560-860, y 220-420; empty reply bubble at x 1260-1560, y 220-420. Progress bar x 360-1560 at y 760. Progress tag top-right.",
+   "motion": "Hard cut. '?' bubble pops on 'a question that matters' (≈128.8-130.4 s). Progress bar fills from 'the episode ends' (≈131.2 s) to its end notch on 'before the answer' (≈132.0-133.2 s); the reply bubble stays empty and dims to 40%.",
    "on_screen_text": [
     {
-     "text": "Refuse what the show promises",
-     "in_s": 4.238,
-     "out_s": 7.268,
-     "style": "H2 Bebas Neue 72px, paper colour, 'Refuse' in accent"
-    },
-    {
-     "text": "9/10",
-     "in_s": 4.138,
-     "out_s": 7.268,
+     "text": "2/10",
+     "in_s": 4.294,
+     "out_s": 8.304,
      "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
     }
    ]
   },
   {
-   "start_s": 7.268,
-   "end_s": 10.318,
-   "visual": "Show title card (template): show name and genre on charcoal, no cover art.",
-   "layout": "Title line centred at 46% height, accent rule beneath. Progress tag top-right.",
-   "motion": "Hard cut. Text fades up 0.25 s on 'The Alpha's Bride' (≈152.0 s); rule draws on 0.3 s after.",
+   "start_s": 8.304,
+   "end_s": 12.374,
+   "visual": "The Signed & Bound quote card from scene 5 returns (same asset), shown as a callback; it is not re-read.",
+   "layout": "Quote card centred at y 120-840. Progress tag top-right.",
+   "motion": "Hard snap-on (2 frames) on 'You've already seen' (133.45 s). Card drifts 1.0 to 1.02x; a thin accent outline draws around the card on 'the best version' (≈134.65-135.45 s).",
    "on_screen_text": [
     {
-     "text": "THE ALPHA'S BRIDE · ROMANTASY",
-     "in_s": 7.478,
-     "out_s": 10.318,
-     "style": "Show title card: Bebas Neue 140px, show name paper colour, '· ROMANTASY' in accent"
+     "text": "\"Sir, would you like to get married?\"",
+     "in_s": 8.454,
+     "out_s": 12.374,
+     "style": "Quote card: Courier Prime 56px charcoal on paper"
     },
     {
-     "text": "9/10",
-     "in_s": 7.268,
-     "out_s": 10.318,
+     "text": "SIGNED & BOUND · EPISODE 1 · ROMANCE",
+     "in_s": 8.454,
+     "out_s": 12.374,
+     "style": "Quote attribution: Inter SemiBold small caps 26px, accent, under a 60px accent rule"
+    },
+    {
+     "text": "2/10",
+     "in_s": 8.304,
+     "out_s": 12.374,
      "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
     }
    ]
   },
   {
-   "start_s": 10.318,
-   "end_s": 13.138,
-   "visual": "Flat illustration: a semicircle of five generic robed elder silhouettes faces a lone tall figure in a dark coat (Damon) whose shadow on the wall is wolf-shaped. The accent ring floats from the elders toward him.",
-   "layout": "Elders in an arc across the left 60%, Damon in the right third, facing them; wolf shadow on the wall behind him. Ring between them at y 380. Progress tag top-right.",
-   "motion": "Hard cut. Elders lean forward 4 degrees on 'the Elders' (≈155.6 s). Ring floats toward Damon on 'want Damon married' (≈156.0-157.2 s).",
+   "start_s": 12.374,
+   "end_s": 14.864,
+   "visual": "Back in the wedding hall (same assets): the bride faces the tall suited uncle. An accent arrow runs from her mouth straight to him.",
+   "layout": "Bride left third, uncle right third, both from floor to 70% height. Arrow at 40% height between them. Progress tag top-right.",
+   "motion": "Hard cut. Arrow draws left-to-right on 'asked out loud' (≈136.9-138.1 s), 0.5 s. The bride gets an accent rim light on 'by the lead' (≈138.5 s); the uncle gets one on 'the one person' (≈139.7 s).",
    "on_screen_text": [
     {
-     "text": "9/10",
-     "in_s": 10.318,
-     "out_s": 13.138,
+     "text": "2/10",
+     "in_s": 12.374,
+     "out_s": 14.864,
      "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
     }
    ]
   },
   {
-   "start_s": 13.138,
-   "end_s": 17.368,
-   "visual": "Quote card (template) with Damon's line and the show name in small caps. Then the card falls away carrying its quote, and the show name grows into a full-screen show-name title card (plain text, not cover art).",
-   "layout": "Quote card centred at y 120-840. After the quote's out-time, the title text is centred full frame on charcoal at y 480. Progress tag top-right.",
-   "motion": "Hard snap-on (2 frames) on the first quoted word (157.45 s); quote all at once. At the quote's out-time the card falls away (0.25 s ease-in, quote still printed on it) while the show name scales up from the attribution and recentres over 0.4 s, settling just before 'The Alpha's Bride' (≈160.9 s).",
+   "start_s": 14.864,
+   "end_s": 17.354,
+   "visual": "Same two-shot, closer on the uncle: an outlined empty reply bubble hangs over his head and stays empty.",
+   "layout": "Uncle centre-right, bubble 300x220 above him at y 120-340. Text centred at y 780. Progress tag top-right.",
+   "motion": "Hard cut. Bubble pops on 'who can answer it' (≈141.3-142.9 s), scale 0.6 to 1.0, 0.2 s, then holds empty with a 1 s slow pulse. Text fades up at its in-time.",
    "on_screen_text": [
     {
-     "text": "\"Watch me,\" Damon spat.",
-     "in_s": 13.188,
-     "out_s": 15.918,
-     "style": "Quote card: Courier Prime 64px charcoal on paper"
+     "text": "Waiting for one word from Landon",
+     "in_s": 14.944,
+     "out_s": 17.354,
+     "style": "H2 Bebas Neue 72px, charcoal on paper, 'one word' in accent"
     },
     {
-     "text": "THE ALPHA'S BRIDE · EPISODE 1 · ROMANTASY",
-     "in_s": 13.188,
-     "out_s": 15.918,
-     "style": "Quote attribution: Inter SemiBold small caps 26px, accent"
-    },
-    {
-     "text": "THE ALPHA'S BRIDE",
-     "in_s": 15.918,
-     "out_s": 17.368,
-     "style": "Title card: Bebas Neue 160px, paper colour on charcoal"
-    },
-    {
-     "text": "9/10",
-     "in_s": 13.138,
-     "out_s": 17.368,
-     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
-    }
-   ]
-  },
-  {
-   "start_s": 17.368,
-   "end_s": 21.058,
-   "visual": "The show-name title card, closer. An accent strike-through draws across the word 'BRIDE'.",
-   "layout": "Title at 1.1x, centred at y 480. Strike line 12px thick across 'BRIDE' only, at the word's mid-height. Progress tag top-right.",
-   "motion": "Hard cut to 1.1x with a slow push to 1.15x. Strike-through draws left-to-right over 0.35 s on 'refused' (≈163.7 s). Hold.",
-   "on_screen_text": [
-    {
-     "text": "THE ALPHA'S BRIDE",
-     "in_s": 17.368,
-     "out_s": 21.058,
-     "style": "Title card: Bebas Neue 176px, paper colour on charcoal, accent strike-through on 'BRIDE' from 'refused'"
-    },
-    {
-     "text": "9/10",
-     "in_s": 17.368,
-     "out_s": 21.058,
-     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
-    }
-   ]
-  },
-  {
-   "start_s": 21.058,
-   "end_s": 23.71,
-   "visual": "The struck-through title shrinks to the top of the frame; below it an accent question-mark bubble rises carrying the open question.",
-   "layout": "Struck title at 88px, centred at y 160. Bubble 1000x220 centred at y 380-600 with the text inside. Progress tag top-right.",
-   "motion": "Title scales down and moves up over 0.35 s from shot start (strike still on it). Bubble rises 60px and fades in with the text's in-time, on 'So how' (165.55 s). Bob 4px to the cut.",
-   "on_screen_text": [
-    {
-     "text": "THE ALPHA'S BRIDE",
-     "in_s": 21.058,
-     "out_s": 23.708,
-     "style": "Title card: Bebas Neue 88px, paper colour, accent strike-through on 'BRIDE'"
-    },
-    {
-     "text": "How does he end up married?",
-     "in_s": 21.148,
-     "out_s": 23.708,
-     "style": "H2 Bebas Neue 80px, paper colour inside an accent bubble"
-    },
-    {
-     "text": "9/10",
-     "in_s": 21.058,
-     "out_s": 23.708,
+     "text": "2/10",
+     "in_s": 14.864,
+     "out_s": 17.354,
      "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
     }
    ]
@@ -169,70 +109,42 @@
  ],
  "vo": [
   {
-   "line": "Number nine. The refusal.",
+   "line": "Number two. The unanswered question.",
    "start_s": 0.25,
-   "end_s": 2.674
+   "end_s": 3.226
   },
   {
-   "line": "The lead flatly refuses the very thing the show promises.",
-   "start_s": 2.924,
-   "end_s": 6.812
+   "line": "Someone asks a question that matters, and the episode ends before the answer.",
+   "start_s": 3.476,
+   "end_s": 8.204
   },
   {
-   "line": "In The Alpha's Bride, a Pocket FM romantasy show, the Elders want Damon married.",
-   "start_s": 7.062,
-   "end_s": 12.942
+   "line": "You've already seen the best version: Hazel's proposal.",
+   "start_s": 8.454,
+   "end_s": 12.222
   },
   {
-   "line": "\"Watch me,\" Damon spat.",
-   "start_s": 13.192,
-   "end_s": 15.496
-  },
-  {
-   "line": "The show is called The Alpha's Bride, and its hero just refused to take one.",
-   "start_s": 15.746,
-   "end_s": 20.858
-  },
-  {
-   "line": "So how does he end up married?",
-   "start_s": 21.108,
-   "end_s": 23.46
+   "line": "It's asked out loud, by the lead, to the one person who can answer it.",
+   "start_s": 12.472,
+   "end_s": 17.104
   }
  ],
  "bgm": [
   {
-   "at_s": -0.002,
+   "at_s": 0.004,
    "action": "continue",
    "level_db": -24,
-   "note": "Steady bed."
-  },
-  {
-   "at_s": 13.088,
-   "action": "duck",
-   "level_db": -60,
-   "note": "Fully ducked under the quoted line (0.1 s fade)."
-  },
-  {
-   "at_s": 15.548,
-   "action": "continue",
-   "level_db": -24,
-   "note": "Back up for the title-card line (0.2 s fade)."
-  },
-  {
-   "at_s": 19.498,
-   "action": "swell",
-   "level_db": -21,
-   "note": "Small lift on the strike-through (piano motif up an octave for one bar), settling back to -24 by 165.5 s."
+   "note": "Steady list pulse. The callback quote card is not read aloud, so no duck."
   }
  ],
  "sfx": [
   {
-   "at_s": -0.002,
+   "at_s": 0.004,
    "sound": "ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms (same file)",
    "level_db": -18
   }
  ],
- "duration_s": 23.71,
- "start_s_abs": 142.122,
- "end_s_abs": 165.832
+ "duration_s": 17.354,
+ "start_s_abs": 124.676,
+ "end_s_abs": 142.03
 }

@@ -1,105 +1,179 @@
 {
  "scene": 3,
- "name": "Why the ending matters more on Pocket FM",
+ "name": "The method, step 1: Name the question (Signed & Bound introduced)",
  "transition_in": {
-  "type": "push-left",
-  "duration_s": 0.4,
-  "note": "The grid frame is pushed off with its tiles and text still on it."
+  "type": "match-cut",
+  "duration_s": 0.3,
+  "note": "The blank script page from scene 2 holds in place; the desk darkens to plain charcoal."
  },
  "shots": [
   {
    "start_s": 0.0,
-   "end_s": 2.918,
-   "visual": "Split screen on paper texture. Left: a generic cut-out reader in an armchair holding an open book. Right: the headphone listener holding the generic audio-player phone (no logo), its waveform gently playing.",
-   "layout": "Two equal panels split by a 4px charcoal divider at x 960. Reader centred in the left panel, listener centred in the right panel, both from floor to 70% height. No text.",
-   "motion": "Divider draws top-to-bottom over 0.3 s at scene start; reader slides in from the left edge and listener from the right (0.4 s ease-out). On 'Pocket FM' (≈18.4 s) the right panel brightens 10% and the phone screen lights. On 'stop' (≈19.6 s) the phone's waveform freezes mid-bounce. Hold.",
+   "end_s": 2.372,
+   "visual": "The blank script page on charcoal. Four empty, unlabelled accent tick boxes pop down its left margin, one per step. No step names, no icons.",
+   "layout": "Page 900x860 centred at y 40-900. Four 56px boxes in the left margin at y 220, 380, 540, 700. No text.",
+   "motion": "Boxes pop in top to bottom on 'four steps' (≈35.15 s), scale 0.6 to 1.0, 0.08 s stagger. Slow push 1.05 to 1.08x.",
    "on_screen_text": []
   },
   {
-   "start_s": 2.918,
-   "end_s": 6.458,
-   "visual": "The left panel widens to fill the frame: close on the reader. Their eyes flick to the right-hand page and the page corner lifts, showing the next page's first grey text-bars.",
-   "layout": "Reader's head and book centred-left (x 300-1100). Lifted page corner lower right of the book. Text in the right third, left-aligned at x 1180, vertically centred at y 440, two lines.",
-   "motion": "The divider slides right off frame over 0.35 s as the left panel widens (the right panel and its listener are carried off with it). Text fades up at its in-time. Eyes flick right on 'glance' (≈23.85 s); page corner lifts 25 degrees over 0.3 s on 'ahead' (≈24.25 s).",
+   "start_s": 2.372,
+   "end_s": 6.552,
+   "visual": "Show title card (template): the show name and genre on charcoal, no cover art.",
+   "layout": "Title line centred at 46% height; accent rule beneath.",
+   "motion": "Hard cut. Text fades up 0.25 s on 'Signed & Bound' (≈36.6 s); rule draws on 0.3 s after. Slow push 1.0 to 1.04x.",
    "on_screen_text": [
     {
-     "text": "A reader can glance at the next page.",
-     "in_s": 3.448,
-     "out_s": 6.458,
-     "style": "H2 Bebas Neue 72px, charcoal on paper"
+     "text": "SIGNED & BOUND · ROMANCE",
+     "in_s": 2.592,
+     "out_s": 6.552,
+     "style": "Show title card: Bebas Neue 140px, show name paper colour, '· ROMANCE' in accent"
     }
    ]
   },
   {
-   "start_s": 6.458,
-   "end_s": 9.658,
-   "visual": "Close on the headphone listener and the phone. The waveform is a flat slate-blue line. Nothing moves; the room around them fades to a near-empty paper ground.",
-   "layout": "Listener centre-left (x 360-900), phone held at chest height with the flat line visible. Text in the right third, left-aligned at x 1100, at y 440.",
-   "motion": "Push-left 0.35 s from the reader (the reader frame is carried off left). Text fades up at its in-time. On 'silence' (≈25.85 s) the background desaturates 20% over 0.5 s, then the frame holds completely still through the 1 s near-silence in the bed.",
+   "start_s": 6.552,
+   "end_s": 9.332,
+   "visual": "Flat cut-out illustration on paper: an emptying wedding hall with rows of chairs, a floral arch and scattered petals. A generic bride in a white dress and veil stands alone at the arch; the last guest silhouettes walk out of frame.",
+   "layout": "Wide shot. Arch centred in the background, bride centred under it from floor to 65% height. Guests exiting at the right edge. No text.",
+   "motion": "Hard cut. Guests walk out right with a cut-out bob; on 'called off' (≈41.25 s) the bride's veil droops and the hall lighting dims 15%. Slow push 1.0 to 1.06x toward the bride.",
+   "on_screen_text": []
+  },
+  {
+   "start_s": 9.332,
+   "end_s": 12.232,
+   "visual": "Same hall. A tall, faceless figure in a dark suit (the groom's uncle) stands at the right side. The bride straightens, crosses toward him and holds her hand out, palm up.",
+   "layout": "Bride lower-left third moving right, suited figure right third, both from floor to 70% height. No text.",
+   "motion": "Hard cut. Bride walks left-to-right with a cut-out bob from 'She proposes' (≈41.65-42.45 s); her arm extends on 'uncle, Landon' (≈43.65 s), 0.5 s ease-out, and holds. His head tilts 8 degrees 0.3 s later.",
+   "on_screen_text": []
+  },
+  {
+   "start_s": 12.232,
+   "end_s": 16.342,
+   "visual": "Step card (template), step 1: numeral '1', icon of a pencil writing a '?', name 'Name the question'.",
+   "layout": "Step card template: numeral left third, icon above the name at x 760, name at 52% height, tracker top-right.",
+   "motion": "Template entrance (push-left 0.4 s) landing on 'Step one' (44.7 s); the hall frame is carried off left. The pencil in the icon writes its '?' over 0.5 s on 'Name the question' (≈45.5 s). Hold.",
    "on_screen_text": [
     {
-     "text": "A listener gets silence.",
-     "in_s": 6.558,
-     "out_s": 9.658,
-     "style": "H2 Bebas Neue 80px, charcoal on paper, 'silence' in slate blue"
+     "text": "1 · Name the question",
+     "in_s": 12.332,
+     "out_s": 16.342,
+     "style": "Step name: Bebas Neue 110px, charcoal on paper, with the numeral '1' as a 280px accent glyph"
+    },
+    {
+     "text": "STEP 1/4",
+     "in_s": 12.332,
+     "out_s": 16.342,
+     "style": "Step tracker: Inter SemiBold 32px, warm grey, top-right"
     }
    ]
   },
   {
-   "start_s": 9.658,
-   "end_s": 12.904,
-   "visual": "Close on the phone screen: below the round 'next episode' play button, a strip of small episode tiles (unlabelled, play-outline icons) runs out tile by tile. A flat accent coin drops onto the play button. No number of episodes is shown.",
-   "layout": "Phone screen fills the centre (x 560-1360). Button at y 360, episode strip at y 560 (x 620-1300). Text centred at y 820.",
-   "motion": "Hard cut just after 'episodes' (≈27.7 s). Episode tiles slide out to the left one by one from shot start to 'is' (≈28.9 s), 0.12 s stagger, until the strip is empty. Text fades up at its in-time. Coin drops from the top on 'pay' (≈30.1 s), 0.3 s ease-in with a 6px bounce onto the button, and the button outline turns accent.",
+   "start_s": 16.342,
+   "end_s": 18.222,
+   "visual": "A single script-page strip on paper with a small framed thumbnail of the emptied wedding hall above it. A headphone icon sits at the strip's left end; an episode-end marker (a short vertical accent bar) sits at its right end.",
+   "layout": "Hall thumbnail 480x270 centred at y 150-420. Strip 1100px wide centred at y 560. Tracker top-right.",
+   "motion": "Hard cut. Strip draws on left-to-right over 0.5 s from shot start; the end marker drops in on 'when the episode ends' (≈50.15-50.95 s).",
    "on_screen_text": [
     {
-     "text": "What they pay to resolve",
-     "in_s": 10.898,
-     "out_s": 12.908,
-     "style": "H2 Bebas Neue 80px, charcoal on paper, 'pay' in accent"
+     "text": "STEP 1/4",
+     "in_s": 16.342,
+     "out_s": 18.222,
+     "style": "Step tracker: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 18.222,
+   "end_s": 19.932,
+   "visual": "Same strip: a one-line sentence of grey text-bars types out along it and ends in an accent question mark.",
+   "layout": "As the previous shot. Text centred at y 740. Tracker top-right.",
+   "motion": "Hard cut (1.0 to 1.03x). Text fades up at its in-time. Text-bars type on over 1.2 s from 'Say it' (≈51.35 s); the accent '?' pops (scale 0.6 to 1.0, 0.2 s) on 'one sentence' (≈52.55 s).",
+   "on_screen_text": [
+    {
+     "text": "Say it in one sentence",
+     "in_s": 18.292,
+     "out_s": 19.932,
+     "style": "H2 Bebas Neue 80px, charcoal on paper, 'one sentence' in accent"
+    },
+    {
+     "text": "STEP 1/4",
+     "in_s": 18.222,
+     "out_s": 19.932,
+     "style": "Step tracker: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 19.932,
+   "end_s": 23.086,
+   "visual": "Medium two-shot back in the hall: the bride with her hand held out to the tall suited uncle. An accent question-mark bubble rises above the pair carrying the question; his mouth stays shut.",
+   "layout": "Pair in the lower 55% (y 480-900). Question bubble 900x200 centred at y 140-340 with the text inside. Tracker top-right.",
+   "motion": "Hard cut. Bubble rises 60px and fades in (0.3 s ease-out) with the text's in-time, just ahead of 'will Landon say yes?' (≈54.4 s). Bubble bobs 4px in a 1 s loop to the cut.",
+   "on_screen_text": [
+    {
+     "text": "\"Will Landon say yes?\"",
+     "in_s": 20.612,
+     "out_s": 23.082,
+     "style": "H2 Bebas Neue 80px, paper colour inside an accent bubble"
+    },
+    {
+     "text": "STEP 1/4",
+     "in_s": 19.932,
+     "out_s": 23.082,
+     "style": "Step tracker: Inter SemiBold 32px, warm grey, top-right"
     }
    ]
   }
  ],
  "vo": [
   {
-   "line": "On Pocket FM, the stop matters more than in a book.",
+   "line": "Here's how, in four steps.",
    "start_s": 0.25,
-   "end_s": 4.162
+   "end_s": 2.218
   },
   {
-   "line": "A reader can glance ahead. A listener gets silence.",
-   "start_s": 4.412,
-   "end_s": 8.18
+   "line": "Take Signed & Bound, a Pocket FM romance show.",
+   "start_s": 2.468,
+   "end_s": 6.452
   },
   {
-   "line": "Past your free episodes, your ending is what they pay to resolve.",
-   "start_s": 8.43,
-   "end_s": 12.654
+   "line": "Hazel's wedding is called off. She proposes to the groom's uncle, Landon.",
+   "start_s": 6.702,
+   "end_s": 12.078
+  },
+  {
+   "line": "Step one. Name the question.",
+   "start_s": 12.328,
+   "end_s": 14.896
+  },
+  {
+   "line": "What does the listener want to know when the episode ends? Say it in one sentence.",
+   "start_s": 15.146,
+   "end_s": 19.778
+  },
+  {
+   "line": "For Hazel: will Landon say yes?",
+   "start_s": 20.028,
+   "end_s": 22.836
   }
  ],
  "bgm": [
   {
-   "at_s": -0.002,
+   "at_s": 0.002,
    "action": "continue",
    "level_db": -24,
-   "note": "Steady bed under the voice."
-  },
-  {
-   "at_s": 8.178,
-   "action": "duck",
-   "level_db": -45,
-   "note": "About 1 s of near-silence right after 'A listener gets silence.' (0.1 s fade-down)."
-  },
-  {
-   "at_s": 9.138,
-   "action": "continue",
-   "level_db": -24,
-   "note": "Bed resumes (0.3 s fade-up) on 'free episodes'."
+   "note": "Steady pulse bed under the voice."
   }
  ],
- "sfx": [],
- "duration_s": 12.904,
- "start_s_abs": 18.862,
- "end_s_abs": 31.766
+ "sfx": [
+  {
+   "at_s": 12.232,
+   "sound": "STEP-CARD ENTRANCE: soft paper slide, dry, 300 ms, slightly lower and warmer than the item-card whoosh, no tonal content",
+   "level_db": -18,
+   "note": "Step 1 card entrance. The same file for all four step cards."
+  }
+ ],
+ "duration_s": 23.086,
+ "start_s_abs": 32.428,
+ "end_s_abs": 55.514
 }

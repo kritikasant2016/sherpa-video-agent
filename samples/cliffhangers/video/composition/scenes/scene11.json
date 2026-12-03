@@ -1,85 +1,242 @@
 {
  "scene": 11,
- "name": "Rotate your endings, and never close the night",
+ "name": "Ending 4 of 10: Life or death (The Duke's Masked Bride)",
  "transition_in": {
-  "type": "match-cut",
+  "type": "push-left",
   "duration_s": 0.4,
-  "note": "The ten grid icons from scene 10 fly into a wheel."
+  "note": "Item-card entrance; the system-message frame is carried off left with its text."
  },
  "shots": [
   {
    "start_s": 0.0,
-   "end_s": 3.924,
-   "visual": "The ten item icons arranged in a wheel on charcoal, title in the hub. The icon in the top slot is accent; the rest are paper colour. Adapted from v1 scene 14.",
-   "layout": "Wheel radius 320px centred at (960, 470), icons 100px at 36-degree spacing. Title centred in the hub, two lines.",
-   "motion": "Icons settle into the wheel during the match cut. Title fades in at its in-time. The wheel turns one notch (36 degrees, 0.3 s ease-in-out) every 0.6 s from 'endings' (≈200.3 s); each new top icon turns accent as it arrives.",
+   "end_s": 4.176,
+   "visual": "Item card (template): numeral '4', icon of a heartbeat line, name 'Life or death'.",
+   "layout": "Item card template, progress tag top-right.",
+   "motion": "Template entrance landing on 'Number four' (161.45 s). The icon's heartbeat spikes once on 'real danger' (≈165.7 s).",
    "on_screen_text": [
     {
-     "text": "Rotate your endings",
-     "in_s": 0.254,
-     "out_s": 3.924,
-     "style": "H1 Bebas Neue 84px, paper colour, centred in the wheel hub"
+     "text": "4 · Life or death",
+     "in_s": 0.246,
+     "out_s": 4.176,
+     "style": "Item name: Bebas Neue 110px, paper colour, with the numeral '4' as a 280px accent glyph"
+    },
+    {
+     "text": "4/10",
+     "in_s": 0.246,
+     "out_s": 4.176,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
     }
    ]
   },
   {
-   "start_s": 3.924,
-   "end_s": 7.774,
-   "visual": "A row of ten identical heartbeat-line icons (the item 4 icon), all accent, fading to grey one by one. Under them, a subtitle line.",
-   "layout": "Row of ten 120px icons across x 200-1720 at y 380. Subtitle centred at y 640.",
-   "motion": "Hard cut. Icons draw on left-to-right over 0.5 s from shot start. From 'listeners stop believing' (≈203.75 s) they desaturate accent to warm grey one after another, 0.2 s apart, their lines flattening slightly. Subtitle fades up at its in-time.",
+   "start_s": 4.176,
+   "end_s": 7.526,
+   "visual": "Charcoal ground: a wide paper-colour heartbeat line runs across the frame and spikes sharply once; under it a single short grey text-bar (one sentence) sits like a fuse.",
+   "layout": "Heartbeat line x 160-1760 at y 380. Text-bar 400x24 centred at y 520. Text centred at y 760. Progress tag top-right.",
+   "motion": "Hard cut. Line scrolls right-to-left continuously; it spikes accent on 'real danger' (≈165.7 s). Text fades up at its in-time; the text-bar glows accent 0.3 s later.",
    "on_screen_text": [
     {
-     "text": "A quiet ending is fine, if something is still open",
-     "in_s": 4.574,
-     "out_s": 7.774,
-     "style": "Subtitle: Inter SemiBold 44px, paper colour, 'still open' in accent"
+     "text": "The danger can be as small as one sentence",
+     "in_s": 4.266,
+     "out_s": 7.526,
+     "style": "H2 Bebas Neue 72px, paper colour, 'one sentence' in accent"
+    },
+    {
+     "text": "4/10",
+     "in_s": 4.176,
+     "out_s": 7.526,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
     }
    ]
   },
   {
-   "start_s": 7.774,
-   "end_s": 11.032,
-   "visual": "Flat illustration of a bedroom at night: a window with a moon, a generic character climbing into bed and pulling up the blanket, lights going out. A large accent cross stamps over the scene.",
-   "layout": "Bed lower centre, window upper left. Cross 640px centred over the bed. Text centred on a 60% charcoal bar at y 740-860.",
-   "motion": "Hard cut. Text fades up at its in-time, on 'close' (≈207.6 s). Character climbs in on 'someone going to sleep' (≈209.2-210.4 s), blanket rises, lamp goes off (light dims 40%). Cross stamps on 'sleep' (≈210.4 s), scale 1.3 to 1.0, 0.15 s, with a slight frame shake.",
+   "start_s": 7.526,
+   "end_s": 10.726,
+   "visual": "Show title card (template): show name and genre on charcoal, no cover art.",
+   "layout": "Title line centred at 46% height (name at 120px to fit), accent rule beneath. Progress tag top-right.",
+   "motion": "Hard cut. Text fades up 0.25 s at its in-time, just after 'The Duke's Masked Bride' (≈167.15-168.75 s); rule draws on 0.3 s after. Slow push 1.0 to 1.04x.",
    "on_screen_text": [
     {
-     "text": "Don't close the night",
-     "in_s": 8.454,
-     "out_s": 11.034,
-     "style": "H2 Bebas Neue 72px, paper colour on a 60% charcoal bar"
+     "text": "THE DUKE'S MASKED BRIDE · ROMANCE",
+     "in_s": 7.636,
+     "out_s": 10.726,
+     "style": "Show title card: Bebas Neue 120px, show name paper colour, '· ROMANCE' in accent"
+    },
+    {
+     "text": "4/10",
+     "in_s": 7.526,
+     "out_s": 10.726,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 10.726,
+   "end_s": 13.356,
+   "visual": "Flat illustration inside a moving carriage: a nervous older man in a high-collared coat (Desmond) sits opposite a calm, smiling young servant in plain livery.",
+   "layout": "Carriage interior fills the frame; window centre-top with passing trees. Desmond left third, servant right third, both seated, waist up. Progress tag top-right.",
+   "motion": "Hard cut. Carriage sways 1 degree in a 1.2 s loop; trees scroll past the window. Desmond leans forward on 'tells' (≈172.35 s); the servant's smile widens slightly on 'servant' (≈172.75 s).",
+   "on_screen_text": [
+    {
+     "text": "4/10",
+     "in_s": 10.726,
+     "out_s": 13.356,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 13.356,
+   "end_s": 16.866,
+   "visual": "Quote card (template) with Desmond's line, set like a script page, with the show name in small caps underneath.",
+   "layout": "Quote card centred at y 120-840. Progress tag top-right.",
+   "motion": "Hard snap-on (2 frames) on the first quoted word (173.4 s); quote all at once. Card drifts 1.0 to 1.02x.",
+   "on_screen_text": [
+    {
+     "text": "\"I will be your master's father-in-law. You can never harm me.\"",
+     "in_s": 13.406,
+     "out_s": 16.866,
+     "style": "Quote card: Courier Prime 56px charcoal on paper"
+    },
+    {
+     "text": "THE DUKE'S MASKED BRIDE · EPISODE 26 · ROMANCE",
+     "in_s": 13.406,
+     "out_s": 16.866,
+     "style": "Quote attribution: Inter SemiBold small caps 26px, accent, under a 60px accent rule"
+    },
+    {
+     "text": "4/10",
+     "in_s": 13.356,
+     "out_s": 16.866,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 16.866,
+   "end_s": 18.906,
+   "visual": "Back in the carriage (same assets), closer on the servant: he smiles and covers his mouth with his hand. Desmond, out of focus in the left foreground, sits back, relaxed.",
+   "layout": "Servant centre-right, chest up; Desmond's shoulder blurred in the left 25%. Progress tag top-right.",
+   "motion": "Hard cut. The servant's hand rises to cover his mouth on 'The servant replies' (≈178.05-178.85 s), 0.4 s ease-out. Slow push 1.0 to 1.06x.",
+   "on_screen_text": [
+    {
+     "text": "4/10",
+     "in_s": 16.866,
+     "out_s": 18.906,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 18.906,
+   "end_s": 21.586,
+   "visual": "Second quote card (template) with the servant's reply, set like a script page. The item's heartbeat icon sits small in the card's top-right corner, beating.",
+   "layout": "Quote card centred at y 120-840. Heartbeat icon 120px inside the card's top-right corner. Progress tag top-right.",
+   "motion": "Hard snap-on (2 frames) on the first quoted word 'I' (≈179.25 s); quote all at once. Heartbeat icon pulses at a steady rhythm.",
+   "on_screen_text": [
+    {
+     "text": "\"I remember these very words when I killed his first wife's father.\"",
+     "in_s": 18.956,
+     "out_s": 21.586,
+     "style": "Quote card: Courier Prime 56px charcoal on paper"
+    },
+    {
+     "text": "THE DUKE'S MASKED BRIDE · EPISODE 26 · ROMANCE",
+     "in_s": 18.956,
+     "out_s": 21.586,
+     "style": "Quote attribution: Inter SemiBold small caps 26px, accent, under a 60px accent rule"
+    },
+    {
+     "text": "4/10",
+     "in_s": 18.906,
+     "out_s": 21.586,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 21.586,
+   "end_s": 23.964,
+   "visual": "Same quote card, cropped closer on 'when I killed his first wife's father.', which turns accent. The heartbeat icon flatlines for a beat.",
+   "layout": "Card at 1.15x centred on the last clause; quote and attribution remain legible. Heartbeat icon in the card's corner. Progress tag top-right.",
+   "motion": "Hard cut to the crop. Clause colour-wipes to accent on 'killed' (≈182.45 s), 0.5 s. Heartbeat icon flatlines on 'father' (≈183.65 s) and holds flat to the cut.",
+   "on_screen_text": [
+    {
+     "text": "\"I remember these very words when I killed his first wife's father.\"",
+     "in_s": 21.586,
+     "out_s": 23.966,
+     "style": "Quote card crop: Courier Prime 56px at 1.15x, last clause in accent"
+    },
+    {
+     "text": "THE DUKE'S MASKED BRIDE · EPISODE 26 · ROMANCE",
+     "in_s": 21.586,
+     "out_s": 23.966,
+     "style": "Quote attribution: Inter SemiBold small caps 26px, accent"
+    },
+    {
+     "text": "4/10",
+     "in_s": 21.586,
+     "out_s": 23.966,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
     }
    ]
   }
  ],
  "vo": [
   {
-   "line": "Rotate your endings.",
+   "line": "Number four. Life or death.",
    "start_s": 0.25,
-   "end_s": 2.122
+   "end_s": 3.106
   },
   {
-   "line": "Ten life-or-death endings in a row, and listeners stop believing anyone is in danger.",
-   "start_s": 2.372,
-   "end_s": 7.628
+   "line": "The ending leaves someone in real danger.",
+   "start_s": 3.356,
+   "end_s": 5.9
   },
   {
-   "line": "And never close the night with someone going to sleep.",
-   "start_s": 7.878,
-   "end_s": 10.782
+   "line": "In The Duke's Masked Bride, a Pocket FM romance show, Desmond tells his future son-in-law's servant:",
+   "start_s": 6.15,
+   "end_s": 13.206
+  },
+  {
+   "line": "\"I will be your master's father-in-law. You can never harm me.\"",
+   "start_s": 13.456,
+   "end_s": 17.512
+  },
+  {
+   "line": "The servant replies: \"I remember these very words when I killed his first wife's father.\"",
+   "start_s": 17.762,
+   "end_s": 23.714
   }
  ],
  "bgm": [
   {
-   "at_s": 0.004,
+   "at_s": -0.004,
    "action": "continue",
    "level_db": -24,
-   "note": "Steady bed, hi-hat stem out again."
+   "note": "Steady pulse, a shade darker: piano motif drops an octave for this item."
+  },
+  {
+   "at_s": 13.356,
+   "action": "duck",
+   "level_db": -60,
+   "note": "Fully ducked under both quoted lines and the short 'The servant replies' link between them (held down from 173.3 to 184.05 s)."
+  },
+  {
+   "at_s": 23.766,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Back up into the transition (0.2 s fade); octave drop off."
   }
  ],
- "sfx": [],
- "duration_s": 11.032,
- "start_s_abs": 197.986,
- "end_s_abs": 209.018
+ "sfx": [
+  {
+   "at_s": -0.004,
+   "sound": "ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms (same file)",
+   "level_db": -18
+  }
+ ],
+ "duration_s": 23.964,
+ "start_s_abs": 159.624,
+ "end_s_abs": 183.588
 }

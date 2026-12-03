@@ -1,206 +1,247 @@
 <template>
-  <!-- Scene 3 · Why the ending matters more on Pocket FM (18.862–31.766 s abs, 12.904 s local; holds 0.4 s under scene 4's push). -->
+  <!-- Scene 3 · The method, step 1: Name the question; Signed & Bound introduced (32.428–55.514 s abs, 23.086 s local;
+       clip holds +0.4 s under scene 4's push). Built from v2 scene 4 (shots 2-5, 9). The STEP-CARD TEMPLATE is the v2 one,
+       unchanged (documented in v2 scene04.html):
+         ground .sk-paper.sk-grain · numeral .sk-item-num 280px accent, right-aligned in the left third (left 0, width 610, top 398)
+         dot "·" Bebas 110px at x662 top 510 · name Bebas 110px charcoal, x760 top 510, width 1090 · icon 200x200 at x760 top 290
+         tag "STEP N/4" .sk-progress.on-paper 32px stone, outside the shot layers
+         entrance: card pushes in from the right (0.4 s power3.inOut) carrying the outgoing frame off left; at the name's in_s
+         the numeral slides in from the left, the name blurs in, the icon pops (+0.15 s), the tag blurs in.
+       Word cues inside a VO line are estimated by syllable position within the line's measured start/end. -->
   <style>
     #root { position: absolute; inset: 0; overflow: hidden; }
     #s03-stage { position: absolute; inset: 0; background: var(--charcoal); }
     #s03-stage .shot { position: absolute; inset: 0; opacity: 0; }
-    #s03-stage .floor { position: absolute; left: 0; right: 0; bottom: 0; height: 150px; background: #E3D7C3; }
 
-    /* shot 1 (left panel): reader in an armchair */
-    #s03-readerwide { position: absolute; left: 95px; top: 333px; width: 770px; height: 627px; z-index: 2; overflow: visible; }
+    /* ---- step card template ---- */
+    #s03-stage .sc-title { position: absolute; inset: 0; z-index: 2; }
+    #s03-stage .sc-num { position: absolute; left: 0; top: 398px; width: 610px; text-align: right; font-size: 280px; }
+    #s03-stage .sc-dot { position: absolute; left: 662px; top: 510px; font-family: var(--display); font-size: 110px; line-height: .92; color: var(--charcoal); }
+    #s03-stage .sc-name { position: absolute; left: 760px; top: 510px; width: 1090px; font-size: 110px; text-transform: none; color: var(--charcoal); }
+    #s03-stage .sc-icon { position: absolute; left: 760px; top: 290px; width: 200px; height: 200px; z-index: 2; }
+    #s03-stage .tag { font-size: 32px; color: var(--stone); border: 2px solid rgba(140,130,121,.35); z-index: 6; opacity: 0; }
 
-    /* persistent right panel (shot 1, carried off in shot 2): listener with the playing phone */
-    #s03-right { position: absolute; left: 960px; top: 0; width: 960px; height: 1080px; background: var(--paper); opacity: 0; z-index: 5; overflow: hidden; }
-    #s03-right .floor { z-index: 0; }
-    #s03-divider { position: absolute; left: 0; top: 0; width: 4px; height: 1080px; background: var(--charcoal); z-index: 3; }
-    #s03-lwrap { position: absolute; left: 95px; top: 333px; width: 770px; height: 627px; z-index: 2; }
-    #s03-listenerwide { width: 100%; height: 100%; overflow: visible; }
+    /* ---- shot 1: blank page (match cut from scene 2), four empty tick boxes ---- */
+    #s03-desk1 { position: absolute; inset: 0; background: #2E2926; }
+    #s03-pagewrap { position: absolute; inset: 0; transform-origin: 960px 540px; }
+    #s03-page { position: absolute; left: 510px; top: 40px; width: 900px; height: 860px; z-index: 2; }
+    #s03-page svg { width: 100%; height: 100%; }
+    #s03-stage .box { position: absolute; left: 570px; width: 56px; height: 56px; border: 6px solid var(--accent); border-radius: 8px; z-index: 3; }
 
-    /* shot 2: close on the reader and the book */
-    #s03-close { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; z-index: 2; }
-    #s03-t2 { position: absolute; left: 1180px; top: 368px; width: 660px; font-size: 72px; }
+    /* ---- shot 2: show title card ---- */
+    #s03-titlewrap { position: absolute; inset: 0; transform-origin: 50% 46%; }
+    #s03-show { top: 427px; font-size: 140px; line-height: 1; white-space: nowrap; text-transform: none; }
+    #s03-rule { position: absolute; left: 880px; top: 590px; width: 160px; height: 8px; background: var(--accent); transform-origin: 0% 50%; z-index: 2; }
 
-    /* shot 3: close on the listener, flat line */
-    #s03-bg3 { position: absolute; inset: 0; background: #F2EBDD; }
-    #s03-lclose { position: absolute; left: 0; top: 0; width: 1100px; height: 1080px; z-index: 2; }
-    #s03-t3 { position: absolute; left: 1100px; top: 400px; width: 780px; font-size: 80px; }
+    /* ---- hall (shots 3, 4, 8 and the thumbnail) ---- */
+    #s03-hall3, #s03-hall4 { position: absolute; inset: 0; transform-origin: 50% 60%; }
+    #s03-stage .hallbg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    #s03-bride3 { position: absolute; left: 842px; top: 390px; width: 235px; height: 470px; }
+    #s03-g1, #s03-g2 { position: absolute; top: 450px; width: 200px; height: 400px; color: #8C8279; }
+    #s03-g1 { left: 1440px; } #s03-g2 { left: 1640px; }
+    #s03-stage .bob { width: 100%; height: 100%; }
+    #s03-dim3 { position: absolute; inset: 0; background: #000; opacity: 0; }
 
-    /* shot 4: phone screen, episode strip, coin */
-    #s03-phone { position: absolute; left: 560px; top: -80px; width: 800px; height: 820px; z-index: 2; }
-    #s03-track { position: absolute; left: 600px; top: 494px; width: 720px; height: 132px; z-index: 3; }
-    #s03-tiles { position: absolute; left: 610px; top: 494px; width: 700px; height: 132px; overflow: hidden; z-index: 4; }
-    #s03-stage .ep { position: absolute; top: 16px; width: 100px; height: 100px; border-radius: 14px; background: #2B2725; border: 2px solid rgba(140,130,121,.5); }
-    #s03-stage .ep .sk-icon { position: absolute; left: 25px; top: 25px; width: 50px; height: 50px; stroke-width: 8; opacity: .75; }
-    #s03-btn { position: absolute; left: 860px; top: 260px; width: 200px; height: 200px; z-index: 3; }
-    #s03-coin { position: absolute; left: 990px; top: 216px; width: 104px; height: 104px; z-index: 5; }
-    #s03-t4 { position: absolute; left: 0; top: 780px; width: 1920px; text-align: center; font-size: 80px; white-space: nowrap; }
+    /* shot 4: bride crosses to the uncle and holds her hand out */
+    #s03-walk4 { position: absolute; left: 382px; top: 390px; width: 235px; height: 470px; }
+    #s03-arm4 { position: absolute; left: 140px; top: 152px; width: 40px; height: 30px; }
+    #s03-stage .armbar { position: absolute; left: 0; right: 16px; top: 4px; height: 22px; border-radius: 11px; background: #F7F2EA; }
+    #s03-stage .hand { position: absolute; right: 0; top: 0; width: 30px; height: 30px; border-radius: 0 0 15px 15px; background: #C9A88E; }
+    #s03-pose4 { position: absolute; inset: 0; }
+    #s03-suit4 { position: absolute; left: 1340px; top: 324px; width: 270px; height: 540px; }
+
+    /* ---- shots 6-7: one-sentence strip ---- */
+    #s03-w6, #s03-w7 { position: absolute; inset: 0; transform-origin: 960px 480px; }
+    #s03-stage .thumb { position: absolute; left: 720px; top: 150px; width: 480px; height: 270px; border: 6px solid var(--charcoal);
+      border-radius: 8px; overflow: hidden; background: var(--paper); z-index: 2; }
+    #s03-stage .thumb svg { width: 100%; height: 100%; }
+    #s03-stage .strip { position: absolute; left: 410px; top: 505px; width: 1100px; height: 110px; border-radius: 8px; background: #FBF8F1;
+      box-shadow: 0 14px 40px rgba(30,27,26,.18); z-index: 2; }
+    #s03-stage .strip .hp { position: absolute; left: 22px; top: 18px; width: 74px; height: 74px; stroke-width: 7; }
+    #s03-stage .strip .endmark { position: absolute; left: 1062px; top: 12px; width: 14px; height: 86px; border-radius: 7px; background: var(--accent); }
+    #s03-bars { position: absolute; left: 120px; top: 0; width: 830px; height: 110px; }
+    #s03-q { position: absolute; left: 962px; top: 15px; width: 80px; height: 80px; }
+    #s03-say { top: 700px; font-size: 80px; white-space: nowrap; text-transform: none; color: var(--charcoal); }
+
+    /* ---- shot 8: wide two-shot + question bubble ---- */
+    #s03-pair8 { position: absolute; inset: 0; transform-origin: 50% 70%; }
+    #s03-bride8 { position: absolute; left: 640px; top: 480px; width: 210px; height: 420px; }
+    #s03-arm8 { position: absolute; left: 786px; top: 610px; width: 230px; height: 26px; }
+    #s03-arm8 .armbar { top: 3px; height: 20px; right: 12px; }
+    #s03-arm8 .hand { width: 26px; height: 26px; }
+    #s03-suit8 { position: absolute; left: 1060px; top: 440px; width: 230px; height: 460px; }
+    #s03-bubble { position: absolute; left: 510px; top: 140px; width: 900px; height: 200px; z-index: 3; }
+    #s03-bubble svg { position: absolute; left: 0; top: 0; width: 900px; height: 250px; }
+    #s03-will { position: absolute; left: 0; top: 60px; width: 900px; text-align: center; font-size: 80px; text-transform: none; }
   </style>
 
   <div id="root" data-composition-id="s03" data-width="1920" data-height="1080">
     <div id="s03-stage">
 
-      <!-- SHOT 1 · 0.000–2.918 (left panel; the right panel is the persistent layer below) -->
-      <div id="s03-shot1" class="shot sk-paper sk-grain">
-        <div class="floor"></div>
-        <svg id="s03-readerwide" viewBox="0 -120 700 570">
-          <!-- armchair -->
-          <rect x="110" y="-40" width="400" height="370" rx="80" fill="#D8C9B0"/>
-          <rect x="80" y="170" width="100" height="230" rx="44" fill="#C9B89E"/>
-          <rect x="470" y="170" width="100" height="230" rx="44" fill="#C9B89E"/>
-          <rect x="100" y="270" width="460" height="130" rx="30" fill="#C9B89E"/>
-          <rect x="130" y="400" width="26" height="50" rx="6" fill="#8C8279"/>
-          <rect x="504" y="400" width="26" height="50" rx="6" fill="#8C8279"/>
-          <!-- reader (profile, facing right) -->
-          <circle cx="258" cy="-62" r="24" fill="#1E1B1A"/>
-          <g fill="#8C8279">
-            <rect x="250" y="230" width="250" height="70" rx="34"/>
-            <rect x="450" y="250" width="60" height="190" rx="26"/>
-            <path d="M250 60 Q310 30 370 60 L380 280 H240 Z"/>
-            <rect x="292" y="-4" width="34" height="56" rx="12"/>
-            <circle cx="310" cy="-50" r="62"/>
-            <path d="M368 -62 L392 -34 L366 -28 Z"/>
-          </g>
-          <path d="M256 -70 A62 62 0 0 1 362 -82 Q310 -96 256 -70 Z" fill="#1E1B1A"/>
-          <path d="M330 80 L362 190 L438 128" fill="none" stroke="#7D746B" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
-          <!-- open book -->
-          <path d="M420 74 L470 96 L470 152 L420 130 Z" fill="#FBF7EF" stroke="#1E1B1A" stroke-width="4" stroke-linejoin="round"/>
-          <path d="M470 96 L520 74 L520 130 L470 152 Z" fill="#FBF7EF" stroke="#1E1B1A" stroke-width="4" stroke-linejoin="round"/>
-          <circle cx="440" cy="132" r="18" fill="#C9A88E"/>
-        </svg>
-      </div>
-
-      <!-- SHOT 2 · 2.918–6.458 (carried off left by shot 3's push until 6.808) -->
-      <div id="s03-shot2" class="shot sk-paper sk-grain">
-        <svg id="s03-close" viewBox="0 0 1920 1080">
-          <rect x="360" y="110" width="680" height="1040" rx="120" fill="#D8C9B0"/>
-          <circle cx="700" cy="190" r="44" fill="#1E1B1A"/>
-          <rect x="668" y="430" width="64" height="90" rx="20" fill="#8C8279"/>
-          <path d="M380 1080 L410 580 Q700 480 990 580 L1020 1080 Z" fill="#8C8279"/>
-          <circle cx="700" cy="330" r="130" fill="#8C8279"/>
-          <path d="M572 312 A130 130 0 0 1 828 312 Q700 240 572 312 Z" fill="#1E1B1A"/>
-          <g id="s03-eyes" fill="#1E1B1A">
-            <circle cx="652" cy="372" r="12"/><circle cx="748" cy="372" r="12"/>
-          </g>
-          <!-- open book -->
-          <rect x="314" y="574" width="772" height="322" rx="10" fill="#2B2725"/>
-          <rect x="330" y="590" width="370" height="290" fill="#FBF7EF" stroke="#1E1B1A" stroke-width="4"/>
-          <path d="M700 590 H1070 V760 L950 880 H700 Z" fill="#FBF7EF" stroke="#1E1B1A" stroke-width="4" stroke-linejoin="round"/>
-          <g fill="#8C8279">
-            <rect x="370" y="626" width="280" height="16" rx="8"/><rect x="370" y="664" width="250" height="16" rx="8"/>
-            <rect x="370" y="702" width="290" height="16" rx="8"/><rect x="370" y="740" width="210" height="16" rx="8"/>
-            <rect x="370" y="778" width="270" height="16" rx="8"/><rect x="370" y="816" width="180" height="16" rx="8"/>
-            <rect x="740" y="626" width="290" height="16" rx="8"/><rect x="740" y="664" width="260" height="16" rx="8"/>
-            <rect x="740" y="702" width="290" height="16" rx="8"/><rect x="740" y="740" width="230" height="16" rx="8"/>
-            <rect x="740" y="778" width="200" height="16" rx="8"/>
-          </g>
-          <!-- next page under the corner, with its first text-bars -->
-          <path d="M950 880 L1070 760 V880 Z" fill="#E9E1D3"/>
-          <g fill="#8C8279"><rect x="1008" y="838" width="56" height="12" rx="6"/><rect x="1036" y="812" width="28" height="12" rx="6"/></g>
-          <polygon id="s03-flap" points="950,880 1070,760 1070,880" fill="#FBF7EF" stroke="#1E1B1A" stroke-width="4" stroke-linejoin="round" style="stroke-opacity:0"/>
-          <polyline points="1070,760 1070,880 950,880" fill="none" stroke="#1E1B1A" stroke-width="4" stroke-linejoin="round"/>
-          <line x1="700" y1="590" x2="700" y2="880" stroke="#1E1B1A" stroke-width="4"/>
-          <circle cx="330" cy="740" r="36" fill="#C9A88E"/>
-          <circle cx="1070" cy="672" r="36" fill="#C9A88E"/>
-        </svg>
-        <div id="s03-t2" class="sk-h2 sk-ink">A reader can glance at the next page.</div>
-      </div>
-
-      <!-- SHOT 3 · 6.458–9.658 -->
-      <div id="s03-shot3" class="shot sk-grain">
-        <div id="s03-bg3"></div>
-        <svg id="s03-lclose" viewBox="66.667 -180 488.889 480">
-          <g id="s03-room">
-            <rect x="90" y="0" width="430" height="330" rx="48" fill="#B8A88F"/>
-            <rect x="80" y="270" width="450" height="130" rx="30" fill="#C9B89E"/>
-          </g>
-          <g fill="#4F6D8A">
-            <rect x="250" y="230" width="250" height="70" rx="34"/>
-            <path d="M250 60 Q310 30 370 60 L380 280 H240 Z"/>
-            <rect x="292" y="-4" width="34" height="56" rx="12"/>
-            <circle cx="310" cy="-50" r="62"/>
-            <path d="M368 -62 L392 -34 L366 -28 Z"/>
-          </g>
-          <path d="M250 -56 A64 64 0 0 1 368 -74" fill="none" stroke="#1E1B1A" stroke-width="15" stroke-linecap="round"/>
-          <rect x="270" y="-72" width="38" height="58" rx="15" fill="#1E1B1A"/>
-          <path d="M330 80 L362 190 L440 150" fill="none" stroke="#43607C" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
-          <!-- phone at chest height, screen to camera, flat slate line -->
-          <rect x="412" y="64" width="72" height="124" rx="10" fill="#1E1B1A"/>
-          <rect x="418" y="74" width="60" height="104" rx="6" fill="#141211"/>
-          <rect x="424" y="124" width="48" height="3" rx="1.5" fill="#4F6D8A"/>
-          <circle cx="434" cy="172" r="20" fill="#C9A88E"/>
-        </svg>
-        <div id="s03-t3" class="sk-h2 sk-ink">A listener gets <span style="color: var(--slate)">silence.</span></div>
-      </div>
-
-      <!-- SHOT 4 · 9.658–12.904 (holds to 13.304 while scene 4 pushes it off) -->
-      <div id="s03-shot4" class="shot sk-paper sk-grain">
-        <svg id="s03-phone" viewBox="0 0 800 820">
-          <rect x="4" y="4" width="792" height="812" rx="70" fill="#2B2725" stroke="#8C8279" stroke-width="6"/>
-          <rect x="34" y="34" width="732" height="752" rx="46" fill="#141211"/>
-          <rect x="90" y="140" width="620" height="6" rx="3" fill="#4F6D8A"/>
-        </svg>
-        <svg id="s03-track" viewBox="0 0 720 132">
-          <rect x="4" y="4" width="712" height="124" rx="22" fill="none" stroke="#8C8279" stroke-width="3" stroke-dasharray="10 10" opacity=".6"/>
-        </svg>
-        <div id="s03-tiles">
-          <div id="s03-ep1" class="ep" style="left:10px"><svg class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#play"/></svg></div>
-          <div id="s03-ep2" class="ep" style="left:126px"><svg class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#play"/></svg></div>
-          <div id="s03-ep3" class="ep" style="left:242px"><svg class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#play"/></svg></div>
-          <div id="s03-ep4" class="ep" style="left:358px"><svg class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#play"/></svg></div>
-          <div id="s03-ep5" class="ep" style="left:474px"><svg class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#play"/></svg></div>
-          <div id="s03-ep6" class="ep" style="left:590px"><svg class="sk-icon" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#play"/></svg></div>
-        </div>
-        <svg id="s03-btn" viewBox="0 0 200 200">
-          <circle cx="100" cy="100" r="92" fill="#2B2725"/>
-          <circle id="s03-ring" cx="100" cy="100" r="92" fill="none" style="stroke:#8C8279" stroke-width="10"/>
-          <path d="M80 62 L140 100 L80 138 Z" fill="#F2EBDD"/>
-        </svg>
-        <svg id="s03-coin" viewBox="0 0 104 104">
-          <circle cx="52" cy="52" r="50" fill="#E8472B"/>
-          <circle cx="52" cy="52" r="34" fill="none" stroke="#F2EBDD" stroke-width="5" opacity=".8"/>
-        </svg>
-        <div id="s03-t4" class="sk-h2 sk-ink">What they <span class="sk-accent">pay</span> to resolve</div>
-      </div>
-
-      <!-- persistent right panel: listener + playing phone (shot 1), carried off right as shot 2 widens -->
-      <div id="s03-right">
-        <div class="floor"></div>
-        <div id="s03-divider"></div>
-        <div id="s03-lwrap">
-          <svg id="s03-listenerwide" viewBox="0 -120 700 570">
-            <rect x="50" y="0" width="560" height="330" rx="48" fill="#B8A88F"/>
-            <rect x="0" y="170" width="100" height="230" rx="44" fill="#C9B89E"/>
-            <rect x="580" y="170" width="100" height="230" rx="44" fill="#C9B89E"/>
-            <rect x="40" y="270" width="600" height="130" rx="30" fill="#C9B89E"/>
-            <rect x="80" y="400" width="26" height="50" rx="6" fill="#8C8279"/>
-            <rect x="574" y="400" width="26" height="50" rx="6" fill="#8C8279"/>
-            <g fill="#4F6D8A">
-              <rect x="250" y="230" width="250" height="70" rx="34"/>
-              <rect x="450" y="250" width="60" height="190" rx="26"/>
-              <path d="M250 60 Q310 30 370 60 L380 280 H240 Z"/>
-              <rect x="292" y="-4" width="34" height="56" rx="12"/>
-              <circle cx="310" cy="-50" r="62"/>
-              <path d="M368 -62 L392 -34 L366 -28 Z"/>
-            </g>
-            <rect x="450" y="420" width="100" height="30" rx="14" fill="#1E1B1A"/>
-            <path d="M250 -56 A64 64 0 0 1 368 -74" fill="none" stroke="#1E1B1A" stroke-width="15" stroke-linecap="round"/>
-            <rect x="270" y="-72" width="38" height="58" rx="15" fill="#1E1B1A"/>
-            <path d="M330 80 L362 190 L440 150" fill="none" stroke="#43607C" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
-            <g transform="rotate(8 460 120)">
-              <rect x="424" y="58" width="72" height="124" rx="10" fill="#1E1B1A"/>
-              <rect id="s03-screen" x="430" y="68" width="60" height="104" rx="6" style="fill:#141211"/>
-              <g fill="#E8472B">
-                <rect id="s03-wb0" x="436" y="102" width="6" height="36" rx="3"/>
-                <rect id="s03-wb1" x="446" y="102" width="6" height="36" rx="3"/>
-                <rect id="s03-wb2" x="456" y="102" width="6" height="36" rx="3"/>
-                <rect id="s03-wb3" x="466" y="102" width="6" height="36" rx="3"/>
-                <rect id="s03-wb4" x="476" y="102" width="6" height="36" rx="3"/>
+      <!-- SHOT 1 · 0.000–2.372 · the blank page, four empty tick boxes -->
+      <div id="s03-shot1" class="shot">
+        <div id="s03-desk1"></div>
+        <div id="s03-pagewrap">
+          <div id="s03-page">
+            <svg viewBox="0 0 900 860">
+              <rect x="0" y="0" width="900" height="860" rx="6" fill="#F2EBDD"/>
+              <g stroke="#DCD2C2" stroke-width="3">
+                <line x1="60" y1="160" x2="840" y2="160"/><line x1="60" y1="240" x2="840" y2="240"/><line x1="60" y1="320" x2="840" y2="320"/>
+                <line x1="60" y1="400" x2="840" y2="400"/><line x1="60" y1="480" x2="840" y2="480"/><line x1="60" y1="560" x2="840" y2="560"/>
+                <line x1="60" y1="640" x2="840" y2="640"/><line x1="60" y1="720" x2="840" y2="720"/>
               </g>
+              <line x1="150" y1="40" x2="150" y2="820" stroke="#E8472B" stroke-width="3" opacity=".35"/>
+            </svg>
+          </div>
+          <div id="s03-box1" class="box" style="top:220px"></div>
+          <div id="s03-box2" class="box" style="top:380px"></div>
+          <div id="s03-box3" class="box" style="top:540px"></div>
+          <div id="s03-box4" class="box" style="top:700px"></div>
+        </div>
+      </div>
+
+      <!-- SHOT 2 · 2.372–6.552 · show title card -->
+      <div id="s03-shot2" class="shot sk-charcoal sk-grain">
+        <div id="s03-titlewrap">
+          <div id="s03-show" class="sk-h1 sk-center">SIGNED &amp; BOUND <span class="sk-accent">· ROMANCE</span></div>
+          <div id="s03-rule"></div>
+        </div>
+      </div>
+
+      <!-- SHOT 3 · 6.552–9.332 · the emptying wedding hall -->
+      <div id="s03-shot3" class="shot sk-paper sk-grain">
+        <div id="s03-hall3">
+          <svg class="hallbg" viewBox="0 0 1920 1080">
+            <rect x="0" y="750" width="1920" height="330" fill="#E3D7C3"/>
+            <g transform="translate(760 150)">
+              <path d="M40 600 V230 A160 160 0 0 1 360 230 V600" fill="none" stroke="#C9B89E" stroke-width="34"/>
+              <g fill="#E8472B" opacity=".85"><circle cx="60" cy="220" r="22"/><circle cx="110" cy="120" r="20"/><circle cx="200" cy="78" r="24"/><circle cx="290" cy="120" r="20"/><circle cx="340" cy="220" r="22"/></g>
+              <g fill="#8C8279"><circle cx="85" cy="168" r="14"/><circle cx="155" cy="92" r="13"/><circle cx="245" cy="92" r="13"/><circle cx="315" cy="168" r="14"/></g>
             </g>
-            <circle cx="446" cy="170" r="20" fill="#C9A88E"/>
+            <g transform="translate(140 610)">
+              <g fill="#C9B89E">
+                <rect x="0" y="40" width="70" height="90" rx="8"/><rect x="110" y="40" width="70" height="90" rx="8"/><rect x="220" y="40" width="70" height="90" rx="8"/><rect x="330" y="40" width="70" height="90" rx="8"/><rect x="440" y="40" width="70" height="90" rx="8"/>
+                <rect x="1130" y="40" width="70" height="90" rx="8"/><rect x="1240" y="40" width="70" height="90" rx="8"/><rect x="1350" y="40" width="70" height="90" rx="8"/><rect x="1460" y="40" width="70" height="90" rx="8"/><rect x="1570" y="40" width="70" height="90" rx="8"/>
+              </g>
+              <g fill="#E8472B" opacity=".7"><circle cx="640" cy="190" r="7"/><circle cx="760" cy="170" r="6"/><circle cx="900" cy="200" r="7"/><circle cx="1010" cy="176" r="6"/><circle cx="830" cy="206" r="5"/></g>
+            </g>
+          </svg>
+          <svg id="s03-bride3" class="sk-figure" viewBox="0 0 100 200">
+            <path id="s03-veil3" d="M36 10 Q50 0 64 10 L88 120 H12 Z" fill="#FFFFFF" opacity=".55"/>
+            <circle cx="50" cy="30" r="18" fill="#C9A88E"/><path d="M30 64 Q50 52 70 64 L94 196 H6 Z" fill="#FFFFFF"/><path d="M44 64 H56 L52 80 H48 Z" fill="#E9E1D3"/>
+          </svg>
+          <div id="s03-g1"><svg class="sk-figure bob" viewBox="0 0 100 200"><use href="assets/kit/icons.svg#fig-person"/></svg></div>
+          <div id="s03-g2"><svg class="sk-figure bob" viewBox="0 0 100 200"><use href="assets/kit/icons.svg#fig-person"/></svg></div>
+          <div id="s03-dim3"></div>
+        </div>
+      </div>
+
+      <!-- SHOT 4 · 9.332–12.232 · she crosses to the uncle and holds her hand out (carried off left by the step-1 push) -->
+      <div id="s03-shot4" class="shot sk-paper sk-grain">
+        <div id="s03-hall4">
+          <svg class="hallbg" viewBox="0 0 1920 1080">
+            <rect x="0" y="750" width="1920" height="330" fill="#E3D7C3"/>
+            <g transform="translate(300 150)">
+              <path d="M40 600 V230 A160 160 0 0 1 360 230 V600" fill="none" stroke="#C9B89E" stroke-width="34"/>
+              <g fill="#E8472B" opacity=".85"><circle cx="60" cy="220" r="22"/><circle cx="110" cy="120" r="20"/><circle cx="200" cy="78" r="24"/><circle cx="290" cy="120" r="20"/><circle cx="340" cy="220" r="22"/></g>
+              <g fill="#8C8279"><circle cx="85" cy="168" r="14"/><circle cx="155" cy="92" r="13"/><circle cx="245" cy="92" r="13"/><circle cx="315" cy="168" r="14"/></g>
+            </g>
+            <g fill="#C9B89E"><rect x="830" y="650" width="70" height="90" rx="8"/><rect x="940" y="650" width="70" height="90" rx="8"/><rect x="1050" y="650" width="70" height="90" rx="8"/><rect x="1700" y="650" width="70" height="90" rx="8"/><rect x="1810" y="650" width="70" height="90" rx="8"/></g>
+            <g fill="#E8472B" opacity=".7"><circle cx="520" cy="800" r="7"/><circle cx="640" cy="780" r="6"/><circle cx="760" cy="812" r="7"/></g>
+          </svg>
+          <svg id="s03-suit4" class="sk-figure" viewBox="0 0 100 200">
+            <g id="s03-head4"><circle cx="50" cy="26" r="18" fill="#B48C70"/></g>
+            <path d="M20 60 Q50 46 80 60 L84 140 H16 Z" fill="#26211F"/><path d="M44 52 L50 92 L56 52" fill="#F2EBDD"/><path d="M48 58 H52 L53 84 L50 90 L47 84 Z" fill="#E8472B"/>
+            <rect x="24" y="136" width="20" height="62" rx="5" fill="#26211F"/><rect x="56" y="136" width="20" height="62" rx="5" fill="#26211F"/>
+          </svg>
+          <div id="s03-walk4">
+            <div id="s03-pose4">
+              <div id="s03-arm4"><div class="armbar"></div><div class="hand"></div></div>
+              <svg id="s03-bob4" class="sk-figure bob" viewBox="0 0 100 200" style="position:absolute;left:0;top:0"><use href="assets/kit/icons.svg#fig-bride"/></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SHOT 5 · 12.232–16.342 · STEP CARD 1 -->
+      <div id="s03-shot5" class="shot sk-paper sk-grain">
+        <svg id="s03-icon1" class="sk-icon ink sc-icon" viewBox="0 0 100 100">
+          <path d="M50 90 L56 76 L80 52 L88 60 L64 84 Z"/><path d="M74 58 L82 66"/>
+          <path id="s03-q1" d="M18 30 Q20 14 36 14 Q52 16 50 32 Q48 42 36 46 V58" stroke="#E8472B" pathLength="1" stroke-dasharray="1"/>
+          <path id="s03-q1dot" d="M36 70 V71" stroke="#E8472B"/>
+        </svg>
+        <div id="s03-title1" class="sc-title">
+          <div id="s03-num1" class="sk-item-num sc-num">1</div>
+          <div class="sc-dot">·</div>
+          <div class="sk-item-name sc-name">Name the question</div>
+        </div>
+      </div>
+
+      <!-- SHOT 6 · 16.342–18.222 · strip draws on, episode-end marker drops in -->
+      <div id="s03-shot6" class="shot sk-paper sk-grain">
+        <div id="s03-w6">
+          <div class="thumb">
+            <svg viewBox="0 0 1920 1080">
+              <rect x="0" y="0" width="1920" height="1080" fill="#F2EBDD"/>
+              <rect x="0" y="750" width="1920" height="330" fill="#E3D7C3"/>
+              <path d="M800 750 V380 A160 160 0 0 1 1120 380 V750" fill="none" stroke="#C9B89E" stroke-width="34"/>
+              <g fill="#E8472B" opacity=".85"><circle cx="820" cy="370" r="22"/><circle cx="960" cy="228" r="24"/><circle cx="1100" cy="370" r="22"/></g>
+              <g fill="#C9B89E"><rect x="140" y="650" width="70" height="90" rx="8"/><rect x="250" y="650" width="70" height="90" rx="8"/><rect x="360" y="650" width="70" height="90" rx="8"/><rect x="1490" y="650" width="70" height="90" rx="8"/><rect x="1600" y="650" width="70" height="90" rx="8"/><rect x="1710" y="650" width="70" height="90" rx="8"/></g>
+              <svg x="842" y="390" width="235" height="470" viewBox="0 0 100 200"><use href="assets/kit/icons.svg#fig-bride"/></svg>
+            </svg>
+          </div>
+          <div id="s03-strip6" class="strip">
+            <svg class="sk-icon ink hp" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#headphones"/></svg>
+            <div id="s03-end6" class="endmark"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SHOT 7 · 18.222–19.932 · the question types out in one line -->
+      <div id="s03-shot7" class="shot sk-paper sk-grain">
+        <div id="s03-w7">
+          <div class="thumb">
+            <svg viewBox="0 0 1920 1080">
+              <rect x="0" y="0" width="1920" height="1080" fill="#F2EBDD"/>
+              <rect x="0" y="750" width="1920" height="330" fill="#E3D7C3"/>
+              <path d="M800 750 V380 A160 160 0 0 1 1120 380 V750" fill="none" stroke="#C9B89E" stroke-width="34"/>
+              <g fill="#E8472B" opacity=".85"><circle cx="820" cy="370" r="22"/><circle cx="960" cy="228" r="24"/><circle cx="1100" cy="370" r="22"/></g>
+              <g fill="#C9B89E"><rect x="140" y="650" width="70" height="90" rx="8"/><rect x="250" y="650" width="70" height="90" rx="8"/><rect x="360" y="650" width="70" height="90" rx="8"/><rect x="1490" y="650" width="70" height="90" rx="8"/><rect x="1600" y="650" width="70" height="90" rx="8"/><rect x="1710" y="650" width="70" height="90" rx="8"/></g>
+              <svg x="842" y="390" width="235" height="470" viewBox="0 0 100 200"><use href="assets/kit/icons.svg#fig-bride"/></svg>
+            </svg>
+          </div>
+          <div class="strip">
+            <svg class="sk-icon ink hp" viewBox="0 0 100 100"><use href="assets/kit/icons.svg#headphones"/></svg>
+            <svg id="s03-bars" viewBox="0 0 830 110">
+              <g fill="#C9BFB2"><rect x="0" y="44" width="110" height="22" rx="11"/><rect x="130" y="44" width="70" height="22" rx="11"/><rect x="220" y="44" width="150" height="22" rx="11"/>
+                <rect x="390" y="44" width="90" height="22" rx="11"/><rect x="500" y="44" width="130" height="22" rx="11"/><rect x="650" y="44" width="60" height="22" rx="11"/><rect x="730" y="44" width="90" height="22" rx="11"/></g>
+            </svg>
+            <svg id="s03-q" class="sk-icon accent" viewBox="0 0 100 100"><path d="M28 28 Q30 10 50 10 Q70 12 68 30 Q66 42 50 48 V62"/><path d="M50 82 V83"/></svg>
+            <div class="endmark"></div>
+          </div>
+        </div>
+        <div id="s03-say" class="sk-h2 sk-center">Say it in <span class="sk-accent">one sentence</span></div>
+      </div>
+
+      <!-- SHOT 8 · 19.932–23.086 · wide two-shot, the question (holds +0.4 s under scene 4's push) -->
+      <div id="s03-shot8" class="shot sk-paper sk-grain">
+        <div id="s03-pair8">
+          <div id="s03-arm8"><div class="armbar"></div><div class="hand"></div></div>
+          <svg id="s03-bride8" class="sk-figure" viewBox="0 0 100 200"><use href="assets/kit/icons.svg#fig-bride"/></svg>
+          <svg id="s03-suit8" class="sk-figure" viewBox="0 0 100 200">
+            <g transform="rotate(-8 50 44)"><circle cx="50" cy="26" r="18" fill="#B48C70"/></g>
+            <path d="M20 60 Q50 46 80 60 L84 140 H16 Z" fill="#26211F"/><path d="M44 52 L50 92 L56 52" fill="#F2EBDD"/><path d="M48 58 H52 L53 84 L50 90 L47 84 Z" fill="#E8472B"/>
+            <rect x="24" y="136" width="20" height="62" rx="5" fill="#26211F"/><rect x="56" y="136" width="20" height="62" rx="5" fill="#26211F"/>
           </svg>
         </div>
+        <div id="s03-bubble">
+          <svg viewBox="0 0 900 250"><path d="M30 0 H870 Q900 0 900 30 V170 Q900 200 870 200 H500 L450 248 L430 200 H30 Q0 200 0 170 V30 Q0 0 30 0 Z" fill="#E8472B"/></svg>
+          <div id="s03-will" class="sk-h2">"Will Landon say yes?"</div>
+        </div>
       </div>
+
+      <!-- persistent step tag (outside the shot layers; STEP 1/4 windows 12.332-23.082 are contiguous) -->
+      <div id="s03-tag1" class="sk-progress on-paper tag">STEP 1/4</div>
 
     </div>
   </div>
@@ -209,57 +250,83 @@
     (function () {
       const $ = (id) => document.getElementById(id);
       const tl = gsap.timeline({ paused: true });
-      const S2 = 2.918, S3 = 6.458, S4 = 9.658, END = 12.904, TAIL = 0.4; // scene 4 pushes in over our last 0.4 s
-      const WIDEN = 0.35, PUSH = 0.35;
+      const S2 = 2.372, S3 = 6.552, S4 = 9.332, S5 = 12.232, S6 = 16.342, S7 = 18.222, S8 = 19.932, END = 23.086;
+      const PUSH = 0.4, TAIL = 0.4; // scene 4 pushes in over our last 0.4 s
 
-      SK.transitionIn(tl, $("s03-stage"), "push-left", 0.4);
+      SK.transitionIn(tl, $("s03-stage"), "match-cut", 0.3);
 
       SK.shotWindow(tl, $("s03-shot1"), 0, S2);
-      SK.shotWindow(tl, $("s03-shot2"), S2, S3 + PUSH); // carried off left under shot 3's push
+      SK.shotWindow(tl, $("s03-shot2"), S2, S3);
       SK.shotWindow(tl, $("s03-shot3"), S3, S4);
-      SK.shotWindow(tl, $("s03-shot4"), S4, END + TAIL);
-      SK.shotWindow(tl, $("s03-right"), 0, S2 + WIDEN);
+      SK.shotWindow(tl, $("s03-shot4"), S4, S5 + PUSH); // carried off left by the step-card push
+      SK.shotWindow(tl, $("s03-shot5"), S5, S6);
+      SK.shotWindow(tl, $("s03-shot6"), S6, S7);
+      SK.shotWindow(tl, $("s03-shot7"), S7, S8);
+      SK.shotWindow(tl, $("s03-shot8"), S8, END + TAIL);
 
-      // ---- shot 1: divider draws top-to-bottom, reader in from the left, listener from the right
-      tl.fromTo($("s03-divider"), { scaleY: 0, transformOrigin: "50% 0%" }, { scaleY: 1, transformOrigin: "50% 0%", duration: 0.3, ease: "power2.inOut" }, 0);
-      tl.fromTo($("s03-readerwide"), { x: -260, opacity: 0 }, { x: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, 0.15);
-      tl.fromTo($("s03-lwrap"), { x: 260, opacity: 0 }, { x: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, 0.15);
-      // waveform plays on the phone, then freezes mid-bounce on "stop"
-      const FREEZE = 1.8;
-      [0.5, 0.85, 0.4, 0.95, 0.6].forEach((h, i) => {
-        const lo = Math.max(0.2, h - 0.35), d = 0.13 + 0.025 * i;
-        const n = Math.floor((FREEZE - 0.3) / d); // half-cycles that fit before the freeze; odd n stops on `lo`
-        tl.fromTo($("s03-wb" + i), { scaleY: h, transformOrigin: "50% 50%" },
-          { scaleY: lo, transformOrigin: "50% 50%", duration: d, ease: "sine.inOut", yoyo: true, repeat: n - 1 }, 0.3);
-      });
-      // on "Pocket FM": the right panel brightens ~10% and the phone screen lights
-      tl.fromTo($("s03-right"), { backgroundColor: "#F2EBDD" }, { backgroundColor: "#FAF7F0", duration: 0.3, ease: "power1.out" }, 0.75);
-      tl.fromTo($("s03-screen"), { fill: "#141211" }, { fill: "#33475A", duration: 0.3, ease: "power1.out" }, 0.75);
+      // step-card push: outgoing frame carried off left, card enters from the right
+      function stepPush(outEl, inEl, at) {
+        tl.fromTo(outEl, { xPercent: 0 }, { xPercent: -100, duration: PUSH, ease: "power3.inOut", immediateRender: false }, at);
+        tl.fromTo(inEl, { xPercent: 100 }, { xPercent: 0, duration: PUSH, ease: "power3.inOut" }, at);
+      }
+      // step-card text entrance (template)
+      function stepIn(title, num, icon, inAt, outAt) {
+        SK.textWindow(tl, title, inAt, outAt);
+        SK.slideIn(tl, num, inAt, "left", 0.4, 80);
+        SK.pop(tl, icon, inAt + 0.15, 0.3, 0.6);
+      }
 
-      // ---- shot 2: the left panel widens (divider + right panel carried off right), close on the reader
-      tl.fromTo($("s03-right"), { x: 0 }, { x: 960, duration: WIDEN, ease: "power2.inOut", immediateRender: false }, S2);
-      SK.textWindow(tl, $("s03-t2"), 3.448, 6.458, "slide");
-      // eyes flick right on "glance"; page corner lifts on "ahead"
-      tl.fromTo($("s03-eyes"), { x: 0 }, { x: 24, duration: 0.12, ease: "power3.out" }, 5.15);
-      tl.fromTo($("s03-flap"), { attr: { points: "950,880 1070,760 1070,880" }, fill: "#FBF7EF", strokeOpacity: 0 },
-        { attr: { points: "950,880 1070,760 1004,826" }, fill: "#E3D7C3", strokeOpacity: 1, duration: 0.3, ease: "power2.out" }, 5.6);
+      // ---- shot 1: desk darkens to plain charcoal; boxes pop down the margin on "four steps"; slow push 1.05 -> 1.08
+      tl.fromTo($("s03-desk1"), { backgroundColor: "#2E2926" }, { backgroundColor: "#1E1B1A", duration: 0.3, ease: "power1.out" }, 0);
+      SK.push(tl, $("s03-pagewrap"), 0, S2, 1.05, 1.08);
+      tl.fromTo(["s03-box1", "s03-box2", "s03-box3", "s03-box4"].map($), { opacity: 0, scale: 0.6 },
+        { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(1.4)", stagger: 0.08 }, 1.3);
 
-      // ---- shot 3: push-left from the reader; text; the room desaturates on "silence", then dead still
-      tl.fromTo($("s03-shot2"), { x: 0 }, { x: -1920, duration: PUSH, ease: "power3.inOut", immediateRender: false }, S3);
-      tl.fromTo($("s03-shot3"), { x: 1920 }, { x: 0, duration: PUSH, ease: "power3.inOut" }, S3);
-      SK.textWindow(tl, $("s03-t3"), 6.558, 9.658, "slide");
-      tl.fromTo($("s03-bg3"), { backgroundColor: "#F2EBDD" }, { backgroundColor: "#EDEBE7", duration: 0.5, ease: "power1.inOut" }, 7.2);
-      tl.fromTo($("s03-room"), { opacity: 1 }, { opacity: 0.45, duration: 0.5, ease: "power1.inOut" }, 7.2);
+      // ---- shot 2: title fades up on "Signed & Bound", rule draws on 0.3 s after, slow push
+      tl.fromTo($("s03-show"), { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, 2.592);
+      SK.fadeOut(tl, $("s03-show"), S3 - 0.18 - 1 / 30, 0.18);
+      tl.fromTo($("s03-rule"), { scaleX: 0 }, { scaleX: 1, duration: 0.3, ease: "power2.inOut" }, 2.892);
+      SK.fadeOut(tl, $("s03-rule"), S3 - 0.18 - 1 / 30, 0.18);
+      SK.push(tl, $("s03-titlewrap"), S2, S3 - S2, 1.0, 1.04);
 
-      // ---- shot 4: episode tiles run out one by one, text, coin drops on "pay", button outline turns accent
-      tl.fromTo(["s03-ep1", "s03-ep2", "s03-ep3", "s03-ep4", "s03-ep5", "s03-ep6"].map($), { x: 0, opacity: 1 },
-        { x: -140, opacity: 0, duration: 0.3, ease: "power3.in", stagger: 0.12 }, S4 + 0.1);
-      SK.textWindow(tl, $("s03-t4"), 10.898, END, "slide"); // out_s 12.908 is clamped to the scene end
-      const PAY = 11.25;
-      tl.fromTo($("s03-coin"), { y: -420, opacity: 1 }, { y: 0, duration: 0.3, ease: "power2.in" }, PAY);
-      tl.fromTo($("s03-coin"), { y: 0 }, { y: -6, duration: 0.07, ease: "power2.out", immediateRender: false }, PAY + 0.3);
-      tl.fromTo($("s03-coin"), { y: -6 }, { y: 0, duration: 0.07, ease: "power2.in", immediateRender: false }, PAY + 0.37);
-      tl.fromTo($("s03-ring"), { stroke: "#8C8279" }, { stroke: "#E8472B", duration: 0.15, ease: "power1.out" }, PAY + 0.3);
+      // ---- shot 3: guests walk out right, veil droops + hall dims 15% on "called off", push toward the bride
+      SK.push(tl, $("s03-hall3"), S3, S4 - S3, 1.0, 1.06);
+      tl.fromTo([$("s03-g1"), $("s03-g2")], { x: 0 }, { x: 520, duration: S4 - S3, ease: "none" }, S3);
+      tl.fromTo(document.querySelectorAll("#s03-g1 .bob, #s03-g2 .bob"), { y: 0 }, { y: -10, duration: 0.25, ease: "sine.inOut", yoyo: true, repeat: 9 }, S3);
+      const CALLED = 8.1;
+      tl.fromTo($("s03-veil3"), { scaleY: 1, rotation: 0, svgOrigin: "50 8" }, { scaleY: 0.88, rotation: -6, svgOrigin: "50 8", duration: 0.5, ease: "power2.out" }, CALLED);
+      tl.fromTo($("s03-dim3"), { opacity: 0 }, { opacity: 0.15, duration: 0.5, ease: "power1.inOut" }, CALLED);
+
+      // ---- shot 4: she walks to him from "She proposes", arm extends on "uncle, Landon", his head tilts 8deg 0.3 s later
+      SK.push(tl, $("s03-hall4"), S4, S5 - S4, 1.0, 1.03);
+      const WALK = 9.45, ARM = 11.0;
+      tl.fromTo($("s03-walk4"), { x: 0 }, { x: 576, duration: 1.5, ease: "power1.inOut" }, WALK);
+      tl.fromTo($("s03-bob4"), { y: 0 }, { y: -10, duration: 0.25, ease: "sine.inOut", yoyo: true, repeat: 5 }, WALK);
+      tl.fromTo($("s03-arm4"), { width: 40 }, { width: 200, duration: 0.5, ease: "power2.out" }, ARM);
+      tl.fromTo($("s03-head4"), { rotation: 0, svgOrigin: "50 44" }, { rotation: -8, svgOrigin: "50 44", duration: 0.3, ease: "power2.out" }, ARM + 0.3);
+
+      // ---- shot 5: STEP CARD 1 (push on the SFX at S5), pencil writes its "?" on "Name the question"
+      stepPush($("s03-shot4"), $("s03-shot5"), S5);
+      stepIn($("s03-title1"), $("s03-num1"), $("s03-icon1"), 12.332, S6);
+      SK.drawOn(tl, $("s03-q1"), 13.25, 0.5);
+      SK.fadeIn(tl, $("s03-q1dot"), 13.75, 0.12);
+      SK.textWindow(tl, $("s03-tag1"), 12.332, 23.082);
+
+      // ---- shot 6: strip draws on left-to-right from the cut, end marker drops in on "when the episode ends"
+      tl.fromTo($("s03-strip6"), { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.5, ease: "power2.inOut" }, S6);
+      tl.fromTo($("s03-end6"), { opacity: 0, y: -60 }, { opacity: 1, y: 0, duration: 0.25, ease: "power3.out" }, 17.6);
+
+      // ---- shot 7: text fades up, bars type on from "Say it", "?" pops on "one sentence"; slow 1.0 -> 1.03
+      SK.push(tl, $("s03-w7"), S7, S8 - S7, 1.0, 1.03);
+      tl.fromTo($("s03-say"), { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, 18.292);
+      SK.fadeOut(tl, $("s03-say"), S8 - 0.18 - 1 / 30, 0.18);
+      tl.fromTo($("s03-bars"), { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 1.0, ease: "steps(12)" }, 18.35);
+      SK.pop(tl, $("s03-q"), 19.4, 0.2, 0.6);
+
+      // ---- shot 8: bubble rises with its text (held still, no bob), gentle push on the pair; bubble leaves with its text
+      SK.push(tl, $("s03-pair8"), S8, END - S8, 1.0, 1.03);
+      tl.fromTo($("s03-bubble"), { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 20.612);
+      SK.fadeOut(tl, $("s03-bubble"), 23.082 - 0.18 - 1 / 30, 0.18);
       // true push: the outgoing frame is carried off left, in step with scene 4's push-left
       tl.fromTo($("s03-stage"), { xPercent: 0 }, { xPercent: -100, duration: TAIL, ease: "power3.inOut", immediateRender: false }, END);
 

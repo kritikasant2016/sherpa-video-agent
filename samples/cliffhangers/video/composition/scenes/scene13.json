@@ -1,87 +1,168 @@
 {
  "scene": 13,
- "name": "Call to action: try it on your next episode in Sherpa",
+ "name": "Ending 6 of 10: The teased reveal (The Eclipse Princess)",
  "transition_in": {
   "type": "push-left",
   "duration_s": 0.4,
-  "note": "The recap screen is carried off left with its text."
+  "note": "Item-card entrance; the temple frame is carried off left with its text."
  },
  "shots": [
   {
    "start_s": 0.0,
-   "end_s": 2.272,
-   "visual": "Full-screen text card on charcoal with paper grain, with an accent underline beneath 'next episode'.",
-   "layout": "Text centred at 46% height. Underline 8px accent, 40px beneath, spanning 'next episode'.",
-   "motion": "Text slides up 40px and fades in at its in-time (0.3 s ease-out). Underline draws left-to-right on 'next episode' (≈223.65 s), 0.5 s.",
+   "end_s": 3.832,
+   "visual": "Item card (template): numeral '6', icon of a curtain held half closed, name 'The teased reveal'.",
+   "layout": "Item card template, progress tag top-right.",
+   "motion": "Template entrance landing on 'Number six' (203.8 s). The icon's curtain twitches open 10% on 'hints' (≈206.45 s).",
    "on_screen_text": [
     {
-     "text": "Try it on your next episode",
-     "in_s": 0.202,
-     "out_s": 2.272,
-     "style": "H1 Bebas Neue 120px, paper colour"
-    }
-   ]
-  },
-  {
-   "start_s": 2.272,
-   "end_s": 5.112,
-   "visual": "Flat illustration (adapted from v1 scene 16): a generic, gender-neutral writer at a laptop, seen over the shoulder. On screen, a script page of grey text-bars (their draft, no readable words). An accent question-mark marker pops into the margin; the page scrolls; a highlighter sweeps one line.",
-   "layout": "Writer's shoulder and head in the left foreground. Laptop screen fills the centre-right 60% (x 640-1800, y 120-820). Question marker in the page's left margin.",
-   "motion": "Hard cut. Question marker pops on 'question' (≈225.5 s), scale 0.6 to 1.0, 0.2 s. Page scrolls up 3 lines (0.6 s) on 'find the line' (≈225.9 s). Highlighter (accent, 50% opacity) sweeps one line left-to-right on 'where the answer lands' (≈227.1-227.8 s).",
-   "on_screen_text": []
-  },
-  {
-   "start_s": 5.112,
-   "end_s": 7.822,
-   "visual": "Close on the script page: flat scissors snip a horizontal cut just above the highlighted answer line; the highlighted line and everything below it falls away, still carrying its text-bars. The page now ends on the line before the answer.",
-   "layout": "Page fills x 360-1560, y 240-900; highlighted line at y 640. Scissors enter from the left at y 615. Text centred at y 130.",
-   "motion": "Hard cut. Text fades in at its in-time. Scissors travel across and snip on 'cut' (≈229.1 s); the lower part drops 300px and fades over 0.5 s. The remaining last line pulses accent once on 'before it' (≈229.9 s).",
-   "on_screen_text": [
-    {
-     "text": "Find the question. Cut just before the answer.",
-     "in_s": 5.202,
-     "out_s": 7.822,
-     "style": "H2 Bebas Neue 80px, paper colour on charcoal band, 'Cut' in accent"
-    }
-   ]
-  },
-  {
-   "start_s": 7.822,
-   "end_s": 13.488,
-   "visual": "Two flat UI-style buttons (template 'button') on paper ground, no logo, no real UI screenshot: primary button 'Open your draft in Sherpa', secondary button 'Pick an ending type'. A simple arrow cursor presses the first. Then fade to black.",
-   "layout": "Buttons side by side, each 760x128: primary at x 160-920, secondary at x 1000-1760, both centred at y 470. Cursor starts at (1400, 820).",
-   "motion": "Hard cut. Primary button pops in (scale 0.9 to 1.0, 0.2 s ease-out-back) on 'Open your draft' (230.95 s). Cursor glides to it and presses on 'Sherpa' (≈232.55 s): press state 0.15 s with the click SFX. Secondary button pops in the same way at its in-time, just ahead of 'pick an ending type' (≈233.35 s). Both hold; the whole frame (buttons and labels together) fades to black over the last 0.45 s, from 234.75 s.",
-   "on_screen_text": [
-    {
-     "text": "Open your draft in Sherpa",
-     "in_s": 7.922,
-     "out_s": 13.492,
-     "style": "Primary button label: Inter SemiBold 46px, paper colour on accent fill"
+     "text": "6 · The teased reveal",
+     "in_s": 0.252,
+     "out_s": 3.832,
+     "style": "Item name: Bebas Neue 110px, paper colour, with the numeral '6' as a 280px accent glyph"
     },
     {
-     "text": "Pick an ending type",
-     "in_s": 9.792,
-     "out_s": 13.492,
-     "style": "Secondary button label: Inter SemiBold 46px, charcoal on paper with 4px accent outline"
+     "text": "6/10",
+     "in_s": 0.252,
+     "out_s": 3.832,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 3.832,
+   "end_s": 6.652,
+   "visual": "Charcoal ground: a large slate-blue stage curtain, half closed. Behind the gap, the edge of a shape (an accent glow) is just visible; a hand at the curtain's edge pulls it open a little, then lets it fall back.",
+   "layout": "Curtain fills x 360-1560, y 80-880, gap at centre-right. Progress tag top-right.",
+   "motion": "Hard cut. Glow pulses behind the gap on 'something coming' (≈207.65-208.45 s); the curtain opens 15% (0.4 s) on 'coming', then falls back closed to half on 'holds it back' (≈208.85-210.05 s).",
+   "on_screen_text": [
+    {
+     "text": "6/10",
+     "in_s": 3.832,
+     "out_s": 6.652,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 6.652,
+   "end_s": 10.382,
+   "visual": "Show title card (template): show name and genre on charcoal, no cover art.",
+   "layout": "Title line centred at 46% height (name at 120px to fit), accent rule beneath. Progress tag top-right.",
+   "motion": "Hard cut. Text fades up 0.25 s on 'The Eclipse Princess' (≈210.7 s); rule draws on 0.3 s after. Slow push 1.0 to 1.04x.",
+   "on_screen_text": [
+    {
+     "text": "THE ECLIPSE PRINCESS · ROMANTASY",
+     "in_s": 6.862,
+     "out_s": 10.382,
+     "style": "Show title card: Bebas Neue 120px, show name paper colour, '· ROMANTASY' in accent"
+    },
+    {
+     "text": "6/10",
+     "in_s": 6.652,
+     "out_s": 10.382,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 10.382,
+   "end_s": 13.592,
+   "visual": "Flat illustration on paper, seen from behind: a young woman (Neveah) in a travelling cloak sets off down a long road with a large grey wolf at her side, a castle gate behind them and two small waving figures at the gate.",
+   "layout": "Road from bottom-centre to a vanishing point at y 360. Woman and wolf centre, lower half, walking away. Gate and waving figures upper-left background. Progress tag top-right.",
+   "motion": "Hard cut. Woman and wolf walk away (scale 1.0 to 0.9 over the shot, cut-out bob). The figures at the gate start waving on 'narrator says' and keep waving into the next shot. Slow push 1.0 to 1.04x.",
+   "on_screen_text": [
+    {
+     "text": "6/10",
+     "in_s": 10.382,
+     "out_s": 13.592,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 13.592,
+   "end_s": 16.062,
+   "visual": "Same road, further along: the waving figures at the gate behind fade to grey silhouettes. The slate-blue curtain from the item icon slides in from the right and stops half closed over the road ahead.",
+   "layout": "Woman and wolf small at the centre of the road. Curtain covers the right half of the frame from x 960. Progress tag top-right.",
+   "motion": "Hard cut. Waving figures fade to 30% grey on 'never see them again' (≈217.75-219.75 s). Curtain slides in 0.5 s ease-out on 'that she would' (≈219.75 s) and stops half closed.",
+   "on_screen_text": [
+    {
+     "text": "6/10",
+     "in_s": 13.592,
+     "out_s": 16.062,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 16.062,
+   "end_s": 18.532,
+   "visual": "Quote card (template) carrying the key fragment of the narrator's line, set like a script page, over the dimmed road with the half-closed curtain.",
+   "layout": "Quote card 1440x520 centred at y 180-700 over the illustration dimmed 60%. Progress tag top-right.",
+   "motion": "Hard snap-on (2 frames) on 'she would not return' (≈220.15 s); fragment appears all at once. Card drifts 1.0 to 1.02x.",
+   "on_screen_text": [
+    {
+     "text": "\"...she would not return alive from this trip...\"",
+     "in_s": 16.102,
+     "out_s": 18.532,
+     "style": "Quote card: Courier Prime 60px charcoal on paper, 'not return alive' in accent"
+    },
+    {
+     "text": "THE ECLIPSE PRINCESS · EPISODE 1 · ROMANTASY",
+     "in_s": 16.102,
+     "out_s": 18.532,
+     "style": "Quote attribution: Inter SemiBold small caps 26px, accent, under a 60px accent rule"
+    },
+    {
+     "text": "6/10",
+     "in_s": 16.062,
+     "out_s": 18.532,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
+    }
+   ]
+  },
+  {
+   "start_s": 18.532,
+   "end_s": 20.81,
+   "visual": "Back on the road (same assets, undimmed): the woman and wolf walk on, unaware, toward the half-closed curtain. One line of commentary above them.",
+   "layout": "Woman and wolf lower centre. Curtain right half. Text centred at y 160. Progress tag top-right.",
+   "motion": "Hard cut. Text fades up at its in-time. Woman and wolf keep walking; the curtain sways 2% but never opens. Whole frame is carried off by the next push.",
+   "on_screen_text": [
+    {
+     "text": "You know something terrible is coming. She doesn't.",
+     "in_s": 18.612,
+     "out_s": 20.812,
+     "style": "H2 Bebas Neue 72px, charcoal on paper, 'She doesn't.' in accent"
+    },
+    {
+     "text": "6/10",
+     "in_s": 18.532,
+     "out_s": 20.812,
+     "style": "Progress tag: Inter SemiBold 32px, warm grey, top-right"
     }
    ]
   }
  ],
  "vo": [
   {
-   "line": "Try it on your next episode.",
+   "line": "Number six. The teased reveal.",
    "start_s": 0.25,
-   "end_s": 2.122
+   "end_s": 2.962
   },
   {
-   "line": "Find the question, find the line where the answer lands, and cut just before it.",
-   "start_s": 2.372,
-   "end_s": 7.676
+   "line": "The episode hints at something coming and holds it back.",
+   "start_s": 3.212,
+   "end_s": 6.5
   },
   {
-   "line": "Open your draft in Sherpa, and pick an ending type.",
-   "start_s": 7.926,
-   "end_s": 11.238
+   "line": "In The Eclipse Princess, a Pocket FM romantasy show, the narrator says:",
+   "start_s": 6.75,
+   "end_s": 12.03
+  },
+  {
+   "line": "\"Had she known then that she would never see them again, that she would not return alive from this trip, perhaps Neveah never would have left.\"",
+   "start_s": 12.28,
+   "end_s": 20.56
   }
  ],
  "bgm": [
@@ -89,30 +170,29 @@
    "at_s": 0.002,
    "action": "continue",
    "level_db": -24,
-   "note": "Bright bed continues under the call to action."
+   "note": "Steady pulse with a faint undertone of dread: a low pad note held under this item."
   },
   {
-   "at_s": 9.622,
-   "action": "hit",
-   "level_db": -22,
-   "note": "Bed resolves on its final chord (track ending, not an SFX), ringing out under the last words."
-  },
-  {
-   "at_s": 13.492,
-   "action": "stop",
+   "at_s": 12.182,
+   "action": "duck",
    "level_db": -60,
-   "note": "Ring-out fades with the picture from 234.75 s, silent at 235.2 s."
+   "note": "Fully ducked under the quoted narration (0.1 s fade)."
+  },
+  {
+   "at_s": 20.612,
+   "action": "continue",
+   "level_db": -24,
+   "note": "Back up into the transition (0.2 s fade); low pad note released."
   }
  ],
  "sfx": [
   {
-   "at_s": 9.252,
-   "sound": "Soft UI click: short muted tap, 60 ms, no tonal beep",
-   "level_db": -20,
-   "note": "As the cursor presses 'Open your draft in Sherpa'."
+   "at_s": 0.002,
+   "sound": "ITEM-CARD ENTRANCE: soft paper-slide whoosh, dry, 350 ms (same file)",
+   "level_db": -18
   }
  ],
- "duration_s": 13.488,
- "start_s_abs": 220.568,
- "end_s_abs": 234.056
+ "duration_s": 20.81,
+ "start_s_abs": 202.478,
+ "end_s_abs": 223.288
 }

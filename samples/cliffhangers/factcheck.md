@@ -165,3 +165,259 @@ None. Every line is supported by the article or carries no factual claim.
 | s20.txt1 | Try it on your next episode | SUPPORTED | S326: Try it on your next episode | Section heading. |
 | s20.txt2 | Open your draft in Sherpa | SUPPORTED | S328: Open your draft in Sherpa | Exact button label. |
 | s20.txt3 | Pick an ending type | SUPPORTED | S329: Pick an ending type | Exact button label. |
+
+
+# Fact-check: storyboard on-screen text
+
+Article: [Cliffhangers: 10 types, with real endings from our shows](https://sherpa.pocketfm.com/academy/write-your-episodes/cliffhangers)
+
+Checked by the `fact-checker` subagent, which sees only the article and the script. It never sees the writer's notes or the extraction.
+
+**Verdicts:** FAITHFUL_PARAPHRASE 21 · NO_CLAIM 1 · SUPPORTED 216
+
+## Flags for human review
+
+None. Every line is supported by the article or carries no factual claim.
+
+## All lines
+
+| Ref | Line | Verdict | Evidence | Note |
+|---|---|---|---|---|
+| s1.txt1 | Silence. | FAITHFUL_PARAPHRASE | S038: A listener gets silence. | Compresses 'A listener gets silence.' |
+| s1.txt2 | Tap, or not? | FAITHFUL_PARAPHRASE | S040: They decide in that silence whether to tap. | Restates 'They decide in that silence whether to tap.' |
+| s1.txt3 | Stranger → listener | FAITHFUL_PARAPHRASE | S004: Your endings decide whether a stranger becomes a listener, and whether a listener stays. | Compresses 'whether a stranger becomes a listener'. Not in screenplay, but article supports it. |
+| s2.txt1 | Cliffhanger: a question, then stop before the answer | FAITHFUL_PARAPHRASE | S034: A cliffhanger puts a question in the listener's head and stops before the answer. | Compressed definition. |
+| s2.txt2 | Cliffhanger: a question, then stop before the answer | FAITHFUL_PARAPHRASE | S034: A cliffhanger puts a question in the listener's head and stops before the answer. | Repeat of definition. |
+| s2.txt3 | Choose the question. Choose where to stop. | FAITHFUL_PARAPHRASE | S035: The skill is in choosing the question and choosing where to stop. | Restates 'choosing the question and choosing where to stop'. |
+| s2.txt4 | A reader can glance at the next page. | SUPPORTED | S037: A reader can glance at the next page. | Verbatim. |
+| s2.txt5 | A listener gets silence. | SUPPORTED | S038: A listener gets silence. | Verbatim. |
+| s2.txt6 | What they pay to resolve | FAITHFUL_PARAPHRASE | S041: Once your show moves past its free episodes, your ending is also what they pay to resolve. | Fragment of S041; the free-episodes condition is carried by VO and the tiles-running-out visual. |
+| s3.txt1 | SIGNED & BOUND · ROMANCE | SUPPORTED | S025: Signed & Bound, Episode 1, Romance | Title and genre match the attribution. |
+| s3.txt2 | 1 · Name the question | SUPPORTED | S046: 1 Name the question 2 Let something change 3 Cut before anyone answers 4 Start the next episode on the answer<br>S050: Name the question | Step 1 name. |
+| s3.txt3 | STEP 1/4 | SUPPORTED | S049: Step 1 of 4 | Matches 'Step 1 of 4'. |
+| s3.txt4 | STEP 1/4 | SUPPORTED | S049: Step 1 of 4 | Tracker repeat. |
+| s3.txt5 | Say it in one sentence | SUPPORTED | S052: Say it in one sentence. | Verbatim minus full stop. |
+| s3.txt6 | STEP 1/4 | SUPPORTED | S049: Step 1 of 4 | Tracker repeat. |
+| s3.txt7 | "Will Landon say yes?" | SUPPORTED | S053: Hazel: "Will Landon say yes?" | Matches the article's example question. |
+| s3.txt8 | STEP 1/4 | SUPPORTED | S049: Step 1 of 4 | Tracker repeat. |
+| s4.txt1 | 2 · Let something change | SUPPORTED | S046: 1 Name the question 2 Let something change 3 Cut before anyone answers 4 Start the next episode on the answer<br>S055: Let something change | Step 2 name. |
+| s4.txt2 | STEP 2/4 | SUPPORTED | S054: Step 2 of 4 | Matches 'Step 2 of 4'. |
+| s4.txt3 | STEP 2/4 | SUPPORTED | S054: Step 2 of 4 | Tracker repeat. |
+| s4.txt4 | No change, no question to leave open | FAITHFUL_PARAPHRASE | S057: If nothing has changed, there's no question to leave open. | Compresses 'If nothing has changed, there's no question to leave open.' |
+| s4.txt5 | STEP 2/4 | SUPPORTED | S054: Step 2 of 4 | Tracker repeat. |
+| s4.txt6 | STEP 2/4 | SUPPORTED | S054: Step 2 of 4 | Tracker repeat. |
+| s5.txt1 | 3 · Cut before anyone answers | SUPPORTED | S046: 1 Name the question 2 Let something change 3 Cut before anyone answers 4 Start the next episode on the answer<br>S060: Cut before anyone answers | Step 3 name. |
+| s5.txt2 | STEP 3/4 | SUPPORTED | S059: Step 3 of 4 | Matches 'Step 3 of 4'. |
+| s5.txt3 | STEP 3/4 | SUPPORTED | S059: Step 3 of 4 | Tracker repeat. |
+| s5.txt4 | STEP 3/4 | SUPPORTED | S059: Step 3 of 4 | Tracker repeat. |
+| s5.txt5 | "Sir, would you like to get married?" | SUPPORTED | S024: Without wasting another second, she met his gaze head on and asked, "Sir, would you like to get married?"<br>S062: Hazel: "Sir, would you like to get married?"<br>S081: "Sir, would you like to get married?" | Exact quote from Hazel's line in the excerpt. |
+| s5.txt6 | SIGNED & BOUND · EPISODE 1 · ROMANCE | SUPPORTED | S025: Signed & Bound, Episode 1, Romance<br>S082: Signed & Bound, Episode 1, Romance | Matches attribution. |
+| s5.txt7 | STEP 3/4 | SUPPORTED | S059: Step 3 of 4 | Tracker repeat. |
+| s5.txt8 | The episode ends. | SUPPORTED | S063: The episode ends.<br>S026: The episode ends there. | Verbatim. |
+| s6.txt1 | 4 · Start the next episode on the answer | SUPPORTED | S046: 1 Name the question 2 Let something change 3 Cut before anyone answers 4 Start the next episode on the answer<br>S066: Start the next episode on the answer | Step 4 name. |
+| s6.txt2 | STEP 4/4 | SUPPORTED | S065: Step 4 of 4 | Matches 'Step 4 of 4'. |
+| s6.txt3 | SIGNED & BOUND · EPISODE 2 | SUPPORTED | S027: Episode 2 opens on Landon's reply: "Miss Ellington, are you kidding me?"<br>S068: Hazel: Episode 2 opens on "Miss Ellington, are you kidding me?" | Article says Episode 2 opens on Landon's reply. |
+| s6.txt4 | "Miss Ellington, are you kidding me?" | SUPPORTED | S027: Episode 2 opens on Landon's reply: "Miss Ellington, are you kidding me?"<br>S068: Hazel: Episode 2 opens on "Miss Ellington, are you kidding me?" | Exact quote as given in the article. |
+| s6.txt5 | STEP 4/4 | SUPPORTED | S065: Step 4 of 4 | Tracker repeat. |
+| s6.txt6 | Pay off, then open a new question | FAITHFUL_PARAPHRASE | S067: Pay off the question in the first lines, then open a new one. | Compresses 'Pay off the question in the first lines, then open a new one.' |
+| s6.txt7 | STEP 4/4 | SUPPORTED | S065: Step 4 of 4 | Tracker repeat. |
+| s6.txt8 | STEP 4/4 | SUPPORTED | S065: Step 4 of 4 | Tracker repeat. |
+| s7.txt1 | 10 endings, each with a real example from a Pocket FM show | FAITHFUL_PARAPHRASE | S073: Here are ten kinds of ending that keep turning up in our biggest hits, each shown with a real example from a P | Compresses S073. |
+| s7.txt2 | 0/10 | NO_CLAIM | — | Progress counter at zero; no factual content. |
+| s8.txt1 | 1 · The sudden twist | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas<br>S117: 1. The sudden twist | Item 1 name. |
+| s8.txt2 | 1/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Item 1 of the article's ten. |
+| s8.txt3 | A new fact flips what the listener believed | FAITHFUL_PARAPHRASE | S118: A new fact turns everything the listener believed upside down. | 'turns upside down' rendered as 'flips'. |
+| s8.txt4 | 1/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s8.txt5 | MY DRAGON PRINCESS · FANTASY | SUPPORTED | S078: My Dragon Princess, Episode 9, Fantasy<br>S130: My Dragon Princess, Episode 9, Fantasy | Title and genre match. |
+| s8.txt6 | 1/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s8.txt7 | 1/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s8.txt8 | "From now on, you are not only a student of the university but also the dragon king's son-in-law." | SUPPORTED | S077: "From now on, you are not only a student of the university but also the dragon king's son-in-law."<br>S128: From now on, you are not only a student of the university but also the dragon king's son-in-law." | Exact quote. |
+| s8.txt9 | MY DRAGON PRINCESS · EPISODE 9 · FANTASY | SUPPORTED | S078: My Dragon Princess, Episode 9, Fantasy<br>S130: My Dragon Princess, Episode 9, Fantasy | Matches attribution. |
+| s8.txt10 | 1/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s8.txt11 | "From now on, you are not only a student of the university but also the dragon king's son-in-law." | SUPPORTED | S077: "From now on, you are not only a student of the university but also the dragon king's son-in-law."<br>S128: From now on, you are not only a student of the university but also the dragon king's son-in-law." | Exact quote (crop repeat). |
+| s8.txt12 | MY DRAGON PRINCESS · EPISODE 9 · FANTASY | SUPPORTED | S078: My Dragon Princess, Episode 9, Fantasy<br>S130: My Dragon Princess, Episode 9, Fantasy | Matches attribution. |
+| s8.txt13 | 1/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s9.txt1 | 2 · The unanswered question | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas<br>S139: 2. The unanswered question | Item 2 name. |
+| s9.txt2 | 2/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s9.txt3 | 2/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s9.txt4 | "Sir, would you like to get married?" | SUPPORTED | S081: "Sir, would you like to get married?"<br>S024: Without wasting another second, she met his gaze head on and asked, "Sir, would you like to get married?" | Exact quote; the article uses it as this item's example. |
+| s9.txt5 | SIGNED & BOUND · EPISODE 1 · ROMANCE | SUPPORTED | S082: Signed & Bound, Episode 1, Romance | Matches attribution. |
+| s9.txt6 | 2/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s9.txt7 | 2/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s9.txt8 | Waiting for one word from Landon | FAITHFUL_PARAPHRASE | S143: The listener knows exactly what they're waiting for: one word from Landon. | Compresses 'what they're waiting for: one word from Landon'. |
+| s9.txt9 | 2/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s10.txt1 | 3 · Half a secret | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas<br>S144: 3. Half a secret | Item 3 name. |
+| s10.txt2 | 3/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s10.txt3 | Part of an answer, just enough to know it's big | FAITHFUL_PARAPHRASE | S145: The listener hears part of an answer, just enough to know it's big. | Fragment of S145. |
+| s10.txt4 | 3/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s10.txt5 | MY VAMPIRE SYSTEM · FANTASY | SUPPORTED | S086: My Vampire System, Episode 1, Fantasy<br>S154: My Vampire System, Episode 1, Fantasy | Title and genre match. |
+| s10.txt6 | 3/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s10.txt7 | 3/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s10.txt8 | <Congratulations you have been granted the Va....> | SUPPORTED | S152: <Congratulations you have been granted the Va....><br>S085: <Congratulations you have been granted the Va....> | Exact match including angle brackets and four dots. |
+| s10.txt9 | MY VAMPIRE SYSTEM · EPISODE 1 · FANTASY | SUPPORTED | S154: My Vampire System, Episode 1, Fantasy<br>S086: My Vampire System, Episode 1, Fantasy | Matches attribution. |
+| s10.txt10 | One missing word carries the episode | SUPPORTED | S155: One missing word carries the episode. | Verbatim minus full stop. |
+| s10.txt11 | 3/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s11.txt1 | 4 · Life or death | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas<br>S159: 4. Life or death | Item 4 name. |
+| s11.txt2 | 4/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s11.txt3 | The danger can be as small as one sentence | SUPPORTED | S161: The danger can be as small as one sentence.<br>S089: The danger can be as small as one sentence. | Verbatim minus full stop. |
+| s11.txt4 | 4/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s11.txt5 | THE DUKE'S MASKED BRIDE · ROMANCE | SUPPORTED | S091: The Duke's Masked Bride, Episode 26, Romance<br>S178: The Duke's Masked Bride, Episode 26, Romance | Title and genre match. |
+| s11.txt6 | 4/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s11.txt7 | 4/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s11.txt8 | "I will be your master's father-in-law. You can never harm me." | FAITHFUL_PARAPHRASE | S172: "I will be your master's father-in-law.<br>S173: You can never harm me," Desmond believed that was enough to keep him alive. | Words exact and correctly Desmond's; only change is excerpt's trailing comma (before dialogue tag) made a full stop. |
+| s11.txt9 | THE DUKE'S MASKED BRIDE · EPISODE 26 · ROMANCE | SUPPORTED | S178: The Duke's Masked Bride, Episode 26, Romance | Matches attribution. |
+| s11.txt10 | 4/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s11.txt11 | 4/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s11.txt12 | "I remember these very words when I killed his first wife's father." | SUPPORTED | S176: I remember these very words when I killed his first wife's father.<br>S090: "I remember these very words when I killed his first wife's father." | Exact; matches the article's own quoted form in S090. |
+| s11.txt13 | THE DUKE'S MASKED BRIDE · EPISODE 26 · ROMANCE | SUPPORTED | S178: The Duke's Masked Bride, Episode 26, Romance<br>S091: The Duke's Masked Bride, Episode 26, Romance | Matches attribution. |
+| s11.txt14 | 4/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s11.txt15 | "I remember these very words when I killed his first wife's father." | SUPPORTED | S176: I remember these very words when I killed his first wife's father.<br>S090: "I remember these very words when I killed his first wife's father." | Exact (crop repeat). |
+| s11.txt16 | THE DUKE'S MASKED BRIDE · EPISODE 26 · ROMANCE | SUPPORTED | S178: The Duke's Masked Bride, Episode 26, Romance | Matches attribution. |
+| s11.txt17 | 4/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s12.txt1 | 5 · The emotional ending | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas<br>S182: 5. The emotional ending | Item 5 name. |
+| s12.txt2 | 5/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s12.txt3 | 5/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s12.txt4 | WEAKEST BEAST TAMER · FANTASY | SUPPORTED | S095: Weakest Beast Tamer, Episode 1, Fantasy<br>S201: Weakest Beast Tamer, Episode 1, Fantasy | Title and genre match. |
+| s12.txt5 | 5/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s12.txt6 | 5/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s12.txt7 | "He wouldn't give these brats the pleasure of seeing him cry." | SUPPORTED | S200: He wouldn't give these brats the pleasure of seeing him cry.<br>S094: He wouldn't give these brats the pleasure of seeing him cry. | Exact narration line; quote marks only frame it as show text. |
+| s12.txt8 | WEAKEST BEAST TAMER · EPISODE 1 · FANTASY | SUPPORTED | S201: Weakest Beast Tamer, Episode 1, Fantasy<br>S095: Weakest Beast Tamer, Episode 1, Fantasy | Matches attribution. |
+| s12.txt9 | 5/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s12.txt10 | "He wouldn't give these brats the pleasure of seeing him cry." | SUPPORTED | S200: He wouldn't give these brats the pleasure of seeing him cry. | Exact (repeat). |
+| s12.txt11 | WEAKEST BEAST TAMER · EPISODE 1 · FANTASY | SUPPORTED | S201: Weakest Beast Tamer, Episode 1, Fantasy | Matches attribution. |
+| s12.txt12 | You come back to see him prove them wrong | SUPPORTED | S205: That last line puts you firmly on his side, and you come back to see him prove them wrong. | Clause of S205 verbatim. |
+| s12.txt13 | 5/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s13.txt1 | 6 · The teased reveal | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas<br>S206: 6. The teased reveal | Item 6 name. |
+| s13.txt2 | 6/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s13.txt3 | 6/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s13.txt4 | THE ECLIPSE PRINCESS · ROMANTASY | SUPPORTED | S099: The Eclipse Princess, Episode 1, Romantasy<br>S214: The Eclipse Princess, Episode 1, Romantasy | Title and genre match. |
+| s13.txt5 | 6/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s13.txt6 | 6/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s13.txt7 | 6/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s13.txt8 | "...she would not return alive from this trip..." | SUPPORTED | S213: Had she known then that she would never see them again, that she would not return alive from this trip, perhap<br>S098: Had she known then that she would never see them again, that she would not return alive from this trip, perhap | Exact substring, ellipses mark the cut. |
+| s13.txt9 | THE ECLIPSE PRINCESS · EPISODE 1 · ROMANTASY | SUPPORTED | S214: The Eclipse Princess, Episode 1, Romantasy<br>S099: The Eclipse Princess, Episode 1, Romantasy | Matches attribution. |
+| s13.txt10 | 6/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s13.txt11 | You know something terrible is coming. She doesn't. | FAITHFUL_PARAPHRASE | S217: You know something terrible is coming, and she doesn't. | S217 split into two sentences. |
+| s13.txt12 | 6/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s14.txt1 | 7 · One problem solved, a new one opens | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas<br>S224: 7. One problem solved, a new one opens | Item 7 name. |
+| s14.txt2 | 7/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s14.txt3 | In the same breath | SUPPORTED | S225: The episode closes one problem and opens a bigger one in the same breath.<br>S101: The episode closes one problem and opens a bigger one in the same breath. | Phrase from S225. |
+| s14.txt4 | 7/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s14.txt5 | THE ROYAL ACCIDENT · ROMANCE | SUPPORTED | S103: The Royal Accident, Episode 2, Romance<br>S239: The Royal Accident, Episode 2, Romance | Title and genre match. |
+| s14.txt6 | 7/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s14.txt7 | 18 years of support | FAITHFUL_PARAPHRASE | S228: The lawyer comes back with an offer: eighteen years of financial support.<br>S232: The eighteen years of financial support I outlined for your child is guaranteed as long as you sign this agree | 'eighteen years of financial support' shortened; number correct. |
+| s14.txt8 | 7/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s14.txt9 | 18 years of support | FAITHFUL_PARAPHRASE | S228: The lawyer comes back with an offer: eighteen years of financial support.<br>S232: The eighteen years of financial support I outlined for your child is guaranteed as long as you sign this agree | Repeat label; number correct. |
+| s14.txt10 | custody | SUPPORTED | S238: "If at any point in the next eighteen years, my client decides he wants to be present in the child's life, you | The catch is 'immediate shared custody'. |
+| s14.txt11 | 7/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s14.txt12 | "...you agree to grant him immediate shared custody and you, along with the child, must reside in my client's home." | SUPPORTED | S102: "...you agree to grant him immediate shared custody and you, along with the child, must reside in my client's <br>S238: "If at any point in the next eighteen years, my client decides he wants to be present in the child's life, you | Exact match to S102. |
+| s14.txt13 | THE ROYAL ACCIDENT · EPISODE 2 · ROMANCE | SUPPORTED | S103: The Royal Accident, Episode 2, Romance<br>S239: The Royal Accident, Episode 2, Romance | Matches attribution. |
+| s14.txt14 | 7/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s14.txt15 | "...you agree to grant him immediate shared custody and you, along with the child, must reside in my client's home." | SUPPORTED | S102: "...you agree to grant him immediate shared custody and you, along with the child, must reside in my client's <br>S238: "If at any point in the next eighteen years, my client decides he wants to be present in the child's life, you | Exact (crop repeat). |
+| s14.txt16 | THE ROYAL ACCIDENT · EPISODE 2 · ROMANCE | SUPPORTED | S103: The Royal Accident, Episode 2, Romance | Matches attribution. |
+| s14.txt17 | 7/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s15.txt1 | 8 · The dilemma | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas<br>S243: 8. The dilemma | Item 8 name. |
+| s15.txt2 | 8/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s15.txt3 | 8/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s15.txt4 | 8/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s15.txt5 | INSTA EMPIRE · DRAMA | SUPPORTED | S107: Insta Empire, Episode 8, Drama<br>S255: Insta Empire, Episode 8, Drama | Title and genre match. |
+| s15.txt6 | 8/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s15.txt7 | 8/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s15.txt8 | No | SUPPORTED | S256: If she says no, her company falls. | Branch label; 'If she says no, her company falls'. |
+| s15.txt9 | Yes | SUPPORTED | S257: If she says yes, she takes on a deal that has already humiliated her family. | Branch label; 'If she says yes...'. |
+| s15.txt10 | 8/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s15.txt11 | No | SUPPORTED | S256: If she says no, her company falls. | Branch label repeat. |
+| s15.txt12 | Yes | SUPPORTED | S257: If she says yes, she takes on a deal that has already humiliated her family. | Branch label repeat. |
+| s15.txt13 | Both choices cost her | SUPPORTED | S258: Both choices cost her. | Verbatim minus full stop. |
+| s15.txt14 | 8/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s15.txt15 | "What choice did Lily have?" | SUPPORTED | S254: What choice did Lily have?<br>S106: What choice did Lily have? | Exact narration line. |
+| s15.txt16 | INSTA EMPIRE · EPISODE 8 · DRAMA | SUPPORTED | S255: Insta Empire, Episode 8, Drama<br>S107: Insta Empire, Episode 8, Drama | Matches attribution. |
+| s15.txt17 | 8/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s16.txt1 | 9 · The refusal | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas<br>S261: 9. The refusal | Item 9 name. |
+| s16.txt2 | 9/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s16.txt3 | 9/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s16.txt4 | THE ALPHA'S BRIDE · ROMANTASY | SUPPORTED | S111: The Alpha's Bride, Episode 1, Romantasy<br>S270: The Alpha's Bride, Episode 1, Romantasy | Title and genre match. |
+| s16.txt5 | 9/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s16.txt6 | 9/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s16.txt7 | "You can't avoid Elders, Damon." | SUPPORTED | S268: You can't avoid Elders, Damon."<br>S265: His Beta, Caden, warns him that if the Elders turn the other packs against them, they won't survive it. | Exact final sentence of the Beta's warning (S265 names Caden, his Beta, as speaker). |
+| s16.txt8 | "Watch me," Damon spat. | SUPPORTED | S269: "Watch me," Damon spat.<br>S110: "Watch me," Damon spat. | Exact. |
+| s16.txt9 | THE ALPHA'S BRIDE · EPISODE 1 · ROMANTASY | SUPPORTED | S270: The Alpha's Bride, Episode 1, Romantasy<br>S111: The Alpha's Bride, Episode 1, Romantasy | Matches attribution; both lines are from this excerpt. |
+| s16.txt10 | 9/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s16.txt11 | THE ALPHA'S BRIDE | SUPPORTED | S273: The show is called The Alpha's Bride, and its hero just refused to take one. | Show title. |
+| s16.txt12 | 9/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s16.txt13 | THE ALPHA'S BRIDE | SUPPORTED | S273: The show is called The Alpha's Bride, and its hero just refused to take one. | Show title; strike on BRIDE reflects refusal. |
+| s16.txt14 | How does he end up married? | FAITHFUL_PARAPHRASE | S274: That puts a question in your head straight away: then how does he end up married, and who could change his min | From 'then how does he end up married'. |
+| s16.txt15 | 9/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s17.txt1 | 10 · The hidden card | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas<br>S279: 10. The hidden card | Item 10 name. |
+| s17.txt2 | 10/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s17.txt3 | Money, a title, a family name | SUPPORTED | S280: The lead everyone looks down on secretly holds real power: money, a title, a family name. | Verbatim list from S280. |
+| s17.txt4 | 10/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s17.txt5 | 10/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s17.txt6 | INSTA EMPIRE · DRAMA | SUPPORTED | S116: Insta Empire, Episode 3, Drama<br>S296: Insta Empire, Episode 3, Drama | Title and genre match. |
+| s17.txt7 | 10/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s17.txt8 | 10/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s17.txt9 | "I'm calling to let you know that I can help solve the crisis of Williams Family with my money." | SUPPORTED | S291: I'm calling to let you know that I can help solve the crisis of Williams Family with my money.<br>S115: "I'm calling to let you know that I can help solve the crisis of Williams Family with my money." | Exact match to S115; Kevin is the speaker (S287-S289). |
+| s17.txt10 | INSTA EMPIRE · EPISODE 3 · DRAMA | SUPPORTED | S296: Insta Empire, Episode 3, Drama<br>S116: Insta Empire, Episode 3, Drama | Matches attribution. |
+| s17.txt11 | 10/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s17.txt12 | "I'm calling to let you know that I can help solve the crisis of Williams Family with my money." | SUPPORTED | S291: I'm calling to let you know that I can help solve the crisis of Williams Family with my money.<br>S115: "I'm calling to let you know that I can help solve the crisis of Williams Family with my money." | Exact (repeat). |
+| s17.txt13 | INSTA EMPIRE · EPISODE 3 · DRAMA | SUPPORTED | S296: Insta Empire, Episode 3, Drama | Matches attribution. |
+| s17.txt14 | Nobody in his life knows. You do. | FAITHFUL_PARAPHRASE | S297: Nobody in Kevin's life knows what just happened.<br>S298: You do. | Compresses 'Nobody in Kevin's life knows what just happened. You do.' |
+| s17.txt15 | 10/10 | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Progress counter. |
+| s18.txt1 | Mistakes to avoid | SUPPORTED | S307: Mistakes to avoid | Section heading. |
+| s18.txt2 | Closing the night | SUPPORTED | S308: Closing the night. | Mistake name. |
+| s18.txt3 | Closing the night | SUPPORTED | S308: Closing the night. | Label repeat. |
+| s18.txt4 | The cheat: only a dream or a misunderstanding | FAITHFUL_PARAPHRASE | S312: The cheat.<br>S313: The next episode reveals it was only a dream or a misunderstanding. | Combines mistake name and S313's 'only a dream or a misunderstanding'. |
+| s18.txt5 | dream | SUPPORTED | S313: The next episode reveals it was only a dream or a misunderstanding. | Label drawn from S313. |
+| s18.txt6 | The cheat: only a dream or a misunderstanding | FAITHFUL_PARAPHRASE | S312: The cheat.<br>S313: The next episode reveals it was only a dream or a misunderstanding. | Label repeat. |
+| s18.txt7 | The shock from nowhere | SUPPORTED | S315: The shock from nowhere. | Mistake name. |
+| s18.txt8 | The shock from nowhere | SUPPORTED | S315: The shock from nowhere. | Label repeat. |
+| s18.txt9 | The same ending every week | SUPPORTED | S319: The same ending every week. | Mistake name. |
+| s18.txt10 | The same ending every week | SUPPORTED | S319: The same ending every week. | Label repeat. |
+| s18.txt11 | Holding the answer too long | SUPPORTED | S323: Holding the answer too long. | Mistake name. |
+| s18.txt12 | Holding the answer too long | SUPPORTED | S323: Holding the answer too long. | Label repeat. |
+| s19.txt1 | 1 Name the question | SUPPORTED | S046: 1 Name the question 2 Let something change 3 Cut before anyone answers 4 Start the next episode on the answer | Step 1. |
+| s19.txt2 | 2 Let something change | SUPPORTED | S046: 1 Name the question 2 Let something change 3 Cut before anyone answers 4 Start the next episode on the answer | Step 2. |
+| s19.txt3 | 3 Cut before anyone answers | SUPPORTED | S046: 1 Name the question 2 Let something change 3 Cut before anyone answers 4 Start the next episode on the answer | Step 3. |
+| s19.txt4 | 4 Start the next episode on the answer | SUPPORTED | S046: 1 Name the question 2 Let something change 3 Cut before anyone answers 4 Start the next episode on the answer | Step 4. |
+| s19.txt5 | 1 The sudden twist | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Item 1. |
+| s19.txt6 | 2 The unanswered question | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Item 2. |
+| s19.txt7 | 3 Half a secret | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Item 3. |
+| s19.txt8 | 4 Life or death | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Item 4. |
+| s19.txt9 | 5 The emotional ending | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Item 5. |
+| s19.txt10 | 6 The teased reveal | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Item 6. |
+| s19.txt11 | 7 One problem solved, a new one opens | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Item 7. |
+| s19.txt12 | 8 The dilemma | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Item 8. |
+| s19.txt13 | 9 The refusal | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Item 9. |
+| s19.txt14 | 10 The hidden card | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Item 10. |
+| s19.txt15 | 1 Name the question | SUPPORTED | S046: 1 Name the question 2 Let something change 3 Cut before anyone answers 4 Start the next episode on the answer | Step 1. |
+| s19.txt16 | 2 Let something change | SUPPORTED | S046: 1 Name the question 2 Let something change 3 Cut before anyone answers 4 Start the next episode on the answer | Step 2. |
+| s19.txt17 | 3 Cut before anyone answers | SUPPORTED | S046: 1 Name the question 2 Let something change 3 Cut before anyone answers 4 Start the next episode on the answer | Step 3. |
+| s19.txt18 | 4 Start the next episode on the answer | SUPPORTED | S046: 1 Name the question 2 Let something change 3 Cut before anyone answers 4 Start the next episode on the answer | Step 4. |
+| s19.txt19 | 1 The sudden twist | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Item 1. |
+| s19.txt20 | 2 The unanswered question | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Item 2. |
+| s19.txt21 | 3 Half a secret | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Item 3. |
+| s19.txt22 | 4 Life or death | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Item 4. |
+| s19.txt23 | 5 The emotional ending | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Item 5. |
+| s19.txt24 | 6 The teased reveal | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Item 6. |
+| s19.txt25 | 7 One problem solved, a new one opens | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Item 7. |
+| s19.txt26 | 8 The dilemma | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Item 8. |
+| s19.txt27 | 9 The refusal | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Item 9. |
+| s19.txt28 | 10 The hidden card | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Item 10. |
+| s19.txt29 | 1 Name the question | SUPPORTED | S046: 1 Name the question 2 Let something change 3 Cut before anyone answers 4 Start the next episode on the answer | Step 1. |
+| s19.txt30 | 2 Let something change | SUPPORTED | S046: 1 Name the question 2 Let something change 3 Cut before anyone answers 4 Start the next episode on the answer | Step 2. |
+| s19.txt31 | 3 Cut before anyone answers | SUPPORTED | S046: 1 Name the question 2 Let something change 3 Cut before anyone answers 4 Start the next episode on the answer | Step 3. |
+| s19.txt32 | 4 Start the next episode on the answer | SUPPORTED | S046: 1 Name the question 2 Let something change 3 Cut before anyone answers 4 Start the next episode on the answer | Step 4. |
+| s19.txt33 | 1 The sudden twist | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Item 1. |
+| s19.txt34 | 2 The unanswered question | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Item 2. |
+| s19.txt35 | 3 Half a secret | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Item 3. |
+| s19.txt36 | 4 Life or death | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Item 4. |
+| s19.txt37 | 5 The emotional ending | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Item 5. |
+| s19.txt38 | 6 The teased reveal | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Item 6. |
+| s19.txt39 | 7 One problem solved, a new one opens | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Item 7. |
+| s19.txt40 | 8 The dilemma | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Item 8. |
+| s19.txt41 | 9 The refusal | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Item 9. |
+| s19.txt42 | 10 The hidden card | SUPPORTED | S074: 1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teas | Item 10. |
+| s19.txt43 | Rotate types | SUPPORTED | S321: Rotate types, and remember that not every episode needs a big one.<br>S009: Rotate your endings, and never close the story for the night. | From 'Rotate types'. |
+| s20.txt1 | Try it on your next episode | SUPPORTED | S326: Try it on your next episode | Section heading verbatim. |
+| s20.txt2 | Open your draft in Sherpa | SUPPORTED | S328: Open your draft in Sherpa | Button label equals S328 exactly. |
+| s20.txt3 | Pick an ending type | SUPPORTED | S329: Pick an ending type | Button label equals S329 exactly. |
