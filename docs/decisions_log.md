@@ -388,3 +388,17 @@ Each entry gives the decision, the alternatives considered, and the reason. Newe
 | My Vampire System | extended, 4.0–4.5 min | 612 words · 4:22 · all 10 units | clean after one citation fix |
 | Outline your first 10 episodes | default | 559 words · 3:58 · all 7 units | clean after two citation fixes |
 
+## 2026-12-03: Cliffhangers v3 rendered
+
+### D52. v3 video: the full article, in order, at 6:13
+- `samples/cliffhangers/video/cliffhangers_v3.mp4` is built from the v3 screenplay and storyboard:
+  - context first, then the four-step method
+  - all ten cliffhanger types in the article's order, each with its name, a definition and its example (16–27 s each)
+  - mistakes to avoid, recap, and the article's own Sherpa call to action
+- **Same pipeline and visual style as v2** (D34–D41), with the storyboard's on-screen text fact-checked (238 strings, clean). All 20 scenes were rebuilt from the v1 and v2 scene designs.
+- **QC passes** on format, duration (+0.013 s), loudness (−16.0 LUFS, −1.5 dBTP) and audio sync.
+  - Caption sync: the automated check reported a 0.42 s maximum. A manual check against the voiceover's pauses showed that reading was the checker's error.
+  - The real issue is 4 of 199 captions starting 0.3–0.4 s off on a short opening word after a comma. That's within normal tolerance, so they weren't re-timed. Details are in `video/qc_report.md`.
+- **v1 and v2 are kept** for comparison (`video/v1/`, `video/v2/`, `cliffhangers_v2.mp4`).
+- **Hosted, not committed:** the MP4 is 51.6 MB, over the 50 MB limit for committing, so the videos are hosted on Google Drive (https://drive.google.com/drive/folders/1a9RELKgUyjFx6vPneDHfNLCMZLOiZcSA?usp=sharing) and linked from the README.
+

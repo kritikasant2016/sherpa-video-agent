@@ -1,6 +1,6 @@
 # How this was built: process and decisions
 
-This note explains how I approached the brief, what I decided at each fork, and why. Every decision is numbered and dated in [decisions_log.md](decisions_log.md) (D1–D51). This page is the readable version.
+This note explains how I approached the brief, what I decided at each fork, and why. Every decision is numbered and dated in [decisions_log.md](decisions_log.md) (D1–D52). This page is the readable version.
 
 ## The shape of the agent
 
@@ -115,6 +115,8 @@ flowchart TD
 Cliffhangers is extended (5.4–6.6 min).
 
 **16. Coverage is enforced, not hoped for (D50).** `validate.py` maps every section and list item to scenes by sentence ID. It fails the run if anything is missing or out of order, if a list item gets under 15 s, or if a list item is never named. Previews fail too, because they cite later sections early.
+
+**17. v3 rendered (D52).** The same pipeline renders the complete, in-order script at 6:13. QC passes, and a manual pause check showed the one caption-sync failure reading was the checker's error.
 
 ## Results
 

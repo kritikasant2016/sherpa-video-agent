@@ -3,7 +3,7 @@
 The agent turns a Sherpa Academy article URL into a fact-checked screenplay, a storyboard, and now a rendered MP4. Read `README.md` for the overview, `docs/process.md` for the why, and `docs/decisions_log.md` (D1–D47) for every decision. Private repo: `kritikasant2016/sherpa-video-agent`, branch `main`.
 
 
-> **Latest (v3, 2026-12-03 07:00):** all 20 v3 HyperFrames scenes are built (`samples/cliffhangers/video/composition/`, lint and check clean); the storyboard fact-check is clean; v2's build files are in `video/v2/`. The v3 render, assembly and QC were running on the old laptop. On a new machine, regenerate the gitignored voiceover, audio, captions and render (see the next-steps prompt), then report `cliffhangers_v3.mp4` and any QC failures. Don't push until the user has watched v3.
+> **Latest (v3, 2026-12-03 07:00):** all 20 v3 HyperFrames scenes are built (`samples/cliffhangers/video/composition/`, lint and check clean); the storyboard fact-check is clean; v2's build files are in `video/v2/`. v3 is rendered: `video/cliffhangers_v3.mp4` (6:13, 51.6 MB, QC passed, see `video/qc_report.md`, D52); the MP4 isn't committed; the videos are hosted on Google Drive (https://drive.google.com/drive/folders/1a9RELKgUyjFx6vPneDHfNLCMZLOiZcSA?usp=sharing), linked from the README. On a new machine, regenerate the gitignored voiceover, audio, captions and render (see the next-steps prompt), then report `cliffhangers_v3.mp4` and any QC failures. Don't push until the user has watched v3.
 
 ## Environment (Windows)
 - **Python:** `$env:LOCALAPPDATA\Programs\Python\Python312\python.exe`. The `python` on PATH is the Microsoft Store stub. Run scripts with `-I`.

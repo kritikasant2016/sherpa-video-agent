@@ -46,11 +46,15 @@ Runtimes are computed from word counts at the measured 150 wpm, plus pauses. **L
 **Cliffhangers versions:**
 - **v1:** `v1/`, `video/v1/cliffhangers_v1.mp4`
 - **v2:** `v2/`, `video/cliffhangers_v2.mp4`, with the narrative fixes D47–D48
-- **v3:** the current script and storyboard in `samples/cliffhangers/`, about 6:18, all 10 types in order. Not rendered yet.
+- **v3:** the current script and storyboard in `samples/cliffhangers/`; the video is `video/cliffhangers_v3.mp4` (6:13, all 10 types in order, QC in `video/qc_report.md`, D52)
 
 The four other samples were written before D47–D50 and don't pass the new coverage checks yet; see the decisions log. Lines flagged **UNSURE** are left for a human to decide and listed at the top of each `factcheck.md`. Lines found **UNSUPPORTED** go back to the writer automatically. The two UNSURE lines from the first run were resolved by human edits and re-checked (D30, D31). The earlier verdicts are kept in each `factcheck_pass1.json`.
 
 **Proof the checker works.** In [tests/planted_error](tests/planted_error/README.md), two invented facts were planted in a script. A fresh checker caught both and raised no false alarms on the other 88 lines.
+
+## Videos
+
+The rendered Cliffhangers videos are hosted on Google Drive: **[watch them here](https://drive.google.com/drive/folders/1a9RELKgUyjFx6vPneDHfNLCMZLOiZcSA?usp=sharing)**. They're kept out of the repo because of their size. The latest version is v3 (6:13, all ten types in the article's order; QC in [samples/cliffhangers/video/qc_report.md](samples/cliffhangers/video/qc_report.md)). v1 and v2 are earlier iterations; see the decisions log, D47–D52.
 
 ## Running it
 
