@@ -1,5 +1,7 @@
 # Sherpa video agent
 
+[![regression](https://github.com/kritikasant2016/sherpa-video-agent/actions/workflows/regression.yml/badge.svg)](https://github.com/kritikasant2016/sherpa-video-agent/actions/workflows/regression.yml)
+
 Turns any [Sherpa Academy](https://sherpa.pocketfm.com/academy) article into a fact-checked explainer video (a screenplay, a storyboard and a rendered MP4), so a writer understands the idea and opens Sherpa to apply it.
 
 - **How it was built and why:** [docs/process.md](docs/process.md), which includes a flowchart.

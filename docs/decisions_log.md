@@ -425,3 +425,15 @@ odejs` and PowerShell-only command syntax, so it couldn't run on a Mac, on Linux
   - The media steps (Whisper, HyperFrames rendering, edge-tts) aren't exercised in CI, because they need network, media and a browser.
   - They only call tools by name, so they work wherever `doctor.py` passes, but they've only been run end to end on Windows.
 
+
+### D54. A regression suite with no AI calls
+- `tests/test_regression.py` (standard-library `unittest` plus `jsonschema`) runs in about 4 s, with no AI model, API, network or credits. It checks three things:
+  1. Every sample passes the validator.
+  2. The planted-error fixtures are still flagged, with no false alarms.
+  3. The schemas are valid, and every sample file matches its schema.
+- **The limit:** without an AI checker it can't judge whether a new claim is true. What it catches deterministically:
+  - a line edited after its fact-check
+  - a missing or reordered section
+  - a broken citation or schema
+- `.github/workflows/regression.yml` runs it on Windows and macOS on every push, with a README badge.
+- **Proof:** a broken copy of Cliffhangers (one invented claim, the dilemma item removed) failed with "coverage: unit 15 'The dilemma' … never appears" and "s8.vo4: checked text differs from the screenplay text". Deleting it made the suite pass again.
