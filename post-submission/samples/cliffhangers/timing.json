@@ -1,0 +1,548 @@
+{
+ "wpm": 150,
+ "provisional_params": false,
+ "total_words": 887,
+ "total_s": 375.8,
+ "scenes": [
+  {
+   "scene": 1,
+   "start_s": 0.0,
+   "end_s": 32.7,
+   "duration_s": 32.7,
+   "vo": [
+    {
+     "line": "In Signed & Bound, a Pocket FM romance show, Hazel's wedding is called off while she's still in the dress.",
+     "words": 19,
+     "start_s": 0.25,
+     "end_s": 7.85
+    },
+    {
+     "line": "Her mother's will needs her to marry a Carter. It never says the groom.",
+     "words": 14,
+     "start_s": 8.1,
+     "end_s": 13.7
+    },
+    {
+     "line": "She turns to Landon, the groom's uncle.",
+     "words": 7,
+     "start_s": 13.95,
+     "end_s": 16.75
+    },
+    {
+     "line": "Without wasting another second, she met his gaze head on and asked, \"Sir, would you like to get married?\"",
+     "words": 19,
+     "start_s": 17.0,
+     "end_s": 24.6
+    },
+    {
+     "line": "The episode ends there, and Episode 1 opened on that same line. The writer rewinds, holding back his answer.",
+     "words": 19,
+     "start_s": 24.85,
+     "end_s": 32.45
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "start_s": 32.7,
+   "end_s": 52.3,
+   "duration_s": 19.6,
+   "vo": [
+    {
+     "line": "What a cliffhanger is.",
+     "words": 4,
+     "start_s": 32.95,
+     "end_s": 34.55
+    },
+    {
+     "line": "Why your endings decide who stays.",
+     "words": 6,
+     "start_s": 34.8,
+     "end_s": 37.2
+    },
+    {
+     "line": "Why danger is only one option.",
+     "words": 6,
+     "start_s": 37.45,
+     "end_s": 39.85
+    },
+    {
+     "line": "Four other endings that can pull just as hard.",
+     "words": 9,
+     "start_s": 40.1,
+     "end_s": 43.7
+    },
+    {
+     "line": "Letting something change, then cutting.",
+     "words": 5,
+     "start_s": 43.95,
+     "end_s": 45.95
+    },
+    {
+     "line": "Where the next episode should begin.",
+     "words": 6,
+     "start_s": 46.2,
+     "end_s": 48.6
+    },
+    {
+     "line": "And why to rotate, never closing the night.",
+     "words": 8,
+     "start_s": 48.85,
+     "end_s": 52.05
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "start_s": 52.3,
+   "end_s": 73.3,
+   "duration_s": 21.0,
+   "vo": [
+    {
+     "line": "A cliffhanger plants a question and stops before the answer. The skill is choosing both.",
+     "words": 15,
+     "start_s": 52.55,
+     "end_s": 58.55
+    },
+    {
+     "line": "Your last line is the last thing they hear, and the next episode is one tap away.",
+     "words": 17,
+     "start_s": 58.8,
+     "end_s": 65.6
+    },
+    {
+     "line": "In our top shows, most episodes keep 97 to 99 of every 100 listeners for the next one.",
+     "words": 18,
+     "start_s": 65.85,
+     "end_s": 73.05
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "start_s": 73.3,
+   "end_s": 104.8,
+   "duration_s": 31.5,
+   "vo": [
+    {
+     "line": "Here's the method, in four steps.",
+     "words": 6,
+     "start_s": 73.55,
+     "end_s": 75.95
+    },
+    {
+     "line": "One, name the question in one sentence: what does the listener want to know? For Hazel, will Landon say yes?",
+     "words": 20,
+     "start_s": 76.2,
+     "end_s": 84.2
+    },
+    {
+     "line": "Two, let something change: a proposal, a reveal, a threat, a choice. No change, no open question.",
+     "words": 17,
+     "start_s": 84.45,
+     "end_s": 91.25
+    },
+    {
+     "line": "Three, cut before anyone answers: end on the line before the reply lands. Landon never speaks.",
+     "words": 16,
+     "start_s": 91.5,
+     "end_s": 97.9
+    },
+    {
+     "line": "Four, open the next episode on the answer, then a new question: why would Landon agree?",
+     "words": 16,
+     "start_s": 98.15,
+     "end_s": 104.55
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "start_s": 104.8,
+   "end_s": 109.3,
+   "duration_s": 4.5,
+   "vo": [
+    {
+     "line": "Ten endings that keep turning up in our biggest hits.",
+     "words": 10,
+     "start_s": 105.05,
+     "end_s": 109.05
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "start_s": 109.3,
+   "end_s": 134.15,
+   "duration_s": 24.85,
+   "vo": [
+    {
+     "line": "One: the sudden twist. A new fact flips everything the listener believed.",
+     "words": 12,
+     "start_s": 109.55,
+     "end_s": 114.35
+    },
+    {
+     "line": "In My Dragon Princess, a Pocket FM fantasy show, Elder Liam tells Jacob:",
+     "words": 13,
+     "start_s": 114.6,
+     "end_s": 119.8
+    },
+    {
+     "line": "\"From now on, you are not only a student of the university but also the dragon king's son-in-law.\"",
+     "words": 18,
+     "start_s": 120.05,
+     "end_s": 127.25
+    },
+    {
+     "line": "The writer lands it right after a joke. A twist hits hardest on a light moment.",
+     "words": 16,
+     "start_s": 127.5,
+     "end_s": 133.9
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "start_s": 134.15,
+   "end_s": 150.1,
+   "duration_s": 15.95,
+   "vo": [
+    {
+     "line": "Two: the unanswered question. Someone asks something that matters, and the episode ends before the answer.",
+     "words": 16,
+     "start_s": 134.4,
+     "end_s": 140.8
+    },
+    {
+     "line": "You've heard it: Hazel's proposal, asked out loud to the one person who can answer. You wait for one word from Landon.",
+     "words": 22,
+     "start_s": 141.05,
+     "end_s": 149.85
+    }
+   ]
+  },
+  {
+   "scene": 8,
+   "start_s": 150.1,
+   "end_s": 172.15,
+   "duration_s": 22.05,
+   "vo": [
+    {
+     "line": "Three: half a secret. You hear just enough of an answer to know it's big.",
+     "words": 15,
+     "start_s": 150.35,
+     "end_s": 156.35
+    },
+    {
+     "line": "In My Vampire System, a Pocket FM fantasy show, Quinn hears one message just before passing out.",
+     "words": 17,
+     "start_s": 156.6,
+     "end_s": 163.4
+    },
+    {
+     "line": "Congratulations you have been granted the Va....",
+     "words": 7,
+     "start_s": 163.65,
+     "end_s": 166.45
+    },
+    {
+     "line": "Guessing is fine. Now you want to know what it means for Quinn.",
+     "words": 13,
+     "start_s": 166.7,
+     "end_s": 171.9
+    }
+   ]
+  },
+  {
+   "scene": 9,
+   "start_s": 172.15,
+   "end_s": 198.6,
+   "duration_s": 26.45,
+   "vo": [
+    {
+     "line": "Four: life or death. Someone is left in real danger, and it can take just one sentence.",
+     "words": 17,
+     "start_s": 172.4,
+     "end_s": 179.2
+    },
+    {
+     "line": "In The Duke's Masked Bride, a Pocket FM romance show, Desmond tells William's servant, Rowan, he can never be harmed.",
+     "words": 20,
+     "start_s": 179.45,
+     "end_s": 187.45
+    },
+    {
+     "line": "\"Is that so? I remember these very words when I killed his first wife's father.\"",
+     "words": 15,
+     "start_s": 187.7,
+     "end_s": 193.7
+    },
+    {
+     "line": "That one line makes William scarier than a page of description.",
+     "words": 11,
+     "start_s": 193.95,
+     "end_s": 198.35
+    }
+   ]
+  },
+  {
+   "scene": 10,
+   "start_s": 198.6,
+   "end_s": 221.85,
+   "duration_s": 23.25,
+   "vo": [
+    {
+     "line": "Five: the emotional ending. The episode stops on a feeling at its peak.",
+     "words": 13,
+     "start_s": 198.85,
+     "end_s": 204.05
+    },
+    {
+     "line": "In Weakest Beast Tamer, a Pocket FM fantasy show, Ren's beast is the weakest ever recorded.",
+     "words": 16,
+     "start_s": 204.3,
+     "end_s": 210.7
+    },
+    {
+     "line": "He wouldn't give these brats the pleasure of seeing him cry.",
+     "words": 11,
+     "start_s": 210.95,
+     "end_s": 215.35
+    },
+    {
+     "line": "The pull is the gap between how he's treated and what you want for him.",
+     "words": 15,
+     "start_s": 215.6,
+     "end_s": 221.6
+    }
+   ]
+  },
+  {
+   "scene": 11,
+   "start_s": 221.85,
+   "end_s": 247.9,
+   "duration_s": 26.05,
+   "vo": [
+    {
+     "line": "Six: the teased reveal. The episode hints at what's coming, then holds it back.",
+     "words": 14,
+     "start_s": 222.1,
+     "end_s": 227.7
+    },
+    {
+     "line": "In The Eclipse Princess, a Pocket FM show, the narrator says of Neveah:",
+     "words": 13,
+     "start_s": 227.95,
+     "end_s": 233.15
+    },
+    {
+     "line": "Had she known then that she would never see them again, that she would not return alive from this trip, perhaps Neveah never would have left.",
+     "words": 26,
+     "start_s": 233.4,
+     "end_s": 243.8
+    },
+    {
+     "line": "The hook is dread. You know, and she doesn't.",
+     "words": 9,
+     "start_s": 244.05,
+     "end_s": 247.65
+    }
+   ]
+  },
+  {
+   "scene": 12,
+   "start_s": 247.9,
+   "end_s": 274.75,
+   "duration_s": 26.85,
+   "vo": [
+    {
+     "line": "Seven: one problem solved, a new one opens, in the same breath.",
+     "words": 12,
+     "start_s": 248.15,
+     "end_s": 252.95
+    },
+    {
+     "line": "In The Royal Accident, a Pocket FM show, pregnant Amelia is offered eighteen years of support. The catch:",
+     "words": 18,
+     "start_s": 253.2,
+     "end_s": 260.4
+    },
+    {
+     "line": "\"...you agree to grant him immediate shared custody and you, along with the child, must reside in my client's home.\"",
+     "words": 20,
+     "start_s": 260.65,
+     "end_s": 268.65
+    },
+    {
+     "line": "One sentence solves a problem and creates the next, so the story moves forward.",
+     "words": 14,
+     "start_s": 268.9,
+     "end_s": 274.5
+    }
+   ]
+  },
+  {
+   "scene": 13,
+   "start_s": 274.75,
+   "end_s": 293.2,
+   "duration_s": 18.45,
+   "vo": [
+    {
+     "line": "Eight: the dilemma. Two bad options, and the episode ends before the lead chooses.",
+     "words": 14,
+     "start_s": 275.0,
+     "end_s": 280.6
+    },
+    {
+     "line": "In Insta Empire, a Pocket FM drama show, Lily's failing company needs a deal that already humiliated her family.",
+     "words": 19,
+     "start_s": 280.85,
+     "end_s": 288.45
+    },
+    {
+     "line": "What choice did Lily have?",
+     "words": 5,
+     "start_s": 288.7,
+     "end_s": 290.7
+    },
+    {
+     "line": "Either way, it costs her.",
+     "words": 5,
+     "start_s": 290.95,
+     "end_s": 292.95
+    }
+   ]
+  },
+  {
+   "scene": 14,
+   "start_s": 293.2,
+   "end_s": 313.25,
+   "duration_s": 20.05,
+   "vo": [
+    {
+     "line": "Nine: the refusal. The lead turns down exactly what the show promises.",
+     "words": 12,
+     "start_s": 293.45,
+     "end_s": 298.25
+    },
+    {
+     "line": "In The Alpha's Bride, a Pocket FM romantasy show, the Elders want Alpha Damon married.",
+     "words": 15,
+     "start_s": 298.5,
+     "end_s": 304.5
+    },
+    {
+     "line": "\"Watch me,\" Damon spat.",
+     "words": 4,
+     "start_s": 304.75,
+     "end_s": 306.35
+    },
+    {
+     "line": "Romantasy and contract-marriage hits use it a lot: the fun is watching the lead fight it.",
+     "words": 16,
+     "start_s": 306.6,
+     "end_s": 313.0
+    }
+   ]
+  },
+  {
+   "scene": 15,
+   "start_s": 313.25,
+   "end_s": 339.3,
+   "duration_s": 26.05,
+   "vo": [
+    {
+     "line": "Ten: the hidden card. A looked-down-on lead holds secret power, and the episode ends as they choose to use it.",
+     "words": 20,
+     "start_s": 313.5,
+     "end_s": 321.5
+    },
+    {
+     "line": "Back in Insta Empire, secretly rich Kevin calls his grandfather:",
+     "words": 10,
+     "start_s": 321.75,
+     "end_s": 325.75
+    },
+    {
+     "line": "\"I'm calling to let you know that I can help solve the crisis of Williams Family with my money.\"",
+     "words": 19,
+     "start_s": 326.0,
+     "end_s": 333.6
+    },
+    {
+     "line": "Nobody else knows. You do, and you want to see them find out.",
+     "words": 13,
+     "start_s": 333.85,
+     "end_s": 339.05
+    }
+   ]
+  },
+  {
+   "scene": 16,
+   "start_s": 339.3,
+   "end_s": 365.6,
+   "duration_s": 26.3,
+   "vo": [
+    {
+     "line": "Don't close the night: if one episode ends at bedtime and the next at waking, move the cut.",
+     "words": 18,
+     "start_s": 339.55,
+     "end_s": 346.75
+    },
+    {
+     "line": "Fake it with a dream too often, and listeners stop trusting your endings.",
+     "words": 13,
+     "start_s": 347.0,
+     "end_s": 352.2
+    },
+    {
+     "line": "Let the ending grow out of the scene, not a shock from nowhere.",
+     "words": 13,
+     "start_s": 352.45,
+     "end_s": 357.65
+    },
+    {
+     "line": "Rotate types. A quiet ending is fine, if something's still open.",
+     "words": 11,
+     "start_s": 357.9,
+     "end_s": 362.3
+    },
+    {
+     "line": "And don't hold an answer too long.",
+     "words": 7,
+     "start_s": 362.55,
+     "end_s": 365.35
+    }
+   ]
+  },
+  {
+   "scene": 17,
+   "start_s": 365.6,
+   "end_s": 368.1,
+   "duration_s": 2.5,
+   "vo": [
+    {
+     "line": "Remember: change something, then cut.",
+     "words": 5,
+     "start_s": 365.85,
+     "end_s": 367.85
+    }
+   ]
+  },
+  {
+   "scene": 18,
+   "start_s": 368.1,
+   "end_s": 375.8,
+   "duration_s": 7.7,
+   "vo": [
+    {
+     "line": "So on your next episode, find the question, spot where its answer lands, and cut just before it.",
+     "words": 18,
+     "start_s": 368.35,
+     "end_s": 375.55
+    }
+   ]
+  }
+ ]
+}

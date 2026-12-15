@@ -138,3 +138,92 @@ None. Every line is supported by the article or carries no factual claim.
 | s18.vo1 | So on your next episode, find the question, spot where its answer lands, and cut just before it. | FAITHFUL_PARAPHRASE | S326: Try it on your next episode<br>S327: Find the question, find the line where the answer lands, and cut just before it. | Matches S327. |
 | s18.txt1 | Open your draft in Sherpa | SUPPORTED | S328: Open your draft in Sherpa | Exact CTA text. |
 | s18.txt2 | Pick an ending type | SUPPORTED | S329: Pick an ending type | Exact CTA text. |
+
+
+# Fact-check: storyboard on-screen text
+
+Article: [Cliffhangers: 10 types, with real endings from our shows](https://sherpa.pocketfm.com/academy/write-your-episodes/cliffhangers)
+
+Checked by the `fact-checker` subagent, which sees only the article and the script. It never sees the writer's notes or the extraction.
+
+**Verdicts:** FAITHFUL_PARAPHRASE 18 · SUPPORTED 53
+
+## Flags for human review
+
+None. Every line is supported by the article or carries no factual claim.
+
+## All lines
+
+| Ref | Line | Verdict | Evidence | Note |
+|---|---|---|---|---|
+| s1.txt1 | Signed & Bound · Pocket FM · Romance | SUPPORTED | S025: Signed & Bound, Episode 1, Romance | Show credit and genre match. |
+| s1.txt2 | "Sir, would you like to get married?" | SUPPORTED | S024: Without wasting another second, she met his gaze head on and asked, "Sir, would you like to get married?"<br>S029: Its very first line is "Sir, would you like to get married?" | Exact excerpt line. |
+| s1.txt3 | Play the ending first, then rewind | FAITHFUL_PARAPHRASE | S030: The writer plays the ending first, then rewinds. | Imperative form of 'plays the ending first, then rewinds'. |
+| s2.txt1 | What a cliffhanger is | SUPPORTED | S033: What a cliffhanger is | Section heading. |
+| s2.txt2 | Endings decide who stays | FAITHFUL_PARAPHRASE | S004: Your endings decide whether a stranger becomes a listener, and whether a listener stays. | Compresses S004. |
+| s2.txt3 | Danger is one option | FAITHFUL_PARAPHRASE | S005: Danger is only one option. | Drops 'only' but meaning preserved in context. |
+| s2.txt4 | A question · half a secret · a refusal · a hidden card | SUPPORTED | S006: A question, half a secret, a refusal, or a hidden card can pull just as hard. | Same four items. |
+| s2.txt5 | Change, then cut | FAITHFUL_PARAPHRASE | S007: Let something change, then cut before anyone answers. | Compresses S007. |
+| s2.txt6 | Start on the answer | FAITHFUL_PARAPHRASE | S008: Start the next episode on the answer. | Compresses S008. |
+| s2.txt7 | Rotate. Never close the night. | FAITHFUL_PARAPHRASE | S009: Rotate your endings, and never close the story for the night. | Compresses S009. |
+| s3.txt1 | Question → stop before the answer | FAITHFUL_PARAPHRASE | S034: A cliffhanger puts a question in the listener's head and stops before the answer. | Compresses definition. |
+| s3.txt2 | On Pocket FM, the stop matters more than in a book | SUPPORTED | S036: On Pocket FM, the stop matters more than it would in a book. | Near-verbatim. |
+| s3.txt3 | Past the free episodes, your ending is what they pay to resolve | FAITHFUL_PARAPHRASE | S041: Once your show moves past its free episodes, your ending is also what they pay to resolve. | Reworded S041. |
+| s3.txt4 | In our top shows, most episodes keep 97–99 of every 100 listeners | SUPPORTED | S043: In our top shows, most episodes keep 97 to 99 of every 100 listeners for the next one. | Numbers and hedges ('top shows', 'most') match. |
+| s4.txt1 | 1 Name the question | SUPPORTED | S046: 1 Name the question 2 Let something change 3 Cut before anyone answers 4 Start the next episode on the answer<br>S050: Name the question | Step 1. |
+| s4.txt2 | Will Landon say yes? | SUPPORTED | S053: Hazel: "Will Landon say yes?" | Exact. |
+| s4.txt3 | 2 Let something change | SUPPORTED | S046: 1 Name the question 2 Let something change 3 Cut before anyone answers 4 Start the next episode on the answer<br>S055: Let something change | Step 2. |
+| s4.txt4 | a proposal · a reveal · a threat · a choice | SUPPORTED | S056: Before you cut, something has to shift: a proposal, a reveal, a threat, a choice. | Same four examples. |
+| s4.txt5 | 3 Cut before anyone answers | SUPPORTED | S046: 1 Name the question 2 Let something change 3 Cut before anyone answers 4 Start the next episode on the answer<br>S060: Cut before anyone answers | Step 3. |
+| s4.txt6 | "Sir, would you like to get married?" | SUPPORTED | S062: Hazel: "Sir, would you like to get married?" | Exact. |
+| s4.txt7 | 4 Start the next episode on the answer | SUPPORTED | S046: 1 Name the question 2 Let something change 3 Cut before anyone answers 4 Start the next episode on the answer<br>S066: Start the next episode on the answer | Step 4. |
+| s4.txt8 | "Miss Ellington, are you kidding me?" | SUPPORTED | S027: Episode 2 opens on Landon's reply: "Miss Ellington, are you kidding me?"<br>S068: Hazel: Episode 2 opens on "Miss Ellington, are you kidding me?" | Exact; Episode 2 opener of Signed & Bound. |
+| s5.txt1 | 10 endings, each from a real Pocket FM show | FAITHFUL_PARAPHRASE | S073: Here are ten kinds of ending that keep turning up in our biggest hits, each shown with a real example from a P | Compresses S073. |
+| s6.txt1 | 1 · The sudden twist | SUPPORTED | S117: 1. The sudden twist | Heading. |
+| s6.txt2 | My Dragon Princess · Pocket FM · Fantasy | SUPPORTED | S130: My Dragon Princess, Episode 9, Fantasy | Credit matches. |
+| s6.txt3 | "...you are not only a student of the university but also the dragon king's son-in-law." | SUPPORTED | S128: From now on, you are not only a student of the university but also the dragon king's son-in-law." | Exact excerpt, marked elision. |
+| s6.txt4 | Pull the strange world into the hero's everyday one | FAITHFUL_PARAPHRASE | S138: A twist hits hardest when it lands on a light moment, and when it pulls the strange world into the hero's ever | Part of S138 as advice. |
+| s7.txt1 | 2 · The unanswered question | SUPPORTED | S139: 2. The unanswered question | Heading. |
+| s7.txt2 | "Sir, would you like to get married?" | SUPPORTED | S081: "Sir, would you like to get married?" | Exact. |
+| s7.txt3 | Asked out loud, to the one person who can answer | SUPPORTED | S142: Notice that the question is asked out loud, by the lead, to the one person who can answer it. | Near-verbatim. |
+| s8.txt1 | 3 · Half a secret | SUPPORTED | S144: 3. Half a secret | Heading. |
+| s8.txt2 | My Vampire System · Pocket FM · Fantasy | SUPPORTED | S154: My Vampire System, Episode 1, Fantasy | Credit matches. |
+| s8.txt3 | <Congratulations you have been granted the Va....> | SUPPORTED | S152: <Congratulations you have been granted the Va....> | Exact. |
+| s9.txt1 | 4 · Life or death | SUPPORTED | S159: 4. Life or death | Heading. |
+| s9.txt2 | The Duke's Masked Bride · Pocket FM · Romance | SUPPORTED | S178: The Duke's Masked Bride, Episode 26, Romance | Credit matches. |
+| s9.txt3 | "Is that so? I remember these very words when I killed his first wife's father." | SUPPORTED | S175: "Is that so?<br>S176: I remember these very words when I killed his first wife's father. | Exact excerpt. |
+| s10.txt1 | 5 · The emotional ending | SUPPORTED | S182: 5. The emotional ending | Heading. |
+| s10.txt2 | Weakest Beast Tamer · Pocket FM · Fantasy | SUPPORTED | S201: Weakest Beast Tamer, Episode 1, Fantasy | Credit matches. |
+| s10.txt3 | How he's treated | FAITHFUL_PARAPHRASE | S204: The pull comes from the gap between how he's been treated and what you want for him. | Label from S204. |
+| s10.txt4 | What you want for him | SUPPORTED | S204: The pull comes from the gap between how he's been treated and what you want for him. | Verbatim phrase. |
+| s10.txt5 | How he's treated | FAITHFUL_PARAPHRASE | S204: The pull comes from the gap between how he's been treated and what you want for him. | Repeat label. |
+| s10.txt6 | What you want for him | SUPPORTED | S204: The pull comes from the gap between how he's been treated and what you want for him. | Repeat label. |
+| s11.txt1 | 6 · The teased reveal | SUPPORTED | S206: 6. The teased reveal | Heading. |
+| s11.txt2 | The Eclipse Princess · Pocket FM · Romantasy | SUPPORTED | S214: The Eclipse Princess, Episode 1, Romantasy | Credit matches. |
+| s12.txt1 | 7 · One problem solved, a new one opens | SUPPORTED | S224: 7. One problem solved, a new one opens | Heading. |
+| s12.txt2 | The Royal Accident · Pocket FM · Romance | SUPPORTED | S239: The Royal Accident, Episode 2, Romance | Credit matches. |
+| s12.txt3 | "...immediate shared custody... must reside in my client's home." | FAITHFUL_PARAPHRASE | S238: "If at any point in the next eighteen years, my client decides he wants to be present in the child's life, you | Elided excerpt; words match, elisions marked. |
+| s12.txt4 | "...immediate shared custody... must reside in my client's home." | FAITHFUL_PARAPHRASE | S238: "If at any point in the next eighteen years, my client decides he wants to be present in the child's life, you | Same elided excerpt. |
+| s13.txt1 | 8 · The dilemma | SUPPORTED | S243: 8. The dilemma | Heading. |
+| s13.txt2 | Insta Empire · Pocket FM · Drama | SUPPORTED | S255: Insta Empire, Episode 8, Drama | Credit matches. |
+| s13.txt3 | No → company falls · Yes → a deal that humiliated her family | FAITHFUL_PARAPHRASE | S256: If she says no, her company falls.<br>S257: If she says yes, she takes on a deal that has already humiliated her family. | Compresses both branches. |
+| s14.txt1 | 9 · The refusal | SUPPORTED | S261: 9. The refusal | Heading. |
+| s14.txt2 | The Alpha's Bride · Pocket FM · Romantasy | SUPPORTED | S270: The Alpha's Bride, Episode 1, Romantasy | Credit matches. |
+| s14.txt3 | "You can't avoid Elders, Damon." / "Watch me." | FAITHFUL_PARAPHRASE | S268: You can't avoid Elders, Damon."<br>S269: "Watch me," Damon spat. | Exact dialogue, narration tag dropped; speakers correct. |
+| s14.txt4 | The Alpha's Bride | SUPPORTED | S273: The show is called The Alpha's Bride, and its hero just refused to take one. | Show title. |
+| s15.txt1 | 10 · The hidden card | SUPPORTED | S279: 10. The hidden card | Heading. |
+| s15.txt2 | Money · a title · a family name | SUPPORTED | S280: The lead everyone looks down on secretly holds real power: money, a title, a family name. | Same list. |
+| s15.txt3 | Insta Empire · Pocket FM · Drama | SUPPORTED | S296: Insta Empire, Episode 3, Drama | Credit matches. |
+| s15.txt4 | Grandpa | SUPPORTED | S289: "Hello Grandpa. | Kevin addresses 'Grandpa'. |
+| s15.txt5 | "I can help solve the crisis of Williams Family with my money." | SUPPORTED | S291: I'm calling to let you know that I can help solve the crisis of Williams Family with my money. | Exact substring of excerpt. |
+| s15.txt6 | "I can help solve the crisis of Williams Family with my money." | SUPPORTED | S291: I'm calling to let you know that I can help solve the crisis of Williams Family with my money. | Repeat. |
+| s15.txt7 | Played in Episode 3, still paying off in Episode 8 | SUPPORTED | S306: One hidden card, played in Episode 3, is still paying off in Episode 8. | Near-verbatim. |
+| s16.txt1 | Mistakes to avoid | SUPPORTED | S307: Mistakes to avoid | Heading. |
+| s16.txt2 | Closing the night | SUPPORTED | S308: Closing the night. | Exact. |
+| s16.txt3 | The cheat | SUPPORTED | S312: The cheat. | Exact. |
+| s16.txt4 | The shock from nowhere | SUPPORTED | S315: The shock from nowhere. | Exact. |
+| s16.txt5 | The same ending every week | SUPPORTED | S319: The same ending every week. | Exact. |
+| s16.txt6 | Holding the answer too long: answer soon, or give them something else | FAITHFUL_PARAPHRASE | S323: Holding the answer too long.<br>S324: Answer the question soon, or give the listener something else in the meantime. | Compresses S323-S324. |
+| s17.txt1 | Change, then cut · Start on the answer · Rotate | FAITHFUL_PARAPHRASE | S007: Let something change, then cut before anyone answers.<br>S008: Start the next episode on the answer.<br>S009: Rotate your endings, and never close the story for the night. | Recap of In-short items. |
+| s18.txt1 | Open your draft in Sherpa | SUPPORTED | S328: Open your draft in Sherpa | Article CTA button. |
+| s18.txt2 | Pick an ending type | SUPPORTED | S329: Pick an ending type | Article CTA button. |

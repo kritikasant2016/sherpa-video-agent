@@ -1,5 +1,20 @@
 # P6 evaluation: before and after
 
+## Summary (all five articles)
+
+New = `post-submission/samples/<article>/`. Old = the original in `samples/<article>/`. Scores are 1-3 from the blind judge; every old script fails the gates, so its scores are for comparison only.
+
+| Article | Old gates | New gates | Copied (old → new) | New wins | Old wins | Ties |
+|---|---|---|---|---|---|---|
+| Cliffhangers (screenplay) | Rejected: Coverage, Order | **Pass** | 29.2% → **8.9%** | Literal, Hook, Delivery | Clarity | Respect, Action |
+| Cliffhangers (storyboard) | Rejected (same script) | **Pass**; on-screen fact-check clean | 29.2% → **8.9%** | Literal, Hook, Delivery, Clarity, Visual fit | Action | Respect |
+| Gold contract | Rejected: Coverage, Order | **Pass** | 13.2% → **3.6%** | Hook, Delivery, Action | none | Literal, Clarity, Respect |
+| How listeners | Rejected: Coverage, Order | **Pass** | 37.8% → **24.1%** | Hook, Delivery | Action | Literal, Clarity, Respect |
+| My Vampire System | Rejected: Coverage, Order | **Pass** (1 line unsure, see below) | 26.9% → **22.5%** | Delivery | none | Literal, Hook, Clarity, Respect, Action |
+| Outline | Rejected: Coverage, Order | **Pass** | 22.7% → **15.2%** | Literal, Hook, Delivery, Respect | Clarity | Action |
+
+**Pattern:** the new scripts win on the things P1-P6 target (preview, coverage, delivery by label, less copying). They are no clearer to the ear, and on Cliffhangers and Outline slightly less clear: the judge flags dense step lines.
+
 How the scripts were evaluated (P6 in `decisions.md`):
 - **Gates** (pass or fail): `scripts/eval/evaluate.py`. A script that fails any gate is rejected and not scored.
 - **Scores** (1 = low, 2 = mediocre, 3 = great): the separate `script-judge` subagent. It saw the article, the labels, both scripts as A and B in random order, and the calculated metrics, never the writer's notes.
@@ -48,3 +63,153 @@ Also for your review:
 - **Validator warnings:**
   - the hook runs about 33 s, against the style guide's 12 s for this kind of article
   - three of the four steps get 6.4–6.8 s of VO, against an 8 s target
+
+## Cliffhangers (storyboard)
+
+- **Before:** `samples/cliffhangers/storyboard.json` (v3).
+- **After:** `post-submission/samples/cliffhangers/storyboard.json`: 18 scenes, 103 shots, 375.8 s, 20 SFX cues.
+
+Blind: A = after, B = before. The key is in `judge_storyboard_key.json`.
+
+The storyboard validator passes. The on-screen fact-check covered 72 lines: 0 unsupported, 0 unsure.
+
+| Criterion | Before (B) | After (A) |
+|---|---|---|
+| Not too literal | 2 (29.2%) | **3** (8.9%) |
+| Hook strength | 2 | **3** |
+| Delivery fidelity | 1 | **3** |
+| Clarity for the ear | 2 | **3** |
+| Writer respect | 3 | 3 |
+| Visual fit | 2 | **3** |
+| One clear action | **3** | 2 |
+
+- **Why the before lost:**
+  - no preview
+  - its voice note reads dialogue with "no character acting", against your labels
+  - motion timed past the end of the video (a final fade at 377.15 s, but the video ends at 373.35 s)
+- **What the after still lacks:**
+  - Sherpa is on the button but never spoken (S328 and S329 are Page leftover)
+  - two genres appear on screen only
+
+## Gold contract (screenplay)
+
+Blind: A = before, B = after. The after is 555 words, 238.75 s and 12 scenes.
+
+- **Fact-check:** pass 1 had 1 unsure line ("Each takes 100 to 3,500 characters" read as all seven fields). It was fixed, and pass 2 found 0 flags.
+- **Images:** 5 article screenshots confirmed and used (img01 to img04 and img06). img05 and img07 match no scene, as in the P3 test.
+
+| Gate | Before | After |
+|---|---|---|
+| 1 Accuracy | Pass | Pass |
+| 2 Coverage | **Fail** (about 30 lines) | Pass |
+| 3 Order | **Fail** (no preview) | Pass |
+| 4 Length | Pass | Pass |
+
+The before also uses none of the five confirmed screenshots. That's a validator error, but not one of the gates.
+
+| Criterion | Before (A) | After (B) |
+|---|---|---|
+| Not too literal | 3 (13.2%) | 3 (3.6%) |
+| Hook strength | 2 | **3** |
+| Delivery fidelity | 1 | **3** |
+| Clarity for the ear | 2 | 2 |
+| Writer respect | 3 | 3 |
+| One clear action | 2 | **3** |
+
+- **Before:** reads out text labelled Skip (the S015–S025 path and the closing box), and has no preview.
+- **After:** the judge wants "Gold contract" and "retention" explained at first mention, and the seven-field run in scene 7 split into beats.
+
+## How listeners find your story (screenplay)
+
+Blind: A = after, B = before. The after is 548 words, 236 s and 9 scenes.
+
+- **Fact-check:** pass 1 found 0 flags, but 3 dropped hedges were restored. Pass 2 also found 0 flags.
+
+| Gate | Before | After |
+|---|---|---|
+| 1 Accuracy | Pass | Pass |
+| 2 Coverage | **Fail** | Pass |
+| 3 Order | **Fail** (no preview) | Pass |
+| 4 Length | Pass | Pass |
+
+| Criterion | Before (B) | After (A) |
+|---|---|---|
+| Not too literal | 2 (37.8%) | 2 (24.1%) |
+| Hook strength | 2 | **3** |
+| Delivery fidelity | 2 | **3** |
+| Clarity for the ear | 3 | 3 |
+| Writer respect | 3 | 3 |
+| One clear action | **3** | 2 |
+
+- **After:** the closing action (S102) comes before the recap, so the video ends on the recap. The fix is to end on S102.
+- **Before:** speaks the subtitle S001 (labelled Page leftover), and folds the question S052 into a statement.
+
+## My Vampire System (screenplay)
+
+Blind: A = after, B = before. The after is 609 words, 258 s and 14 scenes.
+
+- **Fact-check:** three passes.
+  - Pass 1 had 2 unsure lines and 2 wrong citations. All were fixed.
+  - Pass 2 had 1 unsure line, caused by my own wrong fix note. That was fixed too.
+  - Pass 3 found 0 unsupported, but raised **1 unsure line that is still open, for your review.** s4.vo3 says "the bad eyesight he was mocked for", while S060 says only "the thing everyone mocked him for". The first two passes accepted this line.
+
+| Gate | Before | After |
+|---|---|---|
+| 1 Accuracy | Pass | Pass |
+| 2 Coverage | **Fail** | Pass |
+| 3 Order | **Fail** (no preview) | Pass |
+| 4 Length | Pass | Pass |
+
+| Criterion | Before (B) | After (A) |
+|---|---|---|
+| Not too literal | 2 (26.9%) | 2 (22.5%) |
+| Hook strength | 2 | 2 |
+| Delivery fidelity | 2 | **3** |
+| Clarity for the ear | 2 | 2 |
+| Writer respect | 2 | 2 |
+| One clear action | 3 | 3 |
+
+- **After:** the weakest of the new scripts.
+  - The hook names Peter before introducing him.
+  - It gives no genre; the writer found no genre line in the article.
+  - The scene 12 mistakes are read as fragments.
+  - To fit the word limit, it reads only a few excerpts word for word.
+- **Before:** opens on S001, with no preview and no delivery notes.
+- **Note:** you haven't reviewed these labels yet.
+
+## Outline your first 10 episodes (screenplay)
+
+Blind: A = after, B = before. The after is 557 words, 237 s and 10 scenes.
+
+- **Fact-check:** pass 1 found 0 flags.
+
+| Gate | Before | After |
+|---|---|---|
+| 1 Accuracy | Pass | Pass |
+| 2 Coverage | **Fail** | Pass |
+| 3 Order | **Fail** (no preview) | Pass |
+| 4 Length | Pass | Pass |
+
+| Criterion | Before (B) | After (A) |
+|---|---|---|
+| Not too literal | 2 (22.7%) | **3** (15.2%) |
+| Hook strength | 2 | **3** |
+| Delivery fidelity | 1 | **3** |
+| Clarity for the ear | **3** | 2 |
+| Writer respect | 3 | 3 |
+| One clear action | 3 | 3 |
+
+- **After:**
+  - the Storm-family twist in s5.vo1 (S108–S109) needs explaining
+  - the four steps in s4 are cramped
+  - the Beast Master excerpt (S152–S157) was cut for length
+- **Before:** speaks S001, previews only 3 of the 9 summary-box items, and has no delivery notes.
+
+## Process notes (Step 4)
+
+- **Writers under-counted their own words** by up to 80, and three skipped the schema at first. Every script needed 2 to 6 revisions before it passed the validator.
+- **Gate and validator fixes made along the way.** These are logged in `decisions.md`.
+  - The Order gate now requires a Call to action scene only when the labels have that section.
+  - Gold's length plan no longer has its four Skip-only units.
+  - The spoiler check accepts a "This covers…" line straight after the spoiler line.
+  - The gate script no longer crashes on curly apostrophes.

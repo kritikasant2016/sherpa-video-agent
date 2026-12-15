@@ -1,0 +1,260 @@
+{
+ "article_slug": "my-vampire-system",
+ "title": "My Vampire System: a power that always sends the bill",
+ "article_type": "case-study",
+ "revision": 4,
+ "brief": {
+  "viewer": "A new or early Pocket FM writer who may never have heard of My Vampire System, may not know what a 'system' story is (a game-like power that gives quests, points and levels), and doesn't yet know why a power with a growing cost keeps listeners pressing play across hundreds of episodes.",
+  "learning_goal": "Design a power for your lead whose every gain creates a new cost, so the story keeps finding fresh trouble episode after episode.",
+  "goal_sources": ["S010", "S006", "S089", "S220", "S275"],
+  "action": "Give your lead a power this week, then write down what it will cost them, and who else will end up paying.",
+  "action_sources": ["S292"],
+  "notes": "The article has no closing box and no cta sentences, and never mentions Sherpa, so the script ends on its last advice (S292) and Sherpa appears nowhere. The article gives no genre attribution line for the show, so it is introduced as a Pocket FM show without a genre label. S039 ('our biggest show') allows calling it Pocket FM's biggest show. No confirmed images in images.json. To fit 550-620 words, most Supporting excerpts are left out."
+ },
+ "scenes": [
+  {
+   "scene": 1,
+   "name": "Cold open: the grin",
+   "purpose": "hook",
+   "vo": [
+    {"line": "In My Vampire System, a Pocket FM show, Quinn is the boy everyone picks on.", "sources": ["S011", "S039"], "delivery": {"label": "Scene-setting", "tone": "light, storytelling"}},
+    {"line": "[Reward: 50 Exp]", "sources": ["S021"], "delivery": {"label": "Supporting", "kind": "system message", "tone": "flat, digital"}},
+    {"line": "How was Peter supposed to know that Quinn was elated to have found a fast way to level up?", "sources": ["S024"], "delivery": {"label": "Question", "kind": "narration", "tone": "wry question, then a pause"}},
+    {"line": "The system didn't just make him stronger. It changed what he wants. That's the whole show, in one scene.", "sources": ["S028", "S029", "S032"], "delivery": {"label": "Information", "tone": "clear and steady, beat after"}}
+   ],
+   "on_screen_text": [
+    {"text": "[Reward: 50 Exp]", "sources": ["S021"]}
+   ],
+   "images": [],
+   "visual_notes": "Flat illustration of a school hallway: a slight boy in broken glasses, a bully, a friend against the wall. A glowing blue game-style pop-up box slides in for the system message. Close-up on the boy's grin.",
+   "bgm": "Low, tense synth pulse; lifts on the grin.",
+   "sfx": ["Digital chime on the pop-up", "Soft whoosh on the grin"]
+  },
+  {
+   "scene": 2,
+   "name": "What we'll cover",
+   "purpose": "preview",
+   "vo": [
+    {"line": "A bullied boy whose power keeps sending the bill.", "sources": ["S005"], "delivery": {"label": "Preview", "tone": "brisk, naming only"}},
+    {"line": "Rewards that create problems.", "sources": ["S006"], "delivery": {"label": "Preview", "tone": "brisk, naming only"}},
+    {"line": "Rules as a puzzle.", "sources": ["S007"], "delivery": {"label": "Preview", "tone": "brisk, naming only"}},
+    {"line": "A level 1 secret.", "sources": ["S008"], "delivery": {"label": "Preview", "tone": "brisk, naming only"}},
+    {"line": "A price that finds another way in.", "sources": ["S009"], "delivery": {"label": "Preview", "tone": "brisk, naming only"}},
+    {"line": "The engine to borrow.", "sources": ["S010"], "delivery": {"label": "Preview", "tone": "brisk, naming only"}}
+   ],
+   "on_screen_text": [
+    {"text": "Spoilers ahead: Episodes 1 to 200 of about 2,200", "sources": ["S002", "S003"]}
+   ],
+   "images": [],
+   "visual_notes": "Small spoiler note fades in top corner first. Then six kinetic-text cards stack, each with an icon: receipt, chain link, puzzle piece, wristwatch showing 1, detour arrow, engine gear.",
+   "bgm": "Steady mid-tempo beat.",
+   "sfx": ["Light tick as each card lands"]
+  },
+  {
+   "scene": 3,
+   "name": "The show in one line",
+   "purpose": "context",
+   "vo": [
+    {"line": "A bullied orphan opens his parents' book. It gives him a game-like system that levels him up, while slowly turning him vampire.", "sources": ["S038"], "delivery": {"label": "Information", "tone": "clear and steady"}},
+    {"line": "It's Pocket FM's biggest show. Over a billion plays, about 2,200 episodes, tens of millions earned, and hundreds of thousands still listening at Episode 100.", "sources": ["S039", "S040", "S041"], "delivery": {"label": "Information", "tone": "clear, let the numbers land"}}
+   ],
+   "on_screen_text": [
+    {"text": "1 billion+ plays · ~2,200 episodes · tens of millions of dollars", "sources": ["S040"]}
+   ],
+   "images": [],
+   "visual_notes": "An old book opens with a glow; a game HUD unfolds from it. Stat counters tick up in kinetic text.",
+   "bgm": "Same beat, a touch brighter.",
+   "sfx": ["Book creak as it opens", "Counter ticks"]
+  },
+  {
+   "scene": 4,
+   "name": "1. Start at the bottom, then pay something small",
+   "purpose": "point",
+   "vo": [
+    {"line": "One. Start at the bottom, then pay something small.", "sources": ["S043"], "delivery": {"label": "Supporting", "tone": "signpost, crisp"}},
+    {"line": "Quinn lives alone, his TV just background noise. It shows his loneliness without naming it.", "sources": ["S048", "S049", "S054"], "delivery": {"label": "Information", "tone": "clear, beat after"}},
+    {"line": "Episode 2 pays out at once, and small. The bad eyesight he was mocked for is gone. That buys the patience big rewards need.", "sources": ["S057", "S058", "S060", "S061"], "delivery": {"label": "Information", "tone": "clear, beat after"}}
+   ],
+   "on_screen_text": [
+    {"text": "1. Start at the bottom, then pay something small", "sources": ["S043"]}
+   ],
+   "images": [],
+   "visual_notes": "Flat illustration: bare flat, TV glowing to an empty room. Then glasses lifted off; the blurry frame snaps sharp.",
+   "bgm": "Quiet, lonely piano under the beat.",
+   "sfx": ["TV hum", "Soft focus snap"]
+  },
+  {
+   "scene": 5,
+   "name": "2. Make every reward send a bill",
+   "purpose": "point",
+   "vo": [
+    {"line": "Two. Make every reward send a bill.", "sources": ["S063"], "delivery": {"label": "Supporting", "tone": "signpost, crisp"}},
+    {"line": "The writer slips in a cost early. Tested outdoors in Episode 6, Quinn scores low. Then, in Episode 17, an upgrade arrives with hunger attached.", "sources": ["S065", "S067", "S068", "S071"], "delivery": {"label": "Information", "tone": "clear and steady"}},
+    {"line": "Gift and price come together, so every upgrade is good news and bad news.", "sources": ["S089"], "delivery": {"label": "Information", "tone": "clear, beat after"}}
+   ],
+   "on_screen_text": [
+    {"text": "2. Make every reward send a bill", "sources": ["S063"]},
+    {"text": "[Your hunger grows]", "sources": ["S071"]}
+   ],
+   "images": [],
+   "visual_notes": "A LEVEL UP badge pops, then a red system pop-up reading [Your hunger grows] slides in beneath it like an invoice.",
+   "bgm": "Beat drops to a low pulse on the pop-up.",
+   "sfx": ["Bright level-up chime", "Low warning tone on the pop-up"]
+  },
+  {
+   "scene": 6,
+   "name": "3. Turn the rules into a puzzle",
+   "purpose": "point",
+   "vo": [
+    {"line": "Three. Turn the rules into a puzzle.", "sources": ["S093"], "delivery": {"label": "Supporting", "tone": "signpost, crisp"}},
+    {"line": "Quinn works out how the system pays, and you work it out with him.", "sources": ["S095"], "delivery": {"label": "Information", "tone": "clear and steady"}},
+    {"line": "Three blood types each give him something. So what does O do? A half-revealed rule makes your listener a player.", "sources": ["S106", "S107", "S114"], "delivery": {"label": "Information", "tone": "light, then clear"}}
+   ],
+   "on_screen_text": [
+    {"text": "3. Turn the rules into a puzzle", "sources": ["S093"]},
+    {"text": "A = strength · B = agility · AB = stamina · O = ?", "sources": ["S106", "S107"]}
+   ],
+   "images": [],
+   "visual_notes": "Four blood-drop icons; three fill with labels, the O drop pulses with a question mark.",
+   "bgm": "Curious, plucky motif.",
+   "sfx": ["Click as each drop fills"]
+  },
+  {
+   "scene": 7,
+   "name": "4. Keep the label while the strength climbs",
+   "purpose": "point",
+   "vo": [
+    {"line": "Four. Keep the label while the strength climbs.", "sources": ["S117"], "delivery": {"label": "Supporting", "tone": "signpost, crisp"}},
+    {"line": "Quinn's watch shows level 1 to everyone, and the writer never changes it, even as his real strength grows.", "sources": ["S119", "S120"], "delivery": {"label": "Information", "tone": "clear and steady"}},
+    {"line": "One label, three kinds of scene. The insult, the watcher who suspects, and the alibi.", "sources": ["S144"], "delivery": {"label": "Information", "tone": "clear, rhythmic"}}
+   ],
+   "on_screen_text": [
+    {"text": "4. Keep the label while the strength climbs", "sources": ["S117"]},
+    {"text": "Insult → Suspicion → Alibi", "sources": ["S144"]}
+   ],
+   "images": [],
+   "visual_notes": "UI mock-up of a wristwatch reading 1. A strength bar climbs behind it while the watch stays at 1. Three tags flip in.",
+   "bgm": "Sly, low groove.",
+   "sfx": ["Watch beep", "Tag flips"]
+  },
+  {
+   "scene": 8,
+   "name": "5. Let a side character flip the scene",
+   "purpose": "point",
+   "vo": [
+    {"line": "Five. Let a side character flip the scene.", "sources": ["S147"], "delivery": {"label": "Supporting", "tone": "signpost, crisp"}},
+    {"line": "Layla, the classmate Quinn bit, knows. She makes a demand.", "sources": ["S148", "S149", "S151"], "delivery": {"label": "Scene-setting", "tone": "storytelling, tense"}},
+    {"line": "I want you to make me a Vampire.", "sources": ["S153"], "delivery": {"label": "Supporting", "kind": "dialogue", "tone": "eager, pleading"}},
+    {"line": "His biggest threat becomes the first to share his secret. A side character who reacts wrong, on purpose, lets a dark story breathe.", "sources": ["S162", "S164"], "delivery": {"label": "Information", "tone": "clear and warm"}}
+   ],
+   "on_screen_text": [
+    {"text": "5. Let a side character flip the scene", "sources": ["S147"]},
+    {"text": "\"I want you to make me a Vampire.\" (Layla)", "sources": ["S153"]}
+   ],
+   "images": [],
+   "visual_notes": "Flat illustration: Layla leaning across a desk, eyes lit; Quinn nearly falling off his seat. Quote card. Colour shifts from dark red to warm yellow.",
+   "bgm": "Tension breaks into a light comic tag.",
+   "sfx": ["Chair scrape", "Small comic sting"]
+  },
+  {
+   "scene": 9,
+   "name": "6. A way around the price, a bill somewhere else",
+   "purpose": "point",
+   "vo": [
+    {"line": "Six. Give him a way around the price, then send the bill somewhere else.", "sources": ["S165"], "delivery": {"label": "Supporting", "tone": "signpost, crisp"}},
+    {"line": "Many system stories sag from Episode 30 to 100. Here, a game lets Quinn level up without blood. But grinding draws attention, and the old price returns worse.", "sources": ["S166", "S168", "S179", "S218", "S219"], "delivery": {"label": "Information", "tone": "clear and steady"}},
+    {"line": "So make your shortcut run up its own debt.", "sources": ["S220"], "delivery": {"label": "Information", "tone": "clear, beat after"}}
+   ],
+   "on_screen_text": [
+    {"text": "6. Give him a way around the price, then send the bill somewhere else", "sources": ["S165"]},
+    {"text": "Game solves hunger → grinding draws attention → friendship leads to the old price, worse", "sources": ["S217", "S218", "S219"]}
+   ],
+   "images": [],
+   "visual_notes": "Simple diagram: a path with a detour arrow labelled game; the detour loops back into a glowing red portal.",
+   "bgm": "Builds, then drops hard at the portal.",
+   "sfx": ["Game blips", "Deep portal whoosh"]
+  },
+  {
+   "scene": 10,
+   "name": "7. Show the knife early, then let the price spread",
+   "purpose": "point",
+   "vo": [
+    {"line": "Seven. Show the listener the knife early, then let the price spread.", "sources": ["S222"], "delivery": {"label": "Supporting", "tone": "signpost, crisp"}},
+    {"line": "Peter's push shocks Quinn, not you. You saw the setup fourteen episodes earlier. So every friendly scene doubles as a countdown.", "sources": ["S223", "S224", "S225", "S231"], "delivery": {"label": "Information", "tone": "clear and steady"}},
+    {"line": "Then the price spreads to Peter. When the cost hits people your lead loves, every choice gets heavier.", "sources": ["S247", "S248", "S260"], "delivery": {"label": "Information", "tone": "clear, heavier"}}
+   ],
+   "on_screen_text": [
+    {"text": "7. Show the listener the knife early, then let the price spread", "sources": ["S222"]}
+   ],
+   "images": [],
+   "visual_notes": "Two boys in a friendly scene with a faint countdown timer overlaid. Then a red bill icon splits and passes to the second figure.",
+   "bgm": "Sombre strings.",
+   "sfx": ["Clock tick under the countdown", "Low thud as the bill passes"]
+  },
+  {
+   "scene": 11,
+   "name": "Reading the curve honestly",
+   "purpose": "point",
+   "vo": [
+    {"line": "It didn't win Episode 2. About half return, below the middle of Pocket FM's biggest shows.", "sources": ["S264", "S265"], "delivery": {"label": "Information", "tone": "clear and steady"}},
+    {"line": "It keeps who it hooks. From around Episode 15, nearly every episode holds at least 97 in 100. No big cliffs in the first 100, even where it turns paid.", "sources": ["S268", "S269", "S270"], "delivery": {"label": "Information", "tone": "clear, let the number land"}},
+    {"line": "Nobody can prove which decision did it. No other show in Pocket FM's data keeps people pressing play at this scale.", "sources": ["S271", "S272"], "delivery": {"label": "Information", "tone": "measured, honest"}}
+   ],
+   "on_screen_text": [
+    {"text": "From ~Ep 15: almost every episode keeps 97+ of every 100", "sources": ["S269"]}
+   ],
+   "images": [],
+   "visual_notes": "Simple line chart: a drop at Episode 2, then a near-flat line; marker at Episode 30 labelled turns paid.",
+   "bgm": "Neutral, steady.",
+   "sfx": ["Soft pen-draw as the line plots"]
+  },
+  {
+   "scene": 12,
+   "name": "Mistakes to avoid",
+   "purpose": "point",
+   "vo": [
+    {"line": "Mistakes to avoid. Copying the vampires. The engine is a gain that costs.", "sources": ["S274", "S275"], "delivery": {"label": "Information", "tone": "clear, brisk"}},
+    {"line": "Free power. Each upgrade needs a price, enemy or watcher. Shortcuts with no debt. Make them cost too.", "sources": ["S277", "S279", "S280", "S282"], "delivery": {"label": "Information", "tone": "clear, brisk"}},
+    {"line": "Stat screens as filler. Show messages that change decisions. A lead who waits gets dull.", "sources": ["S283", "S284", "S286", "S288"], "delivery": {"label": "Information", "tone": "clear, brisk"}},
+    {"line": "Rules you break later. Set a rule, keep it.", "sources": ["S289", "S290"], "delivery": {"label": "Information", "tone": "clear, beat after"}}
+   ],
+   "on_screen_text": [
+    {"text": "Avoid: copying the vampires · free power · shortcuts with no debt · stat screens as filler · a lead who waits · rules you break later", "sources": ["S274", "S277", "S280", "S283", "S286", "S289"]}
+   ],
+   "images": [],
+   "visual_notes": "Six warning cards flip in one at a time, each with a crossed-out icon.",
+   "bgm": "Brisk beat.",
+   "sfx": ["Card flip for each mistake"]
+  },
+  {
+   "scene": 13,
+   "name": "Recap",
+   "purpose": "recap",
+   "vo": [
+    {"line": "Borrow the engine, not the vampires.", "sources": ["S010"], "delivery": {"label": "Preview", "tone": "warm, beat after"}}
+   ],
+   "on_screen_text": [
+    {"text": "Borrow the engine, not the vampires", "sources": ["S010"]}
+   ],
+   "images": [],
+   "visual_notes": "The six preview icons return in a row, then merge into one engine gear.",
+   "bgm": "Main theme returns, warm.",
+   "sfx": ["Gentle chime as the icons merge"]
+  },
+  {
+   "scene": 14,
+   "name": "Your turn",
+   "purpose": "cta",
+   "vo": [
+    {"line": "This week, give your lead a power. Write down what it'll cost them, and who else pays.", "sources": ["S292"], "delivery": {"label": "Information", "tone": "warm, writer to writer"}}
+   ],
+   "on_screen_text": [
+    {"text": "Give your lead a power. Write down its cost, and who else pays.", "sources": ["S292"]}
+   ],
+   "images": [],
+   "visual_notes": "Flat illustration of a notebook; a pen writes Power, Cost, Who pays? as columns. Hold 2 s on the end card.",
+   "bgm": "Theme resolves and fades.",
+   "sfx": ["Pen scratch", "Soft final chime"]
+  }
+ ]
+}

@@ -148,6 +148,11 @@ def check_opening(rep, art, sp):
     on-screen note right after the hook. Replaces D50's 'no previews' rule. Applies to every screenplay."""
     preview = {s["id"] for s in art["sentences"] if s["section"] == "In short" and s["kind"] != "heading"}
     spoiler = {s["id"] for s in art["sentences"] if SPOILER.match(s["text"])}
+    # P6: a para straight after a spoiler line in the same section continues it ("This covers Episodes 1 to 200")
+    ss = art["sentences"]
+    for a, b in zip(ss, ss[1:]):
+        if a["id"] in spoiler and b["section"] == a["section"] and b["kind"] == "para" and re.search(r"\bcovers\b", b["text"], re.I):
+            spoiler.add(b["id"])
     sc = sp["scenes"]
     if sc[0]["purpose"] != "hook":
         rep.err("P2: scene 1 must be the hook")

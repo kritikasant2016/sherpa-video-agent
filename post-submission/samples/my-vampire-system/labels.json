@@ -1,0 +1,2046 @@
+{
+ "S001": {
+  "text": "How to build a power that creates a new problem every time it solves one",
+  "label": "Page leftover",
+  "why": "Subheader to title",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S002": {
+  "text": "Spoilers ahead for My Vampire System.",
+  "label": "Supporting",
+  "why": "Spoiler line: never the hook, never dropped. Show as a short on-screen note right after the hook",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S003": {
+  "text": "This covers Episodes 1 to 200 of about 2,200.",
+  "label": "Supporting",
+  "why": "Scope of the spoiler (Episodes 1-200 of about 2,200): add to the on-screen spoiler note after the hook",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S004": {
+  "text": "In short",
+  "label": "Page leftover",
+  "why": "summary box heading",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S005": {
+  "text": "My Vampire System is the story of a bullied boy whose new power keeps sending him the bill.",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S006": {
+  "text": "Every reward Quinn gets creates his next problem, so the story never runs out of road.",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S007": {
+  "text": "The system's rules are a puzzle, and the writer hands you one clue at a time.",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S008": {
+  "text": "The world keeps calling Quinn level 1, which turns every fight into a secret you share.",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S009": {
+  "text": "When the writer gives Quinn a way around the price, the price finds another way in.",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S010": {
+  "text": "Borrow the engine, not the vampires: give your lead a power whose cost grows with it.",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S011": {
+  "text": "Quinn is the boy everyone picks on.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box. Also the cold open, so introduce the show first.",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S012": {
+  "text": "On his first day at a military academy, the official test stamps him level 1, the lowest grade there is.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box. Also the cold open, so introduce the show first.",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S013": {
+  "text": "A day later, the strange system that lives in his head gives him points for reading a library book about vampires.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box. Also the cold open, so introduce the show first.",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S014": {
+  "text": "Then, in a school hallway, he finds a bully pinning his roommate Peter against the wall.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box. Also the cold open, so introduce the show first.",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S015": {
+  "text": "Quinn bumps into the bully on purpose, and the bully turns on him.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box. Also the cold open, so introduce the show first.",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S016": {
+  "text": "Quinn then noticed that the student had both of his hands held behind his back as if he was preparing something and a notification popped up before him.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "1. Hook",
+  "excerpt_kind": "narration"
+ },
+ "S017": {
+  "text": "[An enemy ability user has been detected]",
+  "label": "Supporting",
+  "why": "Excerpt, system message: show it on screen as the show's system pop-up, and read it word for word.",
+  "section": "1. Hook",
+  "excerpt_kind": "system message"
+ },
+ "S018": {
+  "text": "[Initiating battle mode]",
+  "label": "Supporting",
+  "why": "Excerpt, system message: show it on screen as the show's system pop-up, and read it word for word.",
+  "section": "1. Hook",
+  "excerpt_kind": "system message"
+ },
+ "S019": {
+  "text": "[You have received a new quest]",
+  "label": "Supporting",
+  "why": "Excerpt, system message: show it on screen as the show's system pop-up, and read it word for word.",
+  "section": "1. Hook",
+  "excerpt_kind": "system message"
+ },
+ "S020": {
+  "text": "[First fight: Defeat your opponent]",
+  "label": "Supporting",
+  "why": "Excerpt, system message: show it on screen as the show's system pop-up, and read it word for word.",
+  "section": "1. Hook",
+  "excerpt_kind": "system message"
+ },
+ "S021": {
+  "text": "[Reward: 50 Exp]",
+  "label": "Supporting",
+  "why": "Excerpt, system message: show it on screen as the show's system pop-up, and read it word for word.",
+  "section": "1. Hook",
+  "excerpt_kind": "system message"
+ },
+ "S022": {
+  "text": "To Peter, it looked as if Quinn had gone mad.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "1. Hook",
+  "excerpt_kind": "narration"
+ },
+ "S023": {
+  "text": "Not only did he agree to a fight, but Quinn also had a giant grin on his face as he held up his hand in what looked like a badly copied battle stance.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "1. Hook",
+  "excerpt_kind": "narration"
+ },
+ "S024": {
+  "text": "How was Peter supposed to know that Quinn was elated to have found a fast way to level up?",
+  "label": "Question",
+  "why": "Excerpt, narration: the narrator's rhetorical question; read word for word as a question.",
+  "section": "1. Hook",
+  "excerpt_kind": "narration"
+ },
+ "S025": {
+  "text": "Episode 10",
+  "label": "Supporting",
+  "why": "Episode marker after the excerpt: the show is already introduced in the hook and the lead-in gives the episode, so it isn't spoken here (as in System Fantasy S022)",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S026": {
+  "text": "Look at the grin.",
+  "label": "Supporting",
+  "why": "walks through the example: points at the grin and why it matters",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S027": {
+  "text": "Quinn has spent his whole life being beaten up, and now a fight makes him happy.",
+  "label": "Supporting",
+  "why": "walks through the example: points at the grin and why it matters",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S028": {
+  "text": "The system hasn't only made him stronger.",
+  "label": "Information",
+  "why": "the hook's teaching point: the power changes what the lead wants",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S029": {
+  "text": "It has changed what he wants.",
+  "label": "Information",
+  "why": "the hook's teaching point: the power changes what the lead wants",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S030": {
+  "text": "A fight used to be something to survive.",
+  "label": "Supporting",
+  "why": "explains the shift with the 50-point reward",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S031": {
+  "text": "Now it pays 50 points.",
+  "label": "Supporting",
+  "why": "explains the shift with the 50-point reward",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S032": {
+  "text": "That one shift, from victim to someone who goes looking for trouble, is the whole show in a single scene.",
+  "label": "Information",
+  "why": "the whole show in one scene: victim to someone who looks for trouble",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S033": {
+  "text": "And did you notice who's watching?",
+  "label": "Question",
+  "why": "rhetorical question to the viewer",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S034": {
+  "text": "Peter, the friend Quinn just saved, thinks he's lost his mind.",
+  "label": "Supporting",
+  "why": "answers the question: Peter's reaction",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S035": {
+  "text": "Hold on to Peter.",
+  "label": "Scene-setting",
+  "why": "foreshadowing tease about Peter, no information; pays off in section 7",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S036": {
+  "text": "He matters more than he seems to.",
+  "label": "Scene-setting",
+  "why": "foreshadowing tease about Peter, no information; pays off in section 7",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S037": {
+  "text": "The show in one line",
+  "label": "Supporting",
+  "why": "section heading: signpost between parts",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S038": {
+  "text": "A bullied orphan opens the book his parents left him, and it gives him a game-like system that makes him stronger, one quest at a time, while slowly turning him into a vampire.",
+  "label": "Information",
+  "why": "the show's premise in one line",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S039": {
+  "text": "It's our biggest show.",
+  "label": "Information",
+  "why": "claim from the article: our biggest show (allows calling it a hit)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S040": {
+  "text": "It has earned tens of millions of dollars, has been played well over a billion times, and runs to about 2,200 episodes.",
+  "label": "Information",
+  "why": "numbers: earnings, plays, episodes, listeners at Episode 100",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S041": {
+  "text": "Hundreds of thousands of people are still listening at Episode 100.",
+  "label": "Information",
+  "why": "numbers: earnings, plays, episodes, listeners at Episode 100",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S042": {
+  "text": "Here are the decisions that carry it.",
+  "label": "Supporting",
+  "why": "lead-in to the seven decisions",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S043": {
+  "text": "1. Start at the bottom, then pay something small",
+  "label": "Supporting",
+  "why": "technique heading: name it on screen and in VO",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S044": {
+  "text": "The very first line of Episode 1 tells you where Quinn stands:",
+  "label": "Supporting",
+  "why": "lead-in to the excerpt",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S045": {
+  "text": "\"Try not to die by tripping over yourself, Quinn!\"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S046": {
+  "text": "A boy shouted down the hallway, laughing uncontrollably right after.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S047": {
+  "text": "Then the writer gets specific.",
+  "label": "Supporting",
+  "why": "signpost: the writer gets specific",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S048": {
+  "text": "Quinn lives alone in a government flat.",
+  "label": "Scene-setting",
+  "why": "story set-up that gives context and mood before the excerpt, not a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S049": {
+  "text": "\"A TV was mounted on the wall, but Quinn would merely use it as a background noise source and didn't watch anything.\"",
+  "label": "Supporting",
+  "why": "quoted line from the show used as the example",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S050": {
+  "text": "He owns one thing from his parents, a book that won't open: \"One hundred and twelve times - This was the number of different ways that Quinn had tried to open the book.\"",
+  "label": "Scene-setting",
+  "why": "story set-up with quoted details from Episode 1, not a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S051": {
+  "text": "When his glasses break and he cuts his thumb, \"a drop of blood from his thumb landed on top of the book.\"",
+  "label": "Scene-setting",
+  "why": "story set-up with quoted details from Episode 1, not a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S052": {
+  "text": "The book finally opens.",
+  "label": "Scene-setting",
+  "why": "story set-up with quoted details from Episode 1, not a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S053": {
+  "text": "Two details do a lot of work here.",
+  "label": "Supporting",
+  "why": "lead-in to the two details",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S054": {
+  "text": "The TV tells you how lonely he is without anyone saying the word.",
+  "label": "Information",
+  "why": "technique: a detail shows loneliness without saying it",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S055": {
+  "text": "And the book opens on blood.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S056": {
+  "text": "The title has already told you what kind of power runs on blood, and the first episode quietly agrees.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S057": {
+  "text": "Episode 2 pays out at once, and the payment is tiny.",
+  "label": "Information",
+  "why": "technique: pay out early, and small",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S058": {
+  "text": "Quinn wakes up, puts on his broken glasses, and \"noticed that his vision only turned hazy when he put the glasses on.\"",
+  "label": "Scene-setting",
+  "why": "story detail with a quote from Episode 2",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S059": {
+  "text": "No superpowers yet.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S060": {
+  "text": "The thing everyone mocked him for is simply gone.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S061": {
+  "text": "A small, personal reward right away buys the patience the big rewards need.",
+  "label": "Information",
+  "why": "rule: a small, personal reward right away buys patience",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S062": {
+  "text": "The listener has felt the power work before the story asks them to wait for anything.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S063": {
+  "text": "2. Make every reward send a bill",
+  "label": "Supporting",
+  "why": "technique heading: name it on screen and in VO",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S064": {
+  "text": "The system gives freely in the first episodes: better eyesight, quests, stats.",
+  "label": "Supporting",
+  "why": "context: the system gives freely at first",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S065": {
+  "text": "The writer slips in the first cost early.",
+  "label": "Information",
+  "why": "technique: slip in the first cost early",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S066": {
+  "text": "In Episode 3, Quinn learns that \"avoiding direct sunlight meant his stats would instantly return to normal.\"",
+  "label": "Supporting",
+  "why": "examples of the early cost (Episodes 3 and 6)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S067": {
+  "text": "In Episode 6, the academy tests him outdoors, and while his scores come in low he thinks: \"If only he could have taken these tests at night, he would have most likely doubled his scores.\"",
+  "label": "Supporting",
+  "why": "examples of the early cost (Episodes 3 and 6)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S068": {
+  "text": "Then, in Episode 17, the system upgrades him.",
+  "label": "Scene-setting",
+  "why": "story set-up that gives context and mood before the excerpt, not a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S069": {
+  "text": "He's now a Halfling, with a new attack skill.",
+  "label": "Scene-setting",
+  "why": "story set-up that gives context and mood before the excerpt, not a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S070": {
+  "text": "And straight after the reward comes the bill:",
+  "label": "Supporting",
+  "why": "lead-in to the excerpt",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S071": {
+  "text": "[Your hunger grows]",
+  "label": "Supporting",
+  "why": "Excerpt, system message: show it on screen as the show's system pop-up, and read it word for word.",
+  "section": "3. Body",
+  "excerpt_kind": "system message"
+ },
+ "S072": {
+  "text": "[You can no longer suppress your need for blood]",
+  "label": "Supporting",
+  "why": "Excerpt, system message: show it on screen as the show's system pop-up, and read it word for word.",
+  "section": "3. Body",
+  "excerpt_kind": "system message"
+ },
+ "S073": {
+  "text": "[Your HP will decrease by -1 HP every hour until you have consumed human blood!]",
+  "label": "Supporting",
+  "why": "Excerpt, system message: show it on screen as the show's system pop-up, and read it word for word.",
+  "section": "3. Body",
+  "excerpt_kind": "system message"
+ },
+ "S074": {
+  "text": "Episode 17",
+  "label": "Supporting",
+  "why": "Episode marker after the excerpt: the show is already introduced in the hook and the lead-in gives the episode, so it isn't spoken here (as in System Fantasy S022)",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S075": {
+  "text": "Episode 18 opens on Quinn alone: \"Have I become a vampire?\" he mumbled to himself.",
+  "label": "Scene-setting",
+  "why": "story set-up: Episode 18 opens on Quinn alone",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S076": {
+  "text": "Then the narrator lists every clue the listener has already been collecting: \"The book about vampires granting him Exp, growing weaker when hit by sunlight, the constant hunger, the clear night vision, and the way the blood of his first victim had been enticing him to consume it.\"",
+  "label": "Supporting",
+  "why": "the narrator's list of clues: backs up the puzzle the listener is solving",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S077": {
+  "text": "The countdown runs for two episodes.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S078": {
+  "text": "Quinn hunts for any way out.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S079": {
+  "text": "Then Layla, a classmate, finds him pale on the library floor and touches his forehead.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S080": {
+  "text": "Quinn hadn't heard a single word she had said.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S081": {
+  "text": "Her neck had been too mesmerizing.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S082": {
+  "text": "The urge was uncontrollable.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S083": {
+  "text": "Sighing, he pulled Layla by the arm, bringing her close to him.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S084": {
+  "text": "A weak sorry escaped his lips… as he bit into her neck.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S085": {
+  "text": "Episode 19",
+  "label": "Supporting",
+  "why": "Episode marker after the excerpt: the show is already introduced in the hook and the lead-in gives the episode, so it isn't spoken here (as in System Fantasy S022)",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S086": {
+  "text": "Notice the order.",
+  "label": "Supporting",
+  "why": "points the viewer at the technique: notice the order",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S087": {
+  "text": "The system gave him a skill and a stat boost first.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S088": {
+  "text": "The hunger arrived in the same breath.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S089": {
+  "text": "The gift and the price come together, so every upgrade is good news and bad news at once.",
+  "label": "Information",
+  "why": "technique: the gift and the price come together",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S090": {
+  "text": "That's what keeps a power story from going flat.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S091": {
+  "text": "If each new skill only solved problems, Quinn would get stronger and the show would get easier.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S092": {
+  "text": "Here, each step up makes his life harder in a new way, and the listener wants to know what the next level will cost.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S093": {
+  "text": "3. Turn the rules into a puzzle",
+  "label": "Supporting",
+  "why": "technique heading: name it on screen and in VO",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S094": {
+  "text": "The system never hands Quinn a manual.",
+  "label": "Supporting",
+  "why": "context: no manual",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S095": {
+  "text": "He has to work out how it pays, and the writer lets you work it out with him.",
+  "label": "Information",
+  "why": "technique: let the listener work out the rules with the lead",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S096": {
+  "text": "The first clue comes in Episode 9.",
+  "label": "Supporting",
+  "why": "signpost: the first clue",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S097": {
+  "text": "Quinn closes the vampire book, bored, because most of it didn't seem to apply to him.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S098": {
+  "text": "As soon as Quinn closed the book though, he heard a familiar sound and the pop up appeared at the corner of his eyes again.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S099": {
+  "text": "[You have gained more knowledge about the system]",
+  "label": "Supporting",
+  "why": "Excerpt, system message: show it on screen as the show's system pop-up, and read it word for word.",
+  "section": "3. Body",
+  "excerpt_kind": "system message"
+ },
+ "S100": {
+  "text": "[10 Exp received]",
+  "label": "Supporting",
+  "why": "Excerpt, system message: show it on screen as the show's system pop-up, and read it word for word.",
+  "section": "3. Body",
+  "excerpt_kind": "system message"
+ },
+ "S101": {
+  "text": "Episode 9",
+  "label": "Supporting",
+  "why": "Episode marker after the excerpt: the show is already introduced in the hook and the lead-in gives the episode, so it isn't spoken here (as in System Fantasy S022)",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S102": {
+  "text": "Reading about vampires counts as learning about the system.",
+  "label": "Supporting",
+  "why": "explains the first two clues",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S103": {
+  "text": "Then, after the bite, a second rule appears.",
+  "label": "Supporting",
+  "why": "explains the first two clues",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S104": {
+  "text": "By Episode 26 Quinn has drunk from three people, and he spots a pattern.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S105": {
+  "text": "Assuming being positive or negative blood type didn't matter so far.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S106": {
+  "text": "A type had given him strength, B gave him Agility and AB stamina.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S107": {
+  "text": "That left one blood group that Quinn hadn't drunk from yet which was O.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S108": {
+  "text": "Quinn couldn't help but wonder what would happen if he drank the O type.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S109": {
+  "text": "Episode 26",
+  "label": "Supporting",
+  "why": "Episode marker after the excerpt: the show is already introduced in the hook and the lead-in gives the episode, so it isn't spoken here (as in System Fantasy S022)",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S110": {
+  "text": "The writer leaves that question open for nine episodes.",
+  "label": "Supporting",
+  "why": "retells what happens after the excerpt: explains or backs up the teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S111": {
+  "text": "Episode 35 ends with Quinn standing over a defeated fighter whose blood type has just popped up as O: \"Finally, Quinn was going to find out what blood type O had for him.\"",
+  "label": "Supporting",
+  "why": "retells what happens after the excerpt: explains or backs up the teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S112": {
+  "text": "Episode 36 pays it: one free stat point, a full blood bank, and \"Quinn had a few guesses at what the O type would do but this was better than he had imagined.\"",
+  "label": "Supporting",
+  "why": "retells what happens after the excerpt: explains or backs up the teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S113": {
+  "text": "The listener was guessing too.",
+  "label": "Supporting",
+  "why": "retells what happens after the excerpt: explains or backs up the teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S114": {
+  "text": "A rule that's only partly revealed turns the listener into a player.",
+  "label": "Information",
+  "why": "rule: a partly revealed rule turns the listener into a player",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S115": {
+  "text": "Every blood type is a clue, and O is the gap in the pattern that everyone wants filled.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S116": {
+  "text": "It also makes the darkest act in the show, drinking from people, into something the listener half wants Quinn to do, just to find out.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S117": {
+  "text": "4. Keep the label while the strength climbs",
+  "label": "Supporting",
+  "why": "technique heading: name it on screen and in VO",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S118": {
+  "text": "Back in Episode 6, the test gave Quinn his number: \"Quinn Talen, your overall current power level is that of a level 1 ability user,\" Jane informed him.",
+  "label": "Scene-setting",
+  "why": "story set-up: the level 1 label and where everyone sees it",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S119": {
+  "text": "That number is on his wristwatch, where everyone can see it.",
+  "label": "Scene-setting",
+  "why": "story set-up: the level 1 label and where everyone sees it",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S120": {
+  "text": "The writer never lets it change, even as Quinn's real strength climbs.",
+  "label": "Information",
+  "why": "technique: never let the label change while the strength climbs",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S121": {
+  "text": "At first the label is a humiliation.",
+  "label": "Supporting",
+  "why": "the label's stages: humiliation, then mystery",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S122": {
+  "text": "By Episode 30 it's a mystery.",
+  "label": "Supporting",
+  "why": "the label's stages: humiliation, then mystery",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S123": {
+  "text": "Leo, a blind teacher who can sense people's auras, watches Quinn fight and checks his file.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S124": {
+  "text": "\"Pull up the file on Quinn Talen for me.\"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S125": {
+  "text": "\"File found.\"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S126": {
+  "text": "Leo's watch replied.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S127": {
+  "text": "\"Ability?\"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S128": {
+  "text": "\"No ability, power level 1.\"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S129": {
+  "text": "The watch said again.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S130": {
+  "text": "\"Hmm, just what are you hiding Quinn?\"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S131": {
+  "text": "Episode 30",
+  "label": "Supporting",
+  "why": "Episode marker after the excerpt: the show is already introduced in the hook and the lead-in gives the episode, so it isn't spoken here (as in System Fantasy S022)",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S132": {
+  "text": "And by Episode 38 it's a shield.",
+  "label": "Supporting",
+  "why": "the third stage: the label as a shield",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S133": {
+  "text": "Two students, Fei and Brandon, ganged up on Quinn in combat class.",
+  "label": "Scene-setting",
+  "why": "story set-up that gives context and mood before the excerpt, not a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S134": {
+  "text": "That night, wearing a mask, Quinn ambushed Fei on the school roof and drank from him and from his friend Loop.",
+  "label": "Scene-setting",
+  "why": "story set-up that gives context and mood before the excerpt, not a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S135": {
+  "text": "Then Brandon turned up dead, and Quinn had nothing to do with it.",
+  "label": "Scene-setting",
+  "why": "story set-up that gives context and mood before the excerpt, not a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S136": {
+  "text": "He's the obvious suspect, if anyone believed he could fight.",
+  "label": "Scene-setting",
+  "why": "story set-up that gives context and mood before the excerpt, not a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S137": {
+  "text": "Loop, who has worked out who the masked attacker was, begs Quinn to leave him alone: \"I don't know why you're hiding behind that fake power level of yours but please, I just don't want to get involved and I'll stay out of your way.\"",
+  "label": "Scene-setting",
+  "why": "story set-up that gives context and mood before the excerpt, not a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S138": {
+  "text": "Then the narrator spells out why Quinn is safe:",
+  "label": "Supporting",
+  "why": "lead-in to the excerpt",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S139": {
+  "text": "If the other students were to learn about the attacks on Fei and Brandon, they would naturally assume it might have been Quinn wanting payback.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S140": {
+  "text": "However, the one thing that would make them doubt that, was the fact that he was only a level 1 student.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S141": {
+  "text": "Episode 38",
+  "label": "Supporting",
+  "why": "Episode marker after the excerpt: the show is already introduced in the hook and the lead-in gives the episode, so it isn't spoken here (as in System Fantasy S022)",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S142": {
+  "text": "In Episode 41, the academy's officers question him anyway, and say it themselves: \"Although its hard to believe someone with no ability like you could do something like this, there is always a way.\"",
+  "label": "Supporting",
+  "why": "retells what happens after the excerpt: explains or backs up the teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S143": {
+  "text": "The same number that once shamed him now protects him.",
+  "label": "Supporting",
+  "why": "retells what happens after the excerpt: explains or backs up the teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S144": {
+  "text": "The writer gets three kinds of scene out of one label: the insult, the watcher who suspects, and the alibi.",
+  "label": "Information",
+  "why": "technique: three kinds of scene from one label",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S145": {
+  "text": "And in every one of them, you're in on the secret.",
+  "label": "Supporting",
+  "why": "explains the effect on the listener: you're in on the secret",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S146": {
+  "text": "Each time someone looks at Quinn's watch and sees a 1, you know what they don't, and you wait for the moment they find out.",
+  "label": "Supporting",
+  "why": "explains the effect on the listener: you're in on the secret",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S147": {
+  "text": "5. Let a side character flip the scene",
+  "label": "Supporting",
+  "why": "technique heading: name it on screen and in VO",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S148": {
+  "text": "Biting Layla should be a disaster.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S149": {
+  "text": "She's a classmate, she's awake, and she knows.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S150": {
+  "text": "Quinn spends the next episodes waiting for her to turn him in.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S151": {
+  "text": "In Episode 22 she finally makes her demand.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S152": {
+  "text": "\"I want you to hear me out.",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S153": {
+  "text": "I want you to make me a Vampire.\"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S154": {
+  "text": "Quinn was so shocked by the words that had come out of Layla's mouth that he nearly fell out of his seat.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S155": {
+  "text": "\"What, do you realise what you are saying right now?\"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S156": {
+  "text": "\"Please,\" Layla said as if she was begging him.",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote. (The speaker tag is narration.)",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S157": {
+  "text": "\"It's a childhood dream of mine, this type of thing only happens in books or fairy tales and now I have the chance for it to happen right now.\"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S158": {
+  "text": "She said with her eyes lit up.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S159": {
+  "text": "Episode 22",
+  "label": "Supporting",
+  "why": "Episode marker after the excerpt: the show is already introduced in the hook and the lead-in gives the episode, so it isn't spoken here (as in System Fantasy S022)",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S160": {
+  "text": "The narrator's next line is a joke: \"Now Quinn realised why Layla didn't tell anyone, simply put this girl was crazy.\"",
+  "label": "Supporting",
+  "why": "retells what happens after the excerpt: explains or backs up the teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S161": {
+  "text": "In three episodes, a horror scene has turned into a comedy, and a secret has turned into a partnership.",
+  "label": "Supporting",
+  "why": "retells what happens after the excerpt: explains or backs up the teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S162": {
+  "text": "The person who should be the biggest threat to Quinn's secret becomes the first one to share it.",
+  "label": "Information",
+  "why": "technique: the biggest threat becomes the first to share the secret",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S163": {
+  "text": "Later, Layla turns up with garlic and sun cream so they can test which vampire stories are true.",
+  "label": "Supporting",
+  "why": "retells what happens after the excerpt: explains or backs up the teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S164": {
+  "text": "A dark story needs somewhere to breathe, and a side character who reacts the wrong way, on purpose, gives it one.",
+  "label": "Information",
+  "why": "rule: a side character who reacts the wrong way gives a dark story room to breathe",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S165": {
+  "text": "6. Give him a way around the price, then send the bill somewhere else",
+  "label": "Supporting",
+  "why": "technique heading: name it on screen and in VO",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S166": {
+  "text": "Episodes 30 to 100 are where a lot of system stories sag.",
+  "label": "Information",
+  "why": "claim: Episodes 30 to 100 are where many system stories sag",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S167": {
+  "text": "The hero has his power and his rules, and the writer has to find new trouble.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S168": {
+  "text": "My Vampire System finds it by giving Quinn exactly what he needs, and then charging him for it in a different currency.",
+  "label": "Information",
+  "why": "technique: give the lead what he needs, then charge in a different currency",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S169": {
+  "text": "In Episode 50 Quinn discovers a virtual reality game the military uses for training.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S170": {
+  "text": "In Episode 53 he learns two things inside it.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S171": {
+  "text": "His system still works.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S172": {
+  "text": "And the hunger doesn't: \"Only unlike the outside world where his HP would have gone down by 1 – HP.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S173": {
+  "text": "Everything had still remained the same.\"",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S174": {
+  "text": "Then he wins a match.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S175": {
+  "text": "It was unexpected but Quinn had received Exp for defeating an opponent in the game.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S176": {
+  "text": "Suddenly a large grin appeared on his face.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S177": {
+  "text": "Episode 53",
+  "label": "Supporting",
+  "why": "Episode marker after the excerpt: the show is already introduced in the hook and the lead-in gives the episode, so it isn't spoken here (as in System Fantasy S022)",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S178": {
+  "text": "There's the grin again, the same one from Episode 10.",
+  "label": "Supporting",
+  "why": "retells what happens after the excerpt: explains or backs up the teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S179": {
+  "text": "Episode 54 says out loud what it means: \"But now that Quinn was able to level up, it solved his current problem of getting stronger without the need of consuming blood.\"",
+  "label": "Supporting",
+  "why": "retells what happens after the excerpt: explains or backs up the teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S180": {
+  "text": "It looks like a free lunch.",
+  "label": "Supporting",
+  "why": "sets up the apparent free lunch the next lines undercut",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S181": {
+  "text": "He can grow without hurting anyone.",
+  "label": "Supporting",
+  "why": "sets up the apparent free lunch the next lines undercut",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S182": {
+  "text": "So Quinn grinds.",
+  "label": "Scene-setting",
+  "why": "story set-up that gives context and mood before the excerpt, not a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S183": {
+  "text": "He sets the game to match him against level 1 players and beats them one after another.",
+  "label": "Scene-setting",
+  "why": "story set-up that gives context and mood before the excerpt, not a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S184": {
+  "text": "And watch who's looking.",
+  "label": "Supporting",
+  "why": "points the viewer at the watcher",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S185": {
+  "text": "Nate, a strong student from another academy, spectates.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S186": {
+  "text": "And all that he witnessed was Quinn defeating weak level ones in a matter of minutes.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S187": {
+  "text": "But it was strange, for someone as strong as him just what on earth was he doing?",
+  "label": "Question",
+  "why": "Excerpt, narration: the narrator's rhetorical question; read word for word as a question.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S188": {
+  "text": "When Nate thought of him, he never imagined Quinn to be the type of person to bully the weak.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S189": {
+  "text": "\"Let the grinding begin,\" Quinn said as he took down his next opponent.",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote. (The speaker tag is narration.)",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S190": {
+  "text": "Episode 61",
+  "label": "Supporting",
+  "why": "Episode marker after the excerpt: the show is already introduced in the hook and the lead-in gives the episode, so it isn't spoken here (as in System Fantasy S022)",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S191": {
+  "text": "Did you catch it?",
+  "label": "Question",
+  "why": "rhetorical question to the viewer",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S192": {
+  "text": "The boy who opened the show being bullied now looks, from the outside, like a bully.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S193": {
+  "text": "The writer doesn't say it's wrong.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S194": {
+  "text": "Quinn is only levelling up.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S195": {
+  "text": "But the listener feels the turn.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S196": {
+  "text": "By the end of Episode 62, one of his victims has posted a video online: \"What ability is this?",
+  "label": "Scene-setting",
+  "why": "story consequences after the grinding; part of the set-up for the bill",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S197": {
+  "text": "Is he a hacker?\"",
+  "label": "Scene-setting",
+  "why": "story consequences after the grinding; part of the set-up for the bill",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S198": {
+  "text": "Forty episodes later, the man who helped build the game is still waiting for him to log in.",
+  "label": "Scene-setting",
+  "why": "story consequences after the grinding; part of the set-up for the bill",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S199": {
+  "text": "Then the bill arrives in full.",
+  "label": "Supporting",
+  "why": "signpost: then the bill arrives",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S200": {
+  "text": "In Episode 63, Peter, Quinn's roommate, the boy he saved in Episode 10, pushes him into a red portal, the most dangerous kind.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S201": {
+  "text": "Quinn lands alone on a hostile planet, with no game, no Layla, and nobody to drink from.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S202": {
+  "text": "In Episode 75 he levels up again and gets no health back.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S203": {
+  "text": "It made him realise that although his system was like a game, it wasn't.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S204": {
+  "text": "This was real life and the next message made him realise that even more.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S205": {
+  "text": "<Your hunger grows> <You can no longer suppress your need for blood> <Your HP will decrease by -1HP every hour until you have consumed Human blood>",
+  "label": "Supporting",
+  "why": "Excerpt, system message: show it on screen as the show's system pop-up, and read it word for word.",
+  "section": "3. Body",
+  "excerpt_kind": "system message"
+ },
+ "S206": {
+  "text": "Episode 75",
+  "label": "Supporting",
+  "why": "Episode marker after the excerpt: the show is already introduced in the hook and the lead-in gives the episode, so it isn't spoken here (as in System Fantasy S022)",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S207": {
+  "text": "It's the same hunger message from Episode 17, and this time there's no Layla.",
+  "label": "Supporting",
+  "why": "retells what happens after the excerpt: explains or backs up the teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S208": {
+  "text": "Episode 77 ends with Quinn on the floor of an empty arena, talking to his dead parents: \"So this is how my life ends huh.\"",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S209": {
+  "text": "His health hits zero, and the system answers: \"Transformation will now begin.\"",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S210": {
+  "text": "He turns into a beast and kills a man.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S211": {
+  "text": "When he comes back to himself in Episode 86, he looks at the body and says one line.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S212": {
+  "text": "\"I'm really not human anymore, am I?\"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S213": {
+  "text": "Quinn wanted to get stronger to protect himself and others from the abuse of those above but now he had just killed a man, but for some reason, he didn't feel sad about it.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S214": {
+  "text": "In fact, it felt like it was just something he needed to do to survive.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S215": {
+  "text": "Episode 86",
+  "label": "Supporting",
+  "why": "Episode marker after the excerpt: the show is already introduced in the hook and the lead-in gives the episode, so it isn't spoken here (as in System Fantasy S022)",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S216": {
+  "text": "Look at the shape of this stretch.",
+  "label": "Supporting",
+  "why": "points the viewer at the shape of the stretch",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S217": {
+  "text": "The game solved the hunger.",
+  "label": "Supporting",
+  "why": "walks through the chain: game, attention, the old price back",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S218": {
+  "text": "The grinding it allowed drew attention.",
+  "label": "Supporting",
+  "why": "walks through the chain: game, attention, the old price back",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S219": {
+  "text": "And the friendship the show built from Episode 10 put him in the one place where the old price came back worse than before.",
+  "label": "Supporting",
+  "why": "walks through the chain: game, attention, the old price back",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S220": {
+  "text": "When you give your lead a way around the cost, make the shortcut create a debt of its own.",
+  "label": "Information",
+  "why": "rule: make the shortcut create a debt of its own",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S221": {
+  "text": "The middle of a long series stays tense because nothing Quinn gains is ever really free.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S222": {
+  "text": "7. Show the listener the knife early, then let the price spread",
+  "label": "Supporting",
+  "why": "technique heading: name it on screen and in VO",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S223": {
+  "text": "Peter's push in Episode 63 is a shock to Quinn.",
+  "label": "Supporting",
+  "why": "contrast: a shock to Quinn, not to you",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S224": {
+  "text": "It isn't a shock to you.",
+  "label": "Supporting",
+  "why": "contrast: a shock to Quinn, not to you",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S225": {
+  "text": "The writer showed you the setup fourteen episodes earlier.",
+  "label": "Information",
+  "why": "technique: show the set-up early (fourteen episodes earlier)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S226": {
+  "text": "In Episode 49, a gang of first-years corner Peter in an alley with \"another job\" for him.",
+  "label": "Scene-setting",
+  "why": "story set-up that gives context and mood before the excerpt, not a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S227": {
+  "text": "He shakes his head, because \"he would never betray Vorden or Quinn again.\"",
+  "label": "Scene-setting",
+  "why": "story set-up that gives context and mood before the excerpt, not a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S228": {
+  "text": "Their leader, Earl, breaks Peter's fingers, a healer fixes them, and Earl breaks them again.",
+  "label": "Scene-setting",
+  "why": "story set-up that gives context and mood before the excerpt, not a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S229": {
+  "text": "\"Eventually, after an hour had passed of breaking, hurting and re healing Peter.",
+  "label": "Scene-setting",
+  "why": "story set-up that gives context and mood before the excerpt, not a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S230": {
+  "text": "Peter's mind had given in.\"",
+  "label": "Scene-setting",
+  "why": "story set-up that gives context and mood before the excerpt, not a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S231": {
+  "text": "From then on, every friendly scene between Quinn and Peter plays twice: once as friendship, and once as a countdown.",
+  "label": "Information",
+  "why": "effect: every friendly scene plays twice, as friendship and as a countdown",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S232": {
+  "text": "After the push, in Episode 83, Layla corners Peter, and he breaks down: \"I didn't want to do it, I didn't have a choice.\"",
+  "label": "Scene-setting",
+  "why": "story set-up that gives context and mood before the excerpt, not a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S233": {
+  "text": "She walks away with one line: \"You always have a choice.\"",
+  "label": "Scene-setting",
+  "why": "story set-up that gives context and mood before the excerpt, not a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S234": {
+  "text": "The writer pays that line off fifty episodes later.",
+  "label": "Supporting",
+  "why": "signpost: the line pays off fifty episodes later",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S235": {
+  "text": "In Episode 134, a monster called a Dalki lunges at Quinn's back during a fight, and Peter, the weakest of the group, steps in front of the blow.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S236": {
+  "text": "Bright red blood could be seen dripping onto the ground with a fist through his body.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S237": {
+  "text": "But it wasn't Quinn's body that was penetrated.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S238": {
+  "text": "The person who had been hit was Peter.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S239": {
+  "text": "\"Quinn…\"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S240": {
+  "text": "Peter said weakly, coughing out blood that filled his mouth.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S241": {
+  "text": "\"Please…Forgive... me.\"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S242": {
+  "text": "Episode 134",
+  "label": "Supporting",
+  "why": "Episode marker after the excerpt: the show is already introduced in the hook and the lead-in gives the episode, so it isn't spoken here (as in System Fantasy S022)",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S243": {
+  "text": "And look at Quinn's very first thought in Episode 135, before he even shouts Peter's name: \"'Look at all that wasted blood.'\" That's how far the power has taken him.",
+  "label": "Supporting",
+  "why": "retells what happens after the excerpt: explains or backs up the teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S244": {
+  "text": "The system offers a way to save Peter: a blood ritual that would make him one of Quinn's kind.",
+  "label": "Scene-setting",
+  "why": "story set-up: the ritual and Quinn's choice, before the price spreads",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S245": {
+  "text": "Quinn hesitates, because Peter betrayed him, then decides: \"Surely becoming a vampire was better than dying, right?\"",
+  "label": "Scene-setting",
+  "why": "story set-up: the ritual and Quinn's choice, before the price spreads",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S246": {
+  "text": "Peter lives.",
+  "label": "Scene-setting",
+  "why": "story set-up: the ritual and Quinn's choice, before the price spreads",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S247": {
+  "text": "And the price spreads.",
+  "label": "Information",
+  "why": "technique: let the price spread",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S248": {
+  "text": "Peter wakes up a ghoul, and a ghoul needs human flesh.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S249": {
+  "text": "In Episode 154, Quinn asks the system how to cure him.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S250": {
+  "text": "\"Of course there is, but you're not going to like the answer I'm about to give you.\"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S251": {
+  "text": "The system said.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S252": {
+  "text": "\"Just like yourself when you consume blood, you grow stronger, the same goes for Peter when he eats human flesh.",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S253": {
+  "text": "Although for him there is a limit.",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S254": {
+  "text": "Eventually, he will grow so strong that he will be able to evolve and will no longer require human flesh.\"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S255": {
+  "text": "As the system said, Quinn didn't like this answer at all.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S256": {
+  "text": "The solution to Peter no longer requiring to eat human flesh was to eat more human flesh.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S257": {
+  "text": "Episode 154",
+  "label": "Supporting",
+  "why": "Episode marker after the excerpt: the show is already introduced in the hook and the lead-in gives the episode, so it isn't spoken here (as in System Fantasy S022)",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S258": {
+  "text": "That last sentence is the engine of the whole show, in one line.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S259": {
+  "text": "Quinn used his power to save a friend, and now the friend carries a bill of his own.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S260": {
+  "text": "Once the cost of the power lands on the people your lead loves, every choice gets heavier.",
+  "label": "Information",
+  "why": "rule: when the cost lands on people the lead loves, every choice gets heavier",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S261": {
+  "text": "Quinn can't fix this by getting stronger alone.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S262": {
+  "text": "Peter's hunger is his responsibility now.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S263": {
+  "text": "Reading the curve honestly",
+  "label": "Supporting",
+  "why": "section heading: signpost between parts",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S264": {
+  "text": "My Vampire System didn't win on its second episode.",
+  "label": "Information",
+  "why": "data: about half return for Episode 2, below the middle of the biggest shows",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S265": {
+  "text": "About half of the people who start it come back for Episode 2, which is below the middle of our biggest shows.",
+  "label": "Information",
+  "why": "data: about half return for Episode 2, below the middle of the biggest shows",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S266": {
+  "text": "Writers often assume a hit must hook everyone at once.",
+  "label": "Supporting",
+  "why": "sets up the point by countering a common assumption",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S267": {
+  "text": "This one didn't.",
+  "label": "Supporting",
+  "why": "sets up the point by countering a common assumption",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S268": {
+  "text": "What it does is keep the people it hooks.",
+  "label": "Information",
+  "why": "the point: it keeps the people it hooks",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S269": {
+  "text": "From about Episode 15 onward, almost every episode keeps at least 97 of every 100 listeners.",
+  "label": "Information",
+  "why": "data: 97 of 100 from Episode 15; no big cliffs, even where it turns paid",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S270": {
+  "text": "There are no big cliffs in the first 100 episodes, not even around Episode 30, roughly five hours in, where the show turns paid.",
+  "label": "Information",
+  "why": "data: 97 of 100 from Episode 15; no big cliffs, even where it turns paid",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S271": {
+  "text": "The curve can't tell us which decision did the work, and nobody can prove that.",
+  "label": "Information",
+  "why": "caveat: the curve can't show which decision did the work (keep the hedge)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S272": {
+  "text": "What we can see is a show that keeps giving people a reason to press play, episode after episode, at a scale no other show in our data matches.",
+  "label": "Information",
+  "why": "claim: keeps people pressing play at a scale no other show matches",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S273": {
+  "text": "Mistakes to avoid when you borrow this",
+  "label": "Supporting",
+  "why": "section heading: signpost between parts",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S274": {
+  "text": "Copying the vampires.",
+  "label": "Information",
+  "why": "name of a mistake to avoid",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S275": {
+  "text": "The engine is a gain that costs something.",
+  "label": "Information",
+  "why": "the teaching point: a technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S276": {
+  "text": "It works with dragons, beasts, money, memories, or fame.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S277": {
+  "text": "Free power.",
+  "label": "Information",
+  "why": "name of a mistake to avoid",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S278": {
+  "text": "If a new skill only solves problems, the story gets easier and listeners drift.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S279": {
+  "text": "Every upgrade needs a price, a new enemy, or a new person watching.",
+  "label": "Information",
+  "why": "the teaching point: a technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S280": {
+  "text": "Shortcuts with no debt.",
+  "label": "Information",
+  "why": "name of a mistake to avoid",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S281": {
+  "text": "Quinn's game lets him skip the hunger, and it brings him a crowd of suspicious players.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S282": {
+  "text": "If your lead finds a way around the cost, make the way around cost something too.",
+  "label": "Information",
+  "why": "the teaching point: a technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S283": {
+  "text": "Stat screens as filler.",
+  "label": "Information",
+  "why": "name of a mistake to avoid",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S284": {
+  "text": "Show the system's message when it changes a decision.",
+  "label": "Information",
+  "why": "the teaching point: a technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S285": {
+  "text": "Quinn's blood types matter because he has to choose who to drink from.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S286": {
+  "text": "A lead who waits.",
+  "label": "Information",
+  "why": "name of a mistake to avoid",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S287": {
+  "text": "Quinn picks fights, hunts for points, and grinds.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S288": {
+  "text": "A lucky lead who lets the power do the work stops being interesting.",
+  "label": "Information",
+  "why": "the teaching point: a technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S289": {
+  "text": "Rules you break later.",
+  "label": "Information",
+  "why": "name of a mistake to avoid",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S290": {
+  "text": "Once you set a rule, like the hourly health loss when Quinn goes hungry, keep it.",
+  "label": "Information",
+  "why": "the teaching point: a technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S291": {
+  "text": "Listeners are solving your puzzle, and a broken rule tells them the puzzle doesn't matter.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S292": {
+  "text": "Give your lead a power this week, then write down what it will cost them, and who else will end up paying.",
+  "label": "Information",
+  "why": "closing advice: give your lead a power and write down its cost. No closing box, so it stays in the body",
+  "section": "3. Body",
+  "excerpt_kind": null
+ }
+}

@@ -1,0 +1,947 @@
+{
+  "article_slug": "cliffhangers",
+  "title": "Cliffhangers: 10 endings that make listeners press play",
+  "format": {"aspect": "16:9", "resolution": "1920x1080", "fps": 30},
+  "total_s": 375.8,
+  "global": {
+    "palette": ["#1E1B24", "#F4EDE1", "#E8492E", "#8A8494", "#3A3542", "#D9A441"],
+    "palette_roles": "#1E1B24 dark base (textured, faint paper grain); #F4EDE1 paper/light base for cards; #E8492E Sherpa accent (numbers, highlights, CTA buttons); #8A8494 neutral grey (secondary text, dimmed items); #3A3542 neutral dark (card shadows, silhouettes); #D9A441 gold, used only for the hidden-card crown and the system pop-up glow",
+    "fonts": "Heading: Bebas Neue (bold condensed sans), all text cards and item names. Body: Inter (Regular/SemiBold) for subtitles, credits and labels. Quote cards: Courier Prime (script-page look) for the quoted line; show credit under it in Inter SemiBold small caps.",
+    "text_styles": {
+      "ITEM": "Bebas Neue 120px, #F4EDE1 on #1E1B24; number in #E8492E; progress tag 'n/10' Inter 28px #8A8494 top-right",
+      "H1": "Bebas Neue 96px, #F4EDE1, centred",
+      "H2": "Bebas Neue 64px, #F4EDE1",
+      "SUB": "Inter SemiBold 40px, #F4EDE1, max 1 line",
+      "CREDIT": "Inter SemiBold 30px small caps, letter-spacing 0.08em, #8A8494, upper-left, 'Pocket FM' in #E8492E",
+      "QUOTE": "Courier Prime 52px, #1E1B24 on #F4EDE1 paper card, left-aligned, max 3 lines, 6px #E8492E rule on left edge",
+      "SYSTEM": "Share Tech Mono 48px, #F4EDE1 inside a translucent #1E1B24 pop-up box with 2px #D9A441 glowing border and rounded corners",
+      "LABEL": "Inter SemiBold 34px, #F4EDE1",
+      "BUTTON": "Inter Bold 40px, #F4EDE1 on #E8492E rounded pill button, 24px radius"
+    },
+    "safe_area": "Bottom 14% (y > 929 px) is kept free of all graphics and text for burned-in captions. 80 px side margins.",
+    "voice": "One narrator, gender-neutral, warm and mid-pace (150 wpm), speaking writer to writer. Narration lines are storytelling (lighter than teaching lines). Dialogue excerpts are read as the character with the emotion in each scene's vo note. System messages are read flat and machine-like and cut off. The narrator's rhetorical question in scene 13 is read as a real question. Teaching (Information) lines are clear and given room.",
+    "bgm_track": "Royalty-free (e.g. Pixabay licence) cinematic-lo-fi bed, about 92 BPM, 4/4: felt piano motif, soft sub pulse, brushed hi-hat, warm pad; mood curious, intimate, quietly suspenseful. Needs a sparse intro (piano only, for the hook), a main loop with light pulse (preview onward), and a brighter lift variation (from scene 5, the ten endings, and again at the recap), ending on a clean final chord. No vocals. Sits 15 dB under the voice (about -24 dBFS under VO), swells to about -18 dBFS in gaps of 1 s or more, and ducks to -34 dBFS under quoted show lines.",
+    "sfx_rule": "Same entrance SFX for every item card (soft paper whoosh, 250 ms, -20 dB) as an audio bullet point; few other accents. 20 cues total (about 3.2 per minute)."
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "name": "Hook: Hazel's proposal",
+      "start_s": 0.0,
+      "end_s": 32.7,
+      "transition_in": {"type": "fade-from-black", "duration_s": 1.0},
+      "shots": [
+        {"start_s": 0.0, "end_s": 4.0,
+         "visual": "Flat cut-out illustration of a dim wedding hall: arched windows, rows of chairs, a bride (generic, faceless cut-out, white dress) standing alone at the aisle; paper texture.",
+         "layout": "Bride centre-right at 1/3 frame height; hall fills frame; credit upper-left third.",
+         "motion": "Fade from black over 1.0 s; slow push-in 1.0 to 1.05 over the shot, ease-in-out; credit fades up at 0.5 s.",
+         "on_screen_text": [{"text": "Signed & Bound · Pocket FM · Romance", "in_s": 0.5, "out_s": 4.0, "style": "CREDIT"}]},
+        {"start_s": 4.0, "end_s": 8.0,
+         "visual": "Same hall: cut-out guests (grey #8A8494 silhouettes) stand and file out through the doors; a bouquet lies on the floor.",
+         "layout": "Guests left half moving to door at far left; bride stays centre-right.",
+         "motion": "Hard cut; guests slide left in 3 staggered groups 0.3 s apart, ease-in; bouquet drops in at 6.0 s with a small bounce.",
+         "on_screen_text": []},
+        {"start_s": 8.0, "end_s": 11.0,
+         "visual": "Close-up of a paper will document (illegible scribble lines), a wax seal at the bottom; one line highlights in #E8492E.",
+         "layout": "Document centred, tilted 4 degrees, 60% of frame height.",
+         "motion": "Hard cut; document slides up 40 px, ease-out 0.4 s; highlight sweeps left to right over 0.6 s at 9.2 s.",
+         "on_screen_text": []},
+        {"start_s": 11.0, "end_s": 13.8,
+         "visual": "Same document; a blank, empty line where a name would be, marked by a small blinking gap.",
+         "layout": "Same as previous; blank line at centre.",
+         "motion": "Slow push into the blank line 1.0 to 1.15 over the shot.",
+         "on_screen_text": []},
+        {"start_s": 13.8, "end_s": 17.0,
+         "visual": "Wide hall: bride turns toward a tall cut-out man in a dark suit (Landon, faceless silhouette, #3A3542) standing across the hall.",
+         "layout": "Bride left third, man right third, empty aisle between.",
+         "motion": "Hard cut; bride cut-out rotates to face right over 0.5 s; camera pans right 120 px across the shot.",
+         "on_screen_text": []},
+        {"start_s": 17.0, "end_s": 20.5,
+         "visual": "Two-shot close: bride and man face to face, eye lines meeting (simple dotted line between their heads).",
+         "layout": "Bride left, man right, heads at upper third.",
+         "motion": "Hard cut; dotted eye line draws on left to right over 0.6 s at 18.0 s.",
+         "on_screen_text": []},
+        {"start_s": 20.5, "end_s": 24.7,
+         "visual": "Quote card (dialogue): Hazel's line on a paper card over the dimmed two-shot.",
+         "layout": "Card centred, 1100 px wide; illustration behind darkened 60%.",
+         "motion": "Hard cut; card scales 0.95 to 1.0 with fade, 0.3 s ease-out; text types on word by word synced to VO from 21.6 s.",
+         "on_screen_text": [{"text": "\"Sir, would you like to get married?\"", "in_s": 20.6, "out_s": 24.7, "style": "QUOTE, credit 'Signed & Bound' small caps under card"}]},
+        {"start_s": 24.7, "end_s": 27.5,
+         "visual": "Hard cut to black. Then a thin horizontal episode timeline in #8A8494 fades up, with only a small end marker at the right in #E8492E.",
+         "layout": "Black full frame; timeline at vertical centre, 1500 px wide.",
+         "motion": "Hold black 0.8 s; timeline draws left to right over 1.0 s from 25.5 s; playhead dot sits at the right end.",
+         "on_screen_text": []},
+        {"start_s": 27.5, "end_s": 30.2,
+         "visual": "Rewind: a curved #E8492E rewind arrow sweeps the playhead from the end of the timeline back to its start; a small quote-card icon appears at both ends.",
+         "layout": "Timeline centre; text card above it, upper third.",
+         "motion": "Arrow sweeps right to left in 0.8 s, ease-in-out; quote icon copies to the start position at 28.4 s; text slides up 20 px fade-in 0.3 s.",
+         "on_screen_text": [{"text": "Play the ending first, then rewind", "in_s": 27.6, "out_s": 30.2, "style": "H2, centred"}]},
+        {"start_s": 30.2, "end_s": 32.7,
+         "visual": "Timeline with the same quote icon at start and end; next to the man's silhouette an empty speech bubble with a padlock, his answer held back.",
+         "layout": "Timeline centre; empty bubble right of end icon.",
+         "motion": "Hard cut; padlock drops into the bubble at 31.0 s with a small settle; push-out 1.0 to 0.97 into scene transition.",
+         "on_screen_text": []}
+      ],
+      "vo": [
+        {"line": "In Signed & Bound, a Pocket FM romance show, Hazel's wedding is called off while she's still in the dress.", "start_s": 0.25, "end_s": 7.85, "kind": "narration (scene-setting)", "direction": "intrigued, storytelling, light"},
+        {"line": "Her mother's will needs her to marry a Carter. It never says the groom.", "start_s": 8.1, "end_s": 13.7, "kind": "narration (scene-setting)", "direction": "sly, building"},
+        {"line": "She turns to Landon, the groom's uncle.", "start_s": 13.95, "end_s": 16.75, "kind": "narration (scene-setting)", "direction": "anticipation"},
+        {"line": "Without wasting another second, she met his gaze head on and asked, \"Sir, would you like to get married?\"", "start_s": 17.0, "end_s": 24.6, "kind": "dialogue with narration tag", "direction": "tag in narrator voice; the quoted question as Hazel, bold and dazzling"},
+        {"line": "The episode ends there, and Episode 1 opened on that same line. The writer rewinds, holding back his answer.", "start_s": 24.85, "end_s": 32.45, "kind": "teaching", "direction": "writer to writer, knowing"}
+      ],
+      "bgm": [
+        {"at_s": 0.0, "action": "start", "level_db": -26, "note": "Sparse intro, soft romantic felt piano only, under VO."},
+        {"at_s": 20.5, "action": "duck", "level_db": -34, "note": "Duck under Hazel's quoted line."},
+        {"at_s": 24.7, "action": "stop", "level_db": -60, "note": "Stops dead on the question (cut within 50 ms)."},
+        {"at_s": 27.5, "action": "start", "level_db": -26, "note": "Piano motif re-enters, soft, under the rewind line."}
+      ],
+      "sfx": [
+        {"at_s": 0.3, "sound": "Low indoor crowd murmur, room tone with indistinct voices, 7 s, fade out by 7.8 s", "level_db": -32},
+        {"at_s": 24.7, "sound": "Record-stop / tape-stop pitch-down, 400 ms, then silence", "level_db": -20},
+        {"at_s": 27.5, "sound": "Tape-rewind whoosh, fast reverse squeal, 800 ms", "level_db": -22}
+      ]
+    },
+    {
+      "scene": 2,
+      "name": "Preview",
+      "start_s": 32.7,
+      "end_s": 52.3,
+      "transition_in": {"type": "push-left", "duration_s": 0.4},
+      "shots": [
+        {"start_s": 32.7, "end_s": 34.7,
+         "visual": "Dark textured background; vertical list area with 7 faint empty rows; row 1 fills with a short text card and a small question-mark icon.",
+         "layout": "List column left-centre, x 300 to 1500, rows 90 px apart from y 140; icon left of each row.",
+         "motion": "Row card slides in from left 60 px, ease-out 0.25 s; previous rows stay, dimmed to 45% opacity as each new row arrives.",
+         "on_screen_text": [{"text": "What a cliffhanger is", "in_s": 32.7, "out_s": 34.7, "style": "H2 52px, left-aligned, active row #F4EDE1"}]},
+        {"start_s": 34.7, "end_s": 37.3,
+         "visual": "Row 2 fills: card with a small door icon (stay/leave). Row 1 remains, dimmed.",
+         "layout": "As above, row 2.",
+         "motion": "Same slide-in; row 1 dims to 45%.",
+         "on_screen_text": [{"text": "Endings decide who stays", "in_s": 34.7, "out_s": 37.3, "style": "H2 52px, left-aligned"}]},
+        {"start_s": 37.3, "end_s": 39.9,
+         "visual": "Row 3 fills: card with a small warning-triangle icon. Rows 1 and 2 remain, dimmed.",
+         "layout": "Same list column (x 300 to 1500). Row 3 card at y 320 to 400, 1200 px wide, 80 px tall; 56 px warning-triangle icon at x 300, text starting at x 380. Rows 1 and 2 stay above at y 140 and y 230 at 45% opacity; rows 4 to 7 still faint empty outlines below.",
+         "motion": "At 37.3 s row 3 card slides in from x -60 px to its place, ease-out 0.25 s, text fading 0 to 100% over the same 0.25 s; row 2 dims from 100% to 45% over 0.2 s at 37.3 s; the triangle icon pops 0.8 to 1.0 scale at 37.5 s, 0.15 s.",
+         "on_screen_text": [{"text": "Danger is one option", "in_s": 37.3, "out_s": 39.9, "style": "H2 52px, left-aligned"}]},
+        {"start_s": 39.9, "end_s": 43.9,
+         "visual": "Row 4 fills: wider card listing four ending names separated by dots, with a small magnet icon.",
+         "layout": "Row 4, card spans to x 1700.",
+         "motion": "Same slide-in; the four names pop in one by one 0.2 s apart.",
+         "on_screen_text": [{"text": "A question · half a secret · a refusal · a hidden card", "in_s": 39.9, "out_s": 43.9, "style": "H2 44px, left-aligned"}]},
+        {"start_s": 43.9, "end_s": 46.1,
+         "visual": "Row 5 fills: card with a small scissors icon. Rows 1 to 4 remain, dimmed.",
+         "layout": "Same list column. Row 5 card at y 500 to 580, 1200 px wide, 80 px tall; 56 px scissors icon at x 300, text starting at x 380. Rows 1 to 4 above at 45% opacity (row 4 still 1400 px wide); rows 6 and 7 faint empty outlines below.",
+         "motion": "At 43.9 s row 5 card slides in from x -60 px, ease-out 0.25 s, text fading in over 0.25 s; row 4 dims to 45% over 0.2 s; scissors icon snips open and shut once (blades rotate ±15 degrees) at 44.2 s, 0.3 s.",
+         "on_screen_text": [{"text": "Change, then cut", "in_s": 43.9, "out_s": 46.1, "style": "H2 52px, left-aligned"}]},
+        {"start_s": 46.1, "end_s": 48.7,
+         "visual": "Row 6 fills: card with a small play-button icon. Rows 1 to 5 remain, dimmed.",
+         "layout": "Same list column. Row 6 card at y 590 to 670, 1200 px wide, 80 px tall; 56 px play-button icon at x 300, text starting at x 380. Rows 1 to 5 above at 45% opacity; row 7 a faint empty outline below at y 680.",
+         "motion": "At 46.1 s row 6 card slides in from x -60 px, ease-out 0.25 s, text fading in over 0.25 s; row 5 dims to 45% over 0.2 s; play icon pulses 1.0 to 1.15 to 1.0 at 46.4 s, 0.3 s.",
+         "on_screen_text": [{"text": "Start on the answer", "in_s": 46.1, "out_s": 48.7, "style": "H2 52px, left-aligned"}]},
+        {"start_s": 48.7, "end_s": 52.3,
+         "visual": "Row 7 fills: card with a small circular-arrows icon and a crossed-out moon. Then all seven rows light to full opacity together.",
+         "layout": "Row 7; full list visible, last row ends at y 770 (above caption band).",
+         "motion": "Same slide-in; at 51.0 s all rows brighten to 100% in 0.3 s, then list nudges up 10 px.",
+         "on_screen_text": [{"text": "Rotate. Never close the night.", "in_s": 48.7, "out_s": 52.3, "style": "H2 52px, left-aligned, accent #E8492E"}]}
+      ],
+      "vo": [
+        {"line": "What a cliffhanger is.", "start_s": 32.95, "end_s": 34.55, "direction": "brisk"},
+        {"line": "Why your endings decide who stays.", "start_s": 34.8, "end_s": 37.2, "direction": "brisk"},
+        {"line": "Why danger is only one option.", "start_s": 37.45, "end_s": 39.85, "direction": "brisk"},
+        {"line": "Four other endings that can pull just as hard.", "start_s": 40.1, "end_s": 43.7, "direction": "brisk"},
+        {"line": "Letting something change, then cutting.", "start_s": 43.95, "end_s": 45.95, "direction": "brisk"},
+        {"line": "Where the next episode should begin.", "start_s": 46.2, "end_s": 48.6, "direction": "brisk"},
+        {"line": "And why to rotate, never closing the night.", "start_s": 48.85, "end_s": 52.05, "direction": "brisk, landing"}
+      ],
+      "bgm": [
+        {"at_s": 32.7, "action": "change", "level_db": -24, "note": "Main loop enters: light pulse, hi-hat, under VO."}
+      ],
+      "sfx": [
+        {"at_s": 32.7, "sound": "Soft paper whoosh, 300 ms (list entrance)", "level_db": -24, "note": "One entrance accent only; no tick per row, to keep SFX density in range."}
+      ]
+    },
+    {
+      "scene": 3,
+      "name": "What a cliffhanger is",
+      "start_s": 52.3,
+      "end_s": 73.3,
+      "transition_in": {"type": "wipe-right", "duration_s": 0.3},
+      "shots": [
+        {"start_s": 52.3, "end_s": 56.0,
+         "visual": "Diagram: a large #F4EDE1 question-mark speech bubble on the left, an arrow to a red stop bar, and a greyed-out answer bubble beyond the bar.",
+         "layout": "Diagram centred in middle band (y 300 to 700); text above, upper third.",
+         "motion": "Bubble pops in 0.3 s; arrow draws 0.4 s; stop bar drops in at 54.2 s; answer bubble fades to 30% opacity.",
+         "on_screen_text": [{"text": "Question → stop before the answer", "in_s": 52.5, "out_s": 56.0, "style": "H2, centred"}]},
+        {"start_s": 56.0, "end_s": 58.8,
+         "visual": "Two small dials marked by icons only: a question-mark dial and a scissors dial; a writer's hand (flat cut-out) turns each.",
+         "layout": "Dials side by side centre, 400 px apart.",
+         "motion": "Hard cut; hand turns dial 1 at 56.4 s, dial 2 at 57.6 s, each a 0.4 s rotation.",
+         "on_screen_text": []},
+        {"start_s": 58.8, "end_s": 62.2,
+         "visual": "Split screen: left, an open book with the next page corner peeking; right, a phone audio player whose waveform flattens to silence.",
+         "layout": "Left half book, right half phone, thin #8A8494 divider; text upper band.",
+         "motion": "Hard cut; page corner flutters at 59.5 s; waveform shrinks to a flat line over 1.0 s from 60.5 s.",
+         "on_screen_text": [{"text": "On Pocket FM, the stop matters more than in a book", "in_s": 58.8, "out_s": 62.2, "style": "SUB, centred, upper third"}]},
+        {"start_s": 62.2, "end_s": 66.0,
+         "visual": "Close-up of the phone player (generic, unbranded UI mock-up): silent flat waveform, a glowing next-episode button (icon only, skip-forward arrow) with a padlock badge.",
+         "layout": "Phone centred, 700 px tall; text upper third.",
+         "motion": "Button glow pulses twice; a finger icon taps it at 64.6 s, ripple 0.3 s.",
+         "on_screen_text": [{"text": "Past the free episodes, your ending is what they pay to resolve", "in_s": 62.2, "out_s": 66.0, "style": "SUB, centred, upper third"}]},
+        {"start_s": 66.0, "end_s": 69.0,
+         "visual": "A 10 by 10 grid of 100 small grey listener dots (headphone icons).",
+         "layout": "Grid centred, 620 px square.",
+         "motion": "Hard cut; dots fade in row by row, 0.05 s stagger, finishing by 68.0 s.",
+         "on_screen_text": []},
+        {"start_s": 69.0, "end_s": 73.3,
+         "visual": "Same grid: dots light #E8492E from top-left; 97 lit, then flicker between 97 and 99 lit; the 1 to 3 unlit dots stay grey.",
+         "layout": "Grid centre; text upper third.",
+         "motion": "Fill sweeps across 1.0 s from 69.2 s; last two dots blink on/off at 0.5 s intervals to show the 97 to 99 range.",
+         "on_screen_text": [{"text": "In our top shows, most episodes keep 97–99 of every 100 listeners", "in_s": 69.0, "out_s": 73.3, "style": "SUB, centred, upper third, '97–99' in #E8492E"}]}
+      ],
+      "vo": [
+        {"line": "A cliffhanger plants a question and stops before the answer. The skill is choosing both.", "start_s": 52.55, "end_s": 58.55, "direction": "clear, defining"},
+        {"line": "Your last line is the last thing they hear, and the next episode is one tap away.", "start_s": 58.8, "end_s": 65.6, "direction": "weighty"},
+        {"line": "In our top shows, most episodes keep 97 to 99 of every 100 listeners for the next one.", "start_s": 65.85, "end_s": 73.05, "direction": "confident"}
+      ],
+      "bgm": [
+        {"at_s": 52.3, "action": "continue", "level_db": -26, "note": "Pulse continues, slightly lower."},
+        {"at_s": 61.0, "action": "duck", "level_db": -32, "note": "Brief dip as the waveform goes silent, back to -26 by 63 s."}
+      ],
+      "sfx": [
+        {"at_s": 64.6, "sound": "Soft UI tap, short rounded click, 80 ms", "level_db": -24}
+      ]
+    },
+    {
+      "scene": 4,
+      "name": "Four steps to build an ending",
+      "start_s": 73.3,
+      "end_s": 104.8,
+      "transition_in": {"type": "push-left", "duration_s": 0.4},
+      "shots": [
+        {"start_s": 73.3, "end_s": 76.1,
+         "visual": "Paper script page background; four empty numbered card slots (numerals 1 to 4 only, no step names yet).",
+         "layout": "Four slots in a row, centred, 360 px wide each, at y 380 to 620.",
+         "motion": "Slots draw on as dashed outlines, staggered 0.15 s, ease-out.",
+         "on_screen_text": []},
+        {"start_s": 76.1, "end_s": 80.2,
+         "visual": "Full-screen numbered step card 1 with a question-mark icon.",
+         "layout": "Card full frame, dark base; numeral large left, name right.",
+         "motion": "Slot 1 zooms to full screen 0.35 s ease-out; numeral counts in.",
+         "on_screen_text": [{"text": "1 Name the question", "in_s": 76.2, "out_s": 80.2, "style": "ITEM (step card), numeral #E8492E"}]},
+        {"start_s": 80.2, "end_s": 84.3,
+         "visual": "Script page with a single speech bubble above Hazel's cut-out (from scene 1) holding the one-sentence question.",
+         "layout": "Hazel cut-out left third; bubble centre-right.",
+         "motion": "Hard cut; bubble pops at 81.6 s, 0.25 s overshoot.",
+         "on_screen_text": [{"text": "Will Landon say yes?", "in_s": 81.6, "out_s": 84.3, "style": "QUOTE 56px inside bubble"}]},
+        {"start_s": 84.3, "end_s": 88.0,
+         "visual": "Step card 2 with a shifting-arrows icon; a step tracker strip at top.",
+         "layout": "Card full frame; tracker strip top 8% showing 1 2 3 4 with 2 highlighted.",
+         "motion": "Card pushes in from right 0.3 s.",
+         "on_screen_text": [{"text": "2 Let something change", "in_s": 84.4, "out_s": 88.0, "style": "ITEM (step card)"}]},
+        {"start_s": 88.0, "end_s": 91.4,
+         "visual": "Four small icons in a row: a ring (proposal), an eye (reveal), a dagger (threat), a forked path (choice), each with its label.",
+         "layout": "Row of four icons centred at y 480, labels under each.",
+         "motion": "Icons pop in synced to VO words at 0.6 s intervals from 88.2 s.",
+         "on_screen_text": [{"text": "a proposal · a reveal · a threat · a choice", "in_s": 88.2, "out_s": 91.4, "style": "LABEL under icons"}]},
+        {"start_s": 91.4, "end_s": 95.0,
+         "visual": "Step card 3 with a scissors icon; tracker shows 3 highlighted.",
+         "layout": "Card full frame; tracker top 8%.",
+         "motion": "Card pushes in from right 0.3 s.",
+         "on_screen_text": [{"text": "3 Cut before anyone answers", "in_s": 91.5, "out_s": 95.0, "style": "ITEM (step card)"}]},
+        {"start_s": 95.0, "end_s": 98.0,
+         "visual": "Script page with two lines: Hazel's line typed, and the reply line below it shown as blank grey bars; a dashed cut line between them and a scissors icon.",
+         "layout": "Script lines centred, left-aligned at x 360; scissors on the cut line, right edge.",
+         "motion": "Scissors travels the dashed line left to right 0.6 s at 95.6 s; lower blank reply line falls away and fades at 96.4 s.",
+         "on_screen_text": [{"text": "\"Sir, would you like to get married?\"", "in_s": 95.0, "out_s": 98.0, "style": "QUOTE 48px, script-page line"}]},
+        {"start_s": 98.0, "end_s": 101.5,
+         "visual": "Step card 4 with a play-button icon; tracker shows 4 highlighted.",
+         "layout": "Card full frame; tracker top 8%.",
+         "motion": "Card pushes in from right 0.3 s.",
+         "on_screen_text": [{"text": "4 Start the next episode on the answer", "in_s": 98.1, "out_s": 101.5, "style": "ITEM (step card), 96px"}]},
+        {"start_s": 101.5, "end_s": 104.8,
+         "visual": "An 'Episode 2' tab card opening on Landon's reply as a quote card; a small question mark floats up from it.",
+         "layout": "Episode tab upper-left of card; quote centred; question-mark icon upper-right.",
+         "motion": "Hard cut; card flips open 0.3 s; question mark rises 40 px and fades in at 102.8 s.",
+         "on_screen_text": [{"text": "\"Miss Ellington, are you kidding me?\"", "in_s": 101.6, "out_s": 104.8, "style": "QUOTE, credit 'Signed & Bound' under card"}]}
+      ],
+      "vo": [
+        {"line": "Here's the method, in four steps.", "start_s": 73.55, "end_s": 75.95, "direction": "signpost"},
+        {"line": "One, name the question in one sentence: what does the listener want to know? For Hazel, will Landon say yes?", "start_s": 76.2, "end_s": 84.2, "direction": "instructive"},
+        {"line": "Two, let something change: a proposal, a reveal, a threat, a choice. No change, no open question.", "start_s": 84.45, "end_s": 91.25, "direction": "instructive"},
+        {"line": "Three, cut before anyone answers: end on the line before the reply lands. Landon never speaks.", "start_s": 91.5, "end_s": 97.9, "direction": "instructive, a beat of silence after"},
+        {"line": "Four, open the next episode on the answer, then a new question: why would Landon agree?", "start_s": 98.15, "end_s": 104.55, "direction": "instructive, curious"}
+      ],
+      "bgm": [
+        {"at_s": 73.3, "action": "continue", "level_db": -24, "note": "Steady, focused beat under VO."}
+      ],
+      "sfx": [
+        {"at_s": 95.6, "sound": "Crisp paper scissor snip, single cut, 200 ms", "level_db": -20}
+      ]
+    },
+    {
+      "scene": 5,
+      "name": "Ten endings we like",
+      "start_s": 104.8,
+      "end_s": 109.3,
+      "transition_in": {"type": "push-left", "duration_s": 0.4},
+      "shots": [
+        {"start_s": 104.8, "end_s": 109.3,
+         "visual": "A row of ten empty card slots, each showing only its numeral 1 to 10 (no names, so nothing is previewed).",
+         "layout": "Ten slots in a row, 150 px wide, centred at y 520; text upper third.",
+         "motion": "Slots slide up staggered 0.08 s, ease-out; at 108.6 s slot 1 brightens and the camera starts pushing into it (match into scene 6).",
+         "on_screen_text": [{"text": "10 endings, each from a real Pocket FM show", "in_s": 105.0, "out_s": 109.3, "style": "H2, centred, upper third"}]}
+      ],
+      "vo": [
+        {"line": "Ten endings that keep turning up in our biggest hits.", "start_s": 105.05, "end_s": 109.05, "direction": "inviting"}
+      ],
+      "bgm": [
+        {"at_s": 104.8, "action": "change", "level_db": -24, "note": "Lift into the brighter loop variation."}
+      ],
+      "sfx": []
+    },
+    {
+      "scene": 6,
+      "name": "1. The sudden twist",
+      "start_s": 109.3,
+      "end_s": 134.15,
+      "transition_in": {"type": "zoom-through", "duration_s": 0.4, "note": "Zoom through slot 1 from scene 5 into the item card."},
+      "shots": [
+        {"start_s": 109.3, "end_s": 112.8,
+         "visual": "Item card: number, name and a tiny icon of a card flipping; progress tag '1/10'.",
+         "layout": "Number + name centred-left; icon right; progress tag top-right.",
+         "motion": "Card lands from zoom; icon flips once at 110.5 s.",
+         "on_screen_text": [{"text": "1 · The sudden twist", "in_s": 109.4, "out_s": 112.8, "style": "ITEM"}]},
+        {"start_s": 112.8, "end_s": 116.6,
+         "visual": "Diagram: a paper card marked with a lightbulb icon (what the listener believed) flips upside down when a new card drops on it.",
+         "layout": "Centred diagram.",
+         "motion": "New card drops at 113.6 s; belief card rotates 180 degrees 0.4 s.",
+         "on_screen_text": []},
+        {"start_s": 116.6, "end_s": 120.0,
+         "visual": "Flat illustration: kind old man (cut-out, grey beard) holding out a business card to a young college student with a backpack.",
+         "layout": "Old man left, student right; credit upper-left.",
+         "motion": "Hard cut; card slides from man's hand toward student, 0.5 s.",
+         "on_screen_text": [{"text": "My Dragon Princess · Pocket FM · Fantasy", "in_s": 116.7, "out_s": 120.0, "style": "CREDIT"}]},
+        {"start_s": 120.0, "end_s": 127.4,
+         "visual": "Quote card (dialogue, Elder Liam) over the dimmed illustration.",
+         "layout": "Card centred, 1300 px wide, max 3 lines; credit small caps under card.",
+         "motion": "Card scales in 0.3 s; at 123.6 s slow push-in 1.0 to 1.06; 'son-in-law' underlines in #E8492E at 126.2 s.",
+         "on_screen_text": [{"text": "\"...you are not only a student of the university but also the dragon king's son-in-law.\"", "in_s": 120.1, "out_s": 127.4, "style": "QUOTE, credit 'My Dragon Princess'"}]},
+        {"start_s": 127.4, "end_s": 130.6,
+         "visual": "A laughing-face icon standing on a floor line; the floor drops away under it.",
+         "layout": "Icon centred on a horizontal floor at y 600.",
+         "motion": "Icon bobs (laughing) 1.2 s; floor splits and falls at 129.2 s, icon drops 80 px.",
+         "on_screen_text": []},
+        {"start_s": 130.6, "end_s": 134.15,
+         "visual": "Two circles: a small swirl icon (strange world) slides into a house icon (everyday world) and merges.",
+         "layout": "Circles centred; text upper third.",
+         "motion": "Swirl circle slides right 0.6 s and overlaps the house circle.",
+         "on_screen_text": [{"text": "Pull the strange world into the hero's everyday one", "in_s": 130.7, "out_s": 134.15, "style": "SUB, centred, upper third"}]}
+      ],
+      "vo": [
+        {"line": "One: the sudden twist. A new fact flips everything the listener believed.", "start_s": 109.55, "end_s": 114.35, "direction": "punchy"},
+        {"line": "In My Dragon Princess, a Pocket FM fantasy show, Elder Liam tells Jacob:", "start_s": 114.6, "end_s": 119.8, "kind": "narration (scene-setting)", "direction": "set-up, light"},
+        {"line": "\"From now on, you are not only a student of the university but also the dragon king's son-in-law.\"", "start_s": 120.05, "end_s": 127.25, "kind": "dialogue", "direction": "Elder Liam, calm and amused"},
+        {"line": "The writer lands it right after a joke. A twist hits hardest on a light moment.", "start_s": 127.5, "end_s": 133.9, "direction": "writer to writer"}
+      ],
+      "bgm": [
+        {"at_s": 109.3, "action": "continue", "level_db": -24, "note": "Light, playful."},
+        {"at_s": 120.0, "action": "duck", "level_db": -34, "note": "Duck under quoted line; low drop."},
+        {"at_s": 127.4, "action": "continue", "level_db": -24, "note": "Back under VO."}
+      ],
+      "sfx": [
+        {"at_s": 109.3, "sound": "Item-card entrance: soft paper whoosh, 250 ms", "level_db": -20}
+      ]
+    },
+    {
+      "scene": 7,
+      "name": "2. The unanswered question",
+      "start_s": 134.15,
+      "end_s": 150.1,
+      "transition_in": {"type": "push-left", "duration_s": 0.4},
+      "shots": [
+        {"start_s": 134.15, "end_s": 137.6,
+         "visual": "Item card: number, name, tiny icon of a question bubble with no reply; progress '2/10'.",
+         "layout": "Same item-card template.",
+         "motion": "Card pushes in; icon pulses once.",
+         "on_screen_text": [{"text": "2 · The unanswered question", "in_s": 134.2, "out_s": 137.6, "style": "ITEM"}]},
+        {"start_s": 137.6, "end_s": 141.0,
+         "visual": "Diagram: question bubble, then a vertical end bar (bar only, no text), then an empty answer bubble beyond it.",
+         "layout": "Left to right across centre band.",
+         "motion": "Bubble pops; bar slams down at 139.8 s.",
+         "on_screen_text": []},
+        {"start_s": 141.0, "end_s": 145.5,
+         "visual": "Hazel's quote card returns over the two-shot illustration from scene 1, with an arrow from Hazel to the one man.",
+         "layout": "Quote card upper-centre; two cut-outs below; caption line under card.",
+         "motion": "Match-cut on the quote-card shape; arrow draws Hazel to man 0.5 s at 142.5 s.",
+         "on_screen_text": [
+           {"text": "\"Sir, would you like to get married?\"", "in_s": 141.1, "out_s": 145.5, "style": "QUOTE, credit 'Signed & Bound'"},
+           {"text": "Asked out loud, to the one person who can answer", "in_s": 142.3, "out_s": 145.5, "style": "SUB 34px under card"}]},
+        {"start_s": 145.5, "end_s": 150.1,
+         "visual": "Script page: under Hazel's line, a reply line with only a blinking text cursor where Landon's answer would go.",
+         "layout": "Script line centred; cursor below.",
+         "motion": "Cursor blinks 0.5 s on/off; slow push-in to the cursor 1.0 to 1.12.",
+         "on_screen_text": []}
+      ],
+      "vo": [
+        {"line": "Two: the unanswered question. Someone asks something that matters, and the episode ends before the answer.", "start_s": 134.4, "end_s": 140.8, "direction": "clear"},
+        {"line": "You've heard it: Hazel's proposal, asked out loud to the one person who can answer. You wait for one word from Landon.", "start_s": 141.05, "end_s": 149.85, "direction": "knowing"}
+      ],
+      "bgm": [
+        {"at_s": 134.15, "action": "continue", "level_db": -25, "note": "Thinned to a held suspense pad."}
+      ],
+      "sfx": [
+        {"at_s": 134.15, "sound": "Item-card entrance: soft paper whoosh, 250 ms", "level_db": -20}
+      ]
+    },
+    {
+      "scene": 8,
+      "name": "3. Half a secret",
+      "start_s": 150.1,
+      "end_s": 172.15,
+      "transition_in": {"type": "push-left", "duration_s": 0.4},
+      "shots": [
+        {"start_s": 150.1, "end_s": 153.6,
+         "visual": "Item card: number, name, tiny icon of a sentence half faded; progress '3/10'.",
+         "layout": "Item-card template.",
+         "motion": "Card pushes in.",
+         "on_screen_text": [{"text": "3 · Half a secret", "in_s": 150.2, "out_s": 153.6, "style": "ITEM"}]},
+        {"start_s": 153.6, "end_s": 156.5,
+         "visual": "Abstract sentence of grey bars; the second half dissolves into dots; a large glow behind it.",
+         "layout": "Bars centred.",
+         "motion": "Right half dissolves 0.8 s from 154.4 s; glow pulses once.",
+         "on_screen_text": []},
+        {"start_s": 156.5, "end_s": 160.2,
+         "visual": "Flat illustration: dim bedroom, a young man with glasses beside an old open book glowing faintly.",
+         "layout": "Figure centre-right; book foreground left; credit upper-left.",
+         "motion": "Hard cut; book glow flickers; slow push-in.",
+         "on_screen_text": [{"text": "My Vampire System · Pocket FM · Fantasy", "in_s": 156.6, "out_s": 160.2, "style": "CREDIT"}]},
+        {"start_s": 160.2, "end_s": 163.6,
+         "visual": "Point of view: room blurs, dark vignette closes like eyelids.",
+         "layout": "Full frame.",
+         "motion": "Gaussian blur rises 0 to 12 px; vignette closes from edges over 3 s.",
+         "on_screen_text": []},
+        {"start_s": 163.6, "end_s": 166.6,
+         "visual": "The show's system pop-up (game-style UI box) over the near-black frame; the message types out and glitches off mid-word.",
+         "layout": "Pop-up centred, 1200 px wide.",
+         "motion": "Box snaps in 0.15 s; text types synced to VO; at 166.2 s RGB-split glitch and the box cuts to black.",
+         "on_screen_text": [{"text": "<Congratulations you have been granted the Va....>", "in_s": 163.65, "out_s": 166.6, "style": "SYSTEM"}]},
+        {"start_s": 166.6, "end_s": 169.3,
+         "visual": "Black frame; a small grey silhouette of the young man fades up with a question mark above him.",
+         "layout": "Silhouette centre.",
+         "motion": "Fade up 0.5 s; question mark bobs.",
+         "on_screen_text": []},
+        {"start_s": 169.3, "end_s": 172.15,
+         "visual": "Same silhouette; the question mark grows and turns #E8492E; faint branching lines spread from him.",
+         "layout": "Black #1E1B24 full frame. Grey #8A8494 silhouette 360 px tall, centred horizontally, feet at y 820. Question mark above his head, centred at x 960, y 300, 140 px tall at the start. Six thin #8A8494 lines (2 px) branch from his shoulders, three fanning left and three right, each about 500 px long, ending between y 200 and y 700. Nothing below y 929.",
+         "motion": "Hard cut from the previous shot's framing (same silhouette position). At 169.4 s the question mark changes colour from #F4EDE1 to #E8492E over 0.3 s and scales 1.0 to 1.3 over 1.5 s, ease-out. The branching lines draw outward from the shoulders over 1.2 s starting at 169.8 s, staggered 0.1 s, ease-out. All elements hold from 171.3 s to the cut.",
+         "on_screen_text": []}
+      ],
+      "vo": [
+        {"line": "Three: half a secret. You hear just enough of an answer to know it's big.", "start_s": 150.35, "end_s": 156.35, "direction": "teasing"},
+        {"line": "In My Vampire System, a Pocket FM fantasy show, Quinn hears one message just before passing out.", "start_s": 156.6, "end_s": 163.4, "kind": "narration (scene-setting)", "direction": "set-up, light"},
+        {"line": "Congratulations you have been granted the Va....", "start_s": 163.65, "end_s": 166.45, "kind": "system message", "direction": "flat machine voice (slight bitcrush/filter), cuts off abruptly mid-word"},
+        {"line": "Guessing is fine. Now you want to know what it means for Quinn.", "start_s": 166.7, "end_s": 171.9, "direction": "writer to writer"}
+      ],
+      "bgm": [
+        {"at_s": 150.1, "action": "continue", "level_db": -25, "note": "Low synth hum layer."},
+        {"at_s": 163.6, "action": "duck", "level_db": -36, "note": "Duck under the system message."},
+        {"at_s": 166.2, "action": "stop", "level_db": -60, "note": "Cuts with the message."},
+        {"at_s": 166.7, "action": "start", "level_db": -25, "note": "Bed returns under VO."}
+      ],
+      "sfx": [
+        {"at_s": 150.1, "sound": "Item-card entrance: soft paper whoosh, 250 ms", "level_db": -20},
+        {"at_s": 163.6, "sound": "Digital system ping, bright two-tone UI notification, 300 ms", "level_db": -20},
+        {"at_s": 166.2, "sound": "Digital glitch cut-off, short static burst then silence, 250 ms", "level_db": -22}
+      ]
+    },
+    {
+      "scene": 9,
+      "name": "4. Life or death",
+      "start_s": 172.15,
+      "end_s": 198.6,
+      "transition_in": {"type": "push-left", "duration_s": 0.4},
+      "shots": [
+        {"start_s": 172.15, "end_s": 175.6,
+         "visual": "Item card: number, name, tiny icon of a heartbeat line; progress '4/10'.",
+         "layout": "Item-card template.",
+         "motion": "Card pushes in; heartbeat line draws once.",
+         "on_screen_text": [{"text": "4 · Life or death", "in_s": 172.2, "out_s": 175.6, "style": "ITEM"}]},
+        {"start_s": 175.6, "end_s": 179.3,
+         "visual": "A single speech-bubble line (grey bars) that casts a long red shadow shaped like a warning triangle.",
+         "layout": "Bubble upper-centre; shadow falls down-right.",
+         "motion": "Shadow grows 1.2 s from 176.6 s.",
+         "on_screen_text": []},
+        {"start_s": 179.3, "end_s": 183.4,
+         "visual": "Flat illustration: carriage interior at night, window with moon; two silhouettes facing each other (an older man left, a smiling servant right).",
+         "layout": "Silhouettes left and right; credit upper-left.",
+         "motion": "Hard cut; gentle carriage sway 2 px; moon passes window.",
+         "on_screen_text": [{"text": "The Duke's Masked Bride · Pocket FM · Romance", "in_s": 179.4, "out_s": 183.4, "style": "CREDIT"}]},
+        {"start_s": 183.4, "end_s": 187.6,
+         "visual": "Closer two-shot: older man sits back, chin raised; servant raises a hand to cover his mouth.",
+         "layout": "Two-shot, tighter.",
+         "motion": "Push-in 1.0 to 1.08; hand rises at 186.4 s.",
+         "on_screen_text": []},
+        {"start_s": 187.6, "end_s": 193.8,
+         "visual": "Quote card (dialogue, Rowan) with a red #E8492E left rule and red-tinted shadow over the darkened carriage.",
+         "layout": "Card centred, 1300 px, max 3 lines.",
+         "motion": "Card scales in 0.3 s; 'killed' flashes red at 191.6 s; slow push-in.",
+         "on_screen_text": [{"text": "\"Is that so? I remember these very words when I killed his first wife's father.\"", "in_s": 187.7, "out_s": 193.8, "style": "QUOTE, red accent, credit 'The Duke's Masked Bride'"}]},
+        {"start_s": 193.8, "end_s": 198.6,
+         "visual": "Left: a single line of text bars glowing; right: a thick page of description fading out; a looming dark faceless silhouette (William) grows behind the single line.",
+         "layout": "Split left/right; silhouette behind left.",
+         "motion": "Page fades to 20% over 1 s; silhouette scales up 1.0 to 1.2.",
+         "on_screen_text": []}
+      ],
+      "vo": [
+        {"line": "Four: life or death. Someone is left in real danger, and it can take just one sentence.", "start_s": 172.4, "end_s": 179.2, "direction": "tense"},
+        {"line": "In The Duke's Masked Bride, a Pocket FM romance show, Desmond tells William's servant, Rowan, he can never be harmed.", "start_s": 179.45, "end_s": 187.45, "kind": "narration (scene-setting)", "direction": "set-up, light"},
+        {"line": "\"Is that so? I remember these very words when I killed his first wife's father.\"", "start_s": 187.7, "end_s": 193.7, "kind": "dialogue", "direction": "Rowan, quiet and devilish"},
+        {"line": "That one line makes William scarier than a page of description.", "start_s": 193.95, "end_s": 198.35, "direction": "writer to writer"}
+      ],
+      "bgm": [
+        {"at_s": 172.15, "action": "continue", "level_db": -25, "note": "Low, menacing filter on the bed."},
+        {"at_s": 187.6, "action": "duck", "level_db": -34, "note": "Duck under the quoted line."},
+        {"at_s": 193.8, "action": "continue", "level_db": -25, "note": "Back under VO."}
+      ],
+      "sfx": [
+        {"at_s": 172.15, "sound": "Item-card entrance: soft paper whoosh, 250 ms", "level_db": -20}
+      ]
+    },
+    {
+      "scene": 10,
+      "name": "5. The emotional ending",
+      "start_s": 198.6,
+      "end_s": 221.85,
+      "transition_in": {"type": "push-left", "duration_s": 0.4},
+      "shots": [
+        {"start_s": 198.6, "end_s": 201.6,
+         "visual": "Item card: number, name, tiny heart icon; progress '5/10'.",
+         "layout": "Item-card template.",
+         "motion": "Card pushes in.",
+         "on_screen_text": [{"text": "5 · The emotional ending", "in_s": 198.7, "out_s": 201.6, "style": "ITEM"}]},
+        {"start_s": 201.6, "end_s": 204.3,
+         "visual": "A vertical feeling meter (heart at top) fills to its peak and the frame holds there.",
+         "layout": "Meter centred.",
+         "motion": "Fill rises 1.2 s, holds.",
+         "on_screen_text": []},
+        {"start_s": 204.3, "end_s": 207.6,
+         "visual": "Flat illustration: temple altar, a boy holding a cracking egg, crowd silhouettes below.",
+         "layout": "Altar top-centre; crowd lower band (above caption area); credit upper-left.",
+         "motion": "Hard cut; egg crack lines draw at 205.4 s.",
+         "on_screen_text": [{"text": "Weakest Beast Tamer · Pocket FM · Fantasy", "in_s": 204.4, "out_s": 207.6, "style": "CREDIT"}]},
+        {"start_s": 207.6, "end_s": 210.9,
+         "visual": "A small grey spore cloud drifts up from the egg; crowd silhouettes tilt back laughing.",
+         "layout": "Cloud centre over altar.",
+         "motion": "Cloud drifts up 60 px; crowd bob loop.",
+         "on_screen_text": []},
+        {"start_s": 210.9, "end_s": 215.5,
+         "visual": "The boy walks down the temple steps, head high, back to the crowd (narration moment; no quote card).",
+         "layout": "Boy centre, stairs diagonal.",
+         "motion": "Boy descends 3 steps over 4 s; slow push-in.",
+         "on_screen_text": []},
+        {"start_s": 215.5, "end_s": 218.6,
+         "visual": "Gap diagram: a low bar and a high bar with an empty gap between them.",
+         "layout": "Bars left and right; labels under each.",
+         "motion": "Bars grow 0.5 s; gap highlighted with dashed bracket.",
+         "on_screen_text": [
+           {"text": "How he's treated", "in_s": 215.6, "out_s": 218.6, "style": "LABEL under left bar"},
+           {"text": "What you want for him", "in_s": 216.4, "out_s": 218.6, "style": "LABEL under right bar"}]},
+        {"start_s": 218.6, "end_s": 221.85,
+         "visual": "Same bars; an #E8492E arrow spans the gap, pulling a headphones icon toward the right bar.",
+         "layout": "As above.",
+         "motion": "Arrow draws 0.6 s; headphone icon slides along it.",
+         "on_screen_text": [
+           {"text": "How he's treated", "in_s": 218.6, "out_s": 221.85, "style": "LABEL under left bar"},
+           {"text": "What you want for him", "in_s": 218.6, "out_s": 221.85, "style": "LABEL under right bar"}]}
+      ],
+      "vo": [
+        {"line": "Five: the emotional ending. The episode stops on a feeling at its peak.", "start_s": 198.85, "end_s": 204.05, "direction": "warm"},
+        {"line": "In Weakest Beast Tamer, a Pocket FM fantasy show, Ren's beast is the weakest ever recorded.", "start_s": 204.3, "end_s": 210.7, "kind": "narration (scene-setting)", "direction": "set-up, sympathetic"},
+        {"line": "He wouldn't give these brats the pleasure of seeing him cry.", "start_s": 210.95, "end_s": 215.35, "kind": "narration (excerpt)", "direction": "narrator voice, quiet and defiant"},
+        {"line": "The pull is the gap between how he's treated and what you want for him.", "start_s": 215.6, "end_s": 221.6, "direction": "writer to writer"}
+      ],
+      "bgm": [
+        {"at_s": 198.6, "action": "continue", "level_db": -25, "note": "Gentle, aching piano layer."},
+        {"at_s": 210.9, "action": "duck", "level_db": -32, "note": "Lower under the excerpt narration."},
+        {"at_s": 215.5, "action": "continue", "level_db": -25, "note": "Back under VO."}
+      ],
+      "sfx": [
+        {"at_s": 198.6, "sound": "Item-card entrance: soft paper whoosh, 250 ms", "level_db": -20}
+      ]
+    },
+    {
+      "scene": 11,
+      "name": "6. The teased reveal",
+      "start_s": 221.85,
+      "end_s": 247.9,
+      "transition_in": {"type": "push-left", "duration_s": 0.4},
+      "shots": [
+        {"start_s": 221.85, "end_s": 225.3,
+         "visual": "Item card: number, name, tiny icon of a half-open curtain; progress '6/10'.",
+         "layout": "Item-card template.",
+         "motion": "Card pushes in.",
+         "on_screen_text": [{"text": "6 · The teased reveal", "in_s": 221.9, "out_s": 225.3, "style": "ITEM"}]},
+        {"start_s": 225.3, "end_s": 227.9,
+         "visual": "A stage curtain lifts a few inches, light spills out, then it drops shut.",
+         "layout": "Curtain full width.",
+         "motion": "Lift 0.6 s, hold, drop at 227.2 s.",
+         "on_screen_text": []},
+        {"start_s": 227.9, "end_s": 233.3,
+         "visual": "Flat illustration: moonlit road, a large grey wolf leading a girl toward a distant palace on a hill.",
+         "layout": "Road diagonal from bottom-left to palace upper-right; credit upper-left.",
+         "motion": "Hard cut; wolf and girl walk slowly; parallax on hills.",
+         "on_screen_text": [{"text": "The Eclipse Princess · Pocket FM · Romantasy", "in_s": 228.0, "out_s": 233.3, "style": "CREDIT"}]},
+        {"start_s": 233.3, "end_s": 238.5,
+         "visual": "Wider: the pair small on the long road; palace lights far off.",
+         "layout": "Pair lower-left third; palace upper-right.",
+         "motion": "Slow pull-back 1.0 to 0.9 over the shot.",
+         "on_screen_text": []},
+        {"start_s": 238.5, "end_s": 243.9,
+         "visual": "The road ahead of the girl fades to black; palace lights go out one by one.",
+         "layout": "Same composition.",
+         "motion": "Black gradient creeps along the road 3 s; lights blink out at 241, 242 and 243 s.",
+         "on_screen_text": []},
+        {"start_s": 243.9, "end_s": 247.9,
+         "visual": "Dramatic-irony diagram: a large eye icon (you) above, looking down at the small girl figure who faces forward, unaware.",
+         "layout": "Eye top-centre, girl bottom-centre (above caption band).",
+         "motion": "Eye opens 0.4 s; dotted sight line drops to girl.",
+         "on_screen_text": []}
+      ],
+      "vo": [
+        {"line": "Six: the teased reveal. The episode hints at what's coming, then holds it back.", "start_s": 222.1, "end_s": 227.7, "direction": "hushed"},
+        {"line": "In The Eclipse Princess, a Pocket FM show, the narrator says of Neveah:", "start_s": 227.95, "end_s": 233.15, "kind": "narration (scene-setting)", "direction": "set-up, light"},
+        {"line": "Had she known then that she would never see them again, that she would not return alive from this trip, perhaps Neveah never would have left.", "start_s": 233.4, "end_s": 243.8, "kind": "narration (excerpt)", "direction": "narrator voice, slow, foreboding"},
+        {"line": "The hook is dread. You know, and she doesn't.", "start_s": 244.05, "end_s": 247.65, "direction": "writer to writer"}
+      ],
+      "bgm": [
+        {"at_s": 221.85, "action": "continue", "level_db": -25, "note": "Dark ambient filter."},
+        {"at_s": 233.3, "action": "duck", "level_db": -32, "note": "Under the excerpt narration."},
+        {"at_s": 243.9, "action": "swell", "level_db": -22, "note": "Small dark swell into the dread line, back to -25 by 245 s."}
+      ],
+      "sfx": [
+        {"at_s": 221.85, "sound": "Item-card entrance: soft paper whoosh, 250 ms", "level_db": -20}
+      ]
+    },
+    {
+      "scene": 12,
+      "name": "7. One problem solved, a new one opens",
+      "start_s": 247.9,
+      "end_s": 274.75,
+      "transition_in": {"type": "push-left", "duration_s": 0.4},
+      "shots": [
+        {"start_s": 247.9, "end_s": 250.9,
+         "visual": "Item card: number, name, tiny icon of a tick turning into a flag; progress '7/10'.",
+         "layout": "Item-card template, name on two lines.",
+         "motion": "Card pushes in.",
+         "on_screen_text": [{"text": "7 · One problem solved, a new one opens", "in_s": 248.0, "out_s": 250.9, "style": "ITEM, 96px, 2 lines"}]},
+        {"start_s": 250.9, "end_s": 253.1,
+         "visual": "A knot icon unties, and in the same motion a new knot forms.",
+         "layout": "Dark #1E1B24 textured full frame. One thick #F4EDE1 rope runs horizontally across the frame at y 500, from x 260 to x 1660, 24 px wide. Knot 1 sits at x 760 (about 160 px across); knot 2 forms at x 1160 (about 200 px across, outlined in #E8492E). No text. Nothing below y 929.",
+         "motion": "Hard cut. At 251.0 s knot 1 unties over 0.6 s, loosening into a straight rope, ease-in-out. As it loosens, the slack travels right along the rope over 0.3 s and ties knot 2 at x 1160 over 0.6 s (251.6 s to 252.2 s), ease-out; knot 2's #E8492E outline fades in over 0.2 s at 252.2 s. Hold to 253.1 s.",
+         "on_screen_text": []},
+        {"start_s": 253.1, "end_s": 256.8,
+         "visual": "Flat illustration: a lawyer's table, a contract sliding across toward a young woman (Amelia, cut-out).",
+         "layout": "Table across lower-middle; woman right; credit upper-left.",
+         "motion": "Hard cut; contract slides right 0.5 s at 253.6 s.",
+         "on_screen_text": [{"text": "The Royal Accident · Pocket FM · Romance", "in_s": 253.2, "out_s": 256.8, "style": "CREDIT"}]},
+        {"start_s": 256.8, "end_s": 260.5,
+         "visual": "Close on the contract (illegible lines): a green tick stamps beside one line.",
+         "layout": "Contract fills centre.",
+         "motion": "Tick stamps at 257.8 s; small pause; contract slides up 20 px.",
+         "on_screen_text": []},
+        {"start_s": 260.5, "end_s": 264.6,
+         "visual": "Quote card (dialogue, the lawyer) over the contract.",
+         "layout": "Card centred, 1200 px.",
+         "motion": "Card scales in 0.3 s.",
+         "on_screen_text": [{"text": "\"...immediate shared custody... must reside in my client's home.\"", "in_s": 260.6, "out_s": 264.6, "style": "QUOTE, credit 'The Royal Accident'"}]},
+        {"start_s": 264.6, "end_s": 268.7,
+         "visual": "Same quote card; behind it the green tick on the contract turns into a red flag.",
+         "layout": "Card centred; tick-to-flag visible right of card.",
+         "motion": "Tick morphs to flag 0.4 s at 265.8 s.",
+         "on_screen_text": [{"text": "\"...immediate shared custody... must reside in my client's home.\"", "in_s": 264.6, "out_s": 268.7, "style": "QUOTE, credit 'The Royal Accident'"}]},
+        {"start_s": 268.7, "end_s": 274.75,
+         "visual": "One sentence strip with two arrows coming off it: one to a green tick (solved), one to a red flag (new problem); then a story-line arrow moves forward to the right.",
+         "layout": "Strip left-centre; tick and flag right; story arrow along the bottom of the middle band.",
+         "motion": "Arrows draw 0.4 s each; at 271.6 s the story arrow extends right over 2 s.",
+         "on_screen_text": []}
+      ],
+      "vo": [
+        {"line": "Seven: one problem solved, a new one opens, in the same breath.", "start_s": 248.15, "end_s": 252.95, "direction": "crisp"},
+        {"line": "In The Royal Accident, a Pocket FM show, pregnant Amelia is offered eighteen years of support. The catch:", "start_s": 253.2, "end_s": 260.4, "kind": "narration (scene-setting)", "direction": "set-up, light"},
+        {"line": "\"...you agree to grant him immediate shared custody and you, along with the child, must reside in my client's home.\"", "start_s": 260.65, "end_s": 268.65, "kind": "dialogue", "direction": "the lawyer, cool and formal"},
+        {"line": "One sentence solves a problem and creates the next, so the story moves forward.", "start_s": 268.9, "end_s": 274.5, "direction": "writer to writer"}
+      ],
+      "bgm": [
+        {"at_s": 247.9, "action": "continue", "level_db": -25, "note": "Tense plucked layer."},
+        {"at_s": 260.5, "action": "duck", "level_db": -34, "note": "Under the quoted line."},
+        {"at_s": 268.7, "action": "continue", "level_db": -25, "note": "Back under VO."}
+      ],
+      "sfx": [
+        {"at_s": 247.9, "sound": "Item-card entrance: soft paper whoosh, 250 ms", "level_db": -20}
+      ]
+    },
+    {
+      "scene": 13,
+      "name": "8. The dilemma",
+      "start_s": 274.75,
+      "end_s": 293.2,
+      "transition_in": {"type": "push-left", "duration_s": 0.4},
+      "shots": [
+        {"start_s": 274.75, "end_s": 278.2,
+         "visual": "Item card: number, name, tiny forked-path icon; progress '8/10'.",
+         "layout": "Item-card template.",
+         "motion": "Card pushes in.",
+         "on_screen_text": [{"text": "8 · The dilemma", "in_s": 274.8, "out_s": 278.2, "style": "ITEM"}]},
+        {"start_s": 278.2, "end_s": 280.75,
+         "visual": "A road forks; both branches carry warning-triangle icons.",
+         "layout": "Fork centred, viewed from above.",
+         "motion": "Branches draw 0.5 s; warnings pop at 279.4 s.",
+         "on_screen_text": []},
+        {"start_s": 280.75, "end_s": 284.8,
+         "visual": "Flat illustration: a small office tower with a falling bar chart beside it; a woman (Lily, cut-out) in front.",
+         "layout": "Tower left, chart right, woman centre; credit upper-left.",
+         "motion": "Hard cut; chart bars drop one by one 0.2 s apart.",
+         "on_screen_text": [{"text": "Insta Empire · Pocket FM · Drama", "in_s": 280.85, "out_s": 284.8, "style": "CREDIT"}]},
+        {"start_s": 284.8, "end_s": 288.6,
+         "visual": "Lily's silhouette at the fork; each branch labelled.",
+         "layout": "Silhouette bottom-centre (above caption band); labels on left and right branches.",
+         "motion": "Labels fade in left then right 0.4 s apart.",
+         "on_screen_text": [{"text": "No → company falls · Yes → a deal that humiliated her family", "in_s": 284.9, "out_s": 288.6, "style": "LABEL, split across the two branches"}]},
+        {"start_s": 288.6, "end_s": 293.2,
+         "visual": "Same fork; Lily stands still; both branches flash red together, then hold.",
+         "layout": "As above.",
+         "motion": "Slow push-in to Lily 1.0 to 1.1; both branches flash red at 291.0 s.",
+         "on_screen_text": []}
+      ],
+      "vo": [
+        {"line": "Eight: the dilemma. Two bad options, and the episode ends before the lead chooses.", "start_s": 275.0, "end_s": 280.6, "direction": "taut"},
+        {"line": "In Insta Empire, a Pocket FM drama show, Lily's failing company needs a deal that already humiliated her family.", "start_s": 280.85, "end_s": 288.45, "kind": "narration (scene-setting)", "direction": "set-up, light"},
+        {"line": "What choice did Lily have?", "start_s": 288.7, "end_s": 290.7, "kind": "narration (rhetorical question, excerpt)", "direction": "narrator voice, rhetorical, heavy"},
+        {"line": "Either way, it costs her.", "start_s": 290.95, "end_s": 292.95, "direction": "writer to writer"}
+      ],
+      "bgm": [
+        {"at_s": 274.75, "action": "continue", "level_db": -25, "note": "Pulsing low synth layer."}
+      ],
+      "sfx": [
+        {"at_s": 274.75, "sound": "Item-card entrance: soft paper whoosh, 250 ms", "level_db": -20}
+      ]
+    },
+    {
+      "scene": 14,
+      "name": "9. The refusal",
+      "start_s": 293.2,
+      "end_s": 313.25,
+      "transition_in": {"type": "push-left", "duration_s": 0.4},
+      "shots": [
+        {"start_s": 293.2, "end_s": 296.0,
+         "visual": "Item card: number, name, tiny raised-palm icon; progress '9/10'.",
+         "layout": "Item-card template.",
+         "motion": "Card pushes in.",
+         "on_screen_text": [{"text": "9 · The refusal", "in_s": 293.3, "out_s": 296.0, "style": "ITEM"}]},
+        {"start_s": 296.0, "end_s": 298.4,
+         "visual": "A ribbon-wrapped gift box (the show's promise) is pushed back by a raised palm.",
+         "layout": "Box centre, palm right.",
+         "motion": "Palm pushes box 80 px left at 296.8 s.",
+         "on_screen_text": []},
+        {"start_s": 298.4, "end_s": 302.0,
+         "visual": "Flat illustration: a group of elder silhouettes facing a tall young man (the Alpha) with a wolf shadow behind him; forest at night.",
+         "layout": "Elders left, Alpha right; credit upper-left.",
+         "motion": "Hard cut; elders step forward 20 px.",
+         "on_screen_text": [{"text": "The Alpha's Bride · Pocket FM · Romantasy", "in_s": 298.5, "out_s": 302.0, "style": "CREDIT"}]},
+        {"start_s": 302.0, "end_s": 306.5,
+         "visual": "Dialogue quote card, two lines: the warning line (Caden) then Damon's reply in larger type.",
+         "layout": "Card centred; line 1 top, line 2 below in #E8492E.",
+         "motion": "Line 1 types in at 302.1 s; line 2 slams in at 304.8 s with a 1.05 scale punch.",
+         "on_screen_text": [{"text": "\"You can't avoid Elders, Damon.\" / \"Watch me.\"", "in_s": 302.1, "out_s": 306.5, "style": "QUOTE, line 2 bold #E8492E, credit 'The Alpha's Bride'"}]},
+        {"start_s": 306.5, "end_s": 309.8,
+         "visual": "The show title shown large as a title card; three claw marks slash through the word 'Bride'.",
+         "layout": "Title centred.",
+         "motion": "Claw marks swipe diagonally 0.3 s at 307.2 s.",
+         "on_screen_text": [{"text": "The Alpha's Bride", "in_s": 306.5, "out_s": 309.8, "style": "H1, 'Bride' slashed"}]},
+        {"start_s": 309.8, "end_s": 313.25,
+         "visual": "Tug-of-war: the lead's silhouette pulling against a heart-and-ring icon on the other end of a rope.",
+         "layout": "Silhouette left, icon right, rope across centre.",
+         "motion": "Rope jerks back and forth 3 times.",
+         "on_screen_text": []}
+      ],
+      "vo": [
+        {"line": "Nine: the refusal. The lead turns down exactly what the show promises.", "start_s": 293.45, "end_s": 298.25, "direction": "bold"},
+        {"line": "In The Alpha's Bride, a Pocket FM romantasy show, the Elders want Alpha Damon married.", "start_s": 298.5, "end_s": 304.5, "kind": "narration (scene-setting)", "direction": "set-up, light"},
+        {"line": "\"Watch me,\" Damon spat.", "start_s": 304.75, "end_s": 306.35, "kind": "dialogue with narration tag", "direction": "'Watch me' as Damon, defiant; 'Damon spat' in narrator voice"},
+        {"line": "Romantasy and contract-marriage hits use it a lot: the fun is watching the lead fight it.", "start_s": 306.6, "end_s": 313.0, "direction": "writer to writer"}
+      ],
+      "bgm": [
+        {"at_s": 293.2, "action": "continue", "level_db": -24, "note": "Driving drum layer."},
+        {"at_s": 304.7, "action": "duck", "level_db": -34, "note": "Under 'Watch me'."},
+        {"at_s": 306.5, "action": "continue", "level_db": -24, "note": "Back under VO."}
+      ],
+      "sfx": [
+        {"at_s": 293.2, "sound": "Item-card entrance: soft paper whoosh, 250 ms", "level_db": -20}
+      ]
+    },
+    {
+      "scene": 15,
+      "name": "10. The hidden card",
+      "start_s": 313.25,
+      "end_s": 339.3,
+      "transition_in": {"type": "push-left", "duration_s": 0.4},
+      "shots": [
+        {"start_s": 313.25, "end_s": 316.7,
+         "visual": "Item card: number, name, tiny face-down playing-card icon; progress '10/10'.",
+         "layout": "Item-card template.",
+         "motion": "Card pushes in.",
+         "on_screen_text": [{"text": "10 · The hidden card", "in_s": 313.3, "out_s": 316.7, "style": "ITEM"}]},
+        {"start_s": 316.7, "end_s": 321.6,
+         "visual": "A face-down playing card flips to reveal a gold #D9A441 crown; three small icons appear beside it: coins, a coronet, a family crest.",
+         "layout": "Card centre-left; icons in a column right with labels.",
+         "motion": "Card flip 0.4 s at 317.0 s; icons pop staggered 0.2 s synced to text.",
+         "on_screen_text": [{"text": "Money · a title · a family name", "in_s": 317.2, "out_s": 321.6, "style": "LABEL beside icons"}]},
+        {"start_s": 321.6, "end_s": 325.9,
+         "visual": "Simple phone-call UI mock-up (generic, unbranded) showing an outgoing call to 'Grandpa'; a young man's hand holding the phone.",
+         "layout": "Phone centre-right; credit upper-left.",
+         "motion": "Hard cut; call button pressed at 323.0 s; pulsing call rings.",
+         "on_screen_text": [
+           {"text": "Insta Empire · Pocket FM · Drama", "in_s": 321.7, "out_s": 325.9, "style": "CREDIT"},
+           {"text": "Grandpa", "in_s": 322.4, "out_s": 325.9, "style": "Inter SemiBold 40px in phone UI"}]},
+        {"start_s": 325.9, "end_s": 329.8,
+         "visual": "Quote card (dialogue, Kevin) beside the phone; phone shrinks to the left.",
+         "layout": "Card right of centre, 1100 px; phone small left.",
+         "motion": "Card scales in 0.3 s.",
+         "on_screen_text": [{"text": "\"I can help solve the crisis of Williams Family with my money.\"", "in_s": 326.0, "out_s": 329.8, "style": "QUOTE, credit 'Insta Empire'"}]},
+        {"start_s": 329.8, "end_s": 333.7,
+         "visual": "Same quote card; the gold crown from the playing card glows behind it.",
+         "layout": "As above.",
+         "motion": "Crown glow fades up 0.8 s; slow push-in 1.0 to 1.05.",
+         "on_screen_text": [{"text": "\"I can help solve the crisis of Williams Family with my money.\"", "in_s": 329.8, "out_s": 333.7, "style": "QUOTE, credit 'Insta Empire'"}]},
+        {"start_s": 333.7, "end_s": 336.0,
+         "visual": "Row of family silhouettes looking away, unaware; a single eye icon (you) above, with a small gold crown reflected in it.",
+         "layout": "Silhouettes across middle; eye top-centre.",
+         "motion": "Eye winks at 335.0 s.",
+         "on_screen_text": []},
+        {"start_s": 336.0, "end_s": 339.3,
+         "visual": "Episode strip of numbered tiles 3 to 8; a gold line runs from tile 3 to tile 8.",
+         "layout": "Strip centred; text above.",
+         "motion": "Gold line draws 3 to 8 over 1.2 s.",
+         "on_screen_text": [{"text": "Played in Episode 3, still paying off in Episode 8", "in_s": 336.0, "out_s": 339.3, "style": "SUB, centred"}]}
+      ],
+      "vo": [
+        {"line": "Ten: the hidden card. A looked-down-on lead holds secret power, and the episode ends as they choose to use it.", "start_s": 313.5, "end_s": 321.5, "direction": "satisfied"},
+        {"line": "Back in Insta Empire, secretly rich Kevin calls his grandfather:", "start_s": 321.75, "end_s": 325.75, "kind": "narration (scene-setting)", "direction": "set-up, light"},
+        {"line": "\"I'm calling to let you know that I can help solve the crisis of Williams Family with my money.\"", "start_s": 326.0, "end_s": 333.6, "kind": "dialogue", "direction": "Kevin, cool and in control"},
+        {"line": "Nobody else knows. You do, and you want to see them find out.", "start_s": 333.85, "end_s": 339.05, "direction": "writer to writer, conspiratorial"}
+      ],
+      "bgm": [
+        {"at_s": 313.25, "action": "continue", "level_db": -24, "note": "Confident groove layer."},
+        {"at_s": 325.9, "action": "duck", "level_db": -34, "note": "Under the quoted line."},
+        {"at_s": 333.7, "action": "continue", "level_db": -24, "note": "Back under VO."}
+      ],
+      "sfx": [
+        {"at_s": 313.25, "sound": "Item-card entrance: soft paper whoosh, 250 ms", "level_db": -20}
+      ]
+    },
+    {
+      "scene": 16,
+      "name": "Mistakes to avoid",
+      "start_s": 339.3,
+      "end_s": 365.6,
+      "transition_in": {"type": "wipe-right", "duration_s": 0.3},
+      "shots": [
+        {"start_s": 339.3, "end_s": 342.0,
+         "visual": "Section text card with a red X icon.",
+         "layout": "Full-screen text card, centred.",
+         "motion": "Text slides up 30 px fade-in 0.3 s.",
+         "on_screen_text": [{"text": "Mistakes to avoid", "in_s": 339.4, "out_s": 342.0, "style": "H1"}]},
+        {"start_s": 342.0, "end_s": 347.0,
+         "visual": "Mistake card 1: a bed with a crescent moon, then a sun rising over the same bed; a red X stamps over it; a scissors icon slides the cut earlier.",
+         "layout": "Card centred 1200 px; title on card top; small tracker '1/5' top-right.",
+         "motion": "Card slides up 0.3 s; X stamps at 344.0 s; scissors moves left at 345.6 s.",
+         "on_screen_text": [{"text": "Closing the night", "in_s": 342.1, "out_s": 347.0, "style": "H2 on card"}]},
+        {"start_s": 347.0, "end_s": 352.4,
+         "visual": "Mistake card 2: a dream cloud popping; a trust meter beside it drains.",
+         "layout": "Same card template, '2/5'.",
+         "motion": "Card slides in; cloud pops at 348.6 s; meter drains 1.5 s.",
+         "on_screen_text": [{"text": "The cheat", "in_s": 347.1, "out_s": 352.4, "style": "H2 on card"}]},
+        {"start_s": 352.4, "end_s": 357.8,
+         "visual": "Mistake card 3: a car icon crashing in from off-frame gets a red X; a small plant growing out of a scene box shows the right way.",
+         "layout": "Card template '3/5'; car left, plant right.",
+         "motion": "Car slides in fast 0.2 s, X stamps at 354.0 s; plant grows 1 s from 355.4 s.",
+         "on_screen_text": [{"text": "The shock from nowhere", "in_s": 352.5, "out_s": 357.8, "style": "H2 on card"}]},
+        {"start_s": 357.8, "end_s": 361.6,
+         "visual": "Mistake card 4: a rubber stamp printing the same icon in a row, X; then the row changes into varied small icons (rotation), the last one a quiet open-door icon.",
+         "layout": "Card template '4/5'.",
+         "motion": "Stamp prints 3 times 0.3 s apart; icons morph to varied at 359.8 s.",
+         "on_screen_text": [{"text": "The same ending every week", "in_s": 357.9, "out_s": 361.6, "style": "H2 on card"}]},
+        {"start_s": 361.6, "end_s": 365.6,
+         "visual": "Mistake card 5: an hourglass with sand running out, red X.",
+         "layout": "Card template '5/5'; title two lines.",
+         "motion": "Hourglass flips once; sand runs.",
+         "on_screen_text": [{"text": "Holding the answer too long: answer soon, or give them something else", "in_s": 361.6, "out_s": 365.6, "style": "H2 44px on card, 2 lines"}]}
+      ],
+      "vo": [
+        {"line": "Don't close the night: if one episode ends at bedtime and the next at waking, move the cut.", "start_s": 339.55, "end_s": 346.75, "direction": "firm, friendly"},
+        {"line": "Fake it with a dream too often, and listeners stop trusting your endings.", "start_s": 347.0, "end_s": 352.2, "direction": "firm"},
+        {"line": "Let the ending grow out of the scene, not a shock from nowhere.", "start_s": 352.45, "end_s": 357.65, "direction": "firm"},
+        {"line": "Rotate types. A quiet ending is fine, if something's still open.", "start_s": 357.9, "end_s": 362.3, "direction": "reassuring"},
+        {"line": "And don't hold an answer too long.", "start_s": 362.55, "end_s": 365.35, "direction": "light"}
+      ],
+      "bgm": [
+        {"at_s": 339.3, "action": "change", "level_db": -24, "note": "Back to the light, steady main loop."}
+      ],
+      "sfx": [
+        {"at_s": 339.3, "sound": "Soft paper whoosh, 300 ms (section card)", "level_db": -22}
+      ]
+    },
+    {
+      "scene": 17,
+      "name": "Recap",
+      "start_s": 365.6,
+      "end_s": 368.1,
+      "transition_in": {"type": "crossfade", "duration_s": 0.3},
+      "shots": [
+        {"start_s": 365.6, "end_s": 368.1,
+         "visual": "Recap grid: the four step cards in a top row (numerals and icons) and the ten item cards in two rows of five (numerals and their icons from scenes 6 to 15), with one recap line across.",
+         "layout": "Step row y 140 to 300; item rows y 340 to 700; recap line y 760, centred.",
+         "motion": "Grid tiles pop in staggered 0.04 s; recap line slides up at 365.9 s.",
+         "on_screen_text": [{"text": "Change, then cut · Start on the answer · Rotate", "in_s": 365.7, "out_s": 368.1, "style": "H2 48px, #E8492E"}]}
+      ],
+      "vo": [
+        {"line": "Remember: change something, then cut.", "start_s": 365.85, "end_s": 367.85, "direction": "warm summary"}
+      ],
+      "bgm": [
+        {"at_s": 365.6, "action": "swell", "level_db": -22, "note": "Music lifts into the bright variation."}
+      ],
+      "sfx": []
+    },
+    {
+      "scene": 18,
+      "name": "Call to action",
+      "start_s": 368.1,
+      "end_s": 375.8,
+      "transition_in": {"type": "push-left", "duration_s": 0.4},
+      "shots": [
+        {"start_s": 368.1, "end_s": 370.0,
+         "visual": "Three icons in a row: question mark, a script line with an answer marker, scissors cutting just before it.",
+         "layout": "Icons centred, 300 px apart.",
+         "motion": "Icons pop in synced to VO 0.5 s apart.",
+         "on_screen_text": []},
+        {"start_s": 370.0, "end_s": 375.8,
+         "visual": "End card: two flat UI-style buttons on the dark base, Sherpa-orange pills; the icons shrink to a small row above.",
+         "layout": "Buttons stacked centre (y 430 and y 560), 760 px wide; icon row y 260.",
+         "motion": "Buttons rise 30 px staggered 0.2 s; button 1 shows a press animation at 374.0 s; fade to black over the last 0.8 s.",
+         "on_screen_text": [
+           {"text": "Open your draft in Sherpa", "in_s": 370.1, "out_s": 375.8, "style": "BUTTON"},
+           {"text": "Pick an ending type", "in_s": 370.3, "out_s": 375.8, "style": "BUTTON"}]}
+      ],
+      "vo": [
+        {"line": "So on your next episode, find the question, spot where its answer lands, and cut just before it.", "start_s": 368.35, "end_s": 375.55, "direction": "encouraging, writer to writer"}
+      ],
+      "bgm": [
+        {"at_s": 368.1, "action": "continue", "level_db": -24, "note": "Bright loop under VO."},
+        {"at_s": 375.0, "action": "hit", "level_db": -18, "note": "Resolves on a bright final chord, fading with the picture."}
+      ],
+      "sfx": [
+        {"at_s": 374.0, "sound": "Soft UI button tap, 80 ms", "level_db": -24}
+      ]
+    }
+  ]
+}

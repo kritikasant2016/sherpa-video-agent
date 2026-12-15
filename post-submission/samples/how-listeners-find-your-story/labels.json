@@ -1,0 +1,716 @@
+{
+ "S001": {
+  "text": "How Pocket FM decides who hears your series, and what you can do about it",
+  "label": "Page leftover",
+  "why": "Subtitle: shown as the title card, not read as a line",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S002": {
+  "text": "In short",
+  "label": "Page leftover",
+  "why": "summary box heading",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S003": {
+  "text": "When you publish, our system works out what your series is, picks the listeners most likely to enjoy it, and shows it to a small group first.",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S004": {
+  "text": "Once at least 30 to 40 people have started listening, it watches what they do.",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S005": {
+  "text": "If they keep going, it shows your series to more people like them: 100, then 300, then 1,000, and on.",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S006": {
+  "text": "Your title, cover, description, and genre decide who is in that first small group.",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S007": {
+  "text": "Your first episodes decide whether there's a second group.",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S008": {
+  "text": "Publishing regularly keeps the system interested, because visibility also depends on new episodes arriving.",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S009": {
+  "text": "By 50,000 words, the system has enough of your story and enough listeners to start finding your audience.",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S010": {
+  "text": "It's also when you can apply for a Gold contract.",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S011": {
+  "text": "Say you publish Episode 1 tonight.",
+  "label": "Scene-setting",
+  "why": "editorial opening: puts the viewer in the scenario of publishing Episode 1",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S012": {
+  "text": "By tomorrow, a few dozen people have pressed play on it.",
+  "label": "Scene-setting",
+  "why": "editorial opening: puts the viewer in the scenario of publishing Episode 1",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S013": {
+  "text": "You'll never meet them, but between them they're about to make the most important decision your series will face this month: whether anyone else gets to hear it.",
+  "label": "Scene-setting",
+  "why": "builds stakes and mood for the hook; the mechanism itself comes in S015-S016",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S014": {
+  "text": "That's how discovery works on Pocket FM.",
+  "label": "Supporting",
+  "why": "signpost: turns the scenario into how discovery works",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S015": {
+  "text": "Your series doesn't go out to everyone at once.",
+  "label": "Information",
+  "why": "the core idea: a small group first, and its listening decides who hears it next",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S016": {
+  "text": "It goes to a small group, and that group's listening decides who hears it next.",
+  "label": "Information",
+  "why": "the core idea: a small group first, and its listening decides who hears it next",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S017": {
+  "text": "Once you understand that, every choice you make about your opening, your genre, and your cover starts to look different.",
+  "label": "Supporting",
+  "why": "explains why the idea matters for the viewer's choices",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S018": {
+  "text": "How our system finds listeners for your series",
+  "label": "Supporting",
+  "why": "section heading: signpost between parts",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S019": {
+  "text": "Our recommendation system works in steps, and it repeats them as your series grows.",
+  "label": "Information",
+  "why": "the system works in repeating steps",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S020": {
+  "text": "It works out what your series is.",
+  "label": "Information",
+  "why": "step of the system's loop: name it on screen and in VO",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S021": {
+  "text": "It reads what you've given it: your title, description, genre, and the story itself.",
+  "label": "Supporting",
+  "why": "explains the line above",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S022": {
+  "text": "It decides the genre and the listeners.",
+  "label": "Information",
+  "why": "step of the system's loop: name it on screen and in VO",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S023": {
+  "text": "It picks the kind of listener most likely to enjoy your story.",
+  "label": "Supporting",
+  "why": "explains the line above",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S024": {
+  "text": "It recommends your series to some of those listeners.",
+  "label": "Information",
+  "why": "step of the system's loop: name it on screen and in VO",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S025": {
+  "text": "A small group first.",
+  "label": "Supporting",
+  "why": "explains the step: a small group first",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S026": {
+  "text": "It waits for at least 30 to 40 people to start listening.",
+  "label": "Information",
+  "why": "number: waits for at least 30 to 40 listeners",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S027": {
+  "text": "Until then, it doesn't have enough to judge.",
+  "label": "Supporting",
+  "why": "explains the line above",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S028": {
+  "text": "It watches what they do.",
+  "label": "Information",
+  "why": "step of the system's loop: name it on screen and in VO",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S029": {
+  "text": "Who presses play on the next episode, and who stops.",
+  "label": "Supporting",
+  "why": "explains the line above",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S030": {
+  "text": "If they keep going, it widens the circle.",
+  "label": "Information",
+  "why": "step of the system's loop: name it on screen and in VO",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S031": {
+  "text": "It shows your series to more people like them.",
+  "label": "Supporting",
+  "why": "explains the line above",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S032": {
+  "text": "30 to 40 becomes 100, then 300, then 1,000, and so on.",
+  "label": "Information",
+  "why": "numbers: 30 to 40, then 100, 300, 1,000",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S033": {
+  "text": "Then it starts again with the bigger group.",
+  "label": "Information",
+  "why": "the loop repeats with the bigger group",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S034": {
+  "text": "Each circle of listeners earns you the next one.",
+  "label": "Supporting",
+  "why": "restates the loop: each circle earns the next",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S035": {
+  "text": "Nothing in that loop asks how long you've been writing, or how many followers you have elsewhere.",
+  "label": "Information",
+  "why": "what the system ignores: time writing, followers elsewhere",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S036": {
+  "text": "It asks one thing at each step: did the people who heard it want more?",
+  "label": "Information",
+  "why": "the one test at each step: did listeners want more (a statement, not a rhetorical question)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S037": {
+  "text": "Who your first 30 to 40 are",
+  "label": "Supporting",
+  "why": "section heading: signpost between parts",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S038": {
+  "text": "The system can only show your series to the right people if you tell it, clearly, what your series is.",
+  "label": "Information",
+  "why": "rule: tell the system clearly what your series is",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S039": {
+  "text": "That's the job of four things you write before anyone listens.",
+  "label": "Supporting",
+  "why": "lead-in to the four things",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S040": {
+  "text": "Your genre.",
+  "label": "Information",
+  "why": "name of one of the four things you write",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S041": {
+  "text": "It's the shelf your series sits on, and one of the clearest hints the system gets about who to show it to.",
+  "label": "Supporting",
+  "why": "explains the line above",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S042": {
+  "text": "Choose the genre your first episodes deliver.",
+  "label": "Information",
+  "why": "advice for this item",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S043": {
+  "text": "A romance with a magic twist in Episode 40 is a romance until Episode 40.",
+  "label": "Supporting",
+  "why": "example backing the advice",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S044": {
+  "text": "Your title.",
+  "label": "Information",
+  "why": "name of one of the four things you write",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S045": {
+  "text": "A title that signals its genre, the way \"System\", \"Alpha\", or \"Billionaire\" does, helps both the system and the listener know what they're getting.",
+  "label": "Information",
+  "why": "advice for this item",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S046": {
+  "text": "Your description.",
+  "label": "Information",
+  "why": "name of one of the four things you write",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S047": {
+  "text": "Your first cover is built from it, and it's the first story a listener reads about your series.",
+  "label": "Supporting",
+  "why": "explains the line above",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S048": {
+  "text": "Say who it's about, what they want, and what stands in the way.",
+  "label": "Information",
+  "why": "advice for this item",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S049": {
+  "text": "Your cover.",
+  "label": "Information",
+  "why": "name of one of the four things you write",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S050": {
+  "text": "Listeners see it as a small square on a phone screen.",
+  "label": "Supporting",
+  "why": "explains the line above",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S051": {
+  "text": "It has to tell them the genre at a glance.",
+  "label": "Information",
+  "why": "advice for this item",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S052": {
+  "text": "Did you catch the trap?",
+  "label": "Question",
+  "why": "rhetorical question to the viewer",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S053": {
+  "text": "Picking a bigger genre to reach more people does reach more people, but they're the wrong people.",
+  "label": "Information",
+  "why": "the trap: a bigger genre reaches the wrong people",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S054": {
+  "text": "A fantasy fan who presses play on a contract-marriage romance stops after one episode.",
+  "label": "Supporting",
+  "why": "example of the trap",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S055": {
+  "text": "To the system, that looks like your story didn't hold listeners, when really it reached people who were never going to like it.",
+  "label": "Supporting",
+  "why": "explains how the system reads it",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S056": {
+  "text": "The wrong first group can stop a good series before the right listeners ever see it.",
+  "label": "Information",
+  "why": "consequence: the wrong first group can stop a good series",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S057": {
+  "text": "Why your first episodes carry so much weight",
+  "label": "Supporting",
+  "why": "section heading: signpost between parts",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S058": {
+  "text": "After the first group starts listening, the system's main question is whether they continue.",
+  "label": "Information",
+  "why": "the system's main question after the first group",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S059": {
+  "text": "The first place they can stop is between Episode 1 and Episode 2, and in every one of our biggest shows, that's where the biggest drop is.",
+  "label": "Information",
+  "why": "the biggest drop is between Episode 1 and Episode 2",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S060": {
+  "text": "Even among our shows that have earned more than a million dollars, somewhere between about 45 and 80 of every 100 Episode 1 listeners press play on Episode 2.",
+  "label": "Information",
+  "why": "number: 45 to 80 of every 100 press play on Episode 2, even in million-dollar shows",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S061": {
+  "text": "That gap, from 45 to 80, is the difference between a circle that widens fast and one that widens slowly.",
+  "label": "Supporting",
+  "why": "explains what the gap means",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S062": {
+  "text": "Later in a series, the drops are much smaller: past Episode 10, most episodes keep at least 97 of every 100 listeners.",
+  "label": "Information",
+  "why": "number: past Episode 10, most episodes keep at least 97 of 100",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S063": {
+  "text": "So the early episodes are where your series earns its next audience.",
+  "label": "Information",
+  "why": "conclusion: early episodes earn the next audience",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S064": {
+  "text": "What that means for you:",
+  "label": "Supporting",
+  "why": "lead-in to the advice list",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S065": {
+  "text": "End Episode 1 on something a listener has to resolve.",
+  "label": "Information",
+  "why": "advice",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S066": {
+  "text": "A question, a threat, a choice, a reveal.",
+  "label": "Supporting",
+  "why": "examples backing the advice",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S067": {
+  "text": "The next circle depends on how many people press play on Episode 2.",
+  "label": "Supporting",
+  "why": "explains why the advice matters",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S068": {
+  "text": "Get to your story's promise fast.",
+  "label": "Information",
+  "why": "advice",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S069": {
+  "text": "If your series is about revenge, the betrayal belongs in the opening episodes, not Episode 15.",
+  "label": "Supporting",
+  "why": "example backing the advice",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S070": {
+  "text": "Keep the first ten episodes tight.",
+  "label": "Information",
+  "why": "advice",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S071": {
+  "text": "That's when the system is deciding how far to widen the circle.",
+  "label": "Supporting",
+  "why": "explains why the advice matters",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S072": {
+  "text": "Why publishing regularly matters",
+  "label": "Supporting",
+  "why": "section heading: signpost between parts",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S073": {
+  "text": "Your series goes live as soon as you publish the first chapter.",
+  "label": "Information",
+  "why": "rule: the series goes live with the first chapter",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S074": {
+  "text": "After that, two things keep it in front of listeners:",
+  "label": "Supporting",
+  "why": "lead-in to the two things",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S075": {
+  "text": "How it performs.",
+  "label": "Information",
+  "why": "one of the two things that keep a series visible",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S076": {
+  "text": "The listening behavior above.",
+  "label": "Supporting",
+  "why": "explains the line above",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S077": {
+  "text": "New episodes arriving.",
+  "label": "Information",
+  "why": "one of the two things that keep a series visible",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S078": {
+  "text": "Visibility depends on you continuing to publish.",
+  "label": "Information",
+  "why": "rule: visibility depends on continuing to publish",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S079": {
+  "text": "A series that stops updating gives the system, and its listeners, nothing new to come back for.",
+  "label": "Supporting",
+  "why": "explains the line above",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S080": {
+  "text": "Publishing steadily, in a long-form story that keeps people listening, improves your chances of being discovered.",
+  "label": "Information",
+  "why": "advice: publishing steadily improves your chances",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S081": {
+  "text": "Nothing guarantees that a series is featured, and a feature isn't something you can request.",
+  "label": "Information",
+  "why": "caveat: no guarantee, and a feature can't be requested (keep the hedge)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S082": {
+  "text": "The milestones along the way",
+  "label": "Supporting",
+  "why": "section heading: signpost between parts",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S083": {
+  "text": "Your first chapter: your series goes live.",
+  "label": "Information",
+  "why": "milestone",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S084": {
+  "text": "25,000 words: we review the series against our content guidelines.",
+  "label": "Information",
+  "why": "milestone",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S085": {
+  "text": "It stays visible only if it passes.",
+  "label": "Information",
+  "why": "rule tied to the milestone",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S086": {
+  "text": "50,000 words: by now, the system has seen enough of your story, and enough early listeners, to start finding your audience properly.",
+  "label": "Information",
+  "why": "milestone",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S087": {
+  "text": "It's also when you can apply for a Gold contract.",
+  "label": "Information",
+  "why": "rule tied to the milestone",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S088": {
+  "text": "Don't judge your series by its numbers before this point.",
+  "label": "Information",
+  "why": "advice: don't judge numbers before 50,000 words",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S089": {
+  "text": "Things that work against you",
+  "label": "Supporting",
+  "why": "section heading: signpost between parts",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S090": {
+  "text": "Changing your title again and again.",
+  "label": "Information",
+  "why": "name of a thing that works against you",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S091": {
+  "text": "Each change can make your series harder to find.",
+  "label": "Supporting",
+  "why": "explains the line above",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S092": {
+  "text": "Pick a title you can live with.",
+  "label": "Information",
+  "why": "advice",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S093": {
+  "text": "Picking the genre with the biggest audience instead of the right one.",
+  "label": "Information",
+  "why": "name of a thing that works against you",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S094": {
+  "text": "You'll reach listeners who leave, and the system reads that as your story failing.",
+  "label": "Supporting",
+  "why": "explains the line above",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S095": {
+  "text": "Slow openings.",
+  "label": "Information",
+  "why": "name of a thing that works against you",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S096": {
+  "text": "If nothing happens until Episode 5, many in the first group will never get there.",
+  "label": "Supporting",
+  "why": "explains the line above",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S097": {
+  "text": "Long gaps between episodes.",
+  "label": "Information",
+  "why": "name of a thing that works against you",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S098": {
+  "text": "The listeners you've already won have nothing to come back to.",
+  "label": "Supporting",
+  "why": "explains the line above",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S099": {
+  "text": "Asking for a feature.",
+  "label": "Information",
+  "why": "name of a thing that works against you",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S100": {
+  "text": "Discovery is driven by how listeners behave.",
+  "label": "Supporting",
+  "why": "explains the line above",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S101": {
+  "text": "The best way to be shown to more people is to give the people who've found you a reason to keep going.",
+  "label": "Information",
+  "why": "advice",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S102": {
+  "text": "Before you publish your next series, read your title, cover, and description as a stranger would, and ask whether they promise the same story your first episode delivers.",
+  "label": "Information",
+  "why": "closing action: check title, cover and description against Episode 1. No closing box, so this line ends the video",
+  "section": "3. Body",
+  "excerpt_kind": null
+ }
+}

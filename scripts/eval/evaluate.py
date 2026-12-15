@@ -134,7 +134,8 @@ def validator_errors(d, sp_file):
     else:
         run_dir = d
     r = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/stage1/validate.py"), "screenplay", str(run_dir)],
-                       capture_output=True, text=True, encoding="utf-8")
+                       capture_output=True, text=True, encoding="utf-8", errors="replace",
+                       env={**__import__("os").environ, "PYTHONIOENCODING": "utf-8"})
     errs = [l.strip()[len("ERROR"):].strip() for l in r.stdout.splitlines() if l.strip().startswith("ERROR")]
     if tmp:
         import shutil
@@ -178,6 +179,8 @@ def gates(d, sp_file, fc_file):
     for r, name in NAMES.items():
         if r == 2 and not any(v["label"] == "Preview" for v in lab.values()):
             continue
+        if r == 5 and not any(v["section"] == "Call to action" for v in lab.values()):
+            continue  # the user's rule: a call to action only where the article has a closing box
         if r not in present:
             order.append(f"no {name} scene")
     order += [e for e in verr if e.startswith("P2:") or e.startswith("order:")]
@@ -190,6 +193,7 @@ def gates(d, sp_file, fc_file):
 
 
 def main():
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     a = sys.argv[1:]
     if len(a) == 3 and a[0] == "labels":
         export_labels(a[1], a[2])

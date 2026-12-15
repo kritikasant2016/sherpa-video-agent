@@ -1,0 +1,145 @@
+{
+ "image_dir": "<cache>/images/how-to-apply-for-a-gold-contract",
+ "images": [
+  {
+   "id": "img01",
+   "url": "https://sherpa.pocketfm.com/assets/academy/library/earn/apply/01-apply-for-contract.webp",
+   "file": "<cache>/images/how-to-apply-for-a-gold-contract/img01_01-apply-for-contract.webp",
+   "alt": "Story home screen in Sherpa with a Gold contract card and an Apply for contract button",
+   "caption": "Select Apply for contract",
+   "caption_text": "Select Apply for contract The contract card on your story. Select Apply for contract.",
+   "section": "Apply step by step",
+   "near_id": "S068",
+   "also_at": [],
+   "matches": [
+    {
+     "section": "Apply step by step > Step 1: Select Apply for contract",
+     "method": "caption",
+     "reason": "caption 'Select Apply for contract' matches heading 'Step 1: Select Apply for contract'",
+     "scenes": [
+      "6. Steps 1 and 2: Open the form",
+      "12. Your turn"
+     ],
+     "confirmed": true,
+     "check_note": "same images confirmed by eye in the P3 Gold test"
+    }
+   ]
+  },
+  {
+   "id": "img02",
+   "url": "https://sherpa.pocketfm.com/assets/academy/library/earn/apply/03-form-mobile-top.webp",
+   "file": "<cache>/images/how-to-apply-for-a-gold-contract/img02_03-form-mobile-top.webp",
+   "alt": "Top of the Gold contract application on a phone, showing the 1/3 application attempt badge, the reminder banner, and the Email and Story outline fields",
+   "caption": "Check the top of the form",
+   "caption_text": "Check the top of the form Top of the form on a phone. Empty required fields are flagged in red when you try to submit.",
+   "section": "Apply step by step",
+   "near_id": "S072",
+   "also_at": [],
+   "matches": [
+    {
+     "section": "Apply step by step > Step 2: Check the top of the form",
+     "method": "caption",
+     "reason": "caption 'Check the top of the form' matches heading 'Step 2: Check the top of the form'",
+     "scenes": [
+      "6. Steps 1 and 2: Open the form"
+     ],
+     "confirmed": true,
+     "check_note": "same images confirmed by eye in the P3 Gold test"
+    }
+   ]
+  },
+  {
+   "id": "img03",
+   "url": "https://sherpa.pocketfm.com/assets/academy/library/earn/apply/02-application-form.webp",
+   "file": "<cache>/images/how-to-apply-for-a-gold-contract/img03_02-application-form.webp",
+   "alt": "The full Gold contract application form with Email, Story outline, Main character, Book’s wow factor, Release Frequency, Estimated length, and Have you posted it on other platforms fields, plus Cancel and Submit buttons",
+   "caption": "Fill in every field",
+   "caption_text": "Fill in every field The full application. Seven required fields, then Submit.",
+   "section": "Apply step by step",
+   "near_id": "S076",
+   "also_at": [],
+   "matches": [
+    {
+     "section": "Apply step by step > Step 3: Fill in every field",
+     "method": "caption",
+     "reason": "caption 'Fill in every field' matches heading 'Step 3: Fill in every field'",
+     "scenes": [
+      "7. Step 3: Fill in every field"
+     ],
+     "confirmed": true,
+     "check_note": "same images confirmed by eye in the P3 Gold test"
+    }
+   ]
+  },
+  {
+   "id": "img04",
+   "url": "https://sherpa.pocketfm.com/assets/academy/library/earn/apply/04-application-submitted.webp",
+   "file": "<cache>/images/how-to-apply-for-a-gold-contract/img04_04-application-submitted.webp",
+   "alt": "Application submitted confirmation: We’ll share our contract decision within 15 days. Keep writing while we review your series. Continue writing button",
+   "caption": "Confirm it's in",
+   "caption_text": "Confirm it's in Your application is in. We’ll share our decision within 15 days.",
+   "section": "Apply step by step",
+   "near_id": "S080",
+   "also_at": [],
+   "matches": [
+    {
+     "section": "Apply step by step > Step 5: Confirm your application is in",
+     "method": "caption",
+     "reason": "caption 'Confirm it's in' matches heading 'Step 5: Confirm your application is in'",
+     "scenes": [
+      "8. Steps 4 and 5: Submit and confirm"
+     ],
+     "confirmed": true,
+     "check_note": "same images confirmed by eye in the P3 Gold test"
+    }
+   ]
+  },
+  {
+   "id": "img05",
+   "url": "https://sherpa.pocketfm.com/assets/academy/library/earn/apply/05-review-in-progress.webp",
+   "file": "<cache>/images/how-to-apply-for-a-gold-contract/img05_05-review-in-progress.webp",
+   "alt": "Story home screen showing a Gold contract review in progress card: This may take up to 15 days. Keep writing.",
+   "caption": "While we review",
+   "caption_text": "While we review Your story while we review it.",
+   "section": "Apply step by step",
+   "near_id": "S084",
+   "also_at": [],
+   "matches": []
+  },
+  {
+   "id": "img06",
+   "url": "https://sherpa.pocketfm.com/assets/academy/library/earn/apply/07-review-feedback-reapply.webp",
+   "file": "<cache>/images/how-to-apply-for-a-gold-contract/img06_07-review-feedback-reapply.webp",
+   "alt": "Story card reading Your second submission wasn’t approved. One final attempt left, with Review feedback and Reapply buttons",
+   "caption": "If it's not a yes yet",
+   "caption_text": "If it's not a yes yet Review feedback opens your editor’s note. Reapply starts your next attempt.",
+   "section": "Apply step by step",
+   "near_id": "S087",
+   "also_at": [],
+   "matches": [
+    {
+     "section": "What happens next > If it’s not a yes yet",
+     "method": "caption",
+     "reason": "caption 'If it's not a yes yet' matches heading 'If it’s not a yes yet'",
+     "scenes": [
+      "10. Yes, or not yet"
+     ],
+     "confirmed": true,
+     "check_note": "same images confirmed by eye in the P3 Gold test"
+    }
+   ]
+  },
+  {
+   "id": "img07",
+   "url": "https://sherpa.pocketfm.com/assets/academy/library/earn/apply/08-note-from-editor.webp",
+   "file": "<cache>/images/how-to-apply-for-a-gold-contract/img07_08-note-from-editor.webp",
+   "alt": "Note from the editor screen with written feedback and a Got it button",
+   "caption": "Read the editor's note",
+   "caption_text": "Read the editor's note Use the note to decide what to change before you reapply. Screen 1 of 7. Select Apply for contract",
+   "section": "Apply step by step",
+   "near_id": "S091",
+   "also_at": [],
+   "matches": []
+  }
+ ]
+}

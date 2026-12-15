@@ -171,3 +171,10 @@ There are three more sections: **Title card** (the subtitle), **Call to action**
 **Step 3:** the new Cliffhangers screenplay first, then the gates and scores. The original v3 Cliffhangers screenplay is scored too, shown to the judge blind as A and B in random order. Results go to `post-submission/evaluation.md` as a before-and-after table. Then stop for the user's review.
 
 **Step 4** (after approval): the other four screenplays, then the Cliffhangers storyboard, each through the gates and scores. No video is rendered.
+
+**P6 note (2026-12-16): labels win over the length plan.** The copied `length_plan.json` for Gold had four coverage units made only of sentences labelled Skip: the three-step carousel S016–S027 ("the steps below repeat it") and the closing box S169–S173. Those units were removed from `post-submission/samples/how-to-apply-for-a-gold-contract/length_plan.json`, so the gates don't demand narration the labels forbid. The carousel's screenshots are still used as visuals (P3).
+
+**P6 notes (2026-12-16), from Step 4:**
+- **The Order gate requires a Call to action scene only when the labels have a "Call to action" section.** This follows the user's rule: a CTA only where the article has a real closing box. How listeners, My Vampire System and Outline end on their closing advice.
+- **The P2 spoiler check now treats a "This covers…" para straight after a spoiler line as part of the spoiler note** (My Vampire System S003).
+- **Fact-check loop:** whatever is still flagged after pass 2 goes to the user, not into more rewrites. My Vampire System s4.vo3 is UNSURE at pass 3 and is listed in `evaluation.md`.

@@ -1,0 +1,236 @@
+{
+  "article_slug": "outline-your-first-10-episodes",
+  "article_type": "how-to",
+  "type_reason": "The spine is an explicit ordered process, 'How to outline, in five steps' (promise, engine, four lines per episode, split knowledge, test the chain), closing with a task to do now (S195-S196). The two mapped shows and the mistakes list support those steps. They are not a separate list or a single case study.",
+  "core_idea": {
+    "text": "Plan your first 10 episodes as a chain in which each episode changes something and causes the next, so that every episode makes the next one necessary.",
+    "sources": [
+      {"id": "S001", "quote": "every episode makes the next one necessary"},
+      {"id": "S003", "quote": "Plan your first 10 episodes as a chain."},
+      {"id": "S004", "quote": "Each one should cause the next."}
+    ]
+  },
+  "key_points": [
+    {
+      "id": "K1",
+      "text": "A 10-episode outline is a short plan for the opening stretch: a few lines per episode that say what changes and what the listener is left wanting. It is not a whole-series summary and not the scenes. It matters because new listeners spend this stretch, often free to listen to, deciding whether to stay, so each episode must give them a fresh reason to stay. The outline lets you check this before writing words you would have to cut.",
+      "sources": [
+        {"id": "S028", "quote": "a few lines per episode that say what changes and what the listener is left wanting"},
+        {"id": "S029", "quote": "It isn't a summary of the whole series, and it isn't the scenes."},
+        {"id": "S032", "quote": "a new listener spends this whole stretch deciding whether the show is theirs"},
+        {"id": "S034", "quote": "Each of these episodes has to give them a fresh reason to stay."},
+        {"id": "S035", "quote": "before you've written 15,000 words you'd have to cut"}
+      ]
+    },
+    {
+      "id": "K2",
+      "text": "Step 1: Write your promise in one line, meaning what the title tells the listener they'll get. Every episode in the plan should move that promise forward.",
+      "sources": [
+        {"id": "S037", "quote": "Write your promise in one line."},
+        {"id": "S038", "quote": "What does the title tell the listener they'll get?"},
+        {"id": "S040", "quote": "Every episode in the plan should move that promise forward."}
+      ]
+    },
+    {
+      "id": "K3",
+      "text": "Step 2: Pick an engine that pulls listeners from one episode to the next. The two most common on Pocket FM are a big event the story heads toward, which suits romance, drama and revenge, and a ladder of small gains, which suits system fantasy, beast tamers and any story about getting stronger. You can use both, but one should lead. For a big event, choose one moment inside the first 10 episodes, point every earlier episode at it and plant secrets on the way. For a ladder, give one gain per episode and let each gain open the next question.",
+      "sources": [
+        {"id": "S042", "quote": "Decide what will pull listeners from one episode to the next."},
+        {"id": "S043", "quote": "1) a big event the story is heading for and 2) a ladder of small gains"},
+        {"id": "S172", "quote": "But one engine should lead."},
+        {"id": "S173", "quote": "A big event suits romance, drama, and revenge."},
+        {"id": "S174", "quote": "place it inside your first 10 episodes"},
+        {"id": "S176", "quote": "Point every earlier episode at it, and plant your secrets on the way."},
+        {"id": "S177", "quote": "A ladder of gains suits system fantasy, beast tamers, and any story about getting stronger."},
+        {"id": "S178", "quote": "Give one gain per episode, and let each gain open the next question."}
+      ]
+    },
+    {
+      "id": "K4",
+      "text": "Step 3: Give each episode four short lines: the lead's goal, what stands in the way, what changes by the end, and the question left open. The change line is the one writers skip most, and every episode needs one change. Keep it short rather than writing prose, so the plan stays easy to change.",
+      "sources": [
+        {"id": "S046", "quote": "The lead's goal, what stands in the way, what changes by the end, and the question left open."},
+        {"id": "S047", "quote": "The change line is the one writers skip most."},
+        {"id": "S005", "quote": "Give every episode one change."},
+        {"id": "S193", "quote": "Four short lines per episode is enough."},
+        {"id": "S194", "quote": "If changing one beat means rewriting a paragraph, you'll stop changing beats."}
+      ]
+    },
+    {
+      "id": "K5",
+      "text": "Step 4: Track what the lead knows separately from what the listener knows. Add a note whenever the listener learns something the lead doesn't. These notes make the slower episodes tense and are where the tension of the early episodes comes from.",
+      "sources": [
+        {"id": "S049", "quote": "Split what the lead knows from what the listener knows."},
+        {"id": "S050", "quote": "Add a note when the listener learns something the lead doesn't."},
+        {"id": "S051", "quote": "Those notes are what make the slower episodes tense."},
+        {"id": "S191", "quote": "That's where the tension of the early episodes comes from."}
+      ]
+    },
+    {
+      "id": "K6",
+      "text": "Step 5: Test the chain. Read only the change lines from top to bottom and check that each one causes the next. If you could swap two episodes and nothing breaks, one of them isn't doing its job, so find what one causes in the other. Then read only the questions and vary them if they are all the same.",
+      "sources": [
+        {"id": "S053", "quote": "Read only your change lines, top to bottom."},
+        {"id": "S054", "quote": "Does each one cause the next?"},
+        {"id": "S006", "quote": "If you can swap two episodes and nothing breaks, one of them isn't doing its job."},
+        {"id": "S185", "quote": "Find what one causes in the other."},
+        {"id": "S056", "quote": "If they're all \"who just walked in?\", vary them."}
+      ]
+    },
+    {
+      "id": "K7",
+      "text": "Avoid the other outlining mistakes the article names. Don't restate the premise, because each episode needs something new to happen. Don't save every answer, because a listener who learns nothing for ten episodes stops trusting you. When your big event lands, the next problem should already be on its way.",
+      "sources": [
+        {"id": "S180", "quote": "Ten versions of the premise."},
+        {"id": "S182", "quote": "Each episode needs something new to happen."},
+        {"id": "S187", "quote": "A listener who learns nothing for ten episodes stops trusting you."},
+        {"id": "S128", "quote": "When your big event lands, the next problem should already be on its way."}
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "E1",
+      "text": "Twists of Love & Revenge (Romantasy), described as the top-earning show by a writer posting on Pocket FM. In Episode 3 the stranger says: \"If you really want to marry me,\" he said coldly, \"come to the County Clerk's office the moment it opens.\" The line sets a time and a place, so the next three episodes all point at that single appointment. Episode 6 is the wedding.",
+      "supports": ["K3", "K1"],
+      "sources": [
+        {"id": "S020", "quote": "the top-earning show written by a writer posting on Pocket FM"},
+        {"id": "S017", "quote": "come to the County Clerk's office the moment it opens."},
+        {"id": "S022", "quote": "It sets a time and a place, so the next three episodes all point at a single door"},
+        {"id": "S026", "quote": "The writer planned the opening around one appointment, so every episode is a step closer to it."},
+        {"id": "S175", "quote": "Twists holds its wedding until Episode 6."}
+      ]
+    },
+    {
+      "id": "E2",
+      "text": "The one-line promise for Twists: a betrayed woman who marries her ex's cousin to get back at him.",
+      "supports": ["K2"],
+      "sources": [
+        {"id": "S039", "quote": "a betrayed woman who marries her ex's cousin to get back at him"}
+      ]
+    },
+    {
+      "id": "E3",
+      "text": "The Twists opening mapped episode by episode, with 'What changes' and 'What the listener is left wanting'. For example: Ep 1, Susan finds Jacob with her sister Sophia and spots a cold stranger ('Who is the stranger?'). Ep 4, the stranger Ethan is secretly heir to an even richer family and will bankrupt her family if she doesn't come ('Will Susan's impulsive kiss lead to her destruction?'). Ep 5, she races to the clerk's office ('Will Susan get to the clerk's office in time?'). Ep 10, her project is handed to Sophia and she leaves ('How will Susan fight back now?').",
+      "supports": ["K4", "K6"],
+      "sources": [
+        {"id": "S064", "quote": "Susan finds Jacob with her sister, Sophia."},
+        {"id": "S067", "quote": "Who is the stranger?"},
+        {"id": "S080", "quote": "The stranger, Ethan, is secretly heir to an even richer family."},
+        {"id": "S081", "quote": "bankrupt her family if she doesn't"},
+        {"id": "S082", "quote": "Will Susan's impulsive kiss lead to her destruction?"},
+        {"id": "S086", "quote": "Will Susan get to the clerk's office in time?"},
+        {"id": "S104", "quote": "It's handed to Sophia."},
+        {"id": "S106", "quote": "How will Susan fight back now?"}
+      ]
+    },
+    {
+      "id": "E4",
+      "text": "Dramatic irony in Twists Episode 5. Ethan is introduced as 'Ethan from the Storm family', so when Susan's parents push a 'useless' Storm family husband on her, the listener knows the man she's running away from and the man she's running toward are the same man. By Episode 5 the listener knows three things Susan doesn't: her parents are using her, her husband-to-be is far richer than anyone thinks, and her family's company depends on whether she makes it in time.",
+      "supports": ["K5"],
+      "sources": [
+        {"id": "S108", "quote": "Ethan is introduced as \"Ethan from the Storm family,\""},
+        {"id": "S109", "quote": "the listener knows something she doesn't"},
+        {"id": "S110", "quote": "The man she's running away from and the man she's running toward are the same man."},
+        {"id": "S119", "quote": "By Episode 5, the listener knows three things Susan doesn't"},
+        {"id": "S124", "quote": "It's all planted on the way to the clerk's office."}
+      ]
+    },
+    {
+      "id": "E5",
+      "text": "Ethan's side, from the end of Episode 4: \"Felix,\" Ethan said coldly, \"start preparing to bankrupt the Drew Corporation. If that woman doesn't show up... I want them to bleed in the market.\" This is one of the things the listener learns that Susan doesn't, which raises the stakes of her race to the clerk's office.",
+      "supports": ["K5"],
+      "sources": [
+        {"id": "S112", "quote": "start preparing to bankrupt the Drew Corporation."},
+        {"id": "S114", "quote": "I want them to bleed in the market."},
+        {"id": "S111", "quote": "Here's Ethan's side of it, from the end of Episode 4."},
+        {"id": "S122", "quote": "her family's company depends on whether she makes it in time"}
+      ]
+    },
+    {
+      "id": "E6",
+      "text": "After the wedding in Twists, Episodes 9 and 10 take away Susan's job and hand it to Sophia, giving her a new reason to need Ethan just as the first goal is won.",
+      "supports": ["K7"],
+      "sources": [
+        {"id": "S126", "quote": "The writer doesn't let the plan go slack."},
+        {"id": "S127", "quote": "which gives her a new reason to need Ethan just as the first goal is won"}
+      ]
+    },
+    {
+      "id": "E7",
+      "text": "First Legendary Beast Master, a fantasy tale that has earned more than ten million dollars, uses the ladder engine. Its first 10 episodes have no big appointment and very few cliffhangers. Karl, a poor boy from a mining town, gains a power nobody can identify, and the opening is him working out what he is. Gains by episode: Ep 1, a mark that isn't in the guidebook. Ep 2, a guard's tip. Ep 3, a message to \"record a pet\". Ep 4, his first beast, a Windspeed Hawk. Ep 5, first of his batch to awaken. Eps 6 to 8, proving his worth in the Academy's first test. Ep 9, a room with a balcony. Ep 10, he has grown taller.",
+      "supports": ["K3"],
+      "sources": [
+        {"id": "S130", "quote": "a fantasy tale that has earned more than ten million dollars"},
+        {"id": "S131", "quote": "Its first 10 episodes have no big appointment and very few cliffhangers."},
+        {"id": "S133", "quote": "The whole opening is Karl working out what he is."},
+        {"id": "S143", "quote": "He gains his first beast, a Windspeed Hawk"},
+        {"id": "S151", "quote": "He notices he has grown taller since the morning"}
+      ]
+    },
+    {
+      "id": "E8",
+      "text": "In First Legendary Beast Master, each gain points at the next. The fight in the monster field feeds Karl's hungry hawk, and his new attack skill is why he picks a room with a balcony to train on. Plan one gain per episode: a skill, a clue, a level, a win.",
+      "supports": ["K3", "K6"],
+      "sources": [
+        {"id": "S165", "quote": "Plan one gain per episode: a skill, a clue, a level, a win."},
+        {"id": "S166", "quote": "Then make sure each gain points at the next."},
+        {"id": "S167", "quote": "The fight in the monster field feeds Karl's hungry hawk."},
+        {"id": "S168", "quote": "His new attack skill is why he picks a room with a balcony to train on."}
+      ]
+    },
+    {
+      "id": "E9",
+      "text": "End of Episode 4 of First Legendary Beast Master, where Karl first uses [Super Vision] and jokes that cheating on a written exam would be a piece of cake, except that nobody from the Mines is smart enough to cheat off. Nothing is in danger here. The pull comes from each episode answering one small question and opening another, and the joke shows this kid is going to enjoy being strong.",
+      "supports": ["K3"],
+      "sources": [
+        {"id": "S157", "quote": "Cheating on a written exam would be a piece of cake"},
+        {"id": "S159", "quote": "Nothing is in danger here."},
+        {"id": "S161", "quote": "Each episode answers one small question about Karl's power and opens another"},
+        {"id": "S163", "quote": "A joke about cheating tells you this kid is going to enjoy being strong"}
+      ]
+    },
+    {
+      "id": "E10",
+      "text": "The 'ten versions of the premise' mistake: Episode 2 explains the betrayal again, and so does Episode 3.",
+      "supports": ["K7"],
+      "sources": [
+        {"id": "S181", "quote": "Episode 2 explains the betrayal again, and so does Episode 3."}
+      ]
+    },
+    {
+      "id": "E11",
+      "text": "The swap test: if Episodes 4 and 8 could change places and nothing breaks, the story isn't building.",
+      "supports": ["K6"],
+      "sources": [
+        {"id": "S184", "quote": "If Episodes 4 and 8 could change places and nothing breaks, the story isn't building."}
+      ]
+    },
+    {
+      "id": "E12",
+      "text": "Twists doesn't save every answer. It answers \"will he show up?\" in Episode 5, then asks a new question straight away.",
+      "supports": ["K7"],
+      "sources": [
+        {"id": "S188", "quote": "Twists answers \"will he show up?\" in Episode 5, then asks a new question straight away."}
+      ]
+    },
+    {
+      "id": "E13",
+      "text": "A missing change line: a character can argue for a whole episode and end exactly where they started.",
+      "supports": ["K4"],
+      "sources": [
+        {"id": "S048", "quote": "A character can argue for a whole episode and end exactly where they started."}
+      ]
+    }
+  ],
+  "uncertainties": [
+    {"note": "Earnings and ranking claims may change over time: Twists is 'the top-earning show written by a writer posting on Pocket FM', and First Legendary Beast Master 'has earned more than ten million dollars'.", "ids": ["S020", "S130"]},
+    {"note": "The 'Why 10?' reasoning rests on a platform pricing fact ('free to listen to for the first few hours'), which may change. 'First few hours' is also not equated with exactly 10 episodes.", "ids": ["S032", "S033"]},
+    {"note": "The '15,000 words' figure suggests a typical episode length (about 1,500 words each), but the article does not state that. Don't present a per-episode word count.", "ids": ["S035"]},
+    {"note": "Step 3 asks for four lines per episode (goal, obstacle, change, open question), but both mapped tables show only two columns ('What changes' / 'What the listener is left wanting', and 'What Karl gains'). The tables are condensed and don't show the four-line format.", "ids": ["S046", "S061", "S062", "S135"]},
+    {"note": "The tables are flattened into single lines (S060-S106, S134-S151), so row boundaries are inferred from the episode-number lines. The Beast Master table groups Episodes 6 to 8 into one row, while the ladder advice says one gain per episode.", "ids": ["S146", "S147", "S165"]},
+    {"note": "The five step names (S037, S041, S045, S049, S052) appear as ordinary items without explicit numbers. Only the heading says 'five steps', so the order is inferred from item order.", "ids": ["S036"]},
+    {"note": "Some details are slightly inconsistent. S108 says Ethan is introduced by name in Episode 3, but the table first names him in Episode 4 (S080). S131 says 'very few cliffhangers', not none. S171 says Karl's story 'builds toward the Academy', yet the Academy's first test already happens in Episodes 6 to 8.", "ids": ["S108", "S080", "S131", "S171", "S147"]},
+    {"note": "'The two most common engines on Pocket FM' is a platform-level claim that the article does not support with data.", "ids": ["S043"]}
+  ]
+}
