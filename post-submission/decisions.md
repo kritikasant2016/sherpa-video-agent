@@ -143,3 +143,31 @@ There are three more sections: **Title card** (the subtitle), **Call to action**
 - A rhetorical question in narration stays a Question: "Excerpt, narration: the narrator's rhetorical question; read word for word as a question." (Cliffhangers S254)
 
 **Applies to** every article the agent labels. The storyboard uses the kind of line to choose voice and visuals (`storyboarder.md`, rule 1c). The user has applied this to Cliffhangers. Gold contract has no show excerpts, so it is unchanged.
+
+## P6 — Rewrite the samples under the new rules, with an evaluation (2026-12-16)
+
+**Goal.** P1–P5, the labels, the video sections and `labelling_rubric.md` must show up in the actual output.
+- **Articles:** the same five as the original submission (Cliffhangers, Outline your first 10 episodes, How to apply for a Gold contract, How listeners find your story, My Vampire System). Cliffhangers also gets the storyboard.
+- **Where the output goes:** `post-submission/samples/<article>/`. The originals in `samples/` are never overwritten, so both versions can be compared.
+
+**Step 1: labels.** The agent labels My Vampire System and Outline your first 10 episodes using the rubric. Gold contract, Cliffhangers and How listeners find your story are already labelled by the user and are used as they are.
+
+**Step 2: evaluation**, in two stages:
+- **Gates** (pass or fail). A script that fails any gate is rejected, rewritten and not scored.
+  1. **Accuracy:** zero unsupported claims, from the separate fact-checker.
+  2. **Coverage:** every Information line and every Preview item appears, and no Page leftover is spoken.
+  3. **Order:** Hook, Preview, Body, Recap, Call to action.
+  4. **Length:** within the planned range, and no list item under 15 seconds.
+- **Scores** (1 = low, 2 = mediocre, 3 = great, never 0), only for scripts that pass every gate:
+  - **Not too literal:** the share of non-excerpt voiceover lines copied word for word from the article, calculated and reported with the score.
+  - **Hook strength**
+  - **Delivery fidelity:** each line delivered per its label and excerpt kind
+  - **Clarity for the ear**
+  - **Writer respect**
+  - **Visual fit:** storyboard only; the article's own images, and quotes and system messages on screen
+  - **One clear action**
+- **Who scores:** a separate judge subagent with a fresh context. It sees only the article, the labels, the script and the criteria, never the writer's notes. Anything that can be calculated is calculated and given to the judge as a number. The writer never scores its own work.
+
+**Step 3:** the new Cliffhangers screenplay first, then the gates and scores. The original v3 Cliffhangers screenplay is scored too, shown to the judge blind as A and B in random order. Results go to `post-submission/evaluation.md` as a before-and-after table. Then stop for the user's review.
+
+**Step 4** (after approval): the other four screenplays, then the Cliffhangers storyboard, each through the gates and scores. No video is rendered.
