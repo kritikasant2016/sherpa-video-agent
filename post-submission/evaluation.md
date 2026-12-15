@@ -9,7 +9,7 @@ How the scripts were evaluated (P6 in `decisions.md`):
 - **Before:** the original v3, `samples/cliffhangers/screenplay.json`.
 - **After:** `post-submission/samples/cliffhangers/screenplay.json`, revision 2.
 
-The judge saw them in this order (seed 915989): A = before, B = after. The key is in `samples/cliffhangers/judge_key.json`, kept outside the judge's folder.
+The judge saw them in this order (seed 915989): A = before, B = after. The key is in `post-submission/samples/cliffhangers/judge_key.json`, kept outside the judge's folder.
 
 ### Gates
 
