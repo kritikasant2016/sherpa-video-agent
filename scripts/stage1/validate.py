@@ -115,6 +115,33 @@ SPOILER = re.compile(r"^\s*spoilers?\b", re.I)
 BODY = ("context", "point", "example")
 
 
+def check_images(rep, d, art, sp):
+    """P3: a scene that covers a section with a confirmed matching article image must use it (scene 'images').
+    Recap and preview scenes only summarise, so they're exempt. Unconfirmed matches are listed as warnings."""
+    imgs = load(d, "images.json")
+    if imgs is None:
+        return
+    sec_of = {s["id"]: s["section"] for s in art["sentences"]}
+    known = {i["id"] for i in imgs["images"]}
+    for sc in sp["scenes"]:
+        for x in sc.get("images", []):
+            if x not in known:
+                rep.err(f"s{sc['scene']}: uses unknown image {x}")
+        if sc["purpose"] in ("recap", "preview"):
+            continue
+        ids = {x for v in sc["vo"] for x in v["sources"]} | {x for t in sc["on_screen_text"] for x in t["sources"]}
+        secs = {sec_of.get(i) for i in ids}
+        for im in imgs["images"]:
+            for m in im.get("matches", []):
+                if m["section"] in secs and im["id"] not in sc.get("images", []):
+                    if m.get("confirmed") is True:
+                        rep.err(f"s{sc['scene']}: covers '{m['section']}' but doesn't use its article image "
+                                f"{im['id']} ('{im['caption']}'); add it to the scene's images")
+                    elif m.get("confirmed") is None:
+                        rep.warn(f"s{sc['scene']}: image {im['id']} matches '{m['section']}' but isn't checked yet "
+                                 f"(match_images.py --confirm)")
+
+
 def check_opening(rep, art, sp):
     """P2: hook from the article's opening (never the summary box or a spoiler line), then a preview
     that uses every summary-box item and nothing else, then the body. A spoiler line is kept as an
@@ -265,6 +292,7 @@ def check_screenplay(d):
         if sp["scenes"][-1]["purpose"] != "cta":
             rep.warn("last scene is not the call to action")
     check_opening(rep, art, sp)
+    check_images(rep, d, art, sp)
     if plan:
         check_coverage(rep, sp, tm, plan)
     else:

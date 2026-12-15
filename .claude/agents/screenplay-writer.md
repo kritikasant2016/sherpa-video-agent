@@ -29,6 +29,7 @@ Follow `schemas/screenplay.schema.json`. At the top, put `"brief": {"viewer", "l
 - `name`, `purpose` (hook / promise / context / point / example / recap / cta / bridge)
 - `vo`: the narration as a list of lines, each `{"line", "sources": ["S034", ...]}`. A purely connective line with no claim ("Let's look at how.") gets `"sources": [], "bridge": true`.
 - `on_screen_text`: short text that will appear on screen, each `{"text", "sources"}`.
+- `images` (P3): if `D/images.json` has a confirmed image for a section this scene covers, list its id here (e.g. `["img03"]`) and make it the scene's main visual in `visual_notes`, with simple motion: zoom, pan, highlight the relevant part, or a step-by-step reveal. A Page leftover caption isn't spoken, but its image is still used. Invent a visual only when no article image matches. The validator fails a scene that covers a section with a confirmed image but doesn't use it (recap and preview scenes are exempt).
 - `visual_notes`: roughly what is shown. Use styles an AI pipeline can make: kinetic text, simple diagrams, icons, flat illustration, UI mock-ups. **No talking-head presenter**, no live-action footage, no real people's likenesses.
 - `bgm`: the mood and energy of the music for this scene, and any change.
 - `sfx`: specific sounds, tied to moments.

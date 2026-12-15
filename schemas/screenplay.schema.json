@@ -115,6 +115,14 @@
           "visual_notes": {
             "type": "string"
           },
+          "images": {
+            "type": "array",
+            "description": "P3: ids from images.json (e.g. img03) used as this scene's main visual",
+            "items": {
+              "type": "string",
+              "pattern": "^img[0-9]{2,}$"
+            }
+          },
           "bgm": {
             "type": "string"
           },

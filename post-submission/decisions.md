@@ -63,6 +63,33 @@ Entries are numbered P1, P2, P3 and so on, in order.
 
 **Labelling sheets.** The earlier sheets were edited outside the chat and are set aside; the blind-test sheet ("How does Pocket FM decide who hears my story?") was deleted. Gold contract and Cliffhangers were rebuilt blank, with one tab each: sentence ID, section, text, label (six-label dropdown) and why. The user labels both. The agent adds no draft labels, label guide or summary tab.
 
+## P3 — Use the article's own images as visuals (2026-12-16)
+
+*(Recorded after P4, which already refers to it.)*
+
+**Why.** Many Sherpa articles include screenshots and graphics, like the Gold contract article's seven form screens. The article's own images are the most accurate visuals possible, cost nothing to generate, and can't misrepresent the product, so the video uses them before inventing anything. **Labels are separate from visuals:** a line labelled Page leftover isn't spoken, but its image can still be used.
+
+**What changed:**
+- **Fetch** (`scripts/stage1/fetch_article.py`): every image in the article body is downloaded, with its alt text, its caption, the section it sits in, and the sentence ID it's next to. The list goes to `images.json` in the run folder.
+  - Image files go in the run folder's `images/` when the run folder is outside the repo, and otherwise in the cache (`<cache>/images/<slug>/`), so they're never committed.
+  - **Carousel captions:** where images sit in one strip with their captions in a parallel list ("Screen k of N"), image k gets caption k.
+  - **Repeats:** the same asset used again is recorded once. The closing box's decorative image is skipped, as its text already was.
+  - Sentences are unchanged.
+- **Matching** (`scripts/stage1/match_images.py`):
+  1. **Caption first:** an image matches a section when its caption matches that section's heading ("Fill in every field" → "Step 3: Fill in every field").
+  2. **Section second:** an image with no caption match matches the section it sits in, if the script cites that section.
+  3. **Confirm by looking:** the agent opens each matched image and records yes or no with a note (`--confirm`). Only confirmed matches count; "no" drops the match.
+  - Matches are stored per section, with the scenes citing that section, so they survive screenplay revisions. Every match and its reason is in `images.json`.
+- **Script:** a scene lists the images it uses in a new `images` field, and makes a confirmed image its main visual, with simple motion (zoom, pan, highlight, step-by-step reveal). A visual is invented only when no image matches.
+  - Updated: `screenplay-writer.md`, `storyboarder.md` (rule 1b), the `article-to-video` skill, and `screenplay.schema.json`.
+- **Validator** (`check_images`): fails any scene that covers a section with a confirmed matching image but doesn't use it, and warns about matches not yet checked. Recap and preview scenes only summarise, so they're exempt.
+
+**Test on Gold contract** (run folder in the cache; the existing pre-P2 screenplay):
+- 7 images fetched. 5 matched by caption, all 5 confirmed by looking: img01 → Step 1, img02 → Step 2, img03 → Step 3, img04 → Step 5, img06 → "If it's not a yes yet".
+- img05 ("While we review") and img07 ("Read the editor's note") have no match. Their captions don't match any section heading the script cites, and their own section (the carousel) isn't cited.
+- On that screenplay, the validator flags scenes 6–10 for not using their images.
+- No video was rendered.
+
 ## P4 — How labels and video order work (2026-12-16)
 
 The user finished hand-labelling Gold contract and Cliffhangers (`labels/`). Each sentence has a **Label** (how it's delivered), a **Why**, and a **Video section** (where it goes). These two sheets are the examples the agent learns from; `labelling_rubric.md` records what it learnt.
@@ -90,4 +117,3 @@ There are three more sections: **Title card** (the subtitle), **Call to action**
 
 **Next:** the agent labels My Vampire System alone (`labels/my-vampire-system.xlsx`). Its version is committed before the user reviews it, so `git diff` shows the user's corrections. No screenplay yet.
 
-**Note:** P3 (screenshots as visuals) is referred to here, but no P3 entry exists in this log yet.
