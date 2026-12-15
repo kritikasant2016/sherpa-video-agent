@@ -85,3 +85,14 @@ I follow the rules as you wrote them in the P4 brief. These rows in your sheets 
 - **Cliffhangers S214** (The Eclipse Princess) and **S239** (The Royal Accident) attributions are marked Skip, unlike the other eight, which are Body.
 - **Subtitles** (Gold S001, Cliffhangers S001) are Skip, where the brief says Title card.
 - **Gold's closing box** (S169–S173) is Skip, where Cliffhangers' is Call to action.
+
+## Show excerpts (P5)
+Each excerpt follows the same pattern: a lead-in in the article's own words, then the excerpt box, then the article's explanation.
+- **Lead-in:** Scene-setting. Why: "Lead-in: sets up the excerpt in the article's own words, before the box." (Cliffhangers S010–S015, S119–S123)
+- **Every line in the box:** Supporting, read word for word, and the Why names its kind:
+  - **Narration:** read in the narrator's voice. ("Landon regarded her steadily…", Cliffhangers S019)
+  - **Dialogue:** read as the character's line, with their emotion, and shown on screen as a quote. ("My name is Hazel Ellington.", S018) If the line includes a speaker tag ("she said"), the tag is narration.
+  - **Inner thought:** read softer and more privately than dialogue.
+  - **System message:** shown on screen as the show's system pop-up and read word for word. (Cliffhangers S152)
+- **A narrator's rhetorical question** inside the box stays a Question. (Cliffhangers S254)
+- **The explanation after the box:** labelled as usual.

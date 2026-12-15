@@ -36,6 +36,13 @@ Follow `schemas/storyboard.schema.json`.
 0. **Preview only from the summary box (P2, replacing D50's "no previews").** The `preview` scene shows one short card per summary-box item, as named in its VO, with no explanation. Don't flash any other list or method step before you reach it: each item gets its full card and example when the VO reaches it. A spoiler line appears as a short on-screen note right after the hook, never as the hook. A recap grid comes at the end.
 1. Never change, add or drop VO words. The validator compares them with the screenplay.
 1b. **Article images first (P3).** A scene with `images` uses those files (paths in `images.json`) as its main visual, with simple motion: zoom, pan, highlight the part the VO names, or a step-by-step reveal. Never redraw or alter the product screen. Invent a visual only when the scene has no article image.
+1c. **Show excerpts (P5).** Read each excerpt line by its kind, which is recorded in the labels' Why:
+   - narration: the narrator's voice
+   - dialogue: the character's line with their emotion, shown on screen as a quote card
+   - inner thought: softer and more private than dialogue
+   - system message: word for word, shown on screen as the show's system pop-up
+
+   The lead-in before the box is delivered as scene-setting, more lightly than teaching points.
 2. Visuals must be makeable by an AI/motion-graphics pipeline: kinetic type, flat illustration, icons, diagrams, simple UI mock-ups, abstract audio waveforms. No presenter on camera, no stock footage of real people, and no Pocket FM show cover art or logos unless the article itself shows them (in which case, note "use official asset").
 3. Show quotes from Pocket FM titles are shown as stylised text cards with the show name as attribution.
 4. Follow the style guide's measured cut rhythm and music/SFX density. Don't put an SFX on every cut if the references don't.

@@ -117,3 +117,29 @@ There are three more sections: **Title card** (the subtitle), **Call to action**
 
 **Next:** the agent labels My Vampire System alone (`labels/my-vampire-system.xlsx`). Its version is committed before the user reviews it, so `git diff` shows the user's corrections. No screenplay yet.
 
+
+## P5 — Show excerpts: lead-in, box, and four kinds of line (2026-12-16)
+
+**Pattern.** Sherpa articles often teach through excerpt boxes from Pocket FM shows, and each one follows the same pattern:
+1. **Lead-in:** the article sets up the scene in its own words. Label: **Scene-setting**.
+2. **Excerpt box:** labelled **Supporting** and read word for word. Each line inside the box is one of four kinds, and its **Why** must say which.
+3. **Explanation:** the article explains what the excerpt shows. Labelled Information or Supporting as usual.
+
+**The four kinds of excerpt line:**
+
+| Kind | Voice | On screen |
+|---|---|---|
+| Narration | The narrator's voice | — |
+| Dialogue | The character's line, with their emotion | Shown as a quote |
+| Inner thought | Softer and more private than dialogue | — |
+| System message | Read word for word | Shown as the show's system pop-up |
+
+**Wording of the Why**, as the user applied it in Cliffhangers:
+- "Lead-in: sets up the excerpt in the article's own words, before the box."
+- "Excerpt, narration: read word for word in the narrator's voice."
+- "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote." Add "(The speaker tag is narration.)" when the line includes "she said" or similar.
+- "Excerpt, system message: show it on screen as the show's system pop-up, and read it word for word."
+- For inner thought, the agent uses: "Excerpt, inner thought: read word for word, softer and more private than dialogue."
+- A rhetorical question in narration stays a Question: "Excerpt, narration: the narrator's rhetorical question; read word for word as a question." (Cliffhangers S254)
+
+**Applies to** every article the agent labels. The storyboard uses the kind of line to choose voice and visuals (`storyboarder.md`, rule 1c). The user has applied this to Cliffhangers. Gold contract has no show excerpts, so it is unchanged.
