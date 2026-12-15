@@ -34,6 +34,34 @@ Follow `schemas/screenplay.schema.json`. At the top, put `"brief": {"viewer", "l
 - `bgm`: the mood and energy of the music for this scene, and any change.
 - `sfx`: specific sounds, tied to moments.
 
+## Sentence labels (P1–P6): read `D/labels.md` if it exists
+Every article sentence has an editor's label, a video section and a reason. They decide what's spoken, where, and how. See `post-submission/labelling_rubric.md`.
+- **Video section decides placement:**
+  - **Hook:** the article's opening, reordered to come first.
+  - **Preview:** one short line per summary-box item, naming the topic only.
+  - **Body:** in the article's order.
+  - **Call to action:** the closing box's action, in your own words, not read out.
+  - **Skip:** never spoken.
+
+  Then a recap before the call to action.
+- **Coverage:** cite every **Information** and every **Preview** sentence at least once. Never cite a **Page leftover** or a **Skip** sentence in VO. Its image may still be used as a visual (P3).
+- **Delivery by label.** Give every VO line a `delivery` object: `{"label": "<the label of its main source>", "kind": "<narration|dialogue|inner thought|system message, for excerpt lines only>", "tone": "<a few words, e.g. clear and steady; light, storytelling; soft, private>"}`.
+  - **Information:** clear, with a beat after it.
+  - **Supporting:** lighter.
+  - **Scene-setting:** told as story, warmer and quicker.
+  - **Question:** posed as a question, with a pause.
+- **Excerpts (P5).** Read excerpt lines word for word, by kind:
+  - **Narration:** the narrator's voice.
+  - **Dialogue:** the character's line with their emotion, and **also** an `on_screen_text` quote card.
+  - **Inner thought:** softer and private.
+  - **System message:** **also** an `on_screen_text` styled as the show's system pop-up.
+
+  The lead-in before a box is Scene-setting, in the article's own words or close to them.
+- **Show introductions:** introduce each show where its first scene starts, using its attribution line ("In Signed & Bound, a Pocket FM romance show…"). An attribution marked Skip is not spoken.
+- **Spoiler lines:** a short `on_screen_text` note in the scene right after the hook, never the hook and never dropped.
+- **Not too literal.** Outside excerpts, say it in your own spoken words: shorter, warmer, writer to writer. Keep every fact, number and hedge. The evaluation counts non-excerpt VO lines that copy 80% or more of an article sentence word for word; aim for 20% or less.
+- **Writer to writer.** Credit the show's writer and its genre. Never invent an author. Don't hype or pressure.
+
 ## Hard rules
 1. **Length follows content (D49):** hit `length_plan.json`'s `target_words` and `target_seconds`. That's 3–4 min by default, up to 7 min for dense articles. If `tier` is `parts`, write one file per part (`screenplay_part1.json`, … with `"part": N`), each covering only the units marked with that part, each 3–5 min, each ending with its own recap and call to action. Count before you finish.
 2. **Truth:** every factual or advisory VO line and on-screen text must be supported by the sentences it cites.

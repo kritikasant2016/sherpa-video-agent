@@ -1,0 +1,286 @@
+{
+  "article_slug": "cliffhangers",
+  "article_type": "list",
+  "type_reason": "The spine of the article is a set of ten parallel ending types (S074, then sections S117-S306), each with a definition, a real show excerpt and an analysis, as the title says ('10 types'). The four-step build method (S046) and the mistakes list are shorter sections that frame the list.",
+  "core_idea": {
+    "text": "A cliffhanger puts a question in the listener's head and stops before the answer. The skill is choosing the question and choosing where to stop, and danger is only one of many ways to do it.",
+    "sources": [
+      {"id": "S034", "quote": "A cliffhanger puts a question in the listener's head and stops before the answer."},
+      {"id": "S035", "quote": "The skill is in choosing the question and choosing where to stop."},
+      {"id": "S005", "quote": "Danger is only one option."}
+    ]
+  },
+  "key_points": [
+    {
+      "id": "K1",
+      "text": "Framing: on Pocket FM the stop matters more than in a book. The listener gets silence, the next episode is one tap away, and every ending is a fresh decision to keep listening (and, past the free episodes, to pay).",
+      "sources": [
+        {"id": "S036", "quote": "On Pocket FM, the stop matters more than it would in a book."},
+        {"id": "S040", "quote": "They decide in that silence whether to tap."},
+        {"id": "S041", "quote": "your ending is also what they pay to resolve"},
+        {"id": "S042", "quote": "Every ending is a fresh decision for the listener."}
+      ]
+    },
+    {
+      "id": "K2",
+      "text": "Framing: build an ending in four steps. Name the question in one sentence, let something change, cut on the line before the reply or result lands, and start the next episode on the answer before opening a new question.",
+      "sources": [
+        {"id": "S052", "quote": "Say it in one sentence."},
+        {"id": "S057", "quote": "If nothing has changed, there's no question to leave open."},
+        {"id": "S061", "quote": "Find the line where the reply or the result would land, and end on the line before it."},
+        {"id": "S067", "quote": "Pay off the question in the first lines, then open a new one."}
+      ]
+    },
+    {
+      "id": "K3",
+      "text": "Framing: mistakes to avoid. Don't close the night, don't cheat (only a dream or a misunderstanding), don't use a shock that has nothing to do with the scene, don't repeat the same ending type, and don't hold the answer too long. Rotate types; a quiet ending is fine as long as something is still open.",
+      "sources": [
+        {"id": "S311", "quote": "ends with a character going to bed and the next one starts with them waking up, move the cut"},
+        {"id": "S314", "quote": "Do it often and listeners stop trusting your endings."},
+        {"id": "S318", "quote": "Let your ending grow out of what the scene was about."},
+        {"id": "S321", "quote": "Rotate types, and remember that not every episode needs a big one."},
+        {"id": "S322", "quote": "A quiet ending is fine, as long as something is still open."},
+        {"id": "S324", "quote": "Answer the question soon, or give the listener something else in the meantime."}
+      ]
+    },
+    {
+      "id": "K4",
+      "text": "1. The sudden twist: a new fact turns everything the listener believed upside down. It hits hardest when it lands on a light moment and pulls the strange world into the hero's everyday one.",
+      "sources": [
+        {"id": "S118", "quote": "A new fact turns everything the listener believed upside down."},
+        {"id": "S138", "quote": "A twist hits hardest when it lands on a light moment"}
+      ]
+    },
+    {
+      "id": "K5",
+      "text": "2. The unanswered question: someone asks a question that matters, and the episode ends before the answer, ideally asked out loud by the lead to the one person who can answer it.",
+      "sources": [
+        {"id": "S140", "quote": "Someone asks a question that matters, and the episode ends before the answer."},
+        {"id": "S142", "quote": "the question is asked out loud, by the lead, to the one person who can answer it"}
+      ]
+    },
+    {
+      "id": "K6",
+      "text": "3. Half a secret: the listener hears part of an answer, just enough to know it's big. It works even when listeners can guess the answer, because they want to hear what it means for the character.",
+      "sources": [
+        {"id": "S145", "quote": "The listener hears part of an answer, just enough to know it's big."},
+        {"id": "S157", "quote": "Half a secret works even when listeners can guess the answer"}
+      ]
+    },
+    {
+      "id": "K7",
+      "text": "4. Life or death: the ending leaves someone in real danger, and the danger can be as small as one sentence.",
+      "sources": [
+        {"id": "S160", "quote": "The ending leaves someone in real danger."},
+        {"id": "S161", "quote": "The danger can be as small as one sentence."}
+      ]
+    },
+    {
+      "id": "K8",
+      "text": "5. The emotional ending: the episode stops on a feeling at its peak. Nothing needs to be unresolved in the plot; the pull comes from the gap between how the character is treated and what you want for them.",
+      "sources": [
+        {"id": "S183", "quote": "The episode stops on a feeling at its peak."},
+        {"id": "S204", "quote": "The pull comes from the gap between how he's been treated and what you want for him."}
+      ]
+    },
+    {
+      "id": "K9",
+      "text": "6. The teased reveal: the episode hints at something coming and holds it back. The hook is dread: you know something terrible is coming, and the character doesn't.",
+      "sources": [
+        {"id": "S207", "quote": "The episode hints at something coming and holds it back."},
+        {"id": "S216", "quote": "The hook here is dread."},
+        {"id": "S217", "quote": "You know something terrible is coming, and she doesn't."}
+      ]
+    },
+    {
+      "id": "K10",
+      "text": "7. One problem solved, a new one opens: the episode closes one problem and opens a bigger one in the same breath. Because the new problem grows out of the old one, the story keeps moving forward.",
+      "sources": [
+        {"id": "S225", "quote": "The episode closes one problem and opens a bigger one in the same breath."},
+        {"id": "S241", "quote": "Because the new problem grows out of the old one, the story keeps moving forward."}
+      ]
+    },
+    {
+      "id": "K11",
+      "text": "8. The dilemma: the lead has to choose between two bad options, and the episode ends before they choose.",
+      "sources": [
+        {"id": "S244", "quote": "The lead has to choose between two bad options, and the episode ends before they choose."},
+        {"id": "S258", "quote": "Both choices cost her."}
+      ]
+    },
+    {
+      "id": "K12",
+      "text": "9. The refusal: the lead flatly refuses the very thing the show promises. Contract-marriage and romantasy hits use it a lot, because the title already tells you where the story is headed; the fun is in watching the lead fight it.",
+      "sources": [
+        {"id": "S262", "quote": "The lead flatly refuses the very thing the show promises."},
+        {"id": "S277", "quote": "Contract-marriage and romantasy hits use the refusal a lot"},
+        {"id": "S278", "quote": "The fun is in watching the lead fight it."}
+      ]
+    },
+    {
+      "id": "K13",
+      "text": "10. The hidden card: the lead everyone looks down on secretly holds real power (money, a title, a family name), and the episode ends the moment they decide to use it, before anyone else knows. It pulls you in because you're in on the secret.",
+      "sources": [
+        {"id": "S280", "quote": "The lead everyone looks down on secretly holds real power: money, a title, a family name."},
+        {"id": "S281", "quote": "The episode ends the moment they decide to use it, before anyone else knows."},
+        {"id": "S299", "quote": "pulls you in because you're in on the secret"}
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "E1",
+      "text": "Signed & Bound, Episode 1 (Romance): jilted at her wedding, Hazel walks up to the groom's uncle, Landon Morgan, and asks \"Sir, would you like to get married?\" The episode ends there; Episode 2 opens on \"Miss Ellington, are you kidding me?\" Episode 1 also opens on that same proposal line: the writer plays the ending first, then rewinds.",
+      "supports": ["K2", "K5"],
+      "sources": [
+        {"id": "S024", "quote": "\"Sir, would you like to get married?\""},
+        {"id": "S026", "quote": "The episode ends there."},
+        {"id": "S027", "quote": "Episode 2 opens on Landon's reply: \"Miss Ellington, are you kidding me?\""},
+        {"id": "S030", "quote": "The writer plays the ending first, then rewinds."},
+        {"id": "S143", "quote": "The listener knows exactly what they're waiting for: one word from Landon."}
+      ]
+    },
+    {
+      "id": "E2",
+      "text": "The four steps applied to Hazel: the question is \"Will Landon say yes?\"; the change is that she proposes to the groom's uncle; the cut comes on her line and Landon doesn't get to speak; Episode 2 opens on his reply, and now you want to know why he'd agree.",
+      "supports": ["K2"],
+      "sources": [
+        {"id": "S053", "quote": "Hazel: \"Will Landon say yes?\""},
+        {"id": "S058", "quote": "she walks up to the groom's uncle and proposes"},
+        {"id": "S064", "quote": "Landon doesn't get to speak."},
+        {"id": "S069", "quote": "Now you want to know why he'd agree."}
+      ]
+    },
+    {
+      "id": "E3",
+      "text": "In the article's top shows, most episodes keep 97 to 99 of every 100 listeners for the next one.",
+      "supports": ["K1"],
+      "sources": [
+        {"id": "S043", "quote": "most episodes keep 97 to 99 of every 100 listeners for the next one"},
+        {"id": "S044", "quote": "That's what good endings, one after another, look like across a long series."}
+      ]
+    },
+    {
+      "id": "E4",
+      "text": "My Dragon Princess, Episode 9 (Fantasy): straight after Jacob's joke about dragons with business cards, the card reveals Elder Liam is Managing Vice President of the Sturgeon Bay University, and he tells Jacob: \"From now on, you are not only a student of the university but also the dragon king's son-in-law.\" Two twists land in two lines. Episode 10 opens with \"Dragon… dragon king?\"",
+      "supports": ["K4"],
+      "sources": [
+        {"id": "S126", "quote": "Liam Davis, Managing Vice President of the Sturgeon Bay University"},
+        {"id": "S128", "quote": "you are not only a student of the university but also the dragon king's son-in-law"},
+        {"id": "S131", "quote": "Two twists land in two lines."},
+        {"id": "S137", "quote": "The listener laughs, and then the floor drops."},
+        {"id": "S135", "quote": "Episode 10 opens with him stammering, \"Dragon… dragon king?\""}
+      ]
+    },
+    {
+      "id": "E5",
+      "text": "My Vampire System, Episode 1 (Fantasy): Quinn has tried 112 times to open his parents' book, once with acid. When it opens, he passes out hearing only \"<Congratulations you have been granted the Va....>\". One missing word carries the episode, and Episode 2 pays something right away: his glasses now make the world blurry.",
+      "supports": ["K6", "K3"],
+      "sources": [
+        {"id": "S148", "quote": "He has tried 112 times, once with acid."},
+        {"id": "S152", "quote": "<Congratulations you have been granted the Va....>"},
+        {"id": "S155", "quote": "One missing word carries the episode."},
+        {"id": "S158", "quote": "Episode 2 pays something right away"},
+        {"id": "S325", "quote": "Quinn waits several episodes to learn what he was granted, but he gets new eyesight in the very next one."}
+      ]
+    },
+    {
+      "id": "E6",
+      "text": "The Duke's Masked Bride, Episode 26 (Romance): Desmond claims he's safe as William's future father-in-law, and the servant Rowan replies, \"I remember these very words when I killed his first wife's father.\" The danger lands even though Desmond is a man the listener doesn't like, because it shows how frightening William is.",
+      "supports": ["K7"],
+      "sources": [
+        {"id": "S176", "quote": "I remember these very words when I killed his first wife's father."},
+        {"id": "S179", "quote": "Look at who's in danger: a man the listener doesn't like."},
+        {"id": "S181", "quote": "One line about a dead father-in-law makes William more frightening than a page of description could."}
+      ]
+    },
+    {
+      "id": "E7",
+      "text": "Weakest Beast Tamer, Episode 1 (Fantasy): Ren's egg hatches a small cloud of gray spores, the weakest beast ever recorded, and the crowd laughs. The episode ends: \"He wouldn't give these brats the pleasure of seeing him cry.\" Nothing is unresolved in the plot; that last line puts you on his side.",
+      "supports": ["K8"],
+      "sources": [
+        {"id": "S186", "quote": "Out comes a small cloud of gray spores, the weakest beast ever recorded."},
+        {"id": "S200", "quote": "He wouldn't give these brats the pleasure of seeing him cry."},
+        {"id": "S202", "quote": "Nothing is unresolved in the plot."},
+        {"id": "S205", "quote": "That last line puts you firmly on his side"}
+      ]
+    },
+    {
+      "id": "E8",
+      "text": "The Eclipse Princess, Episode 1 (Romantasy): the narrator says, \"Had she known then that she would never see them again, that she would not return alive from this trip, perhaps Neveah never would have left.\" The episode also opens on her death, so twice in one episode you're promised a death you haven't seen; Episode 2 jumps back to Neveah at four years old.",
+      "supports": ["K9"],
+      "sources": [
+        {"id": "S213", "quote": "that she would not return alive from this trip, perhaps Neveah never would have left"},
+        {"id": "S215", "quote": "The narrator steps forward and tells you something Neveah doesn't know"},
+        {"id": "S221", "quote": "Twice in one episode, you're promised a death you haven't seen."},
+        {"id": "S222", "quote": "Episode 2 then jumps back to Neveah at four years old, hiding in a rose bush."}
+      ]
+    },
+    {
+      "id": "E9",
+      "text": "The Royal Accident, Episode 2 (Romance): the lawyer offers Amelia eighteen years of financial support, but the catch is shared custody on demand and she and the child \"must reside in my client's home.\" The same sentence that solves the money problem creates the new one. Episode 3 opens with her chair hitting the floor.",
+      "supports": ["K10"],
+      "sources": [
+        {"id": "S228", "quote": "The lawyer comes back with an offer: eighteen years of financial support."},
+        {"id": "S238", "quote": "you, along with the child, must reside in my client's home"},
+        {"id": "S240", "quote": "The same sentence that solves the money problem creates the new one."},
+        {"id": "S242", "quote": "Episode 3 opens with Amelia standing up so fast her chair hits the floor."}
+      ]
+    },
+    {
+      "id": "E10",
+      "text": "Insta Empire, Episode 8 (Drama): Lily's company is millions short, and Jason pushes her to retry a deal with Williams Media. The episode ends \"What choice did Lily have?\" If she says no, her company falls; if yes, she takes on a deal that has already humiliated her family.",
+      "supports": ["K11"],
+      "sources": [
+        {"id": "S254", "quote": "What choice did Lily have?"},
+        {"id": "S256", "quote": "If she says no, her company falls."},
+        {"id": "S257", "quote": "If she says yes, she takes on a deal that has already humiliated her family."}
+      ]
+    },
+    {
+      "id": "E11",
+      "text": "The Alpha's Bride, Episode 1 (Romantasy): warned he can't avoid the Elders who want him married, Damon ends the episode with two words: \"Watch me.\" The hero of a show called The Alpha's Bride refuses to take one, which raises the question of how he ends up married and gives the story its first enemy.",
+      "supports": ["K12"],
+      "sources": [
+        {"id": "S269", "quote": "\"Watch me,\" Damon spat."},
+        {"id": "S273", "quote": "The show is called The Alpha's Bride, and its hero just refused to take one."},
+        {"id": "S275", "quote": "It also gives the story its first enemy."}
+      ]
+    },
+    {
+      "id": "E12",
+      "text": "Insta Empire, Episode 3 (Drama): Kevin, treated as a broke failure by his in-laws, calls the grandfather who exiled him and offers his money with two conditions, a 'Dream Lover' necklace and Bradley removed from the building. Nobody in Kevin's life knows; you do. Episode 4 opens with \"The tables have turned.\" The card is still paying off in Episode 8: Williams Media now belongs to Lily's husband, and she has no idea.",
+      "supports": ["K13", "K11"],
+      "sources": [
+        {"id": "S283", "quote": "Kevin's in-laws treat him as a broke failure."},
+        {"id": "S291", "quote": "I can help solve the crisis of Williams Family with my money."},
+        {"id": "S297", "quote": "Nobody in Kevin's life knows what just happened."},
+        {"id": "S300", "quote": "The tables have turned."},
+        {"id": "S305", "quote": "now belongs to her husband, and she has no idea"},
+        {"id": "S306", "quote": "One hidden card, played in Episode 3, is still paying off in Episode 8."}
+      ]
+    },
+    {
+      "id": "E13",
+      "text": "Mistake examples: closing the night (the fight is settled, everyone's fine, someone goes to sleep), which editors call out by name; the shock from nowhere (the lead is about to confess, and a car hits them); and ten life-or-death endings in a row, after which listeners stop believing anyone is in danger.",
+      "supports": ["K3"],
+      "sources": [
+        {"id": "S309", "quote": "The fight is settled, everyone's fine, someone goes to sleep."},
+        {"id": "S310", "quote": "Our editors call this one out by name."},
+        {"id": "S316", "quote": "The lead is about to confess, and a car hits them."},
+        {"id": "S320", "quote": "Ten life-or-death endings in a row and listeners stop believing anyone is in danger."}
+      ]
+    }
+  ],
+  "uncertainties": [
+    {"note": "The retention figure (97 to 99 of every 100 listeners) is a time-sensitive platform statistic that applies only to 'our top shows' and 'most episodes'. Don't generalise it to all shows or present it as a guarantee.", "ids": ["S043"]},
+    {"note": "The paywall reference ('once your show moves past its free episodes') depends on current monetisation rules, which may change; the article gives no number of free episodes.", "ids": ["S041"]},
+    {"note": "The four-step section includes text from an interactive carousel widget ('Steps advance on their own.', 'Select a step to stop on it.', 'Step 1 of 4'). It is tagged 'item' but is really UI text, not advice.", "ids": ["S047", "S048", "S049", "S054", "S059", "S065", "S070"]},
+    {"note": "The ten types appear twice: a short summary list (S075-S116) and full sections (S117-S306). The hidden card's short definition omits the detail given in the full section ('money, a title, a family name' and 'before anyone else knows'). The extraction uses the fuller wording.", "ids": ["S113", "S114", "S280", "S281"]},
+    {"note": "Naming inconsistency in Insta Empire: the article refers to 'Williams Media', but Kevin's excerpt says 'the crisis of Williams Family'. Lily's side is called both 'Siren Corporation' (her company) and 'the Jones family'. Keep names exactly as written for each context.", "ids": ["S246", "S250", "S253", "S291", "S304"]},
+    {"note": "The half-secret excerpt is deliberately truncated ('Va....'). The article says the title gives a strong guess but never states the missing word, so don't complete it.", "ids": ["S152", "S156"]},
+    {"note": "'Holding the answer too long' gives no time limit ('soon'). The Quinn example shows a delay of 'several episodes' being acceptable when something else is paid off, so the rule is relative rather than a fixed number of episodes.", "ids": ["S324", "S325"]},
+    {"note": "'Our editors call this one out by name' refers to Pocket FM's internal editorial practice, which the article doesn't describe further.", "ids": ["S310"]},
+    {"note": "The four steps say to cut 'before anyone answers', but the emotional ending type has 'nothing unresolved in the plot'. The article reconciles this only through the 'quiet ending is fine, as long as something is still open' rule, so present the emotional ending as an exception to the plot-question model.", "ids": ["S061", "S202", "S322"]}
+  ]
+}

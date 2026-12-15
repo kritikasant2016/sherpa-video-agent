@@ -1,0 +1,2305 @@
+{
+ "S001": {
+  "text": "How to end an episode so listeners press play on the next one",
+  "label": "Page leftover",
+  "why": "One line summary",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S002": {
+  "text": "In short",
+  "label": "Page leftover",
+  "why": "summary box heading",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S003": {
+  "text": "A cliffhanger ends your episode just before an answer the listener wants.",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S004": {
+  "text": "Your endings decide whether a stranger becomes a listener, and whether a listener stays.",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S005": {
+  "text": "Danger is only one option.",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S006": {
+  "text": "A question, half a secret, a refusal, or a hidden card can pull just as hard.",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S007": {
+  "text": "Let something change, then cut before anyone answers.",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S008": {
+  "text": "Start the next episode on the answer.",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S009": {
+  "text": "Rotate your endings, and never close the story for the night.",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S010": {
+  "text": "Hazel Ellington is standing in her wedding dress, and her wedding is already over.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S011": {
+  "text": "A paid stranger has claimed to be her lover, and the groom's family has called everything off.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S012": {
+  "text": "Worse, her late mother's will leaves Hazel an inheritance only if she marries into the Carter family.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S013": {
+  "text": "Hazel looks across the hall at the groom's uncle, Landon Morgan.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S014": {
+  "text": "The will says the Carter family.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S015": {
+  "text": "It never says the groom.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S016": {
+  "text": "When Hazel reached him, she stopped and held out her hand.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "1. Hook",
+  "excerpt_kind": "narration"
+ },
+ "S017": {
+  "text": "\"Hello,\" she said, her smile dazzling.",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote. (The speaker tag is narration.)",
+  "section": "1. Hook",
+  "excerpt_kind": "dialogue"
+ },
+ "S018": {
+  "text": "\"My name is Hazel Ellington.\"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "1. Hook",
+  "excerpt_kind": "dialogue"
+ },
+ "S019": {
+  "text": "Landon regarded her steadily for a moment before casually extending his own hand.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "1. Hook",
+  "excerpt_kind": "narration"
+ },
+ "S020": {
+  "text": "\"Miss Ellington.",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote. (The speaker tag is narration.)",
+  "section": "1. Hook",
+  "excerpt_kind": "dialogue"
+ },
+ "S021": {
+  "text": "A pleasure.\"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "1. Hook",
+  "excerpt_kind": "dialogue"
+ },
+ "S022": {
+  "text": "His hand was elegant, his touch light and brief, the epitome of polite.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "1. Hook",
+  "excerpt_kind": "narration"
+ },
+ "S023": {
+  "text": "She was even more certain.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "1. Hook",
+  "excerpt_kind": "narration"
+ },
+ "S024": {
+  "text": "Without wasting another second, she met his gaze head on and asked, \"Sir, would you like to get married?\"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote. (The speaker tag is narration.)",
+  "section": "1. Hook",
+  "excerpt_kind": "dialogue"
+ },
+ "S025": {
+  "text": "Signed & Bound, Episode 1, Romance",
+  "label": "Supporting",
+  "why": "Pocket FM show attribution: the source of the show's name and genre. Not a page leftover, because the excerpt reads awkwardly without it. Say it at the very start of the hook, before the scene set-up: 'In Signed & Bound, a Pocket FM romance show…'. It is not spoken where it sits in the article.",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S026": {
+  "text": "The episode ends there.",
+  "label": "Supporting",
+  "why": "walks through how the example ends and opens",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S027": {
+  "text": "Episode 2 opens on Landon's reply: \"Miss Ellington, are you kidding me?\"",
+  "label": "Supporting",
+  "why": "walks through how the example ends and opens",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S028": {
+  "text": "Now look at how Episode 1 began.",
+  "label": "Supporting",
+  "why": "walks through how the example ends and opens",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S029": {
+  "text": "Its very first line is \"Sir, would you like to get married?\"",
+  "label": "Supporting",
+  "why": "walks through how the example ends and opens",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S030": {
+  "text": "The writer plays the ending first, then rewinds.",
+  "label": "Information",
+  "why": "technique: play the ending first, then rewind",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S031": {
+  "text": "So you spend the whole episode trying to work out how a bride ends up proposing to a stranger.",
+  "label": "Supporting",
+  "why": "explains the effect on the listener",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S032": {
+  "text": "When the line finally comes back, you understand it, and the one thing you want, his answer, is held back.",
+  "label": "Information",
+  "why": "why it works: the wanted answer is held back",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S033": {
+  "text": "What a cliffhanger is",
+  "label": "Supporting",
+  "why": "section heading: signpost between parts",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S034": {
+  "text": "A cliffhanger puts a question in the listener's head and stops before the answer.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S035": {
+  "text": "The skill is in choosing the question and choosing where to stop.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S036": {
+  "text": "On Pocket FM, the stop matters more than it would in a book.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S037": {
+  "text": "A reader can glance at the next page.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S038": {
+  "text": "A listener gets silence.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S039": {
+  "text": "The last line you write is the last thing they hear, and the next episode is one tap away.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S040": {
+  "text": "They decide in that silence whether to tap.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S041": {
+  "text": "Once your show moves past its free episodes, your ending is also what they pay to resolve.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S042": {
+  "text": "Every ending is a fresh decision for the listener.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S043": {
+  "text": "In our top shows, most episodes keep 97 to 99 of every 100 listeners for the next one.",
+  "label": "Information",
+  "why": "number: top shows keep 97 to 99 of every 100 listeners",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S044": {
+  "text": "That's what good endings, one after another, look like across a long series.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S045": {
+  "text": "How to build an ending, in four steps",
+  "label": "Supporting",
+  "why": "section heading: signpost between parts",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S046": {
+  "text": "1 Name the question 2 Let something change 3 Cut before anyone answers 4 Start the next episode on the answer",
+  "label": "Page leftover",
+  "why": "step-widget graphic text",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S047": {
+  "text": "Steps advance on their own.",
+  "label": "Page leftover",
+  "why": "page navigation text for the step widget",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S048": {
+  "text": "Select a step to stop on it.",
+  "label": "Page leftover",
+  "why": "page navigation text for the step widget",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S049": {
+  "text": "Step 1 of 4",
+  "label": "Page leftover",
+  "why": "page navigation text for the step widget",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S050": {
+  "text": "Name the question",
+  "label": "Supporting",
+  "why": "step title: the four-step method is only taught here, so it is kept",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S051": {
+  "text": "What does the listener want to know when the episode ends?",
+  "label": "Information",
+  "why": "the step's instruction",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S052": {
+  "text": "Say it in one sentence.",
+  "label": "Information",
+  "why": "the step's instruction",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S053": {
+  "text": "Hazel: \"Will Landon say yes?\"",
+  "label": "Supporting",
+  "why": "the Hazel example applied to this step",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S054": {
+  "text": "Step 2 of 4",
+  "label": "Page leftover",
+  "why": "page navigation text for the step widget",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S055": {
+  "text": "Let something change",
+  "label": "Supporting",
+  "why": "step title: the four-step method is only taught here, so it is kept",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S056": {
+  "text": "Before you cut, something has to shift: a proposal, a reveal, a threat, a choice.",
+  "label": "Information",
+  "why": "the step's instruction",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S057": {
+  "text": "If nothing has changed, there's no question to leave open.",
+  "label": "Information",
+  "why": "the step's instruction",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S058": {
+  "text": "Hazel: jilted at her own wedding, she walks up to the groom's uncle and proposes.",
+  "label": "Supporting",
+  "why": "the Hazel example applied to this step",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S059": {
+  "text": "Step 3 of 4",
+  "label": "Page leftover",
+  "why": "page navigation text for the step widget",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S060": {
+  "text": "Cut before anyone answers",
+  "label": "Supporting",
+  "why": "step title: the four-step method is only taught here, so it is kept",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S061": {
+  "text": "Find the line where the reply or the result would land, and end on the line before it.",
+  "label": "Information",
+  "why": "the step's instruction",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S062": {
+  "text": "Hazel: \"Sir, would you like to get married?\"",
+  "label": "Supporting",
+  "why": "the Hazel example applied to this step",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S063": {
+  "text": "The episode ends.",
+  "label": "Supporting",
+  "why": "the Hazel example applied to this step",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S064": {
+  "text": "Landon doesn't get to speak.",
+  "label": "Supporting",
+  "why": "the Hazel example applied to this step",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S065": {
+  "text": "Step 4 of 4",
+  "label": "Page leftover",
+  "why": "page navigation text for the step widget",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S066": {
+  "text": "Start the next episode on the answer",
+  "label": "Supporting",
+  "why": "step title: the four-step method is only taught here, so it is kept",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S067": {
+  "text": "Pay off the question in the first lines, then open a new one.",
+  "label": "Information",
+  "why": "the step's instruction",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S068": {
+  "text": "Hazel: Episode 2 opens on \"Miss Ellington, are you kidding me?\"",
+  "label": "Supporting",
+  "why": "the Hazel example applied to this step",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S069": {
+  "text": "Now you want to know why he'd agree.",
+  "label": "Supporting",
+  "why": "the Hazel example applied to this step",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S070": {
+  "text": "Step 1 of 4.",
+  "label": "Page leftover",
+  "why": "page navigation text for the step widget",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S071": {
+  "text": "Name the question",
+  "label": "Page leftover",
+  "why": "page navigation text for the step widget",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S072": {
+  "text": "10 endings we like",
+  "label": "Supporting",
+  "why": "section heading: signpost between parts",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S073": {
+  "text": "Here are ten kinds of ending that keep turning up in our biggest hits, each shown with a real example from a Pocket FM show.",
+  "label": "Information",
+  "why": "framing: ten ending types from Pocket FM's biggest hits",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S074": {
+  "text": "1 The sudden twist 2 The unanswered question 3 Half a secret 4 Life or death 5 The emotional ending 6 The teased reveal 7 One problem solved, a new one opens 8 The dilemma 9 The refusal 10 The hidden card",
+  "label": "Page leftover",
+  "why": "list graphic of the ten types",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S075": {
+  "text": "The sudden twist",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S076": {
+  "text": "A new fact turns everything the listener believed upside down.",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S077": {
+  "text": "\"From now on, you are not only a student of the university but also the dragon king's son-in-law.\"",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S078": {
+  "text": "My Dragon Princess, Episode 9, Fantasy",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S079": {
+  "text": "The unanswered question",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S080": {
+  "text": "Someone asks a question that matters, and the episode ends before the answer.",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S081": {
+  "text": "\"Sir, would you like to get married?\"",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S082": {
+  "text": "Signed & Bound, Episode 1, Romance",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S083": {
+  "text": "Half a secret",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S084": {
+  "text": "The listener hears part of an answer, just enough to know it's big.",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S085": {
+  "text": "<Congratulations you have been granted the Va....>",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S086": {
+  "text": "My Vampire System, Episode 1, Fantasy",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S087": {
+  "text": "Life or death",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S088": {
+  "text": "The ending leaves someone in real danger.",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S089": {
+  "text": "The danger can be as small as one sentence.",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S090": {
+  "text": "\"I remember these very words when I killed his first wife's father.\"",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S091": {
+  "text": "The Duke's Masked Bride, Episode 26, Romance",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S092": {
+  "text": "The emotional ending",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S093": {
+  "text": "The episode stops on a feeling at its peak.",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S094": {
+  "text": "He wouldn't give these brats the pleasure of seeing him cry.",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S095": {
+  "text": "Weakest Beast Tamer, Episode 1, Fantasy",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S096": {
+  "text": "The teased reveal",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S097": {
+  "text": "The episode hints at something coming and holds it back.",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S098": {
+  "text": "Had she known then that she would never see them again, that she would not return alive from this trip, perhaps Neveah never would have left.",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S099": {
+  "text": "The Eclipse Princess, Episode 1, Romantasy",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S100": {
+  "text": "One problem solved, a new one opens",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S101": {
+  "text": "The episode closes one problem and opens a bigger one in the same breath.",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S102": {
+  "text": "\"...you agree to grant him immediate shared custody and you, along with the child, must reside in my client's home.\"",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S103": {
+  "text": "The Royal Accident, Episode 2, Romance",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S104": {
+  "text": "The dilemma",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S105": {
+  "text": "The lead has to choose between two bad options, and the episode ends before they choose.",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S106": {
+  "text": "What choice did Lily have?",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S107": {
+  "text": "Insta Empire, Episode 8, Drama",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S108": {
+  "text": "The refusal",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S109": {
+  "text": "The lead flatly refuses the very thing the show promises.",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S110": {
+  "text": "\"Watch me,\" Damon spat.",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S111": {
+  "text": "The Alpha's Bride, Episode 1, Romantasy",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S112": {
+  "text": "The hidden card",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S113": {
+  "text": "The lead everyone looks down on secretly holds real power.",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S114": {
+  "text": "The episode ends the moment they decide to use it.",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S115": {
+  "text": "\"I'm calling to let you know that I can help solve the crisis of Williams Family with my money.\"",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S116": {
+  "text": "Insta Empire, Episode 3, Drama",
+  "label": "Page leftover",
+  "why": "second summary box: a carousel previewing all 10 ending types with short excerpts. The main summary box (S003-S009) covers the whole article and takes precedence, and each type is covered in full in S117-S306, so this box is skipped",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S117": {
+  "text": "1. The sudden twist",
+  "label": "Supporting",
+  "why": "ending-type heading: name it on screen and in VO",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S118": {
+  "text": "A new fact turns everything the listener believed upside down.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S119": {
+  "text": "In My Dragon Princess, Jacob is a college student who swallowed a dragon girl's magic bead.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S120": {
+  "text": "By Episode 9, he has been brought to a meeting with her father, Drakon, and a dozen other dragons.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S121": {
+  "text": "When the meeting ends, a kind old man called Elder Liam stays behind, puts a magic technique straight into Jacob's head, and orders him to practice it every night.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S122": {
+  "text": "Jacob decides the old man only looks harmless.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S123": {
+  "text": "Then Elder Liam hands him a business card.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S124": {
+  "text": "\"They even have visiting cards…",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S125": {
+  "text": "The so-called dragons are quite professional, or can I say, unprofessional considering today's conduct...\"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S126": {
+  "text": "Speechless, Jacob took the visiting card and froze at the information on it— Liam Davis, Managing Vice President of the Sturgeon Bay University.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S127": {
+  "text": "\"Remember your identity..",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S128": {
+  "text": "From now on, you are not only a student of the university but also the dragon king's son-in-law.\"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S129": {
+  "text": "Reaching his hand out, Elder Liam patted Jacob's forehead.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S130": {
+  "text": "My Dragon Princess, Episode 9, Fantasy",
+  "label": "Supporting",
+  "why": "Show attribution: the source of the show's name and genre. Say it at the start of this ending type's scene set-up, the first time the show appears, not where it sits in the article",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S131": {
+  "text": "Two twists land in two lines.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S132": {
+  "text": "The dragons don't live in some faraway world.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S133": {
+  "text": "One of them helps run Jacob's own university.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S134": {
+  "text": "And the girl he keeps fighting with is the dragon king's daughter, which makes Jacob family.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S135": {
+  "text": "Episode 10 opens with him stammering, \"Dragon… dragon king?\"",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S136": {
+  "text": "Notice where the writer puts it, too: straight after Jacob's joke about dragons with business cards.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S137": {
+  "text": "The listener laughs, and then the floor drops.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S138": {
+  "text": "A twist hits hardest when it lands on a light moment, and when it pulls the strange world into the hero's everyday one, so he can't go back to normal tomorrow.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S139": {
+  "text": "2. The unanswered question",
+  "label": "Supporting",
+  "why": "ending-type heading: name it on screen and in VO",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S140": {
+  "text": "Someone asks a question that matters, and the episode ends before the answer.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S141": {
+  "text": "You've already seen the best version of this: Hazel's proposal in Signed & Bound.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S142": {
+  "text": "Notice that the question is asked out loud, by the lead, to the one person who can answer it.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S143": {
+  "text": "The listener knows exactly what they're waiting for: one word from Landon.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S144": {
+  "text": "3. Half a secret",
+  "label": "Supporting",
+  "why": "ending-type heading: name it on screen and in VO",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S145": {
+  "text": "The listener hears part of an answer, just enough to know it's big.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S146": {
+  "text": "Quinn, the lead of My Vampire System, is a bullied nobody with bad eyesight.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S147": {
+  "text": "His parents owned an old book that he has never been able to open.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S148": {
+  "text": "He has tried 112 times, once with acid.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S149": {
+  "text": "Tonight, it finally opens.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S150": {
+  "text": "Quinn's vision was starting to fade, and with that, his eyes pulled shut.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S151": {
+  "text": "But just before he passed out, there was a single message that he heard.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S152": {
+  "text": "<Congratulations you have been granted the Va....>",
+  "label": "Supporting",
+  "why": "Excerpt, system message: show it on screen as the show's system pop-up, and read it word for word.",
+  "section": "3. Body",
+  "excerpt_kind": "system message"
+ },
+ "S153": {
+  "text": "Unable to maintain consciousness long enough to hear the final words, Quinn duly passed out.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S154": {
+  "text": "My Vampire System, Episode 1, Fantasy",
+  "label": "Supporting",
+  "why": "Show attribution: the source of the show's name and genre. Say it at the start of this ending type's scene set-up, the first time the show appears, not where it sits in the article",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S155": {
+  "text": "One missing word carries the episode.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S156": {
+  "text": "The title gives you a strong guess, and that's fine.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S157": {
+  "text": "Half a secret works even when listeners can guess the answer, because now they want to hear what it means for Quinn.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S158": {
+  "text": "Episode 2 pays something right away: Quinn wakes up, puts on his glasses, and finds that the world only goes blurry when he wears them.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S159": {
+  "text": "4. Life or death",
+  "label": "Supporting",
+  "why": "ending-type heading: name it on screen and in VO",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S160": {
+  "text": "The ending leaves someone in real danger.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S161": {
+  "text": "The danger can be as small as one sentence.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S162": {
+  "text": "In The Duke's Masked Bride, Desmond, the heroine's father, has taken money from a dangerous man named William, and he plans to hand William his daughter as a bride.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S163": {
+  "text": "He's riding in William's carriage, opposite William's servant, Rowan.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S164": {
+  "text": "Rowan has been ordered not to kill him, and he can't stop smiling about it.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S165": {
+  "text": "\"I can't kill you.\"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S166": {
+  "text": "\"What?\"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S167": {
+  "text": "Desmond did not understand what that had to do with his smile.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S168": {
+  "text": "\"I get a tingle all over my body from not being able to kill you.",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S169": {
+  "text": "The feeling makes me smile.",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S170": {
+  "text": "Nothing gets me more excited than someone I cannot kill.",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S171": {
+  "text": "I keep thinking, what if I kill you and tell my master it was an accident-\"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S172": {
+  "text": "\"I will be your master's father-in-law.",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S173": {
+  "text": "You can never harm me,\" Desmond believed that was enough to keep him alive.",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote. (The speaker tag is narration.)",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S174": {
+  "text": "Rowan covered his mouth with his hand to hide a devilish smile.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S175": {
+  "text": "\"Is that so?",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S176": {
+  "text": "I remember these very words when I killed his first wife's father.",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S177": {
+  "text": "Master truly loathed the man.\"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S178": {
+  "text": "The Duke's Masked Bride, Episode 26, Romance",
+  "label": "Supporting",
+  "why": "Show attribution: the source of the show's name and genre. Say it at the start of this ending type's scene set-up, the first time the show appears, not where it sits in the article",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S179": {
+  "text": "Look at who's in danger: a man the listener doesn't like.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S180": {
+  "text": "The threat still lands, because of what it tells us about William, the man Desmond wants his daughter to marry.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S181": {
+  "text": "One line about a dead father-in-law makes William more frightening than a page of description could.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S182": {
+  "text": "5. The emotional ending",
+  "label": "Supporting",
+  "why": "ending-type heading: name it on screen and in VO",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S183": {
+  "text": "The episode stops on a feeling at its peak.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S184": {
+  "text": "In Weakest Beast Tamer, every child gets a beast on their tenth birthday, and the beast decides their future.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S185": {
+  "text": "Ren's egg cracks open in front of the whole temple.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S186": {
+  "text": "Out comes a small cloud of gray spores, the weakest beast ever recorded.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S187": {
+  "text": "The crowd laughs.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S188": {
+  "text": "The cloud of spores floated lazily toward Ren's outstretched palm.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S189": {
+  "text": "It weighed nothing.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S190": {
+  "text": "Emitted no heat.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S191": {
+  "text": "There was no sign of the mystical bond that was supposed to form between beast and tamer.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S192": {
+  "text": "It just floated there.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S193": {
+  "text": "Gray.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S194": {
+  "text": "Useless.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S195": {
+  "text": "\"The zero point zero one percent,\" someone murmured in the crowd.",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S196": {
+  "text": "\"He really got the zero point zero one percent.\"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote. (The speaker tag is narration.)",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S197": {
+  "text": "Ren kept his head high as he descended from the altar.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S198": {
+  "text": "His parents had sold everything for this moment.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S199": {
+  "text": "They had worked double shifts.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S200": {
+  "text": "He wouldn't give these brats the pleasure of seeing him cry.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S201": {
+  "text": "Weakest Beast Tamer, Episode 1, Fantasy",
+  "label": "Supporting",
+  "why": "Show attribution: the source of the show's name and genre. Say it at the start of this ending type's scene set-up, the first time the show appears, not where it sits in the article",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S202": {
+  "text": "Nothing is unresolved in the plot.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S203": {
+  "text": "Ren got his beast, and it's terrible.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S204": {
+  "text": "The pull comes from the gap between how he's been treated and what you want for him.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S205": {
+  "text": "That last line puts you firmly on his side, and you come back to see him prove them wrong.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S206": {
+  "text": "6. The teased reveal",
+  "label": "Supporting",
+  "why": "ending-type heading: name it on screen and in VO",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S207": {
+  "text": "The episode hints at something coming and holds it back.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S208": {
+  "text": "The Eclipse Princess is about Neveah, the wolfless daughter of an Alpha King, mocked by her father's pack and stabbed by her stepmother.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S209": {
+  "text": "At the end of Episode 1, a warrior arrives to take her home to the palace.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S210": {
+  "text": "Neveah watched as Lado shifted, his form contorting as bones reformed and fur sprouted from his skin.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S211": {
+  "text": "In the blink of an eye, in Lado's place stood a large grey wolf.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S212": {
+  "text": "(…)",
+  "label": "Page leftover",
+  "why": "ellipsis marking cut text in the excerpt",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S213": {
+  "text": "Had she known then that she would never see them again, that she would not return alive from this trip, perhaps Neveah never would have left.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S214": {
+  "text": "The Eclipse Princess, Episode 1, Romantasy",
+  "label": "Supporting",
+  "why": "Show attribution: the source of the show's name and genre. Say it at the start of this ending type's scene set-up, the first time the show appears, not where it sits in the article",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S215": {
+  "text": "The narrator steps forward and tells you something Neveah doesn't know: she's riding into her own death.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S216": {
+  "text": "The hook here is dread.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S217": {
+  "text": "You know something terrible is coming, and she doesn't.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S218": {
+  "text": "Then go back to how the episode opened: \"Had anyone told me I would die so young, that I would have my life cut short so brutally…",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S219": {
+  "text": "I would never have believed them.\"",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S220": {
+  "text": "Like Signed & Bound, this show opens on its own ending.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S221": {
+  "text": "Twice in one episode, you're promised a death you haven't seen.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S222": {
+  "text": "Episode 2 then jumps back to Neveah at four years old, hiding in a rose bush.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S223": {
+  "text": "The writer makes you wait even longer, and you're happy to.",
+  "label": "Scene-setting",
+  "why": "warm aside to the reader, no new information",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S224": {
+  "text": "7. One problem solved, a new one opens",
+  "label": "Supporting",
+  "why": "ending-type heading: name it on screen and in VO",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S225": {
+  "text": "The episode closes one problem and opens a bigger one in the same breath.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S226": {
+  "text": "In The Royal Accident, Amelia is pregnant from a one-night stand.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S227": {
+  "text": "She has told the baby's father, through his lawyer, that she's keeping the baby.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S228": {
+  "text": "The lawyer comes back with an offer: eighteen years of financial support.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S229": {
+  "text": "It looks like her biggest worry is gone.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S230": {
+  "text": "Then she asks about the catch.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S231": {
+  "text": "\"It's simple, Miss Rivera.",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S232": {
+  "text": "The eighteen years of financial support I outlined for your child is guaranteed as long as you sign this agreement.\"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S233": {
+  "text": "Mr.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S234": {
+  "text": "Cortez slid a fresh contract across the table.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S235": {
+  "text": "Amelia eyed the document, wary.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S236": {
+  "text": "\"And if I sign this, what exactly would I be agreeing to?\"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S237": {
+  "text": "The lawyer took a breath and looked her straight in the eye.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S238": {
+  "text": "\"If at any point in the next eighteen years, my client decides he wants to be present in the child's life, you agree to grant him immediate shared custody and you, along with the child, must reside in my client's home.\"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S239": {
+  "text": "The Royal Accident, Episode 2, Romance",
+  "label": "Supporting",
+  "why": "show attribution line: not read out, but use it for the on-screen credit (show name and genre)",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S240": {
+  "text": "The same sentence that solves the money problem creates the new one.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S241": {
+  "text": "Because the new problem grows out of the old one, the story keeps moving forward.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S242": {
+  "text": "Episode 3 opens with Amelia standing up so fast her chair hits the floor.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S243": {
+  "text": "8. The dilemma",
+  "label": "Supporting",
+  "why": "ending-type heading: name it on screen and in VO",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S244": {
+  "text": "The lead has to choose between two bad options, and the episode ends before they choose.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S245": {
+  "text": "In Insta Empire, Lily's company is millions short and close to going under.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S246": {
+  "text": "Her family has just failed to close a deal with Williams Media, whose new boss threw their negotiator out.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S247": {
+  "text": "Now Jason, who loves to make trouble, puts Lily's name forward to try again.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S248": {
+  "text": "\"Lily, Grandma just wants to give you a chance to help the family…don't you care about our family? \"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S249": {
+  "text": "Seeing the distraught look on Lily's face, Jason smiled.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S250": {
+  "text": "He continued, \"I know that your Siren Corporation just lost millions!",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote. (The speaker tag is narration.)",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S251": {
+  "text": "You still seem to be short four or five million in capital, right?",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S252": {
+  "text": "I'm doing this for your own good.",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S253": {
+  "text": "If you're willing to help all of us, the Jones family, and if the deal is successful, Grandma won't let your company go bankrupt.\"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S254": {
+  "text": "What choice did Lily have?",
+  "label": "Question",
+  "why": "Excerpt, narration: the narrator's rhetorical question; read word for word as a question.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S255": {
+  "text": "Insta Empire, Episode 8, Drama",
+  "label": "Supporting",
+  "why": "Show attribution: the source of the show's name and genre. Say it at the start of this ending type's scene set-up, the first time the show appears, not where it sits in the article",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S256": {
+  "text": "If she says no, her company falls.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S257": {
+  "text": "If she says yes, she takes on a deal that has already humiliated her family.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S258": {
+  "text": "Both choices cost her.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S259": {
+  "text": "And the listener knows something Lily doesn't, which we'll get to in a moment.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S260": {
+  "text": "It turns this ending from tense into delicious.",
+  "label": "Scene-setting",
+  "why": "warm aside ('delicious'), no new information",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S261": {
+  "text": "9. The refusal",
+  "label": "Supporting",
+  "why": "ending-type heading: name it on screen and in VO",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S262": {
+  "text": "The lead flatly refuses the very thing the show promises.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S263": {
+  "text": "Damon is the Alpha of the largest werewolf pack in North America, and the pack's Elders want him married.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S264": {
+  "text": "He keeps saying no.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S265": {
+  "text": "His Beta, Caden, warns him that if the Elders turn the other packs against them, they won't survive it.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S266": {
+  "text": "\"We are the biggest pack, and you can win against anyone in a one-on-one fight, but their influence is undeniable.",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S267": {
+  "text": "If they unite to pressure us, we won't be able to resist.",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S268": {
+  "text": "You can't avoid Elders, Damon.\"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S269": {
+  "text": "\"Watch me,\" Damon spat.",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote. (The speaker tag is narration.)",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S270": {
+  "text": "The Alpha's Bride, Episode 1, Romantasy",
+  "label": "Supporting",
+  "why": "Show attribution: the source of the show's name and genre. Say it at the start of this ending type's scene set-up, the first time the show appears, not where it sits in the article",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S271": {
+  "text": "Two words.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S272": {
+  "text": "Did you catch what makes them work?",
+  "label": "Question",
+  "why": "rhetorical question to the viewer",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S273": {
+  "text": "The show is called The Alpha's Bride, and its hero just refused to take one.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S274": {
+  "text": "That puts a question in your head straight away: then how does he end up married, and who could change his mind?",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S275": {
+  "text": "It also gives the story its first enemy.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S276": {
+  "text": "Damon against the Elders is a fight you now want to watch.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S277": {
+  "text": "Contract-marriage and romantasy hits use the refusal a lot, because the title already tells you where the story is headed.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S278": {
+  "text": "The fun is in watching the lead fight it.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S279": {
+  "text": "10. The hidden card",
+  "label": "Supporting",
+  "why": "ending-type heading: name it on screen and in VO",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S280": {
+  "text": "The lead everyone looks down on secretly holds real power: money, a title, a family name.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S281": {
+  "text": "The episode ends the moment they decide to use it, before anyone else knows.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S282": {
+  "text": "Back to Insta Empire.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S283": {
+  "text": "Kevin's in-laws treat him as a broke failure.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S284": {
+  "text": "They don't know his rich Chicago family threw him out over an investment that has just made him a billionaire, and now that family is begging for his money.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S285": {
+  "text": "Meanwhile, a rich man named Bradley has been showing off to Kevin's wife, Lily, with a famous necklace, the Dream Lover, which Kevin is sure is fake.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S286": {
+  "text": "He makes a call.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S287": {
+  "text": "Taking a deep breath, Kevin looked at his phone and pressed the name of the person who had exiled him and left him with nothing only two years ago.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S288": {
+  "text": "\"I knew you would call,\" an old, rough voice answered.",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote. (The speaker tag is narration.)",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S289": {
+  "text": "\"Hello Grandpa.",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S290": {
+  "text": "Let's not waste any time with fake formalities.",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S291": {
+  "text": "I'm calling to let you know that I can help solve the crisis of Williams Family with my money.",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S292": {
+  "text": "But in exchange for that, I have two conditions.",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S293": {
+  "text": "One, before six o'clock tonight, you will give me a 'Dream Lover' necklace.",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S294": {
+  "text": "Second, at the downtown family branch, there is a person named Bradley.",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S295": {
+  "text": "I want him removed from the building immediately.\"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S296": {
+  "text": "Insta Empire, Episode 3, Drama",
+  "label": "Supporting",
+  "why": "Show attribution: the source of the show's name and genre. Say it at the start of this ending type's scene set-up, the first time the show appears, not where it sits in the article",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S297": {
+  "text": "Nobody in Kevin's life knows what just happened.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S298": {
+  "text": "You do.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S299": {
+  "text": "The hidden card pulls you in because you're in on the secret, and you want to be there when everyone else finds out.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S300": {
+  "text": "Episode 4 opens with Kevin hanging up and thinking, \"The tables have turned.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S301": {
+  "text": "Now I finally have all the power.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S302": {
+  "text": "This is going to be fun.\"",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S303": {
+  "text": "And here's the payoff to Lily's dilemma.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S304": {
+  "text": "In exchange for his money, Kevin's family hands him Williams Media.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S305": {
+  "text": "The company Lily is being pushed to win over now belongs to her husband, and she has no idea.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S306": {
+  "text": "One hidden card, played in Episode 3, is still paying off in Episode 8.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S307": {
+  "text": "Mistakes to avoid",
+  "label": "Supporting",
+  "why": "section heading: signpost between parts",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S308": {
+  "text": "Closing the night.",
+  "label": "Information",
+  "why": "name of a mistake to avoid",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S309": {
+  "text": "The fight is settled, everyone's fine, someone goes to sleep.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S310": {
+  "text": "Our editors call this one out by name.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S311": {
+  "text": "If your episode ends with a character going to bed and the next one starts with them waking up, move the cut.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S312": {
+  "text": "The cheat.",
+  "label": "Information",
+  "why": "name of a mistake to avoid",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S313": {
+  "text": "The next episode reveals it was only a dream or a misunderstanding.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S314": {
+  "text": "Do it often and listeners stop trusting your endings.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S315": {
+  "text": "The shock from nowhere.",
+  "label": "Information",
+  "why": "name of a mistake to avoid",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S316": {
+  "text": "The lead is about to confess, and a car hits them.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S317": {
+  "text": "A twist that has nothing to do with the scene throws away the tension you built.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S318": {
+  "text": "Let your ending grow out of what the scene was about.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S319": {
+  "text": "The same ending every week.",
+  "label": "Information",
+  "why": "name of a mistake to avoid",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S320": {
+  "text": "Ten life-or-death endings in a row and listeners stop believing anyone is in danger.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S321": {
+  "text": "Rotate types, and remember that not every episode needs a big one.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S322": {
+  "text": "A quiet ending is fine, as long as something is still open.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S323": {
+  "text": "Holding the answer too long.",
+  "label": "Information",
+  "why": "name of a mistake to avoid",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S324": {
+  "text": "Answer the question soon, or give the listener something else in the meantime.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S325": {
+  "text": "Quinn waits several episodes to learn what he was granted, but he gets new eyesight in the very next one.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S326": {
+  "text": "Try it on your next episode",
+  "label": "Supporting",
+  "why": "section heading: signpost between parts",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S327": {
+  "text": "Find the question, find the line where the answer lands, and cut just before it.",
+  "label": "Information",
+  "why": "closing advice: the whole method in one line",
+  "section": "Call to action",
+  "excerpt_kind": null
+ },
+ "S328": {
+  "text": "Open your draft in Sherpa",
+  "label": "Page leftover",
+  "why": "end-of-article call-to-action buttons: not read out, but the video's closing call to action still uses this action (open your draft in Sherpa), said in its own words",
+  "section": "Call to action",
+  "excerpt_kind": null
+ },
+ "S329": {
+  "text": "Pick an ending type",
+  "label": "Page leftover",
+  "why": "end-of-article call-to-action buttons: not read out, but the video's closing call to action still uses this action (open your draft in Sherpa), said in its own words",
+  "section": "Call to action",
+  "excerpt_kind": null
+ }
+}

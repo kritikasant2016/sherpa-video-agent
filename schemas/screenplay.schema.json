@@ -87,6 +87,15 @@
                 "bridge": {
                   "type": "boolean",
                   "description": "true = connective line with no factual claim (sources may be empty)"
+                },
+                "delivery": {
+                  "type": "object",
+                  "description": "P6: how the line is delivered, from its label (and excerpt kind)",
+                  "properties": {
+                    "label": {"enum": ["Information", "Supporting", "Scene-setting", "Question", "Preview", "Page leftover"]},
+                    "kind": {"enum": ["narration", "dialogue", "inner thought", "system message"]},
+                    "tone": {"type": "string"}
+                  }
                 }
               }
             }
