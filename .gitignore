@@ -30,3 +30,4 @@ samples/*/video/qc/check.json
 !assets/sfx/*.wav
 __pycache__/
 .venv/
+post-submission/samples/*/judge/images/
