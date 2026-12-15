@@ -96,3 +96,13 @@ Each excerpt follows the same pattern: a lead-in in the article's own words, the
   - **System message:** shown on screen as the show's system pop-up and read word for word. (Cliffhangers S152)
 - **A narrator's rhetorical question** inside the box stays a Question. (Cliffhangers S254)
 - **The explanation after the box:** labelled as usual.
+
+## Learnt from the user's review of System Fantasy
+No labels changed. One video section and 50 reasons changed:
+- **An attribution line already covered by the hook is Skip.** Weakest Beast Tamer's attribution (S022) sits under the hook's excerpt, but the hook's lead-in already names the show ("In Weakest Beast Tamer…", S011), so it's Skip there. It's still Supporting and spoken where it's the show's first introduction.
+- **The cold-open lead-in** gets the Lead-in reason plus "Also the cold open, so introduce the show first." (S011–S013)
+- **Excerpt kinds in use:**
+  - **Inner thought:** quoted thoughts like 'Maybe a little bit wouldn't hurt…' (S110), and "This weak human body, he thought drowsily." (S161)
+  - **System message:** stat screens and bracketed pop-ups, e.g. "Host: Ethan Drake", "Rules: Never negotiate…" (S128–S137), "[You have received an Optional quest]" (S103)
+  - **Narration:** a standalone tag like "Quinn thought" (S107) is narration, the tag saying who is thinking
+  - **Dialogue with a speaker tag:** the "he said" tag is narration.
