@@ -49,15 +49,16 @@ Entries are numbered P1, P2, P3 and so on, in order.
 **This replaces D50's "no previews" rule.** D50 banned previews because v2 previewed "4 steps and 10 cliffhangers" and then delivered only some of them. That can't recur: full coverage in order is still enforced by the validator, and the preview may use only the summary box, which the article itself delivers on.
 
 **What changed in the agent:**
-- `scripts/stage1/validate.py`: new `check_opening`. For screenplays marked `"rules_version": 2`, it fails a run if:
+- `scripts/stage1/validate.py`: new `check_opening`, applied to **every** screenplay. It fails a run if:
   - scene 1 isn't the hook, or the hook opens on the summary box or a spoiler line
   - a spoiler line is read in the hook, or isn't an on-screen note in the scene after it
   - there's no `preview` scene, or it comes after the body
   - the preview cites anything outside the summary box, or leaves out any summary-box item
 
-  It warns on preview lines over 15 words and on body lines that only repeat a preview item. Screenplays written before P2 have no `rules_version`; they get a warning, so the published samples still pass.
-- `schemas/screenplay.schema.json`: a `preview` scene purpose and the `rules_version` field.
+  It warns on preview lines over 15 words and on body lines that only repeat a preview item.
+- **The five published samples now fail this check**, so the regression suite fails until they are rewritten. The user's decision: every old script must be redone under P2, but only after the user has hand-labelled the articles. Until then the failures are expected.
+- `schemas/screenplay.schema.json`: a `preview` scene purpose.
 - `.claude/agents/screenplay-writer.md` (rules 5, 7 and 7b), `.claude/agents/storyboarder.md` (rule 0), `style_guide.md` §3/§4, and the `article-to-video` skill (out-of-scope pages).
 - The summary box is identified by the fetcher's existing `In short` section, which covers boxes with other headings too. In code, Preview means every non-heading sentence in that section.
 
-**Labelling sheets.** The earlier sheets were edited outside the chat and are set aside. Gold contract and the blind-test sheet were deleted; Cliffhangers was regenerated blank. New columns: AI draft label, AI draft reason, and Changed?. The Gold contract sheet has the agent's draft labels, with S007–S012 as Preview; Cliffhangers is blank for the user to label first. The blind test ("How does Pocket FM decide who hears my story?") is dropped for now.
+**Labelling sheets.** The earlier sheets were edited outside the chat and are set aside; the blind-test sheet ("How does Pocket FM decide who hears my story?") was deleted. Gold contract and Cliffhangers were rebuilt blank, with one tab each: sentence ID, section, text, label (six-label dropdown) and why. The user labels both. The agent adds no draft labels, label guide or summary tab.

@@ -28,11 +28,6 @@
       "type": "integer",
       "minimum": 0
     },
-    "rules_version": {
-      "type": "integer",
-      "minimum": 1,
-      "description": "2 = written under P2 (hook, preview from the summary box, spoiler note). Absent = earlier rules."
-    },
     "scenes": {
       "type": "array",
       "minItems": 5,

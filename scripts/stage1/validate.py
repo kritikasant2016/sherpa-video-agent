@@ -118,10 +118,7 @@ BODY = ("context", "point", "example")
 def check_opening(rep, art, sp):
     """P2: hook from the article's opening (never the summary box or a spoiler line), then a preview
     that uses every summary-box item and nothing else, then the body. A spoiler line is kept as an
-    on-screen note right after the hook. Replaces D50's 'no previews' rule."""
-    if sp.get("rules_version", 1) < 2:
-        rep.warn("written before P2 (no rules_version 2): hook/preview/spoiler order not checked")
-        return
+    on-screen note right after the hook. Replaces D50's 'no previews' rule. Applies to every screenplay."""
     preview = {s["id"] for s in art["sentences"] if s["section"] == "In short" and s["kind"] != "heading"}
     spoiler = {s["id"] for s in art["sentences"] if SPOILER.match(s["text"])}
     sc = sp["scenes"]
