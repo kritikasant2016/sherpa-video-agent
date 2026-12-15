@@ -62,3 +62,32 @@ Entries are numbered P1, P2, P3 and so on, in order.
 - The summary box is identified by the fetcher's existing `In short` section, which covers boxes with other headings too. In code, Preview means every non-heading sentence in that section.
 
 **Labelling sheets.** The earlier sheets were edited outside the chat and are set aside; the blind-test sheet ("How does Pocket FM decide who hears my story?") was deleted. Gold contract and Cliffhangers were rebuilt blank, with one tab each: sentence ID, section, text, label (six-label dropdown) and why. The user labels both. The agent adds no draft labels, label guide or summary tab.
+
+## P4 — How labels and video order work (2026-12-16)
+
+The user finished hand-labelling Gold contract and Cliffhangers (`labels/`). Each sentence has a **Label** (how it's delivered), a **Why**, and a **Video section** (where it goes). These two sheets are the examples the agent learns from; `labelling_rubric.md` records what it learnt.
+
+**Six labels** (how a line is delivered):
+- **Information:** facts, numbers, rules, steps, techniques.
+- **Supporting:** explains or backs up an information line, including excerpts from Pocket FM shows used as examples.
+- **Scene-setting:** mood, warmth or story set-up, not information.
+- **Question:** a rhetorical question.
+- **Preview:** an item from the article's main summary box.
+- **Page leftover:** text that only makes sense on a web page.
+
+**Video sections** (where a line goes), always in this order:
+1. **Hook:** the article's opening (scene set-up, any excerpt box, and the lines explaining it), wherever it sits. The summary box usually comes first, so reorder.
+2. **Preview:** the main summary-box items, one short line each, naming the topic.
+3. **Body:** the rest of the article, in its order.
+
+There are three more sections: **Title card** (the subtitle), **Call to action** (the closing box, which isn't read word for word but whose action ends the video) and **Skip** (page leftovers).
+
+**Rules shown in the sheets:**
+- Only one summary box is used. A second box that previews part of the article is a Page leftover, because the main box takes precedence and the body covers those points in full. Examples: Gold's three-step path and Cliffhangers' carousel of the ten types.
+- Pocket FM show attribution lines (e.g. "Signed & Bound, Episode 1, Romance") are Supporting, not Page leftover. They're the only source of a show's name and genre. They're spoken at the start of that show's scene set-up, the first time it appears ("In Signed & Bound, a Pocket FM romance show…"), not where they sit in the article.
+- Spoiler lines are never the hook and never dropped. They're a short on-screen note right after the hook.
+- Screenshot captions can be Page leftovers for the voiceover, but their images are still used as visuals (P3).
+
+**Next:** the agent labels My Vampire System alone (`labels/my-vampire-system.xlsx`). Its version is committed before the user reviews it, so `git diff` shows the user's corrections. No screenplay yet.
+
+**Note:** P3 (screenshots as visuals) is referred to here, but no P3 entry exists in this log yet.
