@@ -19,3 +19,45 @@ Entries are numbered P1, P2, P3 and so on, in order.
 | Page leftover | Text that only makes sense on a web page. | "Step 1 of 3" |
 
 **Sheets.** Blank labelling sheets are in `post-submission/labels/` for Gold contract and Cliffhangers (to be labelled by the user) and for "How does Pocket FM decide who hears my story?" (`how-listeners-find-your-story`), which is a blind test: the agent must not see the user's labels for the other two when it labels this one. The agent labels nothing itself.
+
+## P2 — A sixth label, Preview, and a fixed opening for every video (2026-12-15)
+
+**Problem.** Almost every Sherpa article has three parts: an opening (a story scene from a Pocket FM show, or an editorial introduction), an "In short" summary box, and the full article. The summary box was treated as ordinary content, so videos ended up with scattered fragments of it.
+
+**The labels are now six** (P1 plus Preview):
+
+| Label | Meaning |
+|---|---|
+| Information | The actual content: facts, numbers, rules, steps. |
+| Supporting | Explains or backs up an information line. |
+| Scene-setting | Adds mood or warmth, not information. |
+| Question | A rhetorical question. |
+| Preview | An item from the article's summary box ("In short" or similar). It tells the viewer what the video will cover. The box's heading itself stays a Page leftover. |
+| Page leftover | Text that only makes sense on a web page. |
+
+**What the user found across all 58 written articles on Sherpa Academy:** every one has a summary box. In 52 the box comes first and the opening after it; in 6 the opening comes first. About 36 openings are story scenes from Pocket FM shows and about 22 are editorial. Several begin with a "Spoilers ahead…" line. Writer-story pages are videos with no article text, and FAQ answers are short paragraphs.
+
+**How every video opens:**
+1. **Hook:** the article's opening, the editorial or story lines outside the summary box, reordered to come first. Never a "Spoilers ahead…" line.
+2. If the hook is a Pocket FM show scene, its first line introduces the show by name and genre (existing rule, D48).
+3. **Preview:** what the video will cover, using every Preview line and nothing else. One short line per item that names the topic without explaining it. No time limit; the number of items sets the length.
+4. **Body:** the rest of the article in its order. Preview topics are explained in full where the article covers them, not repeated as separate points. The closing recap may reuse the Preview lines.
+5. **Out of scope:** writer-story pages (already videos) and FAQ answers (too short for this format).
+6. **Spoiler warnings** are never the hook and never dropped: a short on-screen note right after the hook.
+7. **Credit the writer's craft, writer to writer.** The articles don't name show authors, so never invent one. Describe a technique as the show's writer's decision and its effect on listeners ("Notice the choice the writer of [show] makes: … That's what keeps listeners pressing play"), speaking to the viewer as a fellow writer.
+
+**This replaces D50's "no previews" rule.** D50 banned previews because v2 previewed "4 steps and 10 cliffhangers" and then delivered only some of them. That can't recur: full coverage in order is still enforced by the validator, and the preview may use only the summary box, which the article itself delivers on.
+
+**What changed in the agent:**
+- `scripts/stage1/validate.py`: new `check_opening`. For screenplays marked `"rules_version": 2`, it fails a run if:
+  - scene 1 isn't the hook, or the hook opens on the summary box or a spoiler line
+  - a spoiler line is read in the hook, or isn't an on-screen note in the scene after it
+  - there's no `preview` scene, or it comes after the body
+  - the preview cites anything outside the summary box, or leaves out any summary-box item
+
+  It warns on preview lines over 15 words and on body lines that only repeat a preview item. Screenplays written before P2 have no `rules_version`; they get a warning, so the published samples still pass.
+- `schemas/screenplay.schema.json`: a `preview` scene purpose and the `rules_version` field.
+- `.claude/agents/screenplay-writer.md` (rules 5, 7 and 7b), `.claude/agents/storyboarder.md` (rule 0), `style_guide.md` §3/§4, and the `article-to-video` skill (out-of-scope pages).
+- The summary box is identified by the fetcher's existing `In short` section, which covers boxes with other headings too. In code, Preview means every non-heading sentence in that section.
+
+**Labelling sheets.** The earlier sheets were edited outside the chat and are set aside. Gold contract and the blind-test sheet were deleted; Cliffhangers was regenerated blank. New columns: AI draft label, AI draft reason, and Changed?. The Gold contract sheet has the agent's draft labels, with S007–S012 as Preview; Cliffhangers is blank for the user to label first. The blind test ("How does Pocket FM decide who hears my story?") is dropped for now.

@@ -111,6 +111,67 @@ def check_coverage(rep, sp, tm, plan):
           + (f", plan '{plan['tier']}' part {part}" if part else f", plan '{plan['tier']}'"))
 
 
+SPOILER = re.compile(r"^\s*spoilers?\b", re.I)
+BODY = ("context", "point", "example")
+
+
+def check_opening(rep, art, sp):
+    """P2: hook from the article's opening (never the summary box or a spoiler line), then a preview
+    that uses every summary-box item and nothing else, then the body. A spoiler line is kept as an
+    on-screen note right after the hook. Replaces D50's 'no previews' rule."""
+    if sp.get("rules_version", 1) < 2:
+        rep.warn("written before P2 (no rules_version 2): hook/preview/spoiler order not checked")
+        return
+    preview = {s["id"] for s in art["sentences"] if s["section"] == "In short" and s["kind"] != "heading"}
+    spoiler = {s["id"] for s in art["sentences"] if SPOILER.match(s["text"])}
+    sc = sp["scenes"]
+    if sc[0]["purpose"] != "hook":
+        rep.err("P2: scene 1 must be the hook")
+    first = next((v for v in sc[0]["vo"] if v["sources"]), None)
+    if first is None:
+        rep.err("P2: the hook has no sourced VO line from the article's opening")
+    elif set(first["sources"]) & (preview | spoiler):
+        rep.err("P2: the hook must open on the article's opening, not the summary box or a spoiler line")
+    hook_ids = {x for s in sc if s["purpose"] == "hook" for v in s["vo"] for x in v["sources"]}
+    if hook_ids & spoiler:
+        rep.err("P2: a spoiler line is read in the hook; show it as an on-screen note after the hook")
+    if spoiler:
+        after = next((i for i, s in enumerate(sc) if s["purpose"] != "hook"), None)
+        shown = after is not None and any(set(t["sources"]) & spoiler for t in sc[after]["on_screen_text"])
+        if not shown:
+            rep.err("P2: the spoiler line must be an on-screen note in the scene right after the hook")
+    if not preview:
+        rep.warn("P2: article has no summary box; no preview checked")
+        return
+    pv = [i for i, s in enumerate(sc) if s["purpose"] == "preview"]
+    if not pv:
+        rep.err("P2: no preview scene (purpose 'preview') built from the summary box")
+        return
+    body = [i for i, s in enumerate(sc) if s["purpose"] in BODY]
+    if body and max(pv) > min(body):
+        rep.err("P2: the preview must come after the hook and before the body")
+    cited = set()
+    for i in pv:
+        for j, v in enumerate(sc[i]["vo"], 1):
+            extra = set(v["sources"]) - preview
+            if extra:
+                rep.err(f"P2: s{i + 1}.vo{j} in the preview cites non-summary sentences {sorted(extra)}")
+            cited |= set(v["sources"])
+            if len(v["line"].split()) > 15:
+                rep.warn(f"P2: s{i + 1}.vo{j} preview line is {len(v['line'].split())} words; name the topic, don't explain it")
+        for t in sc[i]["on_screen_text"]:
+            if set(t["sources"]) - preview - spoiler:
+                rep.err(f"P2: preview on-screen text {t['text'][:40]!r} cites non-summary sentences")
+            cited |= set(t["sources"])
+    missing = sorted(preview - cited)
+    if missing:
+        rep.err(f"P2: preview leaves out summary-box items {missing}")
+    for i in body:
+        for j, v in enumerate(sc[i]["vo"], 1):
+            if v["sources"] and set(v["sources"]) <= preview:
+                rep.warn(f"P2: s{i + 1}.vo{j} repeats a preview item as its own point; cite where the article covers it")
+
+
 def check_extraction(d):
     """Every quote must appear verbatim in the sentence it cites (brief: 'linking each to the exact sentence')."""
     rep = Report("extraction")
@@ -206,6 +267,7 @@ def check_screenplay(d):
             rep.err("script mentions Sherpa but the article never does - an invented call to action")
         if sp["scenes"][-1]["purpose"] != "cta":
             rep.warn("last scene is not the call to action")
+    check_opening(rep, art, sp)
     if plan:
         check_coverage(rep, sp, tm, plan)
     else:

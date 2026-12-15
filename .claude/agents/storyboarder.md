@@ -33,7 +33,7 @@ Follow `schemas/storyboard.schema.json`.
 - `sfx`: each sound with `at_s`, `level_db` and a description precise enough to source from a library (e.g. "soft paper whoosh, 300 ms").
 
 ## Rules
-0. **No previews (D50).** Don't flash the full list or every method step before you reach them. Each item gets its full card and example when the VO reaches it. A recap grid comes only at the end.
+0. **Preview only from the summary box (P2, replacing D50's "no previews").** The `preview` scene shows one short card per summary-box item, as named in its VO, with no explanation. Don't flash any other list or method step before you reach it: each item gets its full card and example when the VO reaches it. A spoiler line appears as a short on-screen note right after the hook, never as the hook. A recap grid comes at the end.
 1. Never change, add or drop VO words. The validator compares them with the screenplay.
 2. Visuals must be makeable by an AI/motion-graphics pipeline: kinetic type, flat illustration, icons, diagrams, simple UI mock-ups, abstract audio waveforms. No presenter on camera, no stock footage of real people, and no Pocket FM show cover art or logos unless the article itself shows them (in which case, note "use official asset").
 3. Show quotes from Pocket FM titles are shown as stylised text cards with the show name as attribution.
