@@ -65,6 +65,17 @@ The unit time to turn one article into a finished video. Stage 0 isn't included:
 
 Time spent waiting on you (choosing the voice, approving the music, reviewing UNSURE lines) is not included.
 
+## Unit cost per video
+
+| Metric | Per video | Source |
+|---|---|---|
+| **Time, article to finished video** | 45–55 min (60–65 min for long articles): screenplay 7–15 min, storyboard 10–15 min, video 25–35 min | Measured across the sample runs |
+| **Human review time** | 10–15 min: checking flagged lines and watching the final cut | Estimate |
+| **AI usage** | Not yet measured. The run logs record tokens for every step, so totalling them per stage is the next step | — |
+| **Tools** | No per-video cost: FFmpeg, Whisper and HyperFrames are open-source, the voice is free, and music is a one-off licence | Tool licences |
+| **Fix rounds per script** | At most two fact-check rounds; most scripts needed one fix | Fact-check logs |
+| **Errors reaching the viewer** | 0 unsupported lines across all five scripts after checks | Fact-check results |
+
 ## Running it
 
 Requirements: **Windows, macOS or Linux** with **Python 3.10+**, **FFmpeg**, **yt-dlp** and **Claude Code**; **Node 22+** for Stage 2.
@@ -124,7 +135,7 @@ The step-by-step version is in [.claude/skills/render-video/SKILL.md](.claude/sk
 This section covers work done **after the 3 Dec submission**, in response to feedback that the videos **took the articles too literally and lacked creative craft**. Everything above describes the submitted version, which is tagged [`submission-3-dec`](https://github.com/kritikasant2016/sherpa-video-agent/tree/submission-3-dec).
 
 **What changed**
-- **Every sentence is labelled** by type (Information, Supporting, Scene-setting, Question, Preview, Page leftover) and given a place in the video. The user hand-labelled two articles; the agent labelled three more from the rubric those labels produced, and the user reviewed them.
+- **Every sentence is labelled** by type (Information, Supporting, Scene-setting, Question, Preview, Page leftover) and given a place in the video. The agent drafted labels for Gold contract and Cliffhangers; I reviewed and corrected every line and made the rule decisions (Preview, second summary boxes, show attribution, excerpt kinds). Those sheets became the examples for a rubric; the agent then labelled three more articles from it, and I reviewed them.
 - **Every video has the same shape:** the article's opening as the hook, a short preview of the summary box, the body in order, a recap, and a call to action. This replaces the earlier "no previews" rule (D50).
 - **Lines are delivered by type:** show excerpts are read as narration, dialogue, inner thought or system message. Sentences are kept short for the ear.
 - **The article's own images** are the first choice for visuals.
