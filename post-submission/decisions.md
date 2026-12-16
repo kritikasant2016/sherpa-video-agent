@@ -198,3 +198,5 @@ Where the article has a call to action of its own, that action comes first, and 
 - **Platform modules match whole words** in the module name. "earn" had matched inside "learn-from-the-hits", which made My Vampire System a platform article.
 - **The older D47 check** (no Sherpa mention unless the article names Sherpa) now exempts only the approved generic line and its end-card copy. Any other Sherpa wording still fails.
 - **The accuracy gate and the fact-checker** accept the end-card copy of the approved line, as well as the spoken `cta_added` line.
+
+**P7 follow-up (2026-12-16, the user's call):** Cliffhangers S214 and S239 stay Skip. The Eclipse Princess and The Royal Accident are named in the voiceover as "a Pocket FM show", with their genres in the on-screen credits only. The judges' writer-respect point lost for this is accepted.
