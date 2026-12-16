@@ -1,0 +1,23 @@
+{
+ "A": {
+  "non_excerpt_vo_lines": 38,
+  "copied_word_for_word": 5,
+  "copied_pct": 13.2,
+  "examples": [
+   "That's a lot of late nights, a lot of cliffhangers, and probably a lot of coffee.",
+   "Now you're ready to apply for a Gold contract.",
+   "Editors read it alongside the story you've published, so make it count.",
+   "Release Frequency: a pace you can keep for months, not your best week.",
+   "Yes or no, your editor tells you why."
+  ]
+ },
+ "B": {
+  "non_excerpt_vo_lines": 55,
+  "copied_word_for_word": 2,
+  "copied_pct": 3.6,
+  "examples": [
+   "Select Continue writing to get back to your story.",
+   "And every decision comes with a note."
+  ]
+ }
+}

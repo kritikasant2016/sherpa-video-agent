@@ -1,0 +1,1213 @@
+{
+ "S001": {
+  "text": "Once your story reaches 50,000 words, open it in Sherpa and select Apply for contract",
+  "label": "Page leftover",
+  "why": "Subheader to title",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S002": {
+  "text": "Fifty thousand words.",
+  "label": "Scene-setting",
+  "why": "punchy opener; borderline, as it also states the key number",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S003": {
+  "text": "That’s a lot of late nights, a lot of cliffhangers, and probably a lot of coffee.",
+  "label": "Scene-setting",
+  "why": "mood and warmth, no information",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S004": {
+  "text": "Once your story has reached that milestone, you’re ready to apply for a Gold contract.",
+  "label": "Information",
+  "why": "the milestone that unlocks applying",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S005": {
+  "text": "This guide walks you through the application one screen at a time, so you know exactly what to fill in and what happens after you select Submit.",
+  "label": "Supporting",
+  "why": "tells the reader what the guide covers",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S006": {
+  "text": "In short",
+  "label": "Page leftover",
+  "why": "box heading",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S007": {
+  "text": "Once your story reaches 50,000 words, open it in Sherpa and select Apply for contract",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S008": {
+  "text": "The form has seven required fields.",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S009": {
+  "text": "Editors read it alongside the story you’ve published, so make it count",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S010": {
+  "text": "Our editors look for a strong premise in a genre Pocket FM listeners enjoy, steady posting, and listeners who keep coming back",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S011": {
+  "text": "We aim to reply within 15 days.",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S012": {
+  "text": "Keep publishing while you wait",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S013": {
+  "text": "1 Apply for Gold 2 Sign a Gold contract 3 Get invited to Platinum",
+  "label": "Page leftover",
+  "why": "Text skipped (the steps below repeat it), but the screenshot here should be used as the visual for the matching step in the video.",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S014": {
+  "text": "The path from Sherpa's Earnings page",
+  "label": "Page leftover",
+  "why": "Text skipped (the steps below repeat it), but the screenshot here should be used as the visual for the matching step in the video.",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S015": {
+  "text": "Step 1 of 3",
+  "label": "Page leftover",
+  "why": "Text skipped (the steps below repeat it), but the screenshot here should be used as the visual for the matching step in the video.",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S016": {
+  "text": "Apply for Gold",
+  "label": "Page leftover",
+  "why": "Text skipped (the steps below repeat it), but the screenshot here should be used as the visual for the matching step in the video.",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S017": {
+  "text": "Publish 50K words, and our editors will review your audio series and reply within 15 days.",
+  "label": "Page leftover",
+  "why": "Text skipped (the steps below repeat it), but the screenshot here should be used as the visual for the matching step in the video.",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S018": {
+  "text": "Step 2 of 3",
+  "label": "Page leftover",
+  "why": "Text skipped (the steps below repeat it), but the screenshot here should be used as the visual for the matching step in the video.",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S019": {
+  "text": "Sign a Gold contract",
+  "label": "Page leftover",
+  "why": "Text skipped (the steps below repeat it), but the screenshot here should be used as the visual for the matching step in the video.",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S020": {
+  "text": "Apply up to 3 times and get editorial feedback.",
+  "label": "Page leftover",
+  "why": "Text skipped (the steps below repeat it), but the screenshot here should be used as the visual for the matching step in the video.",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S021": {
+  "text": "Once approved, Gold benefits kick in.",
+  "label": "Page leftover",
+  "why": "Text skipped (the steps below repeat it), but the screenshot here should be used as the visual for the matching step in the video.",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S022": {
+  "text": "Step 3 of 3",
+  "label": "Page leftover",
+  "why": "Text skipped (the steps below repeat it), but the screenshot here should be used as the visual for the matching step in the video.",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S023": {
+  "text": "Get invited to Platinum",
+  "label": "Page leftover",
+  "why": "Text skipped (the steps below repeat it), but the screenshot here should be used as the visual for the matching step in the video.",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S024": {
+  "text": "Keep publishing.",
+  "label": "Page leftover",
+  "why": "Text skipped (the steps below repeat it), but the screenshot here should be used as the visual for the matching step in the video.",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S025": {
+  "text": "We invite audio series with the strongest listener retention to the upgraded Platinum contract.",
+  "label": "Page leftover",
+  "why": "Text skipped (the steps below repeat it), but the screenshot here should be used as the visual for the matching step in the video.",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S026": {
+  "text": "Step 1 of 3.",
+  "label": "Page leftover",
+  "why": "Text skipped (the steps below repeat it), but the screenshot here should be used as the visual for the matching step in the video.",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S027": {
+  "text": "Apply for Gold",
+  "label": "Page leftover",
+  "why": "Text skipped (the steps below repeat it), but the screenshot here should be used as the visual for the matching step in the video.",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S028": {
+  "text": "Can I apply?",
+  "label": "Question",
+  "why": "question heading the viewer would ask",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S029": {
+  "text": "Yes, if your story:",
+  "label": "Supporting",
+  "why": "lead-in to the list",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S030": {
+  "text": "Is approved and still ongoing on Pocket FM (completed stories can’t apply)",
+  "label": "Information",
+  "why": "eligibility rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S031": {
+  "text": "Has at least 50,000 words",
+  "label": "Information",
+  "why": "eligibility rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S032": {
+  "text": "Isn’t signed with another platform",
+  "label": "Information",
+  "why": "eligibility rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S033": {
+  "text": "Apply at 50,000 words, at 80,000, or later, whenever you feel ready.",
+  "label": "Information",
+  "why": "timing: apply whenever ready after 50K",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S034": {
+  "text": "Each story gets three application attempts, so it pays to get the first one right.",
+  "label": "Information",
+  "why": "rule: three attempts; get the first right",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S035": {
+  "text": "What our editors look for",
+  "label": "Supporting",
+  "why": "section heading: signpost between parts",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S036": {
+  "text": "Here are the standards our editorial team uses for Gold today.",
+  "label": "Supporting",
+  "why": "lead-in to the standards",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S037": {
+  "text": "They may change over time.",
+  "label": "Information",
+  "why": "caveat: standards may change (keep the hedge)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S038": {
+  "text": "At least 50,000 words.",
+  "label": "Information",
+  "why": "standard",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S039": {
+  "text": "This is what unlocks the application",
+  "label": "Supporting",
+  "why": "explains the line above",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S040": {
+  "text": "Listeners who keep coming back.",
+  "label": "Information",
+  "why": "standard",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S041": {
+  "text": "Your story needs to pass our internal retention benchmarks",
+  "label": "Information",
+  "why": "standard: retention benchmarks",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S042": {
+  "text": "A strong premise in a genre Pocket FM listeners enjoy",
+  "label": "Information",
+  "why": "standard",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S043": {
+  "text": "A consistent posting cadence",
+  "label": "Information",
+  "why": "standard",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S044": {
+  "text": "Episodes that generally run 8 to 12 minutes",
+  "label": "Information",
+  "why": "standard: 8-12 minute episodes",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S045": {
+  "text": "A story that’s yours to sign.",
+  "label": "Information",
+  "why": "standard",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S046": {
+  "text": "It hasn’t been contracted elsewhere, and it isn’t copied or plagiarized",
+  "label": "Information",
+  "why": "standard: not contracted elsewhere, not copied",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S047": {
+  "text": "A clean author track record",
+  "label": "Information",
+  "why": "standard",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S048": {
+  "text": "Some of these come straight from your published story, like your word count, retention, and episode length.",
+  "label": "Supporting",
+  "why": "explains which standards come from the story itself",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S049": {
+  "text": "The form is where you show the rest in your own words, so use each field to make that case.",
+  "label": "Supporting",
+  "why": "advice tying the form to the standards",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S050": {
+  "text": "Before you start",
+  "label": "Supporting",
+  "why": "section heading: signpost between parts",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S051": {
+  "text": "The form asks you to write about your story in your own words.",
+  "label": "Supporting",
+  "why": "context for the checklist",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S052": {
+  "text": "Have these ready:",
+  "label": "Supporting",
+  "why": "lead-in to the list",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S053": {
+  "text": "An email address you check often",
+  "label": "Information",
+  "why": "checklist item",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S054": {
+  "text": "A clear outline of your story",
+  "label": "Information",
+  "why": "checklist item",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S055": {
+  "text": "A few lines on your main character",
+  "label": "Information",
+  "why": "checklist item",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S056": {
+  "text": "What makes your story stand out",
+  "label": "Information",
+  "why": "checklist item",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S057": {
+  "text": "How often you publish and how long you expect the story to run",
+  "label": "Information",
+  "why": "checklist item",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S058": {
+  "text": "Whether the story is posted on any other platform",
+  "label": "Information",
+  "why": "checklist item",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S059": {
+  "text": "At the top of the form you’ll see this reminder: Complete this application yourself.",
+  "label": "Information",
+  "why": "rule shown on the form: write it yourself",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S060": {
+  "text": "Avoid AI-generated content.",
+  "label": "Information",
+  "why": "rule: avoid AI-generated content",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S061": {
+  "text": "Editors want to hear you, not a tool.",
+  "label": "Supporting",
+  "why": "explains the rule above",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S062": {
+  "text": "“If we have to read your whole show to understand your application, the application isn’t doing its job.”",
+  "label": "Supporting",
+  "why": "memorable quote; deliver with emphasis",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S063": {
+  "text": "Think of your application as a trailer.",
+  "label": "Supporting",
+  "why": "analogy: the application as a trailer",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S064": {
+  "text": "In one minute, a busy editor should know why listeners will love your story.",
+  "label": "Information",
+  "why": "the goal: an editor knows in one minute",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S065": {
+  "text": "Apply step by step",
+  "label": "Supporting",
+  "why": "section heading: signpost between parts",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S066": {
+  "text": "Apply Top of the form Full form Submitted In review Feedback Editor's note",
+  "label": "Page leftover",
+  "why": "carousel tab labels",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S067": {
+  "text": "Screen 1 of 7",
+  "label": "Page leftover",
+  "why": "image-carousel caption; the same point is covered in the steps below",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S068": {
+  "text": "Select Apply for contract",
+  "label": "Page leftover",
+  "why": "image-carousel caption; the same point is covered in the steps below",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S069": {
+  "text": "The contract card on your story.",
+  "label": "Page leftover",
+  "why": "image-carousel caption; the same point is covered in the steps below",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S070": {
+  "text": "Select Apply for contract.",
+  "label": "Page leftover",
+  "why": "image-carousel caption; the same point is covered in the steps below",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S071": {
+  "text": "Screen 2 of 7",
+  "label": "Page leftover",
+  "why": "image-carousel caption; the same point is covered in the steps below",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S072": {
+  "text": "Check the top of the form",
+  "label": "Page leftover",
+  "why": "image-carousel caption; the same point is covered in the steps below",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S073": {
+  "text": "Top of the form on a phone.",
+  "label": "Page leftover",
+  "why": "image-carousel caption; the same point is covered in the steps below",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S074": {
+  "text": "Empty required fields are flagged in red when you try to submit.",
+  "label": "Page leftover",
+  "why": "image-carousel caption; the same point is covered in the steps below",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S075": {
+  "text": "Screen 3 of 7",
+  "label": "Page leftover",
+  "why": "image-carousel caption; the same point is covered in the steps below",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S076": {
+  "text": "Fill in every field",
+  "label": "Page leftover",
+  "why": "image-carousel caption; the same point is covered in the steps below",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S077": {
+  "text": "The full application.",
+  "label": "Page leftover",
+  "why": "image-carousel caption; the same point is covered in the steps below",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S078": {
+  "text": "Seven required fields, then Submit.",
+  "label": "Page leftover",
+  "why": "image-carousel caption; the same point is covered in the steps below",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S079": {
+  "text": "Screen 4 of 7",
+  "label": "Page leftover",
+  "why": "image-carousel caption; the same point is covered in the steps below",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S080": {
+  "text": "Confirm it's in",
+  "label": "Page leftover",
+  "why": "image-carousel caption; the same point is covered in the steps below",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S081": {
+  "text": "Your application is in.",
+  "label": "Page leftover",
+  "why": "image-carousel caption; the same point is covered in the steps below",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S082": {
+  "text": "We’ll share our decision within 15 days.",
+  "label": "Page leftover",
+  "why": "image-carousel caption; the same point is covered in the steps below",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S083": {
+  "text": "Screen 5 of 7",
+  "label": "Page leftover",
+  "why": "image-carousel caption; the same point is covered in the steps below",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S084": {
+  "text": "While we review",
+  "label": "Page leftover",
+  "why": "image-carousel caption; the same point is covered in the steps below",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S085": {
+  "text": "Your story while we review it.",
+  "label": "Page leftover",
+  "why": "image-carousel caption; the same point is covered in the steps below",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S086": {
+  "text": "Screen 6 of 7",
+  "label": "Page leftover",
+  "why": "image-carousel caption; the same point is covered in the steps below",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S087": {
+  "text": "If it's not a yes yet",
+  "label": "Page leftover",
+  "why": "image-carousel caption; the same point is covered in the steps below",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S088": {
+  "text": "Review feedback opens your editor’s note.",
+  "label": "Page leftover",
+  "why": "image-carousel caption; the same point is covered in the steps below",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S089": {
+  "text": "Reapply starts your next attempt.",
+  "label": "Page leftover",
+  "why": "image-carousel caption; the same point is covered in the steps below",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S090": {
+  "text": "Screen 7 of 7",
+  "label": "Page leftover",
+  "why": "image-carousel caption; the same point is covered in the steps below",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S091": {
+  "text": "Read the editor's note",
+  "label": "Page leftover",
+  "why": "image-carousel caption; the same point is covered in the steps below",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S092": {
+  "text": "Use the note to decide what to change before you reapply.",
+  "label": "Page leftover",
+  "why": "image-carousel caption; the same point is covered in the steps below",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S093": {
+  "text": "Screen 1 of 7.",
+  "label": "Page leftover",
+  "why": "image-carousel caption; the same point is covered in the steps below",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S094": {
+  "text": "Select Apply for contract",
+  "label": "Page leftover",
+  "why": "image-carousel caption; the same point is covered in the steps below",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S095": {
+  "text": "Step 1: Select Apply for contract",
+  "label": "Supporting",
+  "why": "step heading",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S096": {
+  "text": "Open your story in Sherpa.",
+  "label": "Information",
+  "why": "step",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S097": {
+  "text": "When it’s eligible, the contract card on your story shows Apply for contract.",
+  "label": "Information",
+  "why": "step: when the button appears",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S098": {
+  "text": "Select it to open the application.",
+  "label": "Information",
+  "why": "step",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S099": {
+  "text": "More on timing in When can I apply for a Gold contract? and the 100,000-word reminder.",
+  "label": "Page leftover",
+  "why": "links to other articles",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S100": {
+  "text": "Step 2: Check the top of the form",
+  "label": "Supporting",
+  "why": "step heading",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S101": {
+  "text": "The form opens as Gold contract application.",
+  "label": "Supporting",
+  "why": "UI detail",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S102": {
+  "text": "The badge next to the title, such as 1/3 APPLICATION ATTEMPT, tells you which of your three attempts this is.",
+  "label": "Information",
+  "why": "the attempt badge shows which of 3 attempts",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S103": {
+  "text": "Under it you’ll see when your answers were last saved, and the reminder to write the application yourself.",
+  "label": "Supporting",
+  "why": "UI detail",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S104": {
+  "text": "Step 3: Fill in every field",
+  "label": "Supporting",
+  "why": "step heading",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S105": {
+  "text": "All seven fields are required, and the form marks each one with an asterisk.",
+  "label": "Information",
+  "why": "rule: all seven fields required",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S106": {
+  "text": "Here’s the whole form, what to write in each part, and what editors are looking for.",
+  "label": "Supporting",
+  "why": "signpost to the field table",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S107": {
+  "text": "Field",
+  "label": "Page leftover",
+  "why": "table column header",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S108": {
+  "text": "What to write",
+  "label": "Page leftover",
+  "why": "table column header",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S109": {
+  "text": "Email",
+  "label": "Supporting",
+  "why": "field name",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S110": {
+  "text": "An email you check often.",
+  "label": "Information",
+  "why": "what to write",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S111": {
+  "text": "This is how we reach you.",
+  "label": "Supporting",
+  "why": "explains the line above",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S112": {
+  "text": "Up to 60 characters.",
+  "label": "Information",
+  "why": "limit: 60 characters",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S113": {
+  "text": "Story outline",
+  "label": "Supporting",
+  "why": "field name",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S114": {
+  "text": "Your hook and where the story goes.",
+  "label": "Information",
+  "why": "what to write",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S115": {
+  "text": "Who wants what, what stands in the way, and what’s at stake?",
+  "label": "Question",
+  "why": "guiding questions for the outline",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S116": {
+  "text": "Make your genre clear early, because editors look for a strong premise in a genre Pocket FM listeners enjoy.",
+  "label": "Information",
+  "why": "advice: make the genre clear early",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S117": {
+  "text": "At least 100 characters, up to 3,500.",
+  "label": "Information",
+  "why": "limit: 100-3,500 characters",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S118": {
+  "text": "Main character",
+  "label": "Supporting",
+  "why": "field name",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S119": {
+  "text": "Who your lead is, what they want, and why listeners will follow them episode after episode.",
+  "label": "Information",
+  "why": "what to write",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S120": {
+  "text": "At least 100 characters, up to 3,500.",
+  "label": "Information",
+  "why": "limit; repeat",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S121": {
+  "text": "Book’s wow factor",
+  "label": "Supporting",
+  "why": "field name",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S122": {
+  "text": "What makes someone tap “next episode”?",
+  "label": "Question",
+  "why": "rhetorical question",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S123": {
+  "text": "Name the hook, twist, or promise that runs through your story.",
+  "label": "Information",
+  "why": "what to write",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S124": {
+  "text": "This is your case for why listeners keep coming back, which is what our retention benchmarks measure.",
+  "label": "Supporting",
+  "why": "explains why it matters (retention)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S125": {
+  "text": "At least 100 characters, up to 3,500.",
+  "label": "Information",
+  "why": "limit; repeat",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S126": {
+  "text": "Release Frequency",
+  "label": "Supporting",
+  "why": "field name",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S127": {
+  "text": "Pick how often you publish from the dropdown, for example “Updates 1-3 days a week”.",
+  "label": "Information",
+  "why": "what to pick",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S128": {
+  "text": "Editors look for a consistent posting cadence, so choose a pace you can keep for months, not your best week.",
+  "label": "Information",
+  "why": "advice: a pace you can keep",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S129": {
+  "text": "Estimated length",
+  "label": "Supporting",
+  "why": "field name",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S130": {
+  "text": "Pick how long you expect your story to run, for example “Less than 100 chapters”.",
+  "label": "Information",
+  "why": "what to pick",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S131": {
+  "text": "Have you posted it on other platforms?",
+  "label": "Supporting",
+  "why": "field name (phrased as a question, not rhetorical)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S132": {
+  "text": "Select Yes or No.",
+  "label": "Information",
+  "why": "what to pick",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S133": {
+  "text": "Answer honestly.",
+  "label": "Information",
+  "why": "advice: answer honestly",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S134": {
+  "text": "Gold is only for stories that haven’t been contracted elsewhere and aren’t copied or plagiarized.",
+  "label": "Information",
+  "why": "rule: not contracted elsewhere or copied",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S135": {
+  "text": "Short, specific answers work best.",
+  "label": "Information",
+  "why": "advice: short, specific answers",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S136": {
+  "text": "If an editor can already hear the show from your outline, you’ve done the job.",
+  "label": "Supporting",
+  "why": "vivid restatement of the goal",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S137": {
+  "text": "Step 4: Check your answers, then select Submit",
+  "label": "Supporting",
+  "why": "step heading",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S138": {
+  "text": "Read your answers once more and check they match the story you’ve published.",
+  "label": "Information",
+  "why": "step",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S139": {
+  "text": "If a required field is empty or too short, the form flags it in red and tells you what’s missing.",
+  "label": "Information",
+  "why": "what happens if a field is missing",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S140": {
+  "text": "When everything looks right, select Submit.",
+  "label": "Information",
+  "why": "step",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S141": {
+  "text": "Select Cancel if you need to step away.",
+  "label": "Supporting",
+  "why": "minor UI option",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S142": {
+  "text": "Step 5: Confirm your application is in",
+  "label": "Supporting",
+  "why": "step heading",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S143": {
+  "text": "You’ll see Application submitted.",
+  "label": "Information",
+  "why": "confirmation screen",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S144": {
+  "text": "Select Continue writing to get back to your story.",
+  "label": "Supporting",
+  "why": "minor UI option",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S145": {
+  "text": "What happens next",
+  "label": "Supporting",
+  "why": "section heading: signpost between parts",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S146": {
+  "text": "While we review, your story shows Gold contract review in progress.",
+  "label": "Information",
+  "why": "status shown during review",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S147": {
+  "text": "Reviews can take up to 15 days.",
+  "label": "Information",
+  "why": "timing: up to 15 days (repeat)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S148": {
+  "text": "On desktop, select Know more on the review card for details.",
+  "label": "Supporting",
+  "why": "desktop-only UI detail",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S149": {
+  "text": "Keep publishing.",
+  "label": "Information",
+  "why": "advice: keep publishing",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S150": {
+  "text": "We give more weight to writers who publish steadily, before and after they apply",
+  "label": "Information",
+  "why": "why publishing steadily matters",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S151": {
+  "text": "One application at a time.",
+  "label": "Information",
+  "why": "rule: one application at a time",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S152": {
+  "text": "You can’t send another one for the same story until we reply",
+  "label": "Information",
+  "why": "explains the rule above",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S153": {
+  "text": "Every decision comes with a note.",
+  "label": "Information",
+  "why": "every decision comes with a note",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S154": {
+  "text": "Yes or no, your editor tells you why",
+  "label": "Supporting",
+  "why": "explains the line above",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S155": {
+  "text": "If it’s a yes",
+  "label": "Supporting",
+  "why": "sub-heading",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S156": {
+  "text": "Your story card shows Congratulations, your Gold contract is ready!",
+  "label": "Information",
+  "why": "what you see if approved",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S157": {
+  "text": "Select Sign contract to review and sign it.",
+  "label": "Information",
+  "why": "next step: sign",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S158": {
+  "text": "If it’s not a yes yet",
+  "label": "Supporting",
+  "why": "sub-heading",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S159": {
+  "text": "Your story card tells you the application wasn’t approved and how many attempts you have left.",
+  "label": "Information",
+  "why": "what you see if declined",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S160": {
+  "text": "Select Review feedback to read your editor’s note, then Reapply when you’ve made changes.",
+  "label": "Information",
+  "why": "next step: review feedback, then reapply",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S161": {
+  "text": "Your editor’s note opens as Note from the editor.",
+  "label": "Supporting",
+  "why": "UI detail",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S162": {
+  "text": "Read it all the way through, then select Got it.",
+  "label": "Supporting",
+  "why": "UI detail",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S163": {
+  "text": "You have three attempts per story.",
+  "label": "Information",
+  "why": "rule: three attempts per story (repeat)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S164": {
+  "text": "If we say no, you can revise and apply again right away, as long as you have attempts left.",
+  "label": "Information",
+  "why": "rule: reapply right away if attempts left",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S165": {
+  "text": "See how many times you can apply and reapplying after a decline.",
+  "label": "Page leftover",
+  "why": "links to other articles",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S166": {
+  "text": "One last thing: reaching 50,000 words means you can apply.",
+  "label": "Information",
+  "why": "key caveat: 50K means you can apply",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S167": {
+  "text": "It doesn’t guarantee a contract.",
+  "label": "Information",
+  "why": "key caveat: no guarantee",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S168": {
+  "text": "A great application is what gets you there.",
+  "label": "Scene-setting",
+  "why": "warm, encouraging close; borderline with Supporting",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S169": {
+  "text": "Is your story at 50,000 words?",
+  "label": "Page leftover",
+  "why": "End-of-article call-to-action box: the eligibility check and button belong to the web page, so its text isn't read out. The video's closing call to action still uses this action (open your story in Sherpa and apply), said in its own words.",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S170": {
+  "text": "Open it in Sherpa.",
+  "label": "Page leftover",
+  "why": "End-of-article call-to-action box: the eligibility check and button belong to the web page, so its text isn't read out. The video's closing call to action still uses this action (open your story in Sherpa and apply), said in its own words.",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S171": {
+  "text": "When it's eligible, the contract card on your story shows Apply for contract.",
+  "label": "Page leftover",
+  "why": "End-of-article call-to-action box: the eligibility check and button belong to the web page, so its text isn't read out. The video's closing call to action still uses this action (open your story in Sherpa and apply), said in its own words.",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S172": {
+  "text": "Open Sherpa",
+  "label": "Page leftover",
+  "why": "End-of-article call-to-action box: the eligibility check and button belong to the web page, so its text isn't read out. The video's closing call to action still uses this action (open your story in Sherpa and apply), said in its own words.",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S173": {
+  "text": "Contract FAQ",
+  "label": "Page leftover",
+  "why": "End-of-article call-to-action box: the eligibility check and button belong to the web page, so its text isn't read out. The video's closing call to action still uses this action (open your story in Sherpa and apply), said in its own words.",
+  "section": "Skip",
+  "excerpt_kind": null
+ }
+}

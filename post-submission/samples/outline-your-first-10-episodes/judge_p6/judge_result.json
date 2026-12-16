@@ -1,0 +1,22 @@
+{"scripts": {
+ "A": {"scores": {
+  "not_too_literal": {"score": 3, "copied_pct": 15.2, "reason": "15.2% of 46 non-excerpt VO lines copied (metrics). Most lines compress the article, e.g. s3.vo2 (S029-S030), s4.vo3 (S045-S047)."},
+  "hook_strength": {"score": 3, "reason": "Opens cold on a scene (s1.vo1-vo2, S012-S014), and introduces the show as 'a Pocket FM romantasy show' (S019) before using its line (s1.vo3, S017). It reaches the preview after 5 lines. The article has no spoiler note."},
+  "delivery_fidelity": {"score": 3, "reason": "The labels match the delivery notes. Scene-setting is told as story (s1.vo1-2, s5.vo2 for S111). Questions are posed (s3.vo3 S031, s7.vo1 S169). The preview has one short line for each item S003-S011 (s2). Both dialogue excerpts are word for word, with character tones, and shown as on-screen quotes (s1.vo3 S017, s5.vo3 S112-S114). No Page leftover is spoken. Minor point: s4 packs all five steps into five dense lines, so Information gets little room."},
+  "clarity_for_the_ear": {"score": 2, "reason": "Sentences are short, and numbering the five steps aloud is fine because the article is a list (S036). But s5.vo1 ('Her parents push a Storm husband on her. We know Ethan's a Storm.') relies on the Storm-family set-up (S108) without explaining it. Preview lines like s2.vo5 'Lead knows, listener knows.' and 'An engine for your genre.' (s2.vo6) use terms before they're explained in s4."},
+  "writer_respect": {"score": 3, "reason": "Speaks writer to writer ('the writer plans the opening around it', s1.vo5, S026). It gives each show's genre (s1.vo1 S019; s6.vo1 'a fantasy tale', S130), invents no author and uses no hype. The article has no spoiler note. Minor point: Beast Master isn't framed as 'a Pocket FM fantasy show'."},
+  "visual_fit": {"score": null, "reason": "n/a: screenplay"},
+  "one_clear_action": {"score": 3, "reason": "s10 ends on the article's closing advice only (S195-S196): fill in the change column and check that each line causes the next. No invented buttons."}},
+  "top_strength": "A strong cold open: the show is introduced properly, then the clerk's-office quote, then a tight preview that covers every summary item.",
+  "top_fix": "Explain the Storm-family twist in s5.vo1 (S108-S109), and give the s4 steps more room or split them into separate scenes."},
+ "B": {"scores": {
+  "not_too_literal": {"score": 2, "copied_pct": 22.7, "reason": "22.7% of 44 non-excerpt VO lines copied (metrics), e.g. s2.vo3 (S031-S032), s5.vo3 (S047), s6.vo1-vo2 (S049-S050), s8.vo7 (S128)."},
+  "hook_strength": {"score": 2, "reason": "Opens on a problem (s1.vo1-vo2, swapping episodes, S006), not 'In this video'. But no real preview follows: only S003, S004 and S006 are covered in s1. Then s2 moves into context, and S005 and S007-S011 are never previewed."},
+  "delivery_fidelity": {"score": 1, "reason": "s2.vo1 speaks S001, which is labelled Page leftover/Skip. The summary-box Preview items S005 and S007-S011 get no preview lines. No VO line has delivery notes, so the Ethan dialogue (s8.vo5, S112-S114) has no character voice specified, though it is word for word and quoted on screen. Questions are posed correctly (s2.vo3 S031, s3.vo2 S038, s7.vo1 S054)."},
+  "clarity_for_the_ear": {"score": 3, "reason": "Short sentences. Jargon is explained when it first appears: 'engine' (s4.vo1, S042), the outline (s2.vo2, S028) and the change line (s5). Steps are numbered because the article is a five-step list. No brackets."},
+  "writer_respect": {"score": 3, "reason": "Introduces both shows as 'a Pocket FM <genre> show' (s3.vo3 S019; s9.vo1). Peer tone, no invented author, no pressure language. The article has no spoiler note."},
+  "visual_fit": {"score": null, "reason": "n/a: screenplay"},
+  "one_clear_action": {"score": 3, "reason": "s12 ends on S195-S196 only: fill in the change column for Episodes 1-10 and read it top to bottom. No invented features."}},
+  "top_strength": "Clear for the ear: each step gets its own scene, jargon is defined, and both shows are introduced properly.",
+  "top_fix": "Drop the Page leftover line s2.vo1 (S001), add a one-line-per-item preview for S003-S011, and add delivery notes, especially for the Ethan dialogue."}},
+ "comparison": "A is stronger overall. Its cold open, full summary-box preview and label-true delivery notes make it close to a model, and it copies less (15.2% vs 22.7%). B is clearer step by step and explains jargon better, but it speaks a Page leftover line, skips most of the preview, and has no delivery notes."}

@@ -1,0 +1,22 @@
+{"scripts": {
+ "A": {"scores": {
+  "not_too_literal": {"score": 3, "copied_pct": 13.2, "reason": "13.2% (5 of 38 lines), e.g. s1.vo2 (S003) and s2.vo2 (S009) are copied word for word, which is still under the 20% line."},
+  "hook_strength": {"score": 2, "reason": "s1 opens on a scene ('Fifty thousand words', S002-S004) and reaches s2 quickly. But s2 is not a preview: it uses S005 and S009 only, and drops summary items S007, S008, S010, S011 and S012."},
+  "delivery_fidelity": {"score": 1, "reason": "Page leftover is spoken. In s3.vo2-vo5 the path-graphic text (S015-S025) is read aloud, and in s12.vo1 the closing-box text S169/S170 is read word for word, though the label says to put it in the script's own words. The Preview items are not given as one line each. There are no delivery notes. S115 and S122 are posed as questions, which is correct."},
+  "clarity_for_the_ear": {"score": 2, "reason": "s3 reads 'Stage one / two / three' as a list from leftover text. s8.vo1-vo6 is a dense colon-led run of fields, and s11.vo1 is a six-item list in one breath. Terms are explained, e.g. retention as 'listeners who keep coming back' (s4.vo4)."},
+  "writer_respect": {"score": 3, "reason": "Speaks writer to writer, keeps the hedge on the standards (S037, shown on screen in s4) and the no-guarantee caveat (s10.vo5, S166-S167), and uses no hype. There are no shows, so no genre or writer credits are needed."},
+  "visual_fit": {"score": null, "reason": "n/a: screenplay"},
+  "one_clear_action": {"score": 2, "reason": "Ends on the article's own action naming Sherpa (s12.vo1), with no invented features. However, it reads the leftover box text S169/S170 verbatim instead of restating the action in its own words, as the label asks."}},
+  "top_strength": "Rich, concrete visual notes and a warm hook (s1) that sets up the 50K milestone as story.",
+  "top_fix": "Drop the spoken Page-leftover path (s3) and add a real one-line-per-item preview of S007-S012; restate the CTA in its own words."},
+ "B": {"scores": {
+  "not_too_literal": {"score": 3, "copied_pct": 3.6, "reason": "3.6% (2 of 55 lines): s8.vo4 (S144) and s9.vo4 (S153). Everything else is reworded."},
+  "hook_strength": {"score": 3, "reason": "s1 opens on the milestone scene (S002, S004) in two lines, then goes straight to s2's preview."},
+  "delivery_fidelity": {"score": 2, "reason": "s2.vo1-vo6 give one short line for each summary item (S007-S012), s3.vo1 poses S028 as a question, and no Page leftover is spoken. However, the delivery notes have the wrong labels: s7.vo3 tags the S115 question as Information, and s11.vo1-vo4 tag the recap lines as Preview. Also, the S122 question is dropped."},
+  "clarity_for_the_ear": {"score": 2, "reason": "The lines are short, but s5.vo1-vo2 read out a six-item checklist, and s7 is an 11-line field run with figures ('100 to 3,500 characters', s7.vo7). The aside in s6.vo4 ('Its badge, like one of three, ...') is awkward to hear."},
+  "writer_respect": {"score": 3, "reason": "Keeps the hedge (s4.vo1, S037) and the no-guarantee caveat (s10.vo5). Its delivery notes ask for 'warm, no pressure' and 'writer to writer', and it uses no hype."},
+  "visual_fit": {"score": null, "reason": "n/a: screenplay"},
+  "one_clear_action": {"score": 3, "reason": "The last line, s12.vo1, gives the article's own action in its own words (S096-S098: open your story in Sherpa and select Apply for contract). It names Sherpa and invents no feature."}},
+  "top_strength": "A textbook preview (s2) and a clean, sourced closing action naming Sherpa (s12).",
+  "top_fix": "Fix the delivery-note labels (the S115 question, the recap tagged as Preview), and break the s5 and s7 lists into fewer items per beat."}},
+ "comparison": "B is the stronger script. It has a real preview, never speaks Page-leftover text, and ends on the article's action in its own words. A has richer visuals but reads the leftover path graphic and closing-box text aloud, and skips most of the preview. Both need lighter list runs for the ear."}

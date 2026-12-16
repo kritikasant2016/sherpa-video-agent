@@ -1,5 +1,7 @@
 # Decisions log
 
+> See [decisions_log_post_submission.md](decisions_log_post_submission.md) for changes made after the 3 Dec submission.
+
 Numbering has gaps where minor implementation entries were removed.
 
 ## Key turning points

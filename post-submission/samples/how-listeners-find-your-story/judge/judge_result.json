@@ -1,0 +1,22 @@
+{"scripts": {
+ "A": {"scores": {
+  "not_too_literal": {"score": 2, "copied_pct": 37.8, "reason": "17 of 45 non-excerpt VO lines are copied word for word, e.g. s1.vo1 (S011), s4.vo4-vo6 (S030-S034), s6.vo2 (S054). That is near the 40% limit."},
+  "hook_strength": {"score": 2, "reason": "s1 opens well on the publish-tonight scenario (S011-S013), and s3 lands the core idea (S015-S016). But there is no preview: s2 is a single promise line taken from the subtitle S001, and the summary box S003-S010 is never previewed."},
+  "delivery_fidelity": {"score": 1, "reason": "s2.vo1 speaks S001, which is labelled Page leftover/Skip and must not be spoken. The Preview items S003-S010 get no short preview lines. The Question S052 is dropped. No line has delivery notes. Scene-setting (s1) and Information lines are otherwise handled sensibly."},
+  "clarity_for_the_ear": {"score": 3, "reason": "Sentences are short and nothing is read out in brackets. 'Genre' is explained as a shelf (s5.vo2). The growth numbers are given as a sequence (s4.vo5), and the trap is shown with a concrete example (s6.vo2, S054)."},
+  "writer_respect": {"score": 3, "reason": "It speaks writer to writer, keeps the hedge 'nothing guarantees a feature' (s8.vo3, S081), invents no author or show, and uses no hype. 'Don't judge your numbers before then' (s8.vo7) reassures rather than pressures."},
+  "visual_fit": {"score": null, "reason": "n/a: screenplay"},
+  "one_clear_action": {"score": 2, "reason": "The article's own action S102 closes the video well (s11.vo1-vo2), but there is no Sherpa line at all, so the required Sherpa ending is missing."}},
+  "top_strength": "A clear, story-led explanation of the discovery loop: the ring diagram and the fantasy-fan example (s6) make the mechanism easy to follow.",
+  "top_fix": "Drop the S001 subtitle as a spoken line, and add a preview with one short line per summary-box item (S003-S010). After s11, end on the approved Sherpa CTA line marked cta_added."},
+ "B": {"scores": {
+  "not_too_literal": {"score": 3, "copied_pct": 18.6, "reason": "11 of 59 lines are copied word for word, mostly very short steps such as s3.vo6 (S028) and s6.vo3 (S078). Most other lines are reworded."},
+  "hook_strength": {"score": 3, "reason": "s1 opens on the scenario (S011-S012) and moves straight to the core idea (S015-S016). The preview follows immediately in s2. No 'in this video' opening."},
+  "delivery_fidelity": {"score": 2, "reason": "There is one short preview line per summary-box item (s2.vo1-vo8, S003-S010), S052 is posed as a question (s4.vo6), and S001 is not spoken. However, the recap lines s9.vo1-vo3 have delivery notes labelled 'Preview' when they are recap, and S036 (labelled a statement, not a rhetorical question) is delivered as a question in s3.vo10."},
+  "clarity_for_the_ear": {"score": 2, "reason": "The steps are short and clear (s3), and the shelf metaphor explains 'genre' (s4.vo2). But s2 reads out eight fragments one after another, s8.vo3 strings three items together, and s9.vo1 'pick that group' has no group introduced before it, because the recap starts mid-thought."},
+  "writer_respect": {"score": 3, "reason": "It keeps the hedge 'nothing guarantees a feature, and you can't request one' (s6.vo5, S081). There is no hype and no invented author or show, and the tone is reassuring (s7.vo5)."},
+  "visual_fit": {"score": null, "reason": "n/a: screenplay"},
+  "one_clear_action": {"score": 3, "reason": "The article's action S102 comes first (s8.vo5-vo6). The video then ends on the exact approved line 'Open Sherpa and take your next step.' (s9.vo4, cta_added), with no invented feature."}},
+  "top_strength": "It follows the label structure faithfully: a full summary-box preview, the trap posed as a question, the S102 action, and the exact Sherpa CTA.",
+  "top_fix": "Open the recap with 'A small group hears your series first' so 'that group' has an antecedent, relabel the s9 delivery notes as recap/Information, and break up the eight-fragment preview read."}},
+ "comparison": "B is the stronger script. It is less literal (18.6% vs 37.8%), previews every summary-box item, never speaks the Page-leftover subtitle, and ends on the approved Sherpa CTA. A explains the mechanism more warmly, but it speaks S001, has no preview, and no Sherpa ending."}

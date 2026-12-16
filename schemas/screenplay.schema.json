@@ -55,6 +55,7 @@
             "enum": [
               "hook",
               "promise",
+              "preview",
               "context",
               "point",
               "example",
@@ -86,6 +87,19 @@
                 "bridge": {
                   "type": "boolean",
                   "description": "true = connective line with no factual claim (sources may be empty)"
+                },
+                "cta_added": {
+                  "type": "boolean",
+                  "description": "P7: the generic Sherpa call to action, added as the last VO line; no sources"
+                },
+                "delivery": {
+                  "type": "object",
+                  "description": "P6: how the line is delivered, from its label (and excerpt kind)",
+                  "properties": {
+                    "label": {"enum": ["Information", "Supporting", "Scene-setting", "Question", "Preview", "Page leftover"]},
+                    "kind": {"enum": ["narration", "dialogue", "inner thought", "system message"]},
+                    "tone": {"type": "string"}
+                  }
                 }
               }
             }
@@ -113,6 +127,14 @@
           },
           "visual_notes": {
             "type": "string"
+          },
+          "images": {
+            "type": "array",
+            "description": "P3: ids from images.json (e.g. img03) used as this scene's main visual",
+            "items": {
+              "type": "string",
+              "pattern": "^img[0-9]{2,}$"
+            }
           },
           "bgm": {
             "type": "string"

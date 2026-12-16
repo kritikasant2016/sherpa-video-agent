@@ -1,0 +1,734 @@
+{
+ "article_slug": "cliffhangers",
+ "target": "storyboard",
+ "pass": 2,
+ "items": [
+  {
+   "ref": "s1.txt1",
+   "text": "Signed & Bound · Pocket FM · Romance",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S025"
+   ],
+   "cited_ids_ok": true,
+   "note": "Show credit and genre."
+  },
+  {
+   "ref": "s1.txt2",
+   "text": "\"Sir, would you like to get married?\"",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S024",
+    "S029"
+   ],
+   "cited_ids_ok": true,
+   "note": "Exact quote."
+  },
+  {
+   "ref": "s1.txt3",
+   "text": "Play the ending first, then rewind",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S030"
+   ],
+   "cited_ids_ok": true,
+   "note": "Near-verbatim."
+  },
+  {
+   "ref": "s2.txt1",
+   "text": "What a cliffhanger is",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S033"
+   ],
+   "cited_ids_ok": true,
+   "note": "Heading."
+  },
+  {
+   "ref": "s2.txt2",
+   "text": "Endings decide who stays",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S004"
+   ],
+   "cited_ids_ok": true,
+   "note": "Compresses S004."
+  },
+  {
+   "ref": "s2.txt3",
+   "text": "Danger is one option",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S005"
+   ],
+   "cited_ids_ok": true,
+   "note": "Drops 'only' but meaning kept."
+  },
+  {
+   "ref": "s2.txt4",
+   "text": "A question · half a secret · a refusal · a hidden card",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S006"
+   ],
+   "cited_ids_ok": true,
+   "note": "Same four."
+  },
+  {
+   "ref": "s2.txt5",
+   "text": "Change, then cut",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S007"
+   ],
+   "cited_ids_ok": true,
+   "note": "Compresses S007."
+  },
+  {
+   "ref": "s2.txt6",
+   "text": "Start on the answer",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S008"
+   ],
+   "cited_ids_ok": true,
+   "note": "Compresses S008."
+  },
+  {
+   "ref": "s2.txt7",
+   "text": "Rotate. Never close the night.",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S009"
+   ],
+   "cited_ids_ok": true,
+   "note": "Stated."
+  },
+  {
+   "ref": "s3.txt1",
+   "text": "Question → stop before the answer",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S034"
+   ],
+   "cited_ids_ok": true,
+   "note": "Compresses definition."
+  },
+  {
+   "ref": "s3.txt2",
+   "text": "On Pocket FM, the stop matters more than in a book",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S036"
+   ],
+   "cited_ids_ok": true,
+   "note": "Near-verbatim."
+  },
+  {
+   "ref": "s3.txt3",
+   "text": "Past the free episodes, your ending is what they pay to resolve",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S041"
+   ],
+   "cited_ids_ok": true,
+   "note": "Near-verbatim."
+  },
+  {
+   "ref": "s3.txt4",
+   "text": "In our top shows, most episodes keep 97–99 of every 100 listeners",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S043"
+   ],
+   "cited_ids_ok": true,
+   "note": "Exact figures."
+  },
+  {
+   "ref": "s4.txt1",
+   "text": "1 Name the question",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S046"
+   ],
+   "cited_ids_ok": true,
+   "note": "Step name."
+  },
+  {
+   "ref": "s4.txt2",
+   "text": "Will Landon say yes?",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S053"
+   ],
+   "cited_ids_ok": true,
+   "note": "Exact."
+  },
+  {
+   "ref": "s4.txt3",
+   "text": "2 Let something change",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S046"
+   ],
+   "cited_ids_ok": true,
+   "note": "Step name."
+  },
+  {
+   "ref": "s4.txt4",
+   "text": "a proposal · a reveal · a threat · a choice",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S056"
+   ],
+   "cited_ids_ok": true,
+   "note": "Exact list."
+  },
+  {
+   "ref": "s4.txt5",
+   "text": "3 Cut before anyone answers",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S046"
+   ],
+   "cited_ids_ok": true,
+   "note": "Step name."
+  },
+  {
+   "ref": "s4.txt6",
+   "text": "\"Sir, would you like to get married?\"",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S062"
+   ],
+   "cited_ids_ok": true,
+   "note": "Exact."
+  },
+  {
+   "ref": "s4.txt7",
+   "text": "4 Start the next episode on the answer",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S046"
+   ],
+   "cited_ids_ok": true,
+   "note": "Step name."
+  },
+  {
+   "ref": "s4.txt8",
+   "text": "\"Miss Ellington, are you kidding me?\"",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S027",
+    "S068"
+   ],
+   "cited_ids_ok": true,
+   "note": "Exact Episode 2 line."
+  },
+  {
+   "ref": "s5.txt1",
+   "text": "10 endings, each from a real Pocket FM show",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S073"
+   ],
+   "cited_ids_ok": true,
+   "note": "Stated."
+  },
+  {
+   "ref": "s6.txt1",
+   "text": "1 · The sudden twist",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S117"
+   ],
+   "cited_ids_ok": true,
+   "note": "Heading."
+  },
+  {
+   "ref": "s6.txt2",
+   "text": "My Dragon Princess · Pocket FM · Fantasy",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S130"
+   ],
+   "cited_ids_ok": true,
+   "note": "Credit."
+  },
+  {
+   "ref": "s6.txt3",
+   "text": "\"...you are not only a student of the university but also the dragon king's son-in-law.\"",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S128"
+   ],
+   "cited_ids_ok": true,
+   "note": "Abridged with ellipsis, wording exact."
+  },
+  {
+   "ref": "s6.txt4",
+   "text": "Pull the strange world into the hero's everyday one",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S138"
+   ],
+   "cited_ids_ok": true,
+   "note": "Near-verbatim."
+  },
+  {
+   "ref": "s7.txt1",
+   "text": "2 · The unanswered question",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S139"
+   ],
+   "cited_ids_ok": true,
+   "note": "Heading."
+  },
+  {
+   "ref": "s7.txt2",
+   "text": "\"Sir, would you like to get married?\"",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S081"
+   ],
+   "cited_ids_ok": true,
+   "note": "Exact."
+  },
+  {
+   "ref": "s7.txt3",
+   "text": "Asked out loud, to the one person who can answer",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S142"
+   ],
+   "cited_ids_ok": true,
+   "note": "Near-verbatim."
+  },
+  {
+   "ref": "s8.txt1",
+   "text": "3 · Half a secret",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S144"
+   ],
+   "cited_ids_ok": true,
+   "note": "Heading."
+  },
+  {
+   "ref": "s8.txt2",
+   "text": "My Vampire System · Pocket FM · Fantasy",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S154"
+   ],
+   "cited_ids_ok": true,
+   "note": "Credit."
+  },
+  {
+   "ref": "s8.txt3",
+   "text": "<Congratulations you have been granted the Va....>",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S152"
+   ],
+   "cited_ids_ok": true,
+   "note": "Exact."
+  },
+  {
+   "ref": "s9.txt1",
+   "text": "4 · Life or death",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S159"
+   ],
+   "cited_ids_ok": true,
+   "note": "Heading."
+  },
+  {
+   "ref": "s9.txt2",
+   "text": "The Duke's Masked Bride · Pocket FM · Romance",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S178"
+   ],
+   "cited_ids_ok": true,
+   "note": "Credit."
+  },
+  {
+   "ref": "s9.txt3",
+   "text": "\"Is that so? I remember these very words when I killed his first wife's father.\"",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S175",
+    "S176"
+   ],
+   "cited_ids_ok": true,
+   "note": "Exact."
+  },
+  {
+   "ref": "s10.txt1",
+   "text": "5 · The emotional ending",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S182"
+   ],
+   "cited_ids_ok": true,
+   "note": "Heading."
+  },
+  {
+   "ref": "s10.txt2",
+   "text": "Weakest Beast Tamer · Pocket FM · Fantasy",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S201"
+   ],
+   "cited_ids_ok": true,
+   "note": "Credit."
+  },
+  {
+   "ref": "s10.txt3",
+   "text": "How he's treated",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S204"
+   ],
+   "cited_ids_ok": true,
+   "note": "Label from S204."
+  },
+  {
+   "ref": "s10.txt4",
+   "text": "What you want for him",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S204"
+   ],
+   "cited_ids_ok": true,
+   "note": "Label from S204."
+  },
+  {
+   "ref": "s10.txt5",
+   "text": "How he's treated",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S204"
+   ],
+   "cited_ids_ok": true,
+   "note": "Repeat label."
+  },
+  {
+   "ref": "s10.txt6",
+   "text": "What you want for him",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S204"
+   ],
+   "cited_ids_ok": true,
+   "note": "Repeat label."
+  },
+  {
+   "ref": "s11.txt1",
+   "text": "6 · The teased reveal",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S206"
+   ],
+   "cited_ids_ok": true,
+   "note": "Heading."
+  },
+  {
+   "ref": "s11.txt2",
+   "text": "The Eclipse Princess · Pocket FM · Romantasy",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S214"
+   ],
+   "cited_ids_ok": true,
+   "note": "Credit."
+  },
+  {
+   "ref": "s12.txt1",
+   "text": "7 · One problem solved, a new one opens",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S224"
+   ],
+   "cited_ids_ok": true,
+   "note": "Heading."
+  },
+  {
+   "ref": "s12.txt2",
+   "text": "The Royal Accident · Pocket FM · Romance",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S239"
+   ],
+   "cited_ids_ok": true,
+   "note": "Credit."
+  },
+  {
+   "ref": "s12.txt3",
+   "text": "\"...immediate shared custody... must reside in my client's home.\"",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S238"
+   ],
+   "cited_ids_ok": true,
+   "note": "Abridged with ellipses; wording exact."
+  },
+  {
+   "ref": "s12.txt4",
+   "text": "\"...immediate shared custody... must reside in my client's home.\"",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S238"
+   ],
+   "cited_ids_ok": true,
+   "note": "Same abridged quote."
+  },
+  {
+   "ref": "s13.txt1",
+   "text": "8 · The dilemma",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S243"
+   ],
+   "cited_ids_ok": true,
+   "note": "Heading."
+  },
+  {
+   "ref": "s13.txt2",
+   "text": "Insta Empire · Pocket FM · Drama",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S255"
+   ],
+   "cited_ids_ok": true,
+   "note": "Credit."
+  },
+  {
+   "ref": "s13.txt3",
+   "text": "No → company falls · Yes → a deal that humiliated her family",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S256",
+    "S257"
+   ],
+   "cited_ids_ok": true,
+   "note": "Compresses both branches."
+  },
+  {
+   "ref": "s14.txt1",
+   "text": "9 · The refusal",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S261"
+   ],
+   "cited_ids_ok": true,
+   "note": "Heading."
+  },
+  {
+   "ref": "s14.txt2",
+   "text": "The Alpha's Bride · Pocket FM · Romantasy",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S270"
+   ],
+   "cited_ids_ok": true,
+   "note": "Credit."
+  },
+  {
+   "ref": "s14.txt3",
+   "text": "\"You can't avoid Elders, Damon.\" / \"Watch me.\"",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S265",
+    "S268",
+    "S269"
+   ],
+   "cited_ids_ok": true,
+   "note": "Exact lines; Caden speaks first."
+  },
+  {
+   "ref": "s14.txt4",
+   "text": "The Alpha's Bride",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S273"
+   ],
+   "cited_ids_ok": true,
+   "note": "Show title."
+  },
+  {
+   "ref": "s15.txt1",
+   "text": "10 · The hidden card",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S279"
+   ],
+   "cited_ids_ok": true,
+   "note": "Heading."
+  },
+  {
+   "ref": "s15.txt2",
+   "text": "Money · a title · a family name",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S280"
+   ],
+   "cited_ids_ok": true,
+   "note": "Exact list."
+  },
+  {
+   "ref": "s15.txt3",
+   "text": "Insta Empire · Pocket FM · Drama",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S296"
+   ],
+   "cited_ids_ok": true,
+   "note": "Credit."
+  },
+  {
+   "ref": "s15.txt4",
+   "text": "Grandpa",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S289"
+   ],
+   "cited_ids_ok": true,
+   "note": "Call recipient."
+  },
+  {
+   "ref": "s15.txt5",
+   "text": "\"I can help solve the crisis of Williams Family with my money.\"",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S291"
+   ],
+   "cited_ids_ok": true,
+   "note": "Exact trimmed quote."
+  },
+  {
+   "ref": "s15.txt6",
+   "text": "\"I can help solve the crisis of Williams Family with my money.\"",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S291"
+   ],
+   "cited_ids_ok": true,
+   "note": "Repeat."
+  },
+  {
+   "ref": "s15.txt7",
+   "text": "Played in Episode 3, still paying off in Episode 8",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S306"
+   ],
+   "cited_ids_ok": true,
+   "note": "Stated."
+  },
+  {
+   "ref": "s16.txt1",
+   "text": "Mistakes to avoid",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S307"
+   ],
+   "cited_ids_ok": true,
+   "note": "Heading."
+  },
+  {
+   "ref": "s16.txt2",
+   "text": "Closing the night",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S308"
+   ],
+   "cited_ids_ok": true,
+   "note": "Exact."
+  },
+  {
+   "ref": "s16.txt3",
+   "text": "The cheat",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S312"
+   ],
+   "cited_ids_ok": true,
+   "note": "Exact."
+  },
+  {
+   "ref": "s16.txt4",
+   "text": "The shock from nowhere",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S315"
+   ],
+   "cited_ids_ok": true,
+   "note": "Exact."
+  },
+  {
+   "ref": "s16.txt5",
+   "text": "The same ending every week",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S319"
+   ],
+   "cited_ids_ok": true,
+   "note": "Exact."
+  },
+  {
+   "ref": "s16.txt6",
+   "text": "Holding the answer too long: answer soon, or give them something else",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S323",
+    "S324"
+   ],
+   "cited_ids_ok": true,
+   "note": "Compresses."
+  },
+  {
+   "ref": "s17.txt1",
+   "text": "Change, then cut · Start on the answer · Rotate",
+   "verdict": "FAITHFUL_PARAPHRASE",
+   "evidence": [
+    "S007",
+    "S008",
+    "S009"
+   ],
+   "cited_ids_ok": true,
+   "note": "Compressed recap."
+  },
+  {
+   "ref": "s18.txt1",
+   "text": "Open your draft in Sherpa and try it on your next episode.",
+   "verdict": "NO_CLAIM",
+   "evidence": [],
+   "cited_ids_ok": true,
+   "note": "Approved CTA on end card."
+  },
+  {
+   "ref": "s18.txt2",
+   "text": "Open your draft in Sherpa",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S328"
+   ],
+   "cited_ids_ok": true,
+   "note": "Article CTA button."
+  },
+  {
+   "ref": "s18.txt3",
+   "text": "Pick an ending type",
+   "verdict": "SUPPORTED",
+   "evidence": [
+    "S329"
+   ],
+   "cited_ids_ok": true,
+   "note": "Article CTA button."
+  }
+ ]
+}

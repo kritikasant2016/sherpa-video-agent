@@ -1,5 +1,7 @@
 # How this was built: process and decisions
 
+> See [process_post_submission.md](process_post_submission.md) for changes made after the 3 Dec submission.
+
 This note explains how I approached the brief, what I decided at each fork, and why. Every decision is numbered and dated in [decisions_log.md](decisions_log.md) (D1–D52). This page is the readable version.
 
 ## The shape of the agent

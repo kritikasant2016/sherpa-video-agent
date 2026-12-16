@@ -96,8 +96,9 @@ Added after reviewing the v1 Cliffhangers video as the target viewer. It had no 
 
 | Beat | Share of runtime | What it does | Rules |
 |---|---|---|---|
-| **1. Hook: the writer's problem** | ~5–8% | Names a problem the viewer has, in the article's terms ("your episode ends… and the listener doesn't press play") | No cold open inside a show. Ends by `hook_max_s` |
-| **2. Context** | ~10–15% | What this is, and **why it matters on Pocket FM** specifically (e.g. listeners hear silence and decide in it; endings are what they pay to resolve) | Only what the article says about Pocket FM. Includes the **promise** of what they'll learn, by `promise_by_s`, but **no preview**: don't list the steps or item names up front (D50) |
+| **1. Hook: the article's opening** (P2) | ~5–8% | The article's own opening, the editorial or story lines outside the summary box, reordered to come first | Never a "Spoilers ahead…" line. A Pocket FM show scene is introduced in its first line, by name and genre. Ends by `hook_max_s` |
+| **1b. Preview** (P2) | as long as the box | What the video will cover: one short line per summary-box ("In short") item, naming the topic only | Every summary-box item, nothing else. A spoiler line, if any, is an on-screen note right after the hook |
+| **2. Context** | ~10–15% | What this is, and **why it matters on Pocket FM** specifically (e.g. listeners hear silence and decide in it; endings are what they pay to resolve) | Only what the article says about Pocket FM. Preview topics are explained here and below where the article covers them, not repeated as separate points |
 | **3. The core method** | ~20–30% | The article's method or mechanism (its steps, rule or model), given room to land | Never squeezed. If the article has numbered steps, each gets a card |
 | **4. Examples** | ~30–40% | The method shown working in real shows | Introduce each show the first time as **"a Pocket FM <genre> show"** (genre from the excerpt attribution), e.g. "Signed & Bound, a Pocket FM romance show". Say "hit" only where the article calls that show a hit (D48). Then set up the moment, then the quote |
 | **5. Recap** | ~8–12% | Everything back on one screen | For list articles this is also where non-featured items are named (below) |
@@ -107,7 +108,8 @@ Added after reviewing the v1 Cliffhangers video as the target viewer. It had no 
 - Every section and every list item of the article appears, **in the article's order**: the units in `length_plan.json`.
 - **Each list item** gets its name, a one-line definition and its example from the article, with **at least 15 s** of voiceover. Items may differ in depth.
 - **Nothing is skipped, merged or reordered.** The validator fails the run otherwise.
-- **The method and each item are introduced when we reach them.** No up-front grid of all items. A recap grid is fine at the end.
+- **The method and each item are introduced when we reach them.** The only up-front preview is the summary box (P2, replacing D50's "no previews"); no other up-front grid. A recap grid is fine at the end.
+- **Credit the writer's craft (P2).** Never invent a show's author. Describe a technique as the show's writer's choice and its effect on listeners ("Notice the choice the writer of … makes"), speaking to the viewer as a fellow writer.
 - **If that doesn't fit in 7 min,** split into parts (§1b) rather than cutting items short.
 
 **Signposting.** At each beat change, one short bridge line tells the viewer where they are, e.g. "Here's how to build one." or "Now watch it work." These lines carry no claims (`bridge: true`).
@@ -147,8 +149,8 @@ The templates below fill in beats 3–5 of §3 for each type. Beats 1, 2 and 6 a
 ### List article, "N types of…" (reference R3)
 - **Scenes:** 8–14 at 4 min, scaling with length (the validator scales the range). **Hook ≤ 12 s, promise by 18 s.** Shots 3–4.5 s.
 - **Template** (follows §3; D47, revised by D50):
-  1. Hook: the writer's problem the list solves (§3), never a cold open inside a show.
-  2. Context and promise: what the thing is and why it matters on Pocket FM. Say *what kind* of thing they'll learn, without previewing the steps or items.
+  1. Hook: the article's opening (§3, P2); a show scene is introduced by name and genre in its first line.
+  2. Preview: one short line per summary-box item (§3, P2). Then context: what the thing is and why it matters on Pocket FM.
   3. The method: if the article has one (e.g. "four steps to build an ending"), it gets its own scene, with one card per step, introduced as we reach each. It's never squeezed.
   4. Every item, **in the article's order**. Each has an item card showing **number + name + a tiny diagram or icon**, then a one-line definition, then its example: introduce the show as a Pocket FM \<genre\> show, set up the moment, then the quote. At least 15 s each, about 20–30 s for richer examples.
   5. Any later sections in the article's order (e.g. "Mistakes to avoid", "how to rotate").

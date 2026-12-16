@@ -2,7 +2,8 @@
 
     python -m unittest discover -s tests -v
 
-1. Every sample in samples/ passes the validator with 0 errors (coverage, order, length, citations, fact-check
+1. Every sample passes the validator with 0 errors, each against the rules it was written for (P9):
+   samples/ (the 3 Dec submission) with --rules submission, post-submission/samples/ with the full rules (coverage, order, length, citations, fact-check
    coverage). A line edited after its fact-check, or a missing list item, fails here.
 2. The planted-error fixtures (tests/planted_error) are still flagged: both invented claims are UNSUPPORTED,
    with wrong citations, and they are the only flags.
@@ -18,6 +19,7 @@ import jsonschema
 
 ROOT = Path(__file__).resolve().parents[1]
 SAMPLES = sorted(p for p in (ROOT / "samples").iterdir() if (p / "article.json").exists())
+POST = sorted(p for p in (ROOT / "post-submission" / "samples").iterdir() if (p / "article.json").exists())
 sys.path.insert(0, str(ROOT / "scripts" / "stage1"))
 from render import flags  # noqa: E402  (the same rule factcheck.md uses for "flags for human review")
 
@@ -25,9 +27,11 @@ from render import flags  # noqa: E402  (the same rule factcheck.md uses for "fl
 class SamplesPassValidator(unittest.TestCase):
     def test_every_sample_passes(self):
         self.assertGreaterEqual(len(SAMPLES), 5, "expected the 5 samples")
-        for d in SAMPLES:
-            with self.subTest(sample=d.name):
-                r = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/stage1/validate.py"), "all", str(d)],
+        self.assertGreaterEqual(len(POST), 5, "expected the 5 post-submission samples")
+        for d, rules in [(x, "submission") for x in SAMPLES] + [(x, "post-submission") for x in POST]:
+            with self.subTest(sample=f"{d.parent.parent.name}/{d.name}", rules=rules):
+                r = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/stage1/validate.py"), "all", str(d),
+                                    "--rules", rules],
                                    capture_output=True, text=True, encoding="utf-8", errors="replace")
                 errors = [l.strip() for l in r.stdout.splitlines() if "ERROR" in l]
                 self.assertEqual(r.returncode, 0, f"{d.name} fails the validator:\n  " + "\n  ".join(errors))
@@ -66,7 +70,7 @@ class SchemasStillValidate(unittest.TestCase):
                 jsonschema.Draft202012Validator.check_schema(json.loads(p.read_text(encoding="utf-8-sig")))
 
     def test_sample_files_match_their_schemas(self):
-        for d in SAMPLES + [ROOT / "tests" / "planted_error"]:
+        for d in SAMPLES + POST + [ROOT / "tests" / "planted_error"]:
             for name, schema in self.FILES.items():
                 f = d / name
                 if not f.exists():

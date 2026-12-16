@@ -1,0 +1,29 @@
+{
+ "A": {
+  "non_excerpt_vo_lines": 56,
+  "copied_word_for_word": 5,
+  "copied_pct": 8.9,
+  "examples": [
+   "What a cliffhanger is.",
+   "Why danger is only one option.",
+   "Your last line is the last thing they hear, and the next episode is one tap away.",
+   "In our top shows, most episodes keep 97 to 99 of every 100 listeners for the next one.",
+   "Ten endings that keep turning up in our biggest hits."
+  ]
+ },
+ "B": {
+  "non_excerpt_vo_lines": 72,
+  "copied_word_for_word": 21,
+  "copied_pct": 29.2,
+  "examples": [
+   "Your endings decide whether a stranger becomes a listener.",
+   "A cliffhanger puts a question in the listener's head and stops before the answer.",
+   "For Hazel: will Landon say yes?",
+   "Before you cut, something has to shift: a proposal, a reveal, a threat, a choice.",
+   "\"Sir, would you like to get married?\"",
+   "Now you want to know why he'd agree.",
+   "A new fact turns everything the listener believed upside down.",
+   "Someone asks a question that matters, and the episode ends before the answer."
+  ]
+ }
+}

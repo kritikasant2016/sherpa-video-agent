@@ -1,0 +1,1374 @@
+{
+ "S001": {
+  "text": "How to plan an opening stretch where every episode makes the next one necessary",
+  "label": "Page leftover",
+  "why": "Subheader to title",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S002": {
+  "text": "In short",
+  "label": "Page leftover",
+  "why": "summary box heading",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S003": {
+  "text": "Plan your first 10 episodes as a chain.",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S004": {
+  "text": "Each one should cause the next.",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S005": {
+  "text": "Give every episode one change.",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S006": {
+  "text": "If you can swap two episodes and nothing breaks, one of them isn't doing its job.",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S007": {
+  "text": "Track two things side by side: what your lead knows, and what the listener knows.",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S008": {
+  "text": "Pick an engine that suits your genre.",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S009": {
+  "text": "A romance can pull toward one big event.",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S010": {
+  "text": "A progression fantasy can hand out one new gain at a time.",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S011": {
+  "text": "Keep each episode to four short lines, so the plan stays easy to change.",
+  "label": "Preview",
+  "why": "summary box item: becomes the opening preview",
+  "section": "2. Preview",
+  "excerpt_kind": null
+ },
+ "S012": {
+  "text": "Susan Drew is having the worst night of her life.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box. Also the cold open, so introduce the show first.",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S013": {
+  "text": "Her sister has come home, taken her boyfriend, Jacob, and been named heir to the family fortune at a party in her honor.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box. Also the cold open, so introduce the show first.",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S014": {
+  "text": "Half-drunk, Susan walks up to a cold stranger her best friend says is Jacob's cousin and tells him she wants to marry him.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box. Also the cold open, so introduce the show first.",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S015": {
+  "text": "He tells her to shut up and walks off.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box. Also the cold open, so introduce the show first.",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S016": {
+  "text": "Then he stops and looks back.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box. Also the cold open, so introduce the show first.",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S017": {
+  "text": "\"If you really want to marry me,\" he said coldly, \"come to the County Clerk's office the moment it opens.\"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote. (The speaker tag is narration.)",
+  "section": "1. Hook",
+  "excerpt_kind": "dialogue"
+ },
+ "S018": {
+  "text": "And with that, he left.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "1. Hook",
+  "excerpt_kind": "narration"
+ },
+ "S019": {
+  "text": "Twists of Love & Revenge, Episode 3, Romantasy",
+  "label": "Supporting",
+  "why": "Show attribution: the source of the show's name and genre. Say it at the start of this show's scene set-up, the first time the show appears, not where it sits in the article. The lead-in doesn't name the show, so introduce it here: Twists of Love & Revenge, a Pocket FM romantasy show",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S020": {
+  "text": "Twists of Love & Revenge is the top-earning show written by a writer posting on Pocket FM.",
+  "label": "Information",
+  "why": "claim: the top-earning show by a writer posting on Pocket FM",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S021": {
+  "text": "Look at what that one line does to the episodes around it.",
+  "label": "Supporting",
+  "why": "points the viewer at what the line does",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S022": {
+  "text": "It sets a time and a place, so the next three episodes all point at a single door: what's going to happen in the morning?",
+  "label": "Information",
+  "why": "technique: one line sets a time and place, so the next episodes point at a single door",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S023": {
+  "text": "Episode 4 shows us the stranger, Ethan, ordering his people to bankrupt Susan's family if she doesn't turn up.",
+  "label": "Supporting",
+  "why": "walks through the example: Episodes 4 to 6",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S024": {
+  "text": "Episode 5 ends with Susan in the clerk's lobby, out of breath, seeing him by the window and realizing he was serious.",
+  "label": "Supporting",
+  "why": "walks through the example: Episodes 4 to 6",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S025": {
+  "text": "Episode 6 is the wedding.",
+  "label": "Supporting",
+  "why": "walks through the example: Episodes 4 to 6",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S026": {
+  "text": "The writer planned the opening around one appointment, so every episode is a step closer to it.",
+  "label": "Information",
+  "why": "technique: plan the opening around one appointment",
+  "section": "1. Hook",
+  "excerpt_kind": null
+ },
+ "S027": {
+  "text": "What a 10-episode outline is",
+  "label": "Supporting",
+  "why": "section heading: signpost between parts",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S028": {
+  "text": "It's a short plan for your opening stretch: a few lines per episode that say what changes and what the listener is left wanting.",
+  "label": "Information",
+  "why": "definition of a 10-episode outline",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S029": {
+  "text": "It isn't a summary of the whole series, and it isn't the scenes.",
+  "label": "Information",
+  "why": "definition of a 10-episode outline",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S030": {
+  "text": "It's an emotional map for the first 10 episodes.",
+  "label": "Information",
+  "why": "definition of a 10-episode outline",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S031": {
+  "text": "Why 10?",
+  "label": "Question",
+  "why": "rhetorical question to the viewer",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S032": {
+  "text": "Most of our top shows are free to listen to for the first few hours, so a new listener spends this whole stretch deciding whether the show is theirs.",
+  "label": "Information",
+  "why": "why 10: the first few hours are free, and a new listener is deciding",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S033": {
+  "text": "They haven't paid anything, and leaving costs them nothing.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S034": {
+  "text": "Each of these episodes has to give them a fresh reason to stay.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S035": {
+  "text": "An outline is where you check that it does, before you've written 15,000 words you'd have to cut.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S036": {
+  "text": "How to outline, in five steps",
+  "label": "Supporting",
+  "why": "section heading: signpost between parts",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S037": {
+  "text": "Write your promise in one line.",
+  "label": "Supporting",
+  "why": "step title: the five-step method is only taught here, so it is kept",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S038": {
+  "text": "What does the title tell the listener they'll get?",
+  "label": "Question",
+  "why": "guiding question for the step",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S039": {
+  "text": "For Twists, it's a betrayed woman who marries her ex's cousin to get back at him.",
+  "label": "Supporting",
+  "why": "example of the step from a Pocket FM show",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S040": {
+  "text": "Every episode in the plan should move that promise forward.",
+  "label": "Information",
+  "why": "the step's instruction",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S041": {
+  "text": "Pick your engine.",
+  "label": "Supporting",
+  "why": "step title: the five-step method is only taught here, so it is kept",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S042": {
+  "text": "Decide what will pull listeners from one episode to the next.",
+  "label": "Information",
+  "why": "the step's instruction",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S043": {
+  "text": "The two most common engines on Pocket FM are 1) a big event the story is heading for and 2) a ladder of small gains.",
+  "label": "Information",
+  "why": "the step's instruction",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S044": {
+  "text": "Examples of both are mapped out below.",
+  "label": "Supporting",
+  "why": "signpost to the two mapped examples",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S045": {
+  "text": "Give each episode four lines.",
+  "label": "Supporting",
+  "why": "step title: the five-step method is only taught here, so it is kept",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S046": {
+  "text": "The lead's goal, what stands in the way, what changes by the end, and the question left open.",
+  "label": "Information",
+  "why": "the step's instruction",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S047": {
+  "text": "The change line is the one writers skip most.",
+  "label": "Information",
+  "why": "the step's instruction",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S048": {
+  "text": "A character can argue for a whole episode and end exactly where they started.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S049": {
+  "text": "Split what the lead knows from what the listener knows.",
+  "label": "Supporting",
+  "why": "step title: the five-step method is only taught here, so it is kept",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S050": {
+  "text": "Add a note when the listener learns something the lead doesn't.",
+  "label": "Information",
+  "why": "the step's instruction",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S051": {
+  "text": "Those notes are what make the slower episodes tense.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S052": {
+  "text": "Test the chain.",
+  "label": "Supporting",
+  "why": "step title: the five-step method is only taught here, so it is kept",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S053": {
+  "text": "Read only your change lines, top to bottom.",
+  "label": "Information",
+  "why": "the step's instruction",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S054": {
+  "text": "Does each one cause the next?",
+  "label": "Question",
+  "why": "guiding question for the step",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S055": {
+  "text": "Then read only your questions.",
+  "label": "Information",
+  "why": "the step's instruction",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S056": {
+  "text": "If they're all \"who just walked in?\", vary them.",
+  "label": "Information",
+  "why": "the step's instruction",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S057": {
+  "text": "Two openings, mapped",
+  "label": "Supporting",
+  "why": "section heading: signpost between parts",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S058": {
+  "text": "1. The big event: Twists of Love & Revenge",
+  "label": "Supporting",
+  "why": "engine heading: name it on screen and in VO",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S059": {
+  "text": "Here's the show's opening stretch, laid out the way you'd plan your own.",
+  "label": "Supporting",
+  "why": "signpost to the mapped table",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S060": {
+  "text": "Episode",
+  "label": "Page leftover",
+  "why": "table column header",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S061": {
+  "text": "What changes",
+  "label": "Page leftover",
+  "why": "table column header",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S062": {
+  "text": "What the listener is left wanting",
+  "label": "Page leftover",
+  "why": "table column header",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S063": {
+  "text": "1",
+  "label": "Supporting",
+  "why": "table row label: say the episode number with its row",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S064": {
+  "text": "Susan finds Jacob with her sister, Sophia.",
+  "label": "Supporting",
+  "why": "example: what changes in this episode (table cell)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S065": {
+  "text": "Her mother slaps her, and her father confirms the engagement.",
+  "label": "Supporting",
+  "why": "example: what changes in this episode (table cell)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S066": {
+  "text": "At Sophia's party, she spots a cold stranger",
+  "label": "Supporting",
+  "why": "example: what changes in this episode (table cell)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S067": {
+  "text": "Who is the stranger?",
+  "label": "Supporting",
+  "why": "example: the question this episode leaves the listener with (table cell), not a rhetorical question",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S068": {
+  "text": "2",
+  "label": "Supporting",
+  "why": "table row label: say the episode number with its row",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S069": {
+  "text": "Her friend says he's Jacob's cousin.",
+  "label": "Supporting",
+  "why": "example: what changes in this episode (table cell)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S070": {
+  "text": "Susan decides to marry him to hurt Jacob.",
+  "label": "Supporting",
+  "why": "example: what changes in this episode (table cell)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S071": {
+  "text": "He brushes her off, so she kisses him",
+  "label": "Supporting",
+  "why": "example: what changes in this episode (table cell)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S072": {
+  "text": "How will he react?",
+  "label": "Supporting",
+  "why": "example: the question this episode leaves the listener with (table cell), not a rhetorical question",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S073": {
+  "text": "3",
+  "label": "Supporting",
+  "why": "table row label: say the episode number with its row",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S074": {
+  "text": "Sophia is named heir.",
+  "label": "Supporting",
+  "why": "example: what changes in this episode (table cell)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S075": {
+  "text": "The stranger tells her to come to the clerk's office if she really wants to marry him.",
+  "label": "Supporting",
+  "why": "example: what changes in this episode (table cell)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S076": {
+  "text": "Her parents, watching, plan to use Susan as a scapegoat",
+  "label": "Supporting",
+  "why": "example: what changes in this episode (table cell)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S077": {
+  "text": "Does the stranger really mean it?",
+  "label": "Supporting",
+  "why": "example: the question this episode leaves the listener with (table cell), not a rhetorical question",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S078": {
+  "text": "What are her parents planning?",
+  "label": "Supporting",
+  "why": "example: the question this episode leaves the listener with (table cell), not a rhetorical question",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S079": {
+  "text": "4",
+  "label": "Supporting",
+  "why": "table row label: say the episode number with its row",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S080": {
+  "text": "The stranger, Ethan, is secretly heir to an even richer family.",
+  "label": "Supporting",
+  "why": "example: what changes in this episode (table cell)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S081": {
+  "text": "He'll marry her if she comes, and bankrupt her family if she doesn't",
+  "label": "Supporting",
+  "why": "example: what changes in this episode (table cell)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S082": {
+  "text": "Will Susan's impulsive kiss lead to her destruction?",
+  "label": "Supporting",
+  "why": "example: the question this episode leaves the listener with (table cell), not a rhetorical question",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S083": {
+  "text": "5",
+  "label": "Supporting",
+  "why": "table row label: say the episode number with its row",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S084": {
+  "text": "Her parents announce they've arranged a marriage for her, to a \"useless\" man from the Storm family.",
+  "label": "Supporting",
+  "why": "example: what changes in this episode (table cell)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S085": {
+  "text": "She walks out and races to the clerk's office",
+  "label": "Supporting",
+  "why": "example: what changes in this episode (table cell)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S086": {
+  "text": "Will Susan get to the clerk's office in time?",
+  "label": "Supporting",
+  "why": "example: the question this episode leaves the listener with (table cell), not a rhetorical question",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S087": {
+  "text": "6",
+  "label": "Supporting",
+  "why": "table row label: say the episode number with its row",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S088": {
+  "text": "They marry.",
+  "label": "Supporting",
+  "why": "example: what changes in this episode (table cell)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S089": {
+  "text": "He's cold.",
+  "label": "Supporting",
+  "why": "example: what changes in this episode (table cell)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S090": {
+  "text": "A rich young man from her college days turns up and sneers at her",
+  "label": "Supporting",
+  "why": "example: what changes in this episode (table cell)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S091": {
+  "text": "Why is Ethan really doing this?",
+  "label": "Supporting",
+  "why": "example: the question this episode leaves the listener with (table cell), not a rhetorical question",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S092": {
+  "text": "7",
+  "label": "Supporting",
+  "why": "table row label: say the episode number with its row",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S093": {
+  "text": "Ethan throws him out and gives her a key to his house.",
+  "label": "Supporting",
+  "why": "example: what changes in this episode (table cell)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S094": {
+  "text": "His assistant brings him a report on her",
+  "label": "Supporting",
+  "why": "example: what changes in this episode (table cell)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S095": {
+  "text": "What's in the report about Susan?",
+  "label": "Supporting",
+  "why": "example: the question this episode leaves the listener with (table cell), not a rhetorical question",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S096": {
+  "text": "8",
+  "label": "Supporting",
+  "why": "table row label: say the episode number with its row",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S097": {
+  "text": "Ethan reads her file.",
+  "label": "Supporting",
+  "why": "example: what changes in this episode (table cell)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S098": {
+  "text": "Their first morning together, he softens for a second",
+  "label": "Supporting",
+  "why": "example: what changes in this episode (table cell)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S099": {
+  "text": "Will he let Susan into his world?",
+  "label": "Supporting",
+  "why": "example: the question this episode leaves the listener with (table cell), not a rhetorical question",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S100": {
+  "text": "9",
+  "label": "Supporting",
+  "why": "table row label: say the episode number with its row",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S101": {
+  "text": "At work, Susan's biggest project is taken away",
+  "label": "Supporting",
+  "why": "example: what changes in this episode (table cell)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S102": {
+  "text": "Why is Susan being sabotaged?",
+  "label": "Supporting",
+  "why": "example: the question this episode leaves the listener with (table cell), not a rhetorical question",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S103": {
+  "text": "10",
+  "label": "Supporting",
+  "why": "table row label: say the episode number with its row",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S104": {
+  "text": "It's handed to Sophia.",
+  "label": "Supporting",
+  "why": "example: what changes in this episode (table cell)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S105": {
+  "text": "Susan's father tells her to apologize to Sophia for standing up to her or leave, and she leaves",
+  "label": "Supporting",
+  "why": "example: what changes in this episode (table cell)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S106": {
+  "text": "How will Susan fight back now?",
+  "label": "Supporting",
+  "why": "example: the question this episode leaves the listener with (table cell), not a rhetorical question",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S107": {
+  "text": "Now look closer at Episode 5.",
+  "label": "Supporting",
+  "why": "points the viewer at Episode 5",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S108": {
+  "text": "In Episode 3, Ethan is introduced as \"Ethan from the Storm family,\" and in Episode 4 he tells his assistant to use his Storm family name.",
+  "label": "Supporting",
+  "why": "example detail that sets up the technique",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S109": {
+  "text": "So when Susan's parents push a Storm family husband on her, thinking he has no wealth, the listener knows something she doesn't.",
+  "label": "Information",
+  "why": "technique: the listener knows something the lead doesn't",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S110": {
+  "text": "The man she's running away from and the man she's running toward are the same man.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S111": {
+  "text": "Here's Ethan's side of it, from the end of Episode 4.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S112": {
+  "text": "\"Felix,\" Ethan said coldly, \"start preparing to bankrupt the Drew Corporation.",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote. (The speaker tag is narration.)",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S113": {
+  "text": "If that woman doesn't show up…",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S114": {
+  "text": "I want them to bleed in the market.\"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S115": {
+  "text": "\"Understood, Young Master,\" Felix replied calmly.",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote. (The speaker tag is narration.)",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S116": {
+  "text": "\"I'll deploy our finance team to California.",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S117": {
+  "text": "They won't even see it coming.\"",
+  "label": "Supporting",
+  "why": "Excerpt, dialogue: read word for word as the character's line, with their emotion; show it on screen as a quote.",
+  "section": "3. Body",
+  "excerpt_kind": "dialogue"
+ },
+ "S118": {
+  "text": "Twists of Love & Revenge, Episode 4, Romantasy",
+  "label": "Supporting",
+  "why": "Show attribution: the show is already introduced, so it isn't spoken here (as in System Fantasy S022)",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S119": {
+  "text": "By Episode 5, the listener knows three things Susan doesn't, and each one makes her race to the clerk's office more exciting to hear.",
+  "label": "Information",
+  "why": "technique: what the listener knows makes the race more exciting",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S120": {
+  "text": "Her parents are using her.",
+  "label": "Supporting",
+  "why": "the three things the listener knows: back up the teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S121": {
+  "text": "Her husband-to-be is far richer than anyone thinks.",
+  "label": "Supporting",
+  "why": "the three things the listener knows: back up the teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S122": {
+  "text": "And her family's company depends on whether she makes it in time.",
+  "label": "Supporting",
+  "why": "the three things the listener knows: back up the teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S123": {
+  "text": "None of this slows the story down.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S124": {
+  "text": "It's all planted on the way to the clerk's office.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S125": {
+  "text": "Notice too what happens after the wedding.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S126": {
+  "text": "The writer doesn't let the plan go slack.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S127": {
+  "text": "Episodes 9 and 10 take away Susan's job and hand it to Sophia, which gives her a new reason to need Ethan just as the first goal is won.",
+  "label": "Supporting",
+  "why": "example: Episodes 9 and 10 give a new reason to need Ethan",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S128": {
+  "text": "When your big event lands, the next problem should already be on its way.",
+  "label": "Information",
+  "why": "rule: when the big event lands, the next problem should be on its way",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S129": {
+  "text": "2. The ladder of small gains: First Legendary Beast Master",
+  "label": "Supporting",
+  "why": "engine heading: name it on screen and in VO",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S130": {
+  "text": "First Legendary Beast Master is a fantasy tale that has earned more than ten million dollars.",
+  "label": "Information",
+  "why": "introduces the show: a fantasy tale that has earned more than ten million dollars",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S131": {
+  "text": "Its first 10 episodes have no big appointment and very few cliffhangers.",
+  "label": "Information",
+  "why": "its first 10 episodes have no big appointment and few cliffhangers",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S132": {
+  "text": "Karl, a poor boy from a mining town, gains a power nobody can identify: three red claw marks on his arm that aren't in the official guide.",
+  "label": "Scene-setting",
+  "why": "story set-up: retells the show in the article's own words, not a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S133": {
+  "text": "The whole opening is Karl working out what he is.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S134": {
+  "text": "Episode",
+  "label": "Page leftover",
+  "why": "table column header",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S135": {
+  "text": "What Karl gains",
+  "label": "Page leftover",
+  "why": "table column header",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S136": {
+  "text": "1",
+  "label": "Supporting",
+  "why": "table row label: say the episode number with its row",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S137": {
+  "text": "A mark that isn't in the guidebook",
+  "label": "Supporting",
+  "why": "example: what Karl gains in this episode (table cell)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S138": {
+  "text": "2",
+  "label": "Supporting",
+  "why": "table row label: say the episode number with its row",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S139": {
+  "text": "A guard's tip: powers like his wake up through contact with nature",
+  "label": "Supporting",
+  "why": "example: what Karl gains in this episode (table cell)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S140": {
+  "text": "3",
+  "label": "Supporting",
+  "why": "table row label: say the episode number with its row",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S141": {
+  "text": "A message in his head telling him to \"record a pet\"",
+  "label": "Supporting",
+  "why": "example: what Karl gains in this episode (table cell)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S142": {
+  "text": "4",
+  "label": "Supporting",
+  "why": "table row label: say the episode number with its row",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S143": {
+  "text": "He gains his first beast, a Windspeed Hawk, and its skills, including sight that can pick out a beast more than half a mile away",
+  "label": "Supporting",
+  "why": "example: what Karl gains in this episode (table cell)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S144": {
+  "text": "5",
+  "label": "Supporting",
+  "why": "table row label: say the episode number with its row",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S145": {
+  "text": "He's the first of his whole batch to awaken a power, but no one knows what it is",
+  "label": "Supporting",
+  "why": "example: what Karl gains in this episode (table cell)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S146": {
+  "text": "6 to 8",
+  "label": "Supporting",
+  "why": "table row label: say the episode number with its row",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S147": {
+  "text": "Karl proves his worth in the Academy's first test, a field of monsters, and the other new students begin following him",
+  "label": "Supporting",
+  "why": "example: what Karl gains in this episode (table cell)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S148": {
+  "text": "9",
+  "label": "Supporting",
+  "why": "table row label: say the episode number with its row",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S149": {
+  "text": "Karl picks his own room, one with a balcony he can train on",
+  "label": "Supporting",
+  "why": "example: what Karl gains in this episode (table cell)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S150": {
+  "text": "10",
+  "label": "Supporting",
+  "why": "table row label: say the episode number with its row",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S151": {
+  "text": "He notices he has grown taller since the morning",
+  "label": "Supporting",
+  "why": "example: what Karl gains in this episode (table cell)",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S152": {
+  "text": "Here's how Episode 4 ends, the moment he first uses his new sight.",
+  "label": "Scene-setting",
+  "why": "Lead-in: sets up the excerpt in the article's own words, before the box.",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S153": {
+  "text": "While [Rend] allowed him to rip apart anything and was the much cooler combat skill, [Super Vision] was incredibly overpowered in Karl's estimation.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S154": {
+  "text": "Just being able to see where you were going at night would give him a great advantage over other students in the practical tests.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S155": {
+  "text": "Maybe the written tests as well.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S156": {
+  "text": "He could easily read other papers from across the room without moving his head or looking straight at them.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S157": {
+  "text": "Cheating on a written exam would be a piece of cake, if he weren't already certain that none of the other students from the Mines were smart enough to cheat off of.",
+  "label": "Supporting",
+  "why": "Excerpt, narration: read word for word in the narrator's voice.",
+  "section": "3. Body",
+  "excerpt_kind": "narration"
+ },
+ "S158": {
+  "text": "First Legendary Beast Master, Episode 4, Fantasy",
+  "label": "Supporting",
+  "why": "Show attribution: the show is already introduced, so it isn't spoken here (as in System Fantasy S022)",
+  "section": "Skip",
+  "excerpt_kind": null
+ },
+ "S159": {
+  "text": "Nothing is in danger here.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S160": {
+  "text": "The pull is a different one.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S161": {
+  "text": "Each episode answers one small question about Karl's power and opens another, so the listener always has a next step to look forward to.",
+  "label": "Information",
+  "why": "technique: each episode answers one small question and opens another",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S162": {
+  "text": "He's also funny about it.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S163": {
+  "text": "A joke about cheating tells you this kid is going to enjoy being strong, and that's a big part of why fantasy listeners come back.",
+  "label": "Information",
+  "why": "why the joke works: the kid enjoys being strong, which brings fantasy listeners back",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S164": {
+  "text": "If you write system or progression fantasy, this is your engine.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S165": {
+  "text": "Plan one gain per episode: a skill, a clue, a level, a win.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S166": {
+  "text": "Then make sure each gain points at the next.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S167": {
+  "text": "The fight in the monster field feeds Karl's hungry hawk.",
+  "label": "Supporting",
+  "why": "example: each gain points at the next",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S168": {
+  "text": "His new attack skill is why he picks a room with a balcony to train on.",
+  "label": "Supporting",
+  "why": "example: each gain points at the next",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S169": {
+  "text": "Which engine is yours?",
+  "label": "Question",
+  "why": "section heading phrased as the viewer's question",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S170": {
+  "text": "You can use both.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S171": {
+  "text": "Twists has small wins along the way, and Karl's story builds toward the Academy.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S172": {
+  "text": "But one engine should lead.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S173": {
+  "text": "A big event suits romance, drama, and revenge.",
+  "label": "Information",
+  "why": "how to choose and use the engine",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S174": {
+  "text": "Choose one moment the listener can't wait for, like a wedding, a reveal, or a confrontation, and place it inside your first 10 episodes.",
+  "label": "Information",
+  "why": "how to choose and use the engine",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S175": {
+  "text": "Twists holds its wedding until Episode 6.",
+  "label": "Supporting",
+  "why": "example from a Pocket FM show",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S176": {
+  "text": "Point every earlier episode at it, and plant your secrets on the way.",
+  "label": "Information",
+  "why": "how to choose and use the engine",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S177": {
+  "text": "A ladder of gains suits system fantasy, beast tamers, and any story about getting stronger.",
+  "label": "Information",
+  "why": "how to choose and use the engine",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S178": {
+  "text": "Give one gain per episode, and let each gain open the next question.",
+  "label": "Information",
+  "why": "how to choose and use the engine",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S179": {
+  "text": "Mistakes to avoid",
+  "label": "Supporting",
+  "why": "section heading: signpost between parts",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S180": {
+  "text": "Ten versions of the premise.",
+  "label": "Information",
+  "why": "name of a mistake to avoid",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S181": {
+  "text": "Episode 2 explains the betrayal again, and so does Episode 3.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S182": {
+  "text": "Each episode needs something new to happen.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S183": {
+  "text": "Episodes you could swap.",
+  "label": "Information",
+  "why": "name of a mistake to avoid",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S184": {
+  "text": "If Episodes 4 and 8 could change places and nothing breaks, the story isn't building.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S185": {
+  "text": "Find what one causes in the other.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S186": {
+  "text": "Saving every answer.",
+  "label": "Information",
+  "why": "name of a mistake to avoid",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S187": {
+  "text": "A listener who learns nothing for ten episodes stops trusting you.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S188": {
+  "text": "Twists answers \"will he show up?\" in Episode 5, then asks a new question straight away.",
+  "label": "Supporting",
+  "why": "example from a Pocket FM show",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S189": {
+  "text": "Planning only what the lead knows.",
+  "label": "Information",
+  "why": "name of a mistake to avoid",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S190": {
+  "text": "Your outline should also say what the listener learns behind the lead's back.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S191": {
+  "text": "That's where the tension of the early episodes comes from.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S192": {
+  "text": "Writing the outline like prose.",
+  "label": "Information",
+  "why": "name of a mistake to avoid",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S193": {
+  "text": "Four short lines per episode is enough.",
+  "label": "Information",
+  "why": "the teaching point: a definition, technique or rule",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S194": {
+  "text": "If changing one beat means rewriting a paragraph, you'll stop changing beats.",
+  "label": "Supporting",
+  "why": "explains, analyses or backs up a teaching point",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S195": {
+  "text": "Try it before you write your next episode.",
+  "label": "Supporting",
+  "why": "signpost to the closing advice",
+  "section": "3. Body",
+  "excerpt_kind": null
+ },
+ "S196": {
+  "text": "Fill in the change column for Episodes 1 to 10, then read it top to bottom and check that each line causes the next.",
+  "label": "Information",
+  "why": "closing advice: fill in the change column and check each line causes the next. No closing box, so it stays in the body",
+  "section": "3. Body",
+  "excerpt_kind": null
+ }
+}

@@ -10,6 +10,8 @@ Turns one article into `screenplay.md` (+ `factcheck.md`), and with `--storyboar
 
 **Before you start:** open `style_params.json`. If `"provisional": true`, Stage 0 is not finished. Warn the user that the output follows provisional style numbers, and don't write into `samples/` (decision D10).
 
+**Out of scope (P2):** writer-story pages (already videos, no article text) and FAQ answers (short paragraphs, too short for this format). If the URL is one of these, stop and tell the user.
+
 Let `OUT` = `--out` (default `runs`) and `D` = `OUT/<slug>`, where slug = the last segment of the URL.
 
 ## Steps (stop and report if any step fails twice)
@@ -25,6 +27,11 @@ Let `OUT` = `--out` (default `runs`) and `D` = `OUT/<slug>`, where slug = the la
 
 2. **Extract**: launch the `article-extractor` subagent with: "Article: D/article_numbered.md. Write D/extraction.json."
    - Then run `PY -I scripts/stage1/validate.py extraction D`. If it fails, send the errors back to the same subagent once.
+
+**Image matching (P3; run it after step 3 below, before validating):** the fetch step saved every article image and `D/images.json`; image files go in the cache, never the repo. After the screenplay is written, run `PY -I scripts/stage1/match_images.py D`. It matches captions to cited section headings first, then falls back to an image's own section.
+   - Open each matched image and check it shows what that scene's VO describes.
+   - Record each check with `match_images.py D --confirm <img> "<section>" yes|no "<what it shows>"`.
+   - Then add the confirmed ids to the scenes' `images` and re-validate.
 
 3. **Write**: launch the `screenplay-writer` subagent with: "Slug <slug>, run dir D. Article type: <type from extraction>. Write D/screenplay.json."
    - Then run `validate.py screenplay D`. If it fails on length or ids, resume the writer with the exact errors. Allow at most 2 revisions.

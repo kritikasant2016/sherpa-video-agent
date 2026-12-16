@@ -15,6 +15,8 @@ Turns any [Sherpa Academy](https://sherpa.pocketfm.com/academy) article into a f
 | **1 · article → screenplay and storyboard** `/article-to-video <url> [--storyboard]` | per article | Sets **the video's goal** first: who is watching, what they should be able to do afterwards, and the one action taken from the article's own call to action. Then: fetch → plan the length → extract → write → **separate** fact-check → (revise) → storyboard. The validator enforces full coverage in the article's order | `screenplay.md`, `factcheck.md`, `storyboard.md` (+ JSON) |
 | **2 · storyboard → video** `/render-video <dir>` | per storyboard | The voiceover is generated first, and its measured length sets every scene's timing. Scenes are HyperFrames motion graphics (kinetic type, flat illustration, icons; no AI video or avatars). Licensed music follows the storyboard's cues, SFX are synthesized, and captions are timed by Whisper with words from the script. FFmpeg assembles the result, then a QC pass checks it | `video/<slug>.mp4`, `video/qc_report.md` |
 
+> *Stage 1 has changed since the submission: sentence labels, a fixed hook → preview → body order, and a blind evaluation. See [Update: after the submission](#update-after-the-submission).*
+
 The agent runs as **Claude Code subagents and skills**, with **Python for everything that can be checked mechanically**:
 
 | Piece | Files | Role |
@@ -39,6 +41,8 @@ Five articles from five modules, covering all four article types the style guide
 | [My Vampire System](https://sherpa.pocketfm.com/academy/learn-from-the-hits/my-vampire-system) | Learn from the hits | case study | 612 · 4:22 (extended) | 12 | clean | [screenplay](samples/my-vampire-system/screenplay.md) · [fact-check](samples/my-vampire-system/factcheck.md) |
 
 *Learn from the hits* is used instead of *Genre guides*, so the case-study type is exercised.
+
+> *These are the samples as submitted on 3 Dec. Rewritten versions are in [post-submission/samples/](post-submission/samples/); see [Update: after the submission](#update-after-the-submission).*
 
 Runtimes are computed from word counts at the measured 150 wpm, plus pauses (Cliffhangers shows its rendered length). `validate.py` fails a script that skips, reorders or rushes (under 15 s) any section or list item.
 
@@ -114,3 +118,34 @@ The step-by-step version is in [.claude/skills/render-video/SKILL.md](.claude/sk
 ## What's not here
 - Music and SFX in the style guide come from heuristics (loudness and transients). They can't tell you mood or instrumentation.
 - The voice is edge-tts, Microsoft's free online read-aloud service. Use a licensed TTS for production (D36).
+
+## Update: after the submission
+
+This section covers work done **after the 3 Dec submission**, in response to feedback that the videos **took the articles too literally and lacked creative craft**. Everything above describes the submitted version, which is tagged [`submission-3-dec`](https://github.com/kritikasant2016/sherpa-video-agent/tree/submission-3-dec).
+
+**What changed**
+- **Every sentence is labelled** by type (Information, Supporting, Scene-setting, Question, Preview, Page leftover) and given a place in the video. The user hand-labelled two articles; the agent labelled three more from the rubric those labels produced, and the user reviewed them.
+- **Every video has the same shape:** the article's opening as the hook, a short preview of the summary box, the body in order, a recap, and a call to action. This replaces the earlier "no previews" rule (D50).
+- **Lines are delivered by type:** show excerpts are read as narration, dialogue, inner thought or system message. Sentences are kept short for the ear.
+- **The article's own images** are the first choice for visuals.
+- **Every video ends on one clear action:** the article's own, then a fixed Sherpa line if the article doesn't name Sherpa.
+- **Quality is measured.** Every script must pass four gates: accuracy, coverage, order and length. Then a separate judge scores the new script and the original blind, as A and B.
+
+**Evidence: original vs new script, same five articles.** Scores (1–3) are in the order Not too literal / Hook / Delivery / Clarity / Writer respect / One clear action.
+
+| Article | Copied word for word, original → new | Original | New | Gates (original / new) |
+|---|---|---|---|---|
+| Cliffhangers | 29.2% → **7.1%** | 2 2 2 3 3 3 | 3 3 3 2 3 3 | fail / pass |
+| Gold contract | 13.2% → **5.2%** | 3 2 1 2 3 2 | 3 3 3 2 3 3 | fail / pass |
+| How listeners find your story | 37.8% → **18.3%** | 2 2 1 3 3 2 | 3 3 2 2 3 3 | fail / pass |
+| My Vampire System | 26.9% → **9.8%** | 2 1 1 3 3 1 | 3 3 2 2 3 3 | fail / pass |
+| Outline your first 10 episodes | 22.7% → **4.3%** | 2 2 2 3 3 2 | 3 3 3 2 3 3 | fail / pass |
+
+The originals fail the Coverage and Order gates because they have no preview, and some speak page text. The new scripts are less literal and win on hook, delivery and action. They score lower on clarity for the ear: within the length cap, the preview and the added context make the scripts denser. Each score is from one judge and varies by about ±1. Full results are in [post-submission/evaluation.md](post-submission/evaluation.md). No new video was rendered.
+
+**Where to look**
+- **How it works now:** [docs/process_post_submission.md](docs/process_post_submission.md), with an updated flowchart.
+- **Every decision since the submission:** [docs/decisions_log_post_submission.md](docs/decisions_log_post_submission.md), P0–P11.
+- **The labelled spreadsheets:** [post-submission/labels/](post-submission/labels/).
+- **The new screenplays**, plus the Cliffhangers storyboard: [post-submission/samples/](post-submission/samples/).
+- **The original submission:** tag [`submission-3-dec`](https://github.com/kritikasant2016/sherpa-video-agent/tree/submission-3-dec). The original samples are unchanged in `samples/`.

@@ -111,6 +111,161 @@ def check_coverage(rep, sp, tm, plan):
           + (f", plan '{plan['tier']}' part {part}" if part else f", plan '{plan['tier']}'"))
 
 
+SPOILER = re.compile(r"^\s*spoilers?\b", re.I)
+# P7: the generic Sherpa call to action, added when none of the last 5 VO lines mentions Sherpa
+CTA_CRAFT = "Open your draft in Sherpa and try it on your next episode."
+CTA_PLATFORM = "Open Sherpa and take your next step."
+PLATFORM_MODULE = re.compile(r"(^|-)(earn|earning|earnings|grow|audience|discover|discovery|safe|safety|support|review|reviews|contract|contracts|payout|payouts)(-|$)", re.I)
+
+
+def cta_text(art):
+    """P7: which generic CTA this article gets, from its module."""
+    return CTA_PLATFORM if PLATFORM_MODULE.search(art.get("module", "") or "") else CTA_CRAFT
+
+
+NUM = re.compile(r"\b\d[\d,.]*\b|\b(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty|thirty|forty|fifty|hundred|thousand|million)\b", re.I)
+
+
+W = r"(?:\d[\d,.]*|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty|thirty|forty|fifty|hundred|thousand|million|billion)"
+
+
+def count_numbers(sent):
+    """P8: count distinct quantities. 'fifty thousand' is one; a range 'X to Y' or 'X-Y' is one; 'one' is not counted
+    (mostly a pronoun); 'Episode N' labels and list ordinals ('One,' / 'Step three') are not quantities."""
+    t = re.sub(r"\b(?:episodes?|ep|steps?|number|chapter)\s+" + W, " ", sent, flags=re.I)
+    t = re.sub(r"^\s*" + W + r"\s*[,:.]", " ", t, flags=re.I)
+    t = re.sub(W + r"(?:\s+" + W + r")+", "N", t, flags=re.I)
+    t = re.sub(r"(?:N|" + W + r")\s*(?:to|-|–)\s*(?:N|" + W + r")", "N", t, flags=re.I)
+    return len(re.findall(r"\bN\b|" + r"\b" + W + r"\b", t, flags=re.I))
+
+
+def check_clarity(sp, art, rep):
+    """P8: warn on long spoken sentences and on sentences with two or more numbers (excerpts exempt)."""
+    excerpt = {x["id"] for x in art["sentences"] if x["kind"] == "excerpt"}
+    for sc in sp["scenes"]:
+        for j, v in enumerate(sc["vo"], 1):
+            if v.get("cta_added") or (v["sources"] and set(v["sources"]) <= excerpt):
+                continue
+            for sent in re.split(r"(?<=[.!?])\s+", v["line"].strip()):
+                n = len(sent.split())
+                if n > 20:
+                    rep.warn(f"P8: s{sc['scene']}.vo{j} has a {n}-word sentence; split it for the ear: {sent[:50]!r}")
+                if count_numbers(sent) >= 2:
+                    rep.warn(f"P8: s{sc['scene']}.vo{j} has two or more numbers in one sentence: {sent[:50]!r}")
+
+
+def check_cta(sp, art, rep):
+    """P7: the last 5 VO lines must mention Sherpa, else the last line is the generic CTA (cta_added: true)."""
+    vo = [v for sc in sp["scenes"] for v in sc["vo"]]
+    want = cta_text(art)
+    for v in vo:
+        if v.get("cta_added"):
+            if v["line"].strip() != want:
+                rep.err(f"P7: cta_added line must be exactly {want!r}, got {v['line']!r}")
+            if v is not vo[-1]:
+                rep.err("P7: the cta_added line must be the very last VO line")
+            if v.get("sources"):
+                rep.err("P7: the cta_added line takes no sources")
+    if vo and not any("sherpa" in v["line"].lower() for v in vo[-5:]):
+        rep.err(f"P7: none of the last 5 VO lines mentions Sherpa; add {want!r} as the last line with cta_added: true")
+    if vo and vo[-1].get("cta_added"):
+        last = sp["scenes"][-1]
+        if not any(t["text"].strip() == want for t in last["on_screen_text"]):
+            rep.err("P7: show the cta_added line on the end card (on_screen_text of the last scene)")
+
+BODY = ("context", "point", "example")
+
+
+def check_images(rep, d, art, sp):
+    """P3: a scene that covers a section with a confirmed matching article image must use it (scene 'images').
+    Recap and preview scenes only summarise, so they're exempt. Unconfirmed matches are listed as warnings."""
+    imgs = load(d, "images.json")
+    if imgs is None:
+        return
+    sec_of = {s["id"]: s["section"] for s in art["sentences"]}
+    known = {i["id"] for i in imgs["images"]}
+    for sc in sp["scenes"]:
+        for x in sc.get("images", []):
+            if x not in known:
+                rep.err(f"s{sc['scene']}: uses unknown image {x}")
+        if sc["purpose"] in ("recap", "preview"):
+            continue
+        ids = {x for v in sc["vo"] for x in v["sources"]} | {x for t in sc["on_screen_text"] for x in t["sources"]}
+        secs = {sec_of.get(i) for i in ids}
+        for im in imgs["images"]:
+            for m in im.get("matches", []):
+                if m["section"] in secs and im["id"] not in sc.get("images", []):
+                    if m.get("confirmed") is True:
+                        rep.err(f"s{sc['scene']}: covers '{m['section']}' but doesn't use its article image "
+                                f"{im['id']} ('{im['caption']}'); add it to the scene's images")
+                    elif m.get("confirmed") is None:
+                        rep.warn(f"s{sc['scene']}: image {im['id']} matches '{m['section']}' but isn't checked yet "
+                                 f"(match_images.py --confirm)")
+
+
+def check_opening(rep, art, sp):
+    """P2: hook from the article's opening (never the summary box or a spoiler line), then a preview
+    that uses every summary-box item and nothing else, then the body. A spoiler line is kept as an
+    on-screen note right after the hook. Replaces D50's 'no previews' rule. Applies to every screenplay."""
+    preview = {s["id"] for s in art["sentences"] if s["section"] == "In short" and s["kind"] != "heading"}
+    spoiler = {s["id"] for s in art["sentences"] if SPOILER.match(s["text"])}
+    # P6: a para straight after a spoiler line in the same section continues it ("This covers Episodes 1 to 200")
+    ss = art["sentences"]
+    for a, b in zip(ss, ss[1:]):
+        if a["id"] in spoiler and b["section"] == a["section"] and b["kind"] == "para" and re.search(r"\bcovers\b", b["text"], re.I):
+            spoiler.add(b["id"])
+    sc = sp["scenes"]
+    if sc[0]["purpose"] != "hook":
+        rep.err("P2: scene 1 must be the hook")
+    first = next((v for v in sc[0]["vo"] if v["sources"]), None)
+    if first is None:
+        rep.err("P2: the hook has no sourced VO line from the article's opening")
+    elif set(first["sources"]) & (preview | spoiler):
+        rep.err("P2: the hook must open on the article's opening, not the summary box or a spoiler line")
+    hook_ids = {x for s in sc if s["purpose"] == "hook" for v in s["vo"] for x in v["sources"]}
+    if hook_ids & spoiler:
+        rep.err("P2: a spoiler line is read in the hook; show it as an on-screen note after the hook")
+    if spoiler and sp.get("article_type") == "case-study":
+        # P7: case studies show the spoiler note first, in the opening scene, before the hook's story
+        if not any(set(t["sources"]) & spoiler for t in sc[0]["on_screen_text"]):
+            rep.err("P7: case study: the spoiler note must be on screen in scene 1, as the very first thing")
+    elif spoiler:
+        after = next((i for i, s in enumerate(sc) if s["purpose"] != "hook"), None)
+        shown = after is not None and any(set(t["sources"]) & spoiler for t in sc[after]["on_screen_text"])
+        if not shown:
+            rep.err("P2: the spoiler line must be an on-screen note in the scene right after the hook")
+    if not preview:
+        rep.warn("P2: article has no summary box; no preview checked")
+        return
+    pv = [i for i, s in enumerate(sc) if s["purpose"] == "preview"]
+    if not pv:
+        rep.err("P2: no preview scene (purpose 'preview') built from the summary box")
+        return
+    body = [i for i, s in enumerate(sc) if s["purpose"] in BODY]
+    if body and max(pv) > min(body):
+        rep.err("P2: the preview must come after the hook and before the body")
+    cited = set()
+    for i in pv:
+        for j, v in enumerate(sc[i]["vo"], 1):
+            extra = set(v["sources"]) - preview
+            if extra:
+                rep.err(f"P2: s{i + 1}.vo{j} in the preview cites non-summary sentences {sorted(extra)}")
+            cited |= set(v["sources"])
+            if len(v["line"].split()) > 15:
+                rep.warn(f"P2: s{i + 1}.vo{j} preview line is {len(v['line'].split())} words; name the topic, don't explain it")
+        for t in sc[i]["on_screen_text"]:
+            if set(t["sources"]) - preview - spoiler:
+                rep.err(f"P2: preview on-screen text {t['text'][:40]!r} cites non-summary sentences")
+            cited |= set(t["sources"])
+    missing = sorted(preview - cited)
+    if missing:
+        rep.err(f"P2: preview leaves out summary-box items {missing}")
+    for i in body:
+        for j, v in enumerate(sc[i]["vo"], 1):
+            if v["sources"] and set(v["sources"]) <= preview:
+                rep.warn(f"P2: s{i + 1}.vo{j} repeats a preview item as its own point; cite where the article covers it")
+
+
 def check_extraction(d):
     """Every quote must appear verbatim in the sentence it cites (brief: 'linking each to the exact sentence')."""
     rep = Report("extraction")
@@ -160,7 +315,7 @@ def check_screenplay(d):
             bad = [x for x in v["sources"] if x not in ids]
             if bad:
                 rep.err(f"s{i}.vo{j}: unknown source ids {bad}")
-            if not v["sources"] and not v.get("bridge"):
+            if not v["sources"] and not v.get("bridge") and not v.get("cta_added"):
                 rep.err(f"s{i}.vo{j}: no sources and not marked bridge: {v['line'][:60]!r}")
         for j, t in enumerate(sc["on_screen_text"], 1):
             bad = [x for x in t["sources"] if x not in ids]
@@ -202,10 +357,19 @@ def check_screenplay(d):
         has_closing = any(k in ("cta", "closing") for k in kinds.values())
         if has_closing and not any(kinds.get(x) in ("cta", "closing") for x in b.get("action_sources", [])):
             rep.warn("brief.action does not cite the article's cta/closing sentences")
-        if "sherpa" in json.dumps(sp["scenes"]).lower() and not any(kinds.get(x) == "cta" for x in b.get("action_sources", []))                 and not any("sherpa" in s["text"].lower() for s in art["sentences"]):
+        # P7: the approved generic CTA (cta_added, and its end-card copy) is allowed; any other Sherpa mention still needs the article
+        approved = (CTA_CRAFT, CTA_PLATFORM)
+        rest = [{**c, "vo": [v for v in c["vo"] if not v.get("cta_added")],
+                 "on_screen_text": [t for t in c["on_screen_text"] if t["text"].strip() not in approved]} for c in sp["scenes"]]
+        if "sherpa" in json.dumps(rest).lower() and not any(kinds.get(x) == "cta" for x in b.get("action_sources", []))                 and not any("sherpa" in s["text"].lower() for s in art["sentences"]):
             rep.err("script mentions Sherpa but the article never does - an invented call to action")
         if sp["scenes"][-1]["purpose"] != "cta":
             rep.warn("last scene is not the call to action")
+    if RULES == "post-submission":  # P2, P3, P7, P8 apply only to scripts written after the 3 Dec submission (P9)
+        check_opening(rep, art, sp)
+        check_cta(sp, art, rep)
+        check_clarity(sp, art, rep)
+        check_images(rep, d, art, sp)
     if plan:
         check_coverage(rep, sp, tm, plan)
     else:
@@ -339,12 +503,19 @@ def check_storyboard(d):
     return rep
 
 
+RULES = "post-submission"
+
+
 def main():
+    global RULES
     ap = argparse.ArgumentParser()
+    ap.add_argument("--rules", choices=["submission", "post-submission"], default="post-submission",
+                    help="submission: the rules the 3 Dec samples were written for (P9)")
     ap.add_argument("what", choices=["extraction", "screenplay", "factcheck", "storyboard", "all"])
     ap.add_argument("run_dir")
     ap.add_argument("--target", default="screenplay", choices=["screenplay", "storyboard"])
     a = ap.parse_args()
+    RULES = a.rules
     d = Path(a.run_dir)
     reps = []
     if a.what in ("extraction", "all") and (d / "extraction.json").exists():
