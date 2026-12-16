@@ -270,6 +270,12 @@ def save_images(images, url, d, slug):
     inside_repo = ROOT in d.resolve().parents
     img_dir = (cache_dir() / "images" / slug) if inside_repo else (d / "images")
     img_dir.mkdir(parents=True, exist_ok=True)
+
+    def shown(p):  # never write a personal absolute path into a committed file
+        try:
+            return "<cache>/" + p.relative_to(cache_dir()).as_posix()
+        except ValueError:
+            return p.as_posix()
     seen, out = {}, []
     for im in images:
         full = urljoin(url, im["src"])
@@ -282,7 +288,7 @@ def save_images(images, url, d, slug):
             r = requests.get(full, headers={"User-Agent": "Mozilla/5.0 (sherpa-video-agent)"}, timeout=30)
             r.raise_for_status()
             (img_dir / name).write_bytes(r.content)
-            file, err = str(img_dir / name), None
+            file, err = shown(img_dir / name), None
         except requests.RequestException as e:
             file, err = None, str(e)[:120]
         rec = {"id": f"img{n:02d}", "url": full, "file": file, "alt": im["alt"], "caption": im["caption"],
@@ -292,7 +298,7 @@ def save_images(images, url, d, slug):
             rec["download_error"] = err
         seen[full] = rec
         out.append(rec)
-    (d / "images.json").write_text(json.dumps({"image_dir": str(img_dir), "images": out}, indent=1, ensure_ascii=False),
+    (d / "images.json").write_text(json.dumps({"image_dir": shown(img_dir), "images": out}, indent=1, ensure_ascii=False),
                                    encoding="utf-8")
     print(f"{len(out)} images -> {img_dir}")
 

@@ -42,7 +42,15 @@ jobs:
             echo "== $d"
             python -I scripts/stage1/timing.py "$d/screenplay.json"
             python -I scripts/stage1/render.py "$d"
+            python -I scripts/stage1/validate.py all "$d" --rules submission
+          done
+
+      - name: Validate the post-submission samples (P9, full rules)
+        run: |
+          for d in post-submission/samples/*/; do
+            echo "== $d"
             python -I scripts/stage1/validate.py all "$d"
+            python -I scripts/eval/evaluate.py gates "$d"
           done
 
       - name: Synthesize the sound effects (numpy, deterministic)

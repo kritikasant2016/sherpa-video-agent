@@ -365,10 +365,11 @@ def check_screenplay(d):
             rep.err("script mentions Sherpa but the article never does - an invented call to action")
         if sp["scenes"][-1]["purpose"] != "cta":
             rep.warn("last scene is not the call to action")
-    check_opening(rep, art, sp)
-    check_cta(sp, art, rep)
-    check_clarity(sp, art, rep)
-    check_images(rep, d, art, sp)
+    if RULES == "post-submission":  # P2, P3, P7, P8 apply only to scripts written after the 3 Dec submission (P9)
+        check_opening(rep, art, sp)
+        check_cta(sp, art, rep)
+        check_clarity(sp, art, rep)
+        check_images(rep, d, art, sp)
     if plan:
         check_coverage(rep, sp, tm, plan)
     else:
@@ -502,12 +503,19 @@ def check_storyboard(d):
     return rep
 
 
+RULES = "post-submission"
+
+
 def main():
+    global RULES
     ap = argparse.ArgumentParser()
+    ap.add_argument("--rules", choices=["submission", "post-submission"], default="post-submission",
+                    help="submission: the rules the 3 Dec samples were written for (P9)")
     ap.add_argument("what", choices=["extraction", "screenplay", "factcheck", "storyboard", "all"])
     ap.add_argument("run_dir")
     ap.add_argument("--target", default="screenplay", choices=["screenplay", "storyboard"])
     a = ap.parse_args()
+    RULES = a.rules
     d = Path(a.run_dir)
     reps = []
     if a.what in ("extraction", "all") and (d / "extraction.json").exists():
