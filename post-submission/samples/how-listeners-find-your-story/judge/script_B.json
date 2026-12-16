@@ -24,7 +24,7 @@
    "purpose": "hook",
    "vo": [
     {
-     "line": "Say Episode 1 goes up tonight.",
+     "line": "Episode 1 goes up tonight.",
      "sources": [
       "S011"
      ],
@@ -85,7 +85,7 @@
    "purpose": "preview",
    "vo": [
     {
-     "line": "How the system picks your first group.",
+     "line": "How your first group is picked.",
      "sources": [
       "S003"
      ],
@@ -211,7 +211,7 @@
      }
     },
     {
-     "line": "It decides the genre and the listeners.",
+     "line": "It settles on a genre, and on who should hear it.",
      "sources": [
       "S022"
      ],
@@ -251,18 +251,18 @@
      }
     },
     {
-     "line": "If they keep going, the circle widens. 100, then 300, then 1,000.",
+     "line": "If they keep going, the circle widens. It grows to 100. Then 300. Then 1,000.",
      "sources": [
       "S030",
       "S032"
      ],
      "delivery": {
       "label": "Information",
-      "tone": "clear, rising"
+      "tone": "clear, rising, a beat on each number"
      }
     },
     {
-     "line": "Then it starts again with the bigger group.",
+     "line": "Then it repeats with the larger crowd.",
      "sources": [
       "S033"
      ],
@@ -282,7 +282,7 @@
      }
     },
     {
-     "line": "Just one question. Did the people who heard it want more?",
+     "line": "One question. Did the people who heard it want more?",
      "sources": [
       "S036"
      ],
@@ -339,9 +339,10 @@
      }
     },
     {
-     "line": "Your genre. Choose the one your first episodes deliver.",
+     "line": "Your genre is the shelf your series sits on. Choose the one your first episodes deliver.",
      "sources": [
       "S040",
+      "S041",
       "S042"
      ],
      "delivery": {
@@ -383,7 +384,7 @@
      }
     },
     {
-     "line": "Did you catch the trap?",
+     "line": "Spot the trap?",
      "sources": [
       "S052"
      ],
@@ -403,7 +404,7 @@
      }
     },
     {
-     "line": "And the wrong first group can stop a good series before the right listeners ever see it.",
+     "line": "Start with the wrong group, and a good series can stall before the right listeners see it.",
      "sources": [
       "S056"
      ],
@@ -431,7 +432,7 @@
     }
    ],
    "images": [],
-   "visual_notes": "Four cards fill in a mock series page; the title card shows 'System / Alpha / Billionaire' chips; the cover shrinks to a small square on a phone. Trap: a large crowd walks in and most walk away.",
+   "visual_notes": "Four cards fill in a mock series page; the genre card is drawn as a shelf; the title card shows 'System / Alpha / Billionaire' chips; the cover shrinks to a small square on a phone. Trap: a large crowd walks in and most walk away.",
    "bgm": "Same bed; dips slightly at the trap.",
    "sfx": []
   },
@@ -441,7 +442,7 @@
    "purpose": "point",
    "vo": [
     {
-     "line": "Next, the system asks whether that group continues.",
+     "line": "Then it asks: do they continue?",
      "sources": [
       "S058"
      ],
@@ -461,7 +462,17 @@
      }
     },
     {
-     "line": "Even in million-dollar shows, about 45 to 80 of every 100 go on to Episode 2.",
+     "line": "Take shows that earned over a million dollars.",
+     "sources": [
+      "S060"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear"
+     }
+    },
+    {
+     "line": "Even there, about 45 to 80 in every hundred play Episode 2.",
      "sources": [
       "S060"
      ],
@@ -471,7 +482,17 @@
      }
     },
     {
-     "line": "Past Episode 10, most episodes keep at least 97 of 100.",
+     "line": "Later, drops are much smaller.",
+     "sources": [
+      "S062"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear"
+     }
+    },
+    {
+     "line": "After Episode 10, most episodes keep at least 97 in every hundred.",
      "sources": [
       "S062"
      ],
@@ -566,7 +587,7 @@
      }
     },
     {
-     "line": "Then two things keep it visible. How it performs, and new episodes arriving.",
+     "line": "Two things then keep it visible. How it performs, and new episodes.",
      "sources": [
       "S075",
       "S077"
@@ -627,7 +648,7 @@
    "purpose": "point",
    "vo": [
     {
-     "line": "Milestones. First chapter, you're live.",
+     "line": "First chapter, you're live.",
      "sources": [
       "S083"
      ],
@@ -702,9 +723,10 @@
    "purpose": "point",
    "vo": [
     {
-     "line": "Changing your title again and again works against you. Pick one you can live with.",
+     "line": "Constant title changes can make you harder to find. Pick one you can live with.",
      "sources": [
       "S090",
+      "S091",
       "S092"
      ],
      "delivery": {
@@ -794,16 +816,6 @@
    "purpose": "recap",
    "vo": [
     {
-     "line": "A small group hears you first, and their listening decides who's next.",
-     "sources": [
-      "S016"
-     ],
-     "delivery": {
-      "label": "Information",
-      "tone": "clear and steady"
-     }
-    },
-    {
      "line": "Title, cover, description and genre pick that group.",
      "sources": [
       "S006"
@@ -824,10 +836,11 @@
      }
     },
     {
-     "line": "Keep publishing, and give it 50,000 words.",
+     "line": "Keep publishing to 50,000 words.",
      "sources": [
       "S008",
-      "S009"
+      "S009",
+      "S088"
      ],
      "delivery": {
       "label": "Preview",

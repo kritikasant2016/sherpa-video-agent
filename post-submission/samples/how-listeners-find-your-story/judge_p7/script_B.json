@@ -1,0 +1,868 @@
+{
+ "article_slug": "how-listeners-find-your-story",
+ "title": "How Pocket FM decides who hears your story",
+ "article_type": "concept",
+ "brief": {
+  "viewer": "A new or early Pocket FM writer who may not know how Pocket FM decides who hears a series, what the 'first group' of listeners is, or why title, cover, genre and early episodes matter so much here.",
+  "learning_goal": "Set up a series so the right first listeners find it and keep going, so the system widens its audience.",
+  "goal_sources": [
+   "S015",
+   "S016",
+   "S038",
+   "S063",
+   "S101"
+  ],
+  "action": "Before you publish your next series, read your title, cover and description as a stranger would, and check they promise the same story your first episode delivers.",
+  "action_sources": [
+   "S102"
+  ]
+ },
+ "scenes": [
+  {
+   "scene": 1,
+   "name": "Tonight's Episode 1",
+   "purpose": "hook",
+   "vo": [
+    {
+     "line": "Say Episode 1 goes up tonight.",
+     "sources": [
+      "S011"
+     ],
+     "delivery": {
+      "label": "Scene-setting",
+      "tone": "light, storytelling"
+     }
+    },
+    {
+     "line": "By tomorrow, a few dozen people press play.",
+     "sources": [
+      "S012"
+     ],
+     "delivery": {
+      "label": "Scene-setting",
+      "tone": "warm, quick"
+     }
+    },
+    {
+     "line": "Your series doesn't go out to everyone at once.",
+     "sources": [
+      "S015"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear and steady, beat after"
+     }
+    },
+    {
+     "line": "A small group hears it first. Their listening decides who's next.",
+     "sources": [
+      "S016"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear and steady, beat after"
+     }
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "A small group hears it first",
+     "sources": [
+      "S016"
+     ]
+    }
+   ],
+   "images": [],
+   "visual_notes": "Flat cut-out illustration: a writer character publishes 'Episode 1' on a phone at night; by morning a few dozen small listener figures appear. A soft circle forms around them, with a question mark beyond it.",
+   "bgm": "Near-silent, curious bed, 20 dB under the voice.",
+   "sfx": [
+    "single low hit on 'doesn't go out to everyone at once'"
+   ]
+  },
+  {
+   "scene": 2,
+   "name": "What you'll learn",
+   "purpose": "preview",
+   "vo": [
+    {
+     "line": "How the system picks your first group.",
+     "sources": [
+      "S003"
+     ],
+     "delivery": {
+      "label": "Preview",
+      "tone": "brisk"
+     }
+    },
+    {
+     "line": "The 30 to 40 it watches.",
+     "sources": [
+      "S004"
+     ],
+     "delivery": {
+      "label": "Preview",
+      "tone": "brisk"
+     }
+    },
+    {
+     "line": "The widening circle.",
+     "sources": [
+      "S005"
+     ],
+     "delivery": {
+      "label": "Preview",
+      "tone": "brisk"
+     }
+    },
+    {
+     "line": "Title, cover, description, genre.",
+     "sources": [
+      "S006"
+     ],
+     "delivery": {
+      "label": "Preview",
+      "tone": "brisk"
+     }
+    },
+    {
+     "line": "First episodes.",
+     "sources": [
+      "S007"
+     ],
+     "delivery": {
+      "label": "Preview",
+      "tone": "brisk"
+     }
+    },
+    {
+     "line": "Publishing regularly.",
+     "sources": [
+      "S008"
+     ],
+     "delivery": {
+      "label": "Preview",
+      "tone": "brisk"
+     }
+    },
+    {
+     "line": "The 50,000-word mark.",
+     "sources": [
+      "S009"
+     ],
+     "delivery": {
+      "label": "Preview",
+      "tone": "brisk"
+     }
+    },
+    {
+     "line": "The Gold contract.",
+     "sources": [
+      "S010"
+     ],
+     "delivery": {
+      "label": "Preview",
+      "tone": "brisk"
+     }
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "First group · 30–40 · Widening circle · Title, cover, genre · First episodes · Regular publishing · 50,000 words · Gold contract",
+     "sources": [
+      "S003",
+      "S004",
+      "S005",
+      "S006",
+      "S007",
+      "S008",
+      "S009",
+      "S010"
+     ]
+    }
+   ],
+   "images": [],
+   "visual_notes": "Kinetic text: eight short topic tags appear one by one along a path.",
+   "bgm": "Same bed, slightly brighter.",
+   "sfx": []
+  },
+  {
+   "scene": 3,
+   "name": "The loop",
+   "purpose": "point",
+   "vo": [
+    {
+     "line": "The system works in steps, repeated as your series grows.",
+     "sources": [
+      "S019"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear and steady"
+     }
+    },
+    {
+     "line": "It works out what your series is.",
+     "sources": [
+      "S020"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear, beat after"
+     }
+    },
+    {
+     "line": "It decides the genre and the listeners.",
+     "sources": [
+      "S022"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear, beat after"
+     }
+    },
+    {
+     "line": "It recommends you to some of them.",
+     "sources": [
+      "S024"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear, beat after"
+     }
+    },
+    {
+     "line": "It waits for at least 30 to 40 to start listening.",
+     "sources": [
+      "S026"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear, beat after"
+     }
+    },
+    {
+     "line": "It watches what they do.",
+     "sources": [
+      "S028"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear, beat after"
+     }
+    },
+    {
+     "line": "If they keep going, the circle widens. 100, then 300, then 1,000.",
+     "sources": [
+      "S030",
+      "S032"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear, rising"
+     }
+    },
+    {
+     "line": "Then it starts again with the bigger group.",
+     "sources": [
+      "S033"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear"
+     }
+    },
+    {
+     "line": "It never asks how long you've written, or your followers elsewhere.",
+     "sources": [
+      "S035"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear, beat after"
+     }
+    },
+    {
+     "line": "Just one question. Did the people who heard it want more?",
+     "sources": [
+      "S036"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear, emphatic"
+     }
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Reads · Picks listeners · Recommends · Watches · Widens",
+     "sources": [
+      "S020",
+      "S022",
+      "S024",
+      "S028",
+      "S030"
+     ]
+    },
+    {
+     "text": "30–40 → 100 → 300 → 1,000",
+     "sources": [
+      "S032"
+     ]
+    },
+    {
+     "text": "Did they want more?",
+     "sources": [
+      "S036"
+     ]
+    }
+   ],
+   "images": [],
+   "visual_notes": "One circular loop diagram builds; each step lights up as named. Concentric circles expand with counters. Icons for 'years writing' and 'followers' fade out.",
+   "bgm": "Same bed, gentle swell as the circles grow.",
+   "sfx": [
+    "soft whoosh as the circle widens"
+   ]
+  },
+  {
+   "scene": 4,
+   "name": "Who your first 30 to 40 are",
+   "purpose": "point",
+   "vo": [
+    {
+     "line": "The system needs you to tell it clearly what your series is.",
+     "sources": [
+      "S038"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear and steady"
+     }
+    },
+    {
+     "line": "Your genre. Choose the one your first episodes deliver.",
+     "sources": [
+      "S040",
+      "S042"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear, beat after"
+     }
+    },
+    {
+     "line": "Your title. Words like System, Alpha or Billionaire signal genre to the system and the listener.",
+     "sources": [
+      "S044",
+      "S045"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear, beat after"
+     }
+    },
+    {
+     "line": "Your description. Who it's about, what they want, what stands in the way.",
+     "sources": [
+      "S046",
+      "S048"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear, beat after"
+     }
+    },
+    {
+     "line": "Your cover. It must show the genre at a glance.",
+     "sources": [
+      "S049",
+      "S051"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear, beat after"
+     }
+    },
+    {
+     "line": "Did you catch the trap?",
+     "sources": [
+      "S052"
+     ],
+     "delivery": {
+      "label": "Question",
+      "tone": "posed as a question, pause after"
+     }
+    },
+    {
+     "line": "A bigger genre reaches more people. The wrong people.",
+     "sources": [
+      "S053"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear, beat after"
+     }
+    },
+    {
+     "line": "And the wrong first group can stop a good series before the right listeners ever see it.",
+     "sources": [
+      "S056"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "serious, beat after"
+     }
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Genre · Title · Description · Cover",
+     "sources": [
+      "S040",
+      "S044",
+      "S046",
+      "S049"
+     ]
+    },
+    {
+     "text": "Bigger genre, wrong listeners",
+     "sources": [
+      "S053"
+     ]
+    }
+   ],
+   "images": [],
+   "visual_notes": "Four cards fill in a mock series page; the title card shows 'System / Alpha / Billionaire' chips; the cover shrinks to a small square on a phone. Trap: a large crowd walks in and most walk away.",
+   "bgm": "Same bed; dips slightly at the trap.",
+   "sfx": []
+  },
+  {
+   "scene": 5,
+   "name": "Your first episodes",
+   "purpose": "point",
+   "vo": [
+    {
+     "line": "Next, the system asks whether that group continues.",
+     "sources": [
+      "S058"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear and steady"
+     }
+    },
+    {
+     "line": "In every one of Pocket FM's biggest shows, the biggest drop is from Episode 1 to 2.",
+     "sources": [
+      "S059"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear, beat after"
+     }
+    },
+    {
+     "line": "Even in million-dollar shows, about 45 to 80 of every 100 go on to Episode 2.",
+     "sources": [
+      "S060"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear, beat after"
+     }
+    },
+    {
+     "line": "Past Episode 10, most episodes keep at least 97 of 100.",
+     "sources": [
+      "S062"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear, beat after"
+     }
+    },
+    {
+     "line": "So early episodes earn your next audience.",
+     "sources": [
+      "S063"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear and steady"
+     }
+    },
+    {
+     "line": "End Episode 1 on something the listener must resolve.",
+     "sources": [
+      "S065"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear, beat after"
+     }
+    },
+    {
+     "line": "Reach your story's promise fast.",
+     "sources": [
+      "S068"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear, beat after"
+     }
+    },
+    {
+     "line": "Keep the first ten episodes tight.",
+     "sources": [
+      "S070"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear, beat after"
+     }
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Ep 1 → Ep 2: about 45–80 of 100",
+     "sources": [
+      "S060"
+     ]
+    },
+    {
+     "text": "Past Ep 10: most episodes keep at least 97 of 100",
+     "sources": [
+      "S062"
+     ]
+    },
+    {
+     "text": "Ending to resolve · Promise fast · First ten tight",
+     "sources": [
+      "S065",
+      "S068",
+      "S070"
+     ]
+    }
+   ],
+   "images": [],
+   "visual_notes": "Simple line graph of listeners by episode: a steep drop at Episode 2 shown as a 45-80 range band, nearly flat past Episode 10. Then three advice cards.",
+   "bgm": "Same bed, steady.",
+   "sfx": [
+    "low soft hit on the Episode 2 drop"
+   ]
+  },
+  {
+   "scene": 6,
+   "name": "Publishing regularly",
+   "purpose": "point",
+   "vo": [
+    {
+     "line": "Your series goes live with the first chapter.",
+     "sources": [
+      "S073"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear"
+     }
+    },
+    {
+     "line": "Then two things keep it visible. How it performs, and new episodes arriving.",
+     "sources": [
+      "S075",
+      "S077"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear, beat after"
+     }
+    },
+    {
+     "line": "Visibility depends on you continuing to publish.",
+     "sources": [
+      "S078"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear, beat after"
+     }
+    },
+    {
+     "line": "Steady publishing, in a long-form story that holds listeners, improves your chances of discovery.",
+     "sources": [
+      "S080"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear, encouraging"
+     }
+    },
+    {
+     "line": "But nothing guarantees a feature, and you can't request one.",
+     "sources": [
+      "S081"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "honest, even"
+     }
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Performance + new episodes",
+     "sources": [
+      "S075",
+      "S077"
+     ]
+    }
+   ],
+   "images": [],
+   "visual_notes": "A calendar with episode tiles dropping in steadily; a visibility meter stays up, then fades when tiles stop.",
+   "bgm": "Same bed.",
+   "sfx": []
+  },
+  {
+   "scene": 7,
+   "name": "Milestones",
+   "purpose": "point",
+   "vo": [
+    {
+     "line": "Milestones. First chapter, you're live.",
+     "sources": [
+      "S083"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear"
+     }
+    },
+    {
+     "line": "At 25,000 words, the series is reviewed against content guidelines, and stays visible only if it passes.",
+     "sources": [
+      "S084",
+      "S085"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear, beat after"
+     }
+    },
+    {
+     "line": "By 50,000, the system has seen enough story and early listeners to start finding your audience properly.",
+     "sources": [
+      "S086"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear, beat after"
+     }
+    },
+    {
+     "line": "It's also when you can apply for a Gold contract.",
+     "sources": [
+      "S087"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear, warm"
+     }
+    },
+    {
+     "line": "Until then, don't judge your numbers.",
+     "sources": [
+      "S088"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "reassuring"
+     }
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "First chapter: live · 25,000: review · 50,000: audience + Gold contract",
+     "sources": [
+      "S083",
+      "S084",
+      "S086",
+      "S087"
+     ]
+    }
+   ],
+   "images": [],
+   "visual_notes": "A road with three flags; a marker moves along a word-count bar.",
+   "bgm": "Same bed, lightly forward-moving.",
+   "sfx": [
+    "marker click at the 50,000 flag"
+   ]
+  },
+  {
+   "scene": 8,
+   "name": "What works against you",
+   "purpose": "point",
+   "vo": [
+    {
+     "line": "Changing your title again and again works against you. Pick one you can live with.",
+     "sources": [
+      "S090",
+      "S092"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear, beat after"
+     }
+    },
+    {
+     "line": "So does choosing the biggest-audience genre over the right one.",
+     "sources": [
+      "S093"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear, beat after"
+     }
+    },
+    {
+     "line": "So do slow openings, long gaps between episodes, and asking for a feature.",
+     "sources": [
+      "S095",
+      "S097",
+      "S099"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear, beat after"
+     }
+    },
+    {
+     "line": "The best way to reach more people? Give the ones who found you a reason to keep going.",
+     "sources": [
+      "S101"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "warm, emphatic"
+     }
+    },
+    {
+     "line": "Before your next series, read your title, cover and description as a stranger would.",
+     "sources": [
+      "S102"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "warm, direct"
+     }
+    },
+    {
+     "line": "Do they promise the story your first episode delivers?",
+     "sources": [
+      "S102"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "posed as a question, pause after"
+     }
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Title changes · Wrong genre · Slow openings · Long gaps · Asking for a feature",
+     "sources": [
+      "S090",
+      "S093",
+      "S095",
+      "S097",
+      "S099"
+     ]
+    },
+    {
+     "text": "Do they promise what Episode 1 delivers?",
+     "sources": [
+      "S102"
+     ]
+    }
+   ],
+   "images": [],
+   "visual_notes": "Five warning icons appear and cross out one by one; then a mock series page beside an Episode 1 card, joined by a check line.",
+   "bgm": "Same bed, resolving warm.",
+   "sfx": []
+  },
+  {
+   "scene": 9,
+   "name": "Recap",
+   "purpose": "recap",
+   "vo": [
+    {
+     "line": "A small group hears you first, and their listening decides who's next.",
+     "sources": [
+      "S016"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear and steady"
+     }
+    },
+    {
+     "line": "Title, cover, description and genre pick that group.",
+     "sources": [
+      "S006"
+     ],
+     "delivery": {
+      "label": "Preview",
+      "tone": "clear"
+     }
+    },
+    {
+     "line": "First episodes decide whether there's a second.",
+     "sources": [
+      "S007"
+     ],
+     "delivery": {
+      "label": "Preview",
+      "tone": "clear"
+     }
+    },
+    {
+     "line": "Keep publishing, and give it 50,000 words.",
+     "sources": [
+      "S008",
+      "S009"
+     ],
+     "delivery": {
+      "label": "Preview",
+      "tone": "clear, warm"
+     }
+    },
+    {
+     "line": "Open Sherpa and take your next step.",
+     "sources": [],
+     "cta_added": true,
+     "delivery": {
+      "label": "Supporting",
+      "tone": "warm, direct, an invitation"
+     }
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Right first group · Strong first episodes · Keep publishing · 50,000 words",
+     "sources": [
+      "S006",
+      "S007",
+      "S008",
+      "S009"
+     ]
+    },
+    {
+     "text": "Open Sherpa and take your next step.",
+     "sources": []
+    }
+   ],
+   "images": [],
+   "visual_notes": "The circle diagram returns with labels; plain end card, no product branding.",
+   "bgm": "Warm, settling, fades out.",
+   "sfx": []
+  }
+ ]
+}

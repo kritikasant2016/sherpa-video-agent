@@ -1,5 +1,16 @@
 {
  "A": {
+  "non_excerpt_vo_lines": 41,
+  "copied_word_for_word": 4,
+  "copied_pct": 9.8,
+  "examples": [
+   "One. Start at the bottom.",
+   "Gift and price come together, so every upgrade is good news and bad news.",
+   "Six. A way around the price.",
+   "Borrow the engine, not the vampires."
+  ]
+ },
+ "B": {
   "non_excerpt_vo_lines": 52,
   "copied_word_for_word": 14,
   "copied_pct": 26.9,
@@ -12,16 +23,6 @@
    "The system never hands Quinn a manual.",
    "A rule that's only partly revealed turns the listener into a player.",
    "Decision six: give him a way around the price, then send the bill somewhere else."
-  ]
- },
- "B": {
-  "non_excerpt_vo_lines": 41,
-  "copied_word_for_word": 3,
-  "copied_pct": 7.3,
-  "examples": [
-   "One. Start at the bottom.",
-   "Gift and price come together, so every upgrade is good news and bad news.",
-   "Borrow the engine, not the vampires."
   ]
  }
 }

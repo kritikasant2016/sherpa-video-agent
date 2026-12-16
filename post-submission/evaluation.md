@@ -1,6 +1,46 @@
 # P6/P7 evaluation: before and after
 
-## Latest: after P7 (2026-12-16)
+## Latest: after P8, clarity for the ear (2026-12-16)
+
+**P8 changes:**
+- **Writer rule:** short spoken sentences, one number per sentence, one step per line, people introduced before they're named, copied lines at 20% or less.
+- **Validator warnings** for spoken sentences over 20 words and for two or more numbers in one sentence. These are warnings, not a gate.
+- **Fixes to each script** from its P7 judge's notes.
+
+Each script was then fact-checked again and re-judged blind once against its original. Scores are in the order Not too literal / Hook / Delivery / Clarity / Writer respect / One clear action.
+
+| Article | Words, runtime | Fact-check | Gates | Copied, P7 → P8 | Original | P7 new | P8 new |
+|---|---|---|---|---|---|---|---|
+| Cliffhangers | 904, 382.85 s | 127 lines, 0 flags | Pass | 8.9% → **7.1%** | 2 2 2 3 3 3 | 3 3 3 2 2 3 | 3 3 3 2 **3** 3 |
+| Gold contract | 551, 237.9 s | 89 lines, 0 flags (after 1 hedge restored) | Pass | 3.6% → 5.2% | 3 2 1 2 3 2 | 3 3 2 2 3 3 | 3 3 **3** 2 3 3 |
+| How listeners | 555, 239.5 s | 77 lines, 0 flags (after 1 hedge restored) | Pass | 24.1% → **18.3%** | 2 2 1 3 3 2 | 2 3 3 3 3 3 | **3** 3 *2* *2* 3 3 |
+| My Vampire System | 613, 259.95 s | 65 lines, 0 flags | Pass | 7.3% → 9.8% | 2 1 1 3 3 1 | 3 2 3 2 2 3 | 3 **3** *2* 2 **3** 3 |
+| Outline | 562, 239.55 s | 80 lines, 0 flags | Pass | 13.3% → **4.3%** | 2 2 2 3 3 2 | 3 3 3 2 3 3 | 3 3 3 2 3 3 |
+| Cliffhangers storyboard | 18 scenes, 104 shots, 382.45 s | 139 lines, 0 flags | Validator pass | – | – | – | not re-judged |
+
+**What P8 did:**
+- **Every new script is now under 20% copied.** How listeners was the last one above it.
+- **The specific flaws named in P7 are fixed:** Gold's label and missing question S122, Cliffhangers' scene 4, Outline's Karl and the Storm twist, My Vampire System's number-heavy lines.
+- **Clarity didn't reach 3 anywhere.** It's 2 on all five. Each judge named a new single cause:
+  - Cliffhangers: "William" named without introduction
+  - Outline: Ethan not linked to "a stranger"; "Why 10?" on screen only
+  - My Vampire System: "system" and "Exp" heard before they're explained
+  - Gold: never says what a Gold contract is; the form fields still run as a list
+  - How listeners: an eight-fragment preview
+
+**Reading the drops (in italics).** I checked every line the judges flagged against the P7 scripts:
+- **My Vampire System:** the S071 line and the scene 1 jargon are word for word the same as in P7, where a different judge scored delivery 3.
+- **How listeners:** the preview and the recap labels are also unchanged.
+
+So these one-point drops are judge variance. Single judges differ by about ±1 on the same text. One drop was real: a P8 length trim cut How listeners' S016 recap line, leaving "that group" with nothing to point to. The line was restored afterwards, at the user's request, and fact-checked. **How listeners' scores above are from before that fix.** At the user's call, nothing was re-judged, since no decision depended on it.
+
+**What limits clarity:** four of the five scripts sit within a few seconds or words of their length cap. Every clarity fix costs words, and the writers had to tighten Information-line wording to pay for them (facts, numbers and hedges kept, every change fact-checked). More clarity likely needs more runtime, not more rules.
+
+**Kept for comparison:** P7 judging is in each article's `judge_p7/`. The pre-P8 fact-checks are in `factcheck_preP8.json`, and the pre-P8 storyboard is in `storyboard_preP8.json`.
+
+---
+
+## After P7 (2026-12-16)
 
 P7 added two rules:
 - **Case studies open on the spoiler note.**

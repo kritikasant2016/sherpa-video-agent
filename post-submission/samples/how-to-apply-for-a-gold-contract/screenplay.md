@@ -2,9 +2,9 @@
 
 **Source article:** [How do I apply for a Gold contract?](https://sherpa.pocketfm.com/academy/earn/how-to-apply-for-a-gold-contract)  
 **Module:** earn · **Article type:** how-to  
-**Spoken words:** 555 · **Estimated runtime:** 3:58.8 at 150 wpm · **Scenes:** 12
+**Spoken words:** 551 · **Estimated runtime:** 3:57.9 at 150 wpm · **Scenes:** 12
 
-**Fact-check:** 85 lines checked, 0 flagged for human review (see [factcheck.md](factcheck.md)).
+**Fact-check:** 89 lines checked, 0 flagged for human review (see [factcheck.md](factcheck.md)).
 
 ## Scene 1 · Fifty thousand words  `0:00.0–0:06.8`
 
@@ -47,10 +47,10 @@
 > <sub>[S010] · ✔ SUPPORTED</sub>
 
 > How long a reply takes.  
-> <sub>[S011] · ✔ SUPPORTED</sub>
+> <sub>[S011] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > And what to do while you wait.  
-> <sub>[S012] · ✔ SUPPORTED</sub>
+> <sub>[S012] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 **On-screen text:** “Apply at 50K” · “7 required fields” · “Make it count” · “What editors look for” · “Reply within 15 days” · “Keep publishing”
 
@@ -62,28 +62,28 @@
 
 ---
 
-## Scene 3 · Can I apply?  `0:22.1–0:44.8`
+## Scene 3 · Can I apply?  `0:22.1–0:41.6`
 
 *Purpose:* point
 
 **VO**
 
-> So, can you apply?  
-> <sub>[S028] · ✔ NO_CLAIM</sub>
+> Can you apply?  
+> <sub>[S028] · ✔ SUPPORTED</sub>
 
 > Yes, if your story is approved and still ongoing. Completed stories can't apply.  
 > <sub>[S029, S030] · ✔ SUPPORTED</sub>
 
-> It needs fifty thousand words or more, and can't be signed with another platform.  
-> <sub>[S031, S032] · ✔ SUPPORTED</sub>
+> It needs fifty thousand words or more, and no contract elsewhere.  
+> <sub>[S031, S032] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> Apply at fifty thousand, eighty thousand, or later. Whenever you're ready.  
-> <sub>[S033] · ✔ SUPPORTED</sub>
+> Apply then, or later, whenever you're ready.  
+> <sub>[S033] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > You get three attempts per story, so make the first count.  
 > <sub>[S034] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-**On-screen text:** “Approved and ongoing” · “50,000+ words” · “Not signed elsewhere” · “3 attempts per story”
+**On-screen text:** “Approved and ongoing” · “50,000+ words” · “Not signed elsewhere” · “Apply at 50K, 80K or later” · “3 attempts per story”
 
 **Visual notes:** Checklist with three ticks; slider marking 50K, 80K, later; three attempt tokens.
 
@@ -93,7 +93,7 @@
 
 ---
 
-## Scene 4 · What editors look for  `0:44.8–1:07.5`
+## Scene 4 · What editors look for  `0:41.6–1:04.3`
 
 *Purpose:* point
 
@@ -106,7 +106,7 @@
 > <sub>[S038, S040, S041] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > A strong premise in a genre Pocket FM listeners enjoy, and steady posting.  
-> <sub>[S042, S043] · ✔ SUPPORTED</sub>
+> <sub>[S042, S043] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > Episodes that generally run eight to twelve minutes.  
 > <sub>[S044] · ✔ SUPPORTED</sub>
@@ -124,7 +124,7 @@
 
 ---
 
-## Scene 5 · Before you start  `1:07.5–1:30.8`
+## Scene 5 · Before you start  `1:04.3–1:27.5`
 
 *Purpose:* point
 
@@ -137,7 +137,7 @@
 > <sub>[S056, S057, S058] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > Write it yourself, and avoid AI-generated content.  
-> <sub>[S059, S060] · ✔ SUPPORTED</sub>
+> <sub>[S059, S060] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > Think trailer: in one minute, an editor should see why listeners will love it.  
 > <sub>[S063, S064] · ✔ FAITHFUL_PARAPHRASE</sub>
@@ -152,7 +152,7 @@
 
 ---
 
-## Scene 6 · Steps 1 and 2: Open the form  `1:30.8–1:50.4`
+## Scene 6 · Steps 1 and 2: Open the form  `1:27.5–1:45.6`
 
 *Purpose:* point
 
@@ -167,8 +167,8 @@
 > Step two. Check the top of the form.  
 > <sub>[S100] · ✔ SUPPORTED</sub>
 
-> Its badge, like one of three, tells you which of your three attempts this is.  
-> <sub>[S102] · ✔ SUPPORTED</sub>
+> The badge beside the title tells you which attempt you're on.  
+> <sub>[S102] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 **On-screen text:** “Apply for contract” · “1/3 APPLICATION ATTEMPT”
 
@@ -180,7 +180,7 @@
 
 ---
 
-## Scene 7 · Step 3: Fill in every field  `1:50.4–2:37.8`
+## Scene 7 · Step 3: Fill in every field  `1:45.6–2:37.8`
 
 *Purpose:* point
 
@@ -189,32 +189,41 @@
 > Step three: seven required fields.  
 > <sub>[S105] · ✔ SUPPORTED</sub>
 
-> Email: one you check, up to sixty characters.  
+> Email: one you check. Up to sixty characters.  
 > <sub>[S110, S112] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> Outline: your hook and where it goes. Who wants what, what's in the way, what's at stake?  
-> <sub>[S114, S115] · ✔ SUPPORTED</sub>
+> Outline: your hook and where the story goes.  
+> <sub>[S114] · ✔ SUPPORTED</sub>
 
-> Show your genre early. Editors want a strong premise in a genre Pocket FM listeners enjoy.  
-> <sub>[S116] · ✔ FAITHFUL_PARAPHRASE</sub>
+> Who wants what? What's in the way? What's at stake?  
+> <sub>[S115] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> Main character: who they are, what they want, why listeners follow them.  
+> Make your genre clear early. Editors want a strong premise in a genre Pocket FM listeners enjoy.  
+> <sub>[S116] · ✔ SUPPORTED</sub>
+
+> Main character: who they are, what they want, and why listeners follow them.  
 > <sub>[S119] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> Wow factor: the hook, twist or promise throughout.  
+> Wow factor. What makes someone tap next episode?  
+> <sub>[S121, S122] · ✔ SUPPORTED</sub>
+
+> Name the hook, twist or promise throughout.  
 > <sub>[S123] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > Outline, main character and wow factor each take 100 to 3,500 characters.  
 > <sub>[S117, S120, S125] · ✔ SUPPORTED</sub>
 
 > Release frequency: pick a pace you can keep for months.  
-> <sub>[S127, S128] · ✔ SUPPORTED</sub>
+> <sub>[S127, S128] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > Estimated length: say, under a hundred chapters.  
 > <sub>[S130] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> Other platforms: answer honestly. Gold excludes stories contracted elsewhere or copied.  
-> <sub>[S132, S133, S134] · ✔ FAITHFUL_PARAPHRASE</sub>
+> Other platforms: answer honestly.  
+> <sub>[S132, S133] · ✔ SUPPORTED</sub>
+
+> Gold excludes stories contracted elsewhere or copied.  
+> <sub>[S134] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > Be short and specific.  
 > <sub>[S135] · ✔ FAITHFUL_PARAPHRASE</sub>
@@ -229,7 +238,7 @@
 
 ---
 
-## Scene 8 · Steps 4 and 5: Submit and confirm  `2:37.8–2:55.8`
+## Scene 8 · Steps 4 and 5: Submit and confirm  `2:37.8–2:54.2`
 
 *Purpose:* point
 
@@ -244,8 +253,8 @@
 > Step five. Confirm it's in. You'll see Application submitted.  
 > <sub>[S142, S143] · ✔ SUPPORTED</sub>
 
-> Select Continue writing to get back to your story.  
-> <sub>[S144] · ✔ SUPPORTED</sub>
+> Continue writing takes you back.  
+> <sub>[S144] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 **On-screen text:** “Submit” · “Application submitted”
 
@@ -257,7 +266,7 @@
 
 ---
 
-## Scene 9 · What happens next  `2:55.8–3:15.9`
+## Scene 9 · What happens next  `2:54.2–3:13.4`
 
 *Purpose:* point
 
@@ -266,7 +275,7 @@
 > Your story shows Gold contract review in progress, for up to fifteen days.  
 > <sub>[S146, S147] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> Keep publishing. Writers who post steadily, before and after applying, get more weight.  
+> Keep publishing. Steady posting, before and after applying, gets more weight.  
 > <sub>[S149, S150] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > One application at a time. No resending for that story until you hear back.  
@@ -285,20 +294,20 @@
 
 ---
 
-## Scene 10 · Yes, or not yet  `3:15.9–3:38.2`
+## Scene 10 · Yes, or not yet  `3:13.4–3:37.3`
 
 *Purpose:* point
 
 **VO**
 
 > A yes shows Congratulations, your Gold contract is ready! Select Sign contract to sign.  
-> <sub>[S156, S157] · ✔ FAITHFUL_PARAPHRASE</sub>
+> <sub>[S156, S157] · ✔ SUPPORTED</sub>
 
 > Not yet? The card shows your attempts left.  
 > <sub>[S159] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> Read your editor's note under Review feedback, then Reapply.  
-> <sub>[S160] · ✔ FAITHFUL_PARAPHRASE</sub>
+> Read your editor's note under Review feedback, then Reapply once you've made changes.  
+> <sub>[S160] · ✔ SUPPORTED</sub>
 
 > Three attempts per story; reapply right away if any remain.  
 > <sub>[S163, S164] · ✔ FAITHFUL_PARAPHRASE</sub>
@@ -316,7 +325,7 @@
 
 ---
 
-## Scene 11 · Recap  `3:38.2–3:53.1`
+## Scene 11 · Recap  `3:37.3–3:52.2`
 
 *Purpose:* recap
 
@@ -344,14 +353,14 @@
 
 ---
 
-## Scene 12 · Your turn  `3:53.1–3:58.8`
+## Scene 12 · Your turn  `3:52.2–3:57.9`
 
 *Purpose:* cta
 
 **VO**
 
 > Open your story in Sherpa, and select Apply for contract when it appears.  
-> <sub>[S096, S097, S098] · ✔ SUPPORTED</sub>
+> <sub>[S096, S097, S098] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 **On-screen text:** “Open your story in Sherpa” · “Apply for contract”
 

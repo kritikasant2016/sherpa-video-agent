@@ -2,9 +2,9 @@
 
 **Source article:** [Cliffhangers: 10 types, with real endings from our shows](https://sherpa.pocketfm.com/academy/write-your-episodes/cliffhangers)  
 **Module:** write-your-episodes · **Article type:** list  
-**Spoken words:** 899 · **Estimated runtime:** 6:20.9 at 150 wpm · **Scenes:** 18
+**Spoken words:** 904 · **Estimated runtime:** 6:22.9 at 150 wpm · **Scenes:** 18
 
-**Fact-check:** 126 lines checked, 1 flagged for human review (see [factcheck.md](factcheck.md)).
+**Fact-check:** 127 lines checked, 0 flagged for human review (see [factcheck.md](factcheck.md)).
 
 ## Scene 1 · Hook: Hazel's proposal  `0:00.0–0:32.7`
 
@@ -24,7 +24,7 @@
 > Without wasting another second, she met his gaze head on and asked, "Sir, would you like to get married?"  
 > <sub>[S024] · ✔ SUPPORTED</sub>
 
-> The episode ends there, and Episode 1 opened on that same line. The writer rewinds, holding back his answer.  
+> The episode ends there. Episode 1 opened on that line too. The writer rewinds, and holds back his answer.  
 > <sub>[S026, S028, S029, S030, S032] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 **On-screen text:** “Signed & Bound · Pocket FM · Romance” · “"Sir, would you like to get married?"” · “Play the ending first, then rewind”
@@ -44,7 +44,7 @@
 **VO**
 
 > What a cliffhanger is.  
-> <sub>[S003] · ✔ FAITHFUL_PARAPHRASE</sub>
+> <sub>[S003] · ✔ SUPPORTED</sub>
 
 > Why your endings decide who stays.  
 > <sub>[S004] · ✔ FAITHFUL_PARAPHRASE</sub>
@@ -74,7 +74,7 @@
 
 ---
 
-## Scene 3 · What a cliffhanger is  `0:52.3–1:13.3`
+## Scene 3 · What a cliffhanger is  `0:52.3–1:14.1`
 
 *Purpose:* context
 
@@ -86,8 +86,8 @@
 > Your last line is the last thing they hear, and the next episode is one tap away.  
 > <sub>[S036, S039] · ✔ SUPPORTED</sub>
 
-> In our top shows, most episodes keep 97 to 99 of every 100 listeners for the next one.  
-> <sub>[S043] · ✔ SUPPORTED</sub>
+> In our top shows, most episodes keep almost every listener for the next one. That's 97 to 99 in 100.  
+> <sub>[S043] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 **On-screen text:** “Question → stop before the answer” · “On Pocket FM, the stop matters more than in a book” · “Past the free episodes, your ending is what they pay to resolve” · “In our top shows, most episodes keep 97–99 of every 100 listeners”
 
@@ -99,28 +99,28 @@
 
 ---
 
-## Scene 4 · Four steps to build an ending  `1:13.3–1:44.8`
+## Scene 4 · Four steps to build an ending  `1:14.1–1:48.8`
 
 *Purpose:* point
 
 **VO**
 
-> Here's the method, in four steps.  
-> <sub>[S045] · ✔ FAITHFUL_PARAPHRASE</sub>
+> Four steps.  
+> <sub>[S045] · ✔ SUPPORTED</sub>
 
-> One, name the question in one sentence: what does the listener want to know? For Hazel, will Landon say yes?  
-> <sub>[S050, S051, S052, S053] · ✔ FAITHFUL_PARAPHRASE</sub>
+> Step one. Name the question. What will the listener want to know? Say it in one sentence. For Hazel, will Landon say yes?  
+> <sub>[S050, S051, S052, S053] · ✔ SUPPORTED</sub>
 
-> Two, let something change: a proposal, a reveal, a threat, a choice. No change, no open question.  
+> Step two. Let something change. A proposal, a reveal, a threat, or a choice. With no change, there's no open question.  
 > <sub>[S055, S056, S057] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> Three, cut before anyone answers: end on the line before the reply lands. Landon never speaks.  
+> Step three. Cut before anyone answers. End on the line before the reply lands. Landon never gets to speak.  
 > <sub>[S060, S061, S064] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> Four, open the next episode on the answer, then a new question: why would Landon agree?  
+> Step four. Start the next episode on the answer. Then raise a new question. Why would Landon agree?  
 > <sub>[S066, S067, S068, S069] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-**On-screen text:** “1 Name the question” · “2 Let something change” · “3 Cut before anyone answers” · “4 Start the next episode on the answer” · “"Miss Ellington, are you kidding me?"”
+**On-screen text:** “How to build an ending, in four steps” · “1 Name the question” · “2 Let something change” · “3 Cut before anyone answers” · “4 Start the next episode on the answer” · “"Miss Ellington, are you kidding me?"”
 
 **Visual notes:** Four numbered step cards build on a script page; a scissors icon snips between the question and the reply on step 3; step 4 shows an Episode 2 card opening on Landon's reply.
 
@@ -130,14 +130,14 @@
 
 ---
 
-## Scene 5 · Ten endings we like  `1:44.8–1:49.3`
+## Scene 5 · Ten endings we like  `1:48.8–1:53.3`
 
 *Purpose:* bridge
 
 **VO**
 
 > Ten endings that keep turning up in our biggest hits.  
-> <sub>[S072, S073] · ✔ FAITHFUL_PARAPHRASE</sub>
+> <sub>[S072, S073] · ✔ SUPPORTED</sub>
 
 **On-screen text:** “10 endings, each from a real Pocket FM show”
 
@@ -149,7 +149,7 @@
 
 ---
 
-## Scene 6 · 1. The sudden twist  `1:49.3–2:14.2`
+## Scene 6 · 1. The sudden twist  `1:53.3–2:18.2`
 
 *Purpose:* example
 
@@ -159,7 +159,7 @@
 > <sub>[S117, S118] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > In My Dragon Princess, a Pocket FM fantasy show, Elder Liam tells Jacob:  
-> <sub>[S130, S119, S121] · ✔ FAITHFUL_PARAPHRASE</sub>
+> <sub>[S130, S119, S121] · ✔ SUPPORTED</sub>
 
 > "From now on, you are not only a student of the university but also the dragon king's son-in-law."  
 > <sub>[S128] · ✔ SUPPORTED</sub>
@@ -177,7 +177,7 @@
 
 ---
 
-## Scene 7 · 2. The unanswered question  `2:14.2–2:30.1`
+## Scene 7 · 2. The unanswered question  `2:18.2–2:34.1`
 
 *Purpose:* example
 
@@ -199,7 +199,7 @@
 
 ---
 
-## Scene 8 · 3. Half a secret  `2:30.1–2:52.2`
+## Scene 8 · 3. Half a secret  `2:34.1–2:55.8`
 
 *Purpose:* example
 
@@ -208,7 +208,7 @@
 > Three: half a secret. You hear just enough of an answer to know it's big.  
 > <sub>[S144, S145] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> In My Vampire System, a Pocket FM fantasy show, Quinn hears one message just before passing out.  
+> In My Vampire System, a Pocket FM fantasy show, Quinn hears one message, then passes out.  
 > <sub>[S154, S146, S151] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > Congratulations you have been granted the Va....  
@@ -227,7 +227,7 @@
 
 ---
 
-## Scene 9 · 4. Life or death  `2:52.2–3:18.6`
+## Scene 9 · 4. Life or death  `2:55.8–3:21.0`
 
 *Purpose:* example
 
@@ -236,7 +236,7 @@
 > Four: life or death. Someone is left in real danger, and it can take just one sentence.  
 > <sub>[S159, S160, S161] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> In The Duke's Masked Bride, a Pocket FM romance show, Desmond tells William's servant, Rowan, he can never be harmed.  
+> In The Duke's Masked Bride, a Pocket FM romance show, Desmond tells Rowan, William's servant, he's safe.  
 > <sub>[S178, S162, S163, S173] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > "Is that so? I remember these very words when I killed his first wife's father."  
@@ -255,7 +255,7 @@
 
 ---
 
-## Scene 10 · 5. The emotional ending  `3:18.6–3:41.8`
+## Scene 10 · 5. The emotional ending  `3:21.0–3:44.2`
 
 *Purpose:* example
 
@@ -265,7 +265,7 @@
 > <sub>[S182, S183] · ✔ SUPPORTED</sub>
 
 > In Weakest Beast Tamer, a Pocket FM fantasy show, Ren's beast is the weakest ever recorded.  
-> <sub>[S201, S184, S186] · ✔ FAITHFUL_PARAPHRASE</sub>
+> <sub>[S201, S184, S186] · ✔ SUPPORTED</sub>
 
 > He wouldn't give these brats the pleasure of seeing him cry.  
 > <sub>[S200] · ✔ SUPPORTED</sub>
@@ -283,7 +283,7 @@
 
 ---
 
-## Scene 11 · 6. The teased reveal  `3:41.8–4:07.9`
+## Scene 11 · 6. The teased reveal  `3:44.2–4:10.3`
 
 *Purpose:* example
 
@@ -311,7 +311,7 @@
 
 ---
 
-## Scene 12 · 7. One problem solved, a new one opens  `4:07.9–4:34.8`
+## Scene 12 · 7. One problem solved, a new one opens  `4:10.3–4:37.1`
 
 *Purpose:* example
 
@@ -339,7 +339,7 @@
 
 ---
 
-## Scene 13 · 8. The dilemma  `4:34.8–4:53.2`
+## Scene 13 · 8. The dilemma  `4:37.1–4:55.2`
 
 *Purpose:* example
 
@@ -348,7 +348,7 @@
 > Eight: the dilemma. Two bad options, and the episode ends before the lead chooses.  
 > <sub>[S243, S244] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> In Insta Empire, a Pocket FM drama show, Lily's failing company needs a deal that already humiliated her family.  
+> In Insta Empire, a Pocket FM drama show, Lily's failing company needs a deal that humiliated her family.  
 > <sub>[S255, S245, S246, S247, S257] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > What choice did Lily have?  
@@ -367,7 +367,7 @@
 
 ---
 
-## Scene 14 · 9. The refusal  `4:53.2–5:13.2`
+## Scene 14 · 9. The refusal  `4:55.2–5:15.2`
 
 *Purpose:* example
 
@@ -377,7 +377,7 @@
 > <sub>[S261, S262] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > In The Alpha's Bride, a Pocket FM romantasy show, the Elders want Alpha Damon married.  
-> <sub>[S270, S263] · ✔ FAITHFUL_PARAPHRASE</sub>
+> <sub>[S270, S263] · ✔ SUPPORTED</sub>
 
 > "Watch me," Damon spat.  
 > <sub>[S269] · ✔ SUPPORTED</sub>
@@ -395,7 +395,7 @@
 
 ---
 
-## Scene 15 · 10. The hidden card  `5:13.2–5:39.3`
+## Scene 15 · 10. The hidden card  `5:15.2–5:41.3`
 
 *Purpose:* example
 
@@ -423,7 +423,7 @@
 
 ---
 
-## Scene 16 · Mistakes to avoid  `5:39.3–6:05.6`
+## Scene 16 · Mistakes to avoid  `5:41.3–6:07.6`
 
 *Purpose:* point
 
@@ -454,7 +454,7 @@
 
 ---
 
-## Scene 17 · Recap  `6:05.6–6:08.1`
+## Scene 17 · Recap  `6:07.6–6:10.1`
 
 *Purpose:* recap
 
@@ -473,7 +473,7 @@
 
 ---
 
-## Scene 18 · Call to action  `6:08.1–6:20.9`
+## Scene 18 · Call to action  `6:10.1–6:22.9`
 
 *Purpose:* cta
 

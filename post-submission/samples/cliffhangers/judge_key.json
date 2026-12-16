@@ -1,5 +1,5 @@
 {
- "seed": 915526,
- "A": "samples\\cliffhangers\\screenplay.json",
- "B": "post-submission\\samples\\cliffhangers\\screenplay.json"
+ "seed": 21550,
+ "A": "post-submission\\samples\\cliffhangers\\screenplay.json",
+ "B": "samples\\cliffhangers\\screenplay.json"
 }

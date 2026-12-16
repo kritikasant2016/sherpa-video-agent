@@ -179,7 +179,7 @@
    "purpose": "point",
    "vo": [
     {
-     "line": "So, can you apply?",
+     "line": "Can you apply?",
      "sources": [
       "S028"
      ],
@@ -200,7 +200,7 @@
      }
     },
     {
-     "line": "It needs fifty thousand words or more, and can't be signed with another platform.",
+     "line": "It needs fifty thousand words or more, and no contract elsewhere.",
      "sources": [
       "S031",
       "S032"
@@ -211,7 +211,7 @@
      }
     },
     {
-     "line": "Apply at fifty thousand, eighty thousand, or later. Whenever you're ready.",
+     "line": "Apply then, or later, whenever you're ready.",
      "sources": [
       "S033"
      ],
@@ -248,6 +248,12 @@
      "text": "Not signed elsewhere",
      "sources": [
       "S032"
+     ]
+    },
+    {
+     "text": "Apply at 50K, 80K or later",
+     "sources": [
+      "S033"
      ]
     },
     {
@@ -458,7 +464,7 @@
      }
     },
     {
-     "line": "Its badge, like one of three, tells you which of your three attempts this is.",
+     "line": "The badge beside the title tells you which attempt you're on.",
      "sources": [
       "S102"
      ],
@@ -509,7 +515,7 @@
      }
     },
     {
-     "line": "Email: one you check, up to sixty characters.",
+     "line": "Email: one you check. Up to sixty characters.",
      "sources": [
       "S110",
       "S112"
@@ -520,18 +526,27 @@
      }
     },
     {
-     "line": "Outline: your hook and where it goes. Who wants what, what's in the way, what's at stake?",
+     "line": "Outline: your hook and where the story goes.",
      "sources": [
-      "S114",
-      "S115"
+      "S114"
      ],
      "delivery": {
       "label": "Information",
-      "tone": "clear, question lifts"
+      "tone": "clear"
      }
     },
     {
-     "line": "Show your genre early. Editors want a strong premise in a genre Pocket FM listeners enjoy.",
+     "line": "Who wants what? What's in the way? What's at stake?",
+     "sources": [
+      "S115"
+     ],
+     "delivery": {
+      "label": "Question",
+      "tone": "posed, a pause after"
+     }
+    },
+    {
+     "line": "Make your genre clear early. Editors want a strong premise in a genre Pocket FM listeners enjoy.",
      "sources": [
       "S116"
      ],
@@ -541,7 +556,7 @@
      }
     },
     {
-     "line": "Main character: who they are, what they want, why listeners follow them.",
+     "line": "Main character: who they are, what they want, and why listeners follow them.",
      "sources": [
       "S119"
      ],
@@ -551,7 +566,18 @@
      }
     },
     {
-     "line": "Wow factor: the hook, twist or promise throughout.",
+     "line": "Wow factor. What makes someone tap next episode?",
+     "sources": [
+      "S121",
+      "S122"
+     ],
+     "delivery": {
+      "label": "Question",
+      "tone": "posed, a pause after"
+     }
+    },
+    {
+     "line": "Name the hook, twist or promise throughout.",
      "sources": [
       "S123"
      ],
@@ -569,7 +595,7 @@
      ],
      "delivery": {
       "label": "Information",
-      "tone": "clear"
+      "tone": "clear, beat after"
      }
     },
     {
@@ -594,15 +620,24 @@
      }
     },
     {
-     "line": "Other platforms: answer honestly. Gold excludes stories contracted elsewhere or copied.",
+     "line": "Other platforms: answer honestly.",
      "sources": [
       "S132",
-      "S133",
-      "S134"
+      "S133"
      ],
      "delivery": {
       "label": "Information",
       "tone": "firm"
+     }
+    },
+    {
+     "line": "Gold excludes stories contracted elsewhere or copied.",
+     "sources": [
+      "S134"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "firm, beat after"
      }
     },
     {
@@ -685,7 +720,7 @@
      }
     },
     {
-     "line": "Select Continue writing to get back to your story.",
+     "line": "Continue writing takes you back.",
      "sources": [
       "S144"
      ],
@@ -737,7 +772,7 @@
      }
     },
     {
-     "line": "Keep publishing. Writers who post steadily, before and after applying, get more weight.",
+     "line": "Keep publishing. Steady posting, before and after applying, gets more weight.",
      "sources": [
       "S149",
       "S150"
@@ -813,7 +848,7 @@
      }
     },
     {
-     "line": "Read your editor's note under Review feedback, then Reapply.",
+     "line": "Read your editor's note under Review feedback, then Reapply once you've made changes.",
      "sources": [
       "S160"
      ],

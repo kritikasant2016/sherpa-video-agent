@@ -2,7 +2,7 @@
  "article_slug": "my-vampire-system",
  "title": "My Vampire System: a power that always sends the bill",
  "article_type": "case-study",
- "revision": 6,
+ "revision": 7,
  "brief": {
   "viewer": "A new or early Pocket FM writer who may never have heard of My Vampire System, may not know what a 'system' story is (a game-like power that gives quests, points and levels), and doesn't yet know why a power with a growing cost keeps listeners pressing play across hundreds of episodes.",
   "learning_goal": "Design a power for your lead whose every gain creates a new cost, so the story keeps finding fresh trouble episode after episode.",
@@ -56,13 +56,13 @@
    "purpose": "context",
    "vo": [
     {"line": "A bullied orphan opens his parents' book. It gives him a game-like system that levels him up, while slowly turning him vampire.", "sources": ["S038"], "delivery": {"label": "Information", "tone": "clear and steady"}},
-    {"line": "It's Pocket FM's biggest show. Over a billion plays, about 2,200 episodes, tens of millions earned, and hundreds of thousands still listening at Episode 100.", "sources": ["S039", "S040", "S041"], "delivery": {"label": "Information", "tone": "clear, let the numbers land"}}
+    {"line": "It's Pocket FM's biggest show. Over a billion plays. About 2,200 episodes. Tens of millions earned. Hundreds of thousands still listening at Episode 100.", "sources": ["S039", "S040", "S041"], "delivery": {"label": "Information", "tone": "clear, let each number land"}}
    ],
    "on_screen_text": [
     {"text": "1 billion+ plays · ~2,200 episodes · tens of millions of dollars", "sources": ["S040"]}
    ],
    "images": [],
-   "visual_notes": "An old book opens with a glow; a game HUD unfolds from it. Stat counters tick up in kinetic text.",
+   "visual_notes": "An old book opens with a glow; a game HUD unfolds from it. Stat counters tick up in kinetic text, one per sentence.",
    "bgm": "Same beat, a touch brighter.",
    "sfx": ["Book creak as it opens", "Counter ticks"]
   },
@@ -161,7 +161,7 @@
    "name": "6. A way around the price, a bill somewhere else",
    "purpose": "point",
    "vo": [
-    {"line": "Six. A way around the price, and a bill elsewhere.", "sources": ["S165"], "delivery": {"label": "Supporting", "tone": "signpost, crisp"}},
+    {"line": "Six. A way around the price.", "sources": ["S165"], "delivery": {"label": "Supporting", "tone": "signpost, crisp"}},
     {"line": "Many system stories sag from Episode 30 to 100. Here, a game lets Quinn level up without blood. But grinding draws attention, and the old price returns worse.", "sources": ["S166", "S168", "S179", "S218", "S219"], "delivery": {"label": "Information", "tone": "clear and steady"}},
     {"line": "So make your shortcut run up its own debt.", "sources": ["S220"], "delivery": {"label": "Information", "tone": "clear, beat after"}}
    ],
@@ -179,7 +179,7 @@
    "name": "7. Show the knife early, then let the price spread",
    "purpose": "point",
    "vo": [
-    {"line": "Seven. Show the knife early, let the price spread.", "sources": ["S222"], "delivery": {"label": "Supporting", "tone": "signpost, crisp"}},
+    {"line": "Seven. Show the knife early.", "sources": ["S222"], "delivery": {"label": "Supporting", "tone": "signpost, crisp"}},
     {"line": "Peter's push shocks Quinn, not you. You saw the setup fourteen episodes earlier. So every friendly scene doubles as a countdown.", "sources": ["S223", "S224", "S225", "S231"], "delivery": {"label": "Information", "tone": "clear and steady"}},
     {"line": "Then the price spreads to Peter. When the cost hits people your lead loves, every choice gets heavier.", "sources": ["S247", "S248", "S260"], "delivery": {"label": "Information", "tone": "clear, heavier"}}
    ],
@@ -197,7 +197,7 @@
    "purpose": "point",
    "vo": [
     {"line": "It didn't win Episode 2. About half return, below the middle of Pocket FM's biggest shows.", "sources": ["S264", "S265"], "delivery": {"label": "Information", "tone": "clear and steady"}},
-    {"line": "It keeps who it hooks. From around Episode 15, nearly every episode holds at least 97 in 100. No big cliffs in the first 100, even where it turns paid.", "sources": ["S268", "S269", "S270"], "delivery": {"label": "Information", "tone": "clear, let the number land"}},
+    {"line": "It keeps who it hooks. It holds from around Episode 15. After that, nearly every episode keeps at least 97 in 100. The first 100 episodes have no big cliffs, even where it turns paid.", "sources": ["S268", "S269", "S270"], "delivery": {"label": "Information", "tone": "clear, let each number land"}},
     {"line": "Nobody can prove which decision did it. No other show in Pocket FM's data keeps people pressing play at this scale.", "sources": ["S271", "S272"], "delivery": {"label": "Information", "tone": "measured, honest"}}
    ],
    "on_screen_text": [
@@ -213,10 +213,10 @@
    "name": "Mistakes to avoid",
    "purpose": "point",
    "vo": [
-    {"line": "Mistakes to avoid. Copying the vampires. The engine is a gain that costs.", "sources": ["S274", "S275"], "delivery": {"label": "Information", "tone": "clear, brisk"}},
-    {"line": "Free power. Each upgrade needs a price, enemy or watcher. Shortcuts with no debt. Make them cost too.", "sources": ["S277", "S279", "S280", "S282"], "delivery": {"label": "Information", "tone": "clear, brisk"}},
-    {"line": "Stat screens as filler. Show messages that change decisions. A lead who waits gets dull.", "sources": ["S283", "S284", "S286", "S288"], "delivery": {"label": "Information", "tone": "clear, brisk"}},
-    {"line": "Rules you break later. Set a rule, keep it.", "sources": ["S289", "S290"], "delivery": {"label": "Information", "tone": "clear, beat after"}}
+    {"line": "Mistakes to avoid. Don't copy the vampires. The engine is a gain that costs.", "sources": ["S274", "S275"], "delivery": {"label": "Information", "tone": "clear, brisk"}},
+    {"line": "Don't hand out free power. Each upgrade needs a price, an enemy or a watcher. Every shortcut needs its own debt.", "sources": ["S277", "S279", "S280", "S282"], "delivery": {"label": "Information", "tone": "clear, brisk"}},
+    {"line": "Don't use stat screens as filler. Show messages that change decisions. A lead who waits gets dull.", "sources": ["S283", "S284", "S286", "S288"], "delivery": {"label": "Information", "tone": "clear, brisk"}},
+    {"line": "Don't break rules later. Set a rule, and keep it.", "sources": ["S289", "S290"], "delivery": {"label": "Information", "tone": "clear, beat after"}}
    ],
    "on_screen_text": [
     {"text": "Avoid: copying the vampires · free power · shortcuts with no debt · stat screens as filler · a lead who waits · rules you break later", "sources": ["S274", "S277", "S280", "S283", "S286", "S289"]}

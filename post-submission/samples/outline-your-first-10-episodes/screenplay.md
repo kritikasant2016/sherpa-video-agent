@@ -2,21 +2,21 @@
 
 **Source article:** [Outline your first 10 episodes](https://sherpa.pocketfm.com/academy/plan-your-story/outline-your-first-10-episodes)  
 **Module:** plan-your-story · **Article type:** how-to  
-**Spoken words:** 561 · **Estimated runtime:** 3:58.9 at 150 wpm · **Scenes:** 10
+**Spoken words:** 562 · **Estimated runtime:** 3:59.6 at 150 wpm · **Scenes:** 10
 
-**Fact-check:** 76 lines checked, 0 flagged for human review (see [factcheck.md](factcheck.md)).
+**Fact-check:** 79 lines checked, 0 flagged for human review (see [factcheck.md](factcheck.md)).
 
-## Scene 1 · Cold open: the appointment  `0:00.0–0:31.9`
+## Scene 1 · Cold open: the appointment  `0:00.0–0:29.5`
 
 *Purpose:* hook
 
 **VO**
 
-> In Twists of Love & Revenge, a Pocket FM romantasy show, Susan Drew has her worst night.  
-> <sub>[S019, S012] · ✔ FAITHFUL_PARAPHRASE</sub>
+> In Twists of Love & Revenge, a Pocket FM romantasy show, Susan's sister takes her boyfriend.  
+> <sub>[S019, S013] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> Her sister takes her boyfriend. Susan tells a stranger she wants to marry him.  
-> <sub>[S013, S014] · ✔ FAITHFUL_PARAPHRASE</sub>
+> Susan tells a stranger she wants to marry him.  
+> <sub>[S014] · ✔ SUPPORTED</sub>
 
 > "If you really want to marry me," he said coldly, "come to the County Clerk's office the moment it opens."  
 > <sub>[S017] · ✔ SUPPORTED</sub>
@@ -37,7 +37,7 @@
 
 ---
 
-## Scene 2 · What this video covers  `0:31.9–0:51.6`
+## Scene 2 · What this video covers  `0:29.5–0:48.4`
 
 *Purpose:* preview
 
@@ -67,7 +67,7 @@
 > Progression fantasy: one gain at a time.  
 > <sub>[S010] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> And four short lines per episode.  
+> Four short lines each.  
 > <sub>[S011] · ✔ SUPPORTED</sub>
 
 **On-screen text:** “A chain of 10” · “One change each” · “Pick your engine” · “Four lines per episode”
@@ -80,7 +80,7 @@
 
 ---
 
-## Scene 3 · What a 10-episode outline is  `0:51.6–1:19.5`
+## Scene 3 · What a 10-episode outline is  `0:48.4–1:15.2`
 
 *Purpose:* context
 
@@ -90,47 +90,47 @@
 > <sub>[S027, S028] · ✔ SUPPORTED</sub>
 
 > Not a series summary, not the scenes. An emotional map.  
-> <sub>[S029, S030] · ✔ FAITHFUL_PARAPHRASE</sub>
-
-> Why ten?  
-> <sub>[S031] · ✔ NO_CLAIM</sub>
+> <sub>[S029, S030] · ✔ SUPPORTED</sub>
 
 > Most of Pocket FM's top shows are free for the first few hours. New listeners spend them deciding.  
 > <sub>[S032] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > Each episode needs a fresh reason to stay. Check that before writing fifteen thousand words you'd have to cut.  
-> <sub>[S034, S035] · ✔ FAITHFUL_PARAPHRASE</sub>
+> <sub>[S034, S035] · ✔ SUPPORTED</sub>
 
-**On-screen text:** “An emotional map of your first 10”
+**On-screen text:** “An emotional map of your first 10” · “Why 10?”
 
-**Visual notes:** UI-style mock-up of a simple outline sheet; a 'free hours' bar sweeping across ten episode tiles.
+**Visual notes:** UI-style mock-up of a simple outline sheet; a 'Why 10?' card, then a 'free hours' bar sweeping across ten episode tiles.
 
 **BGM:** Steady, mid energy.
 
-**SFX:** Pop on 'Why ten?'
+**SFX:** Pop on the 'Why 10?' card
 
 ---
 
-## Scene 4 · Five steps  `1:19.5–1:50.6`
+## Scene 4 · Five steps  `1:15.2–1:47.0`
 
 *Purpose:* point
 
 **VO**
 
-> Five steps. One, your promise in one line. Every episode moves it forward.  
+> Step one, your promise in one line. Every episode moves it forward.  
 > <sub>[S036, S037, S040] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > Two, pick your engine. Pocket FM's most common are a big event, or a ladder of small gains.  
 > <sub>[S041, S042, S043] · ✔ SUPPORTED</sub>
 
-> Three, four lines each. Goal, obstacle, change, open question. Writers skip the change line most.  
-> <sub>[S045, S046, S047] · ✔ FAITHFUL_PARAPHRASE</sub>
+> Three, four lines per episode. Goal, obstacle, change, and open question.  
+> <sub>[S045, S046] · ✔ FAITHFUL_PARAPHRASE</sub>
+
+> Writers skip the change line most.  
+> <sub>[S047] · ✔ SUPPORTED</sub>
 
 > Four, note when the listener learns something the lead doesn't.  
 > <sub>[S049, S050] · ✔ SUPPORTED</sub>
 
 > Five, read only your change lines, then your questions. If they're all "who just walked in?", vary them.  
-> <sub>[S052, S053, S055, S056] · ✔ FAITHFUL_PARAPHRASE</sub>
+> <sub>[S052, S053, S055, S056] · ✔ SUPPORTED</sub>
 
 **On-screen text:** “1. Promise in one line” · “2. Pick your engine” · “3. Four lines per episode” · “4. Lead knows / Listener knows” · “5. Test the chain”
 
@@ -142,17 +142,20 @@
 
 ---
 
-## Scene 5 · Engine 1: the big event  `1:50.6–2:21.7`
+## Scene 5 · Engine 1: the big event  `1:47.0–2:21.6`
 
 *Purpose:* example
 
 **VO**
 
-> Two openings. First, the big event. Her parents push a Storm husband on her. We know Ethan's a Storm.  
-> <sub>[S057, S058, S108, S109] · ✔ FAITHFUL_PARAPHRASE</sub>
+> First, the big event. Ethan is from the Storm family.  
+> <sub>[S057, S058, S108] · ✔ SUPPORTED</sub>
 
-> Ethan, end of Episode 4.  
-> <sub>[S111] · ✔ SUPPORTED</sub>
+> Then Susan's parents push a Storm husband on her, thinking he has no wealth.  
+> <sub>[S109] · ✔ SUPPORTED</sub>
+
+> So she's fleeing and chasing the same man.  
+> <sub>[S110] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > "Felix," Ethan said coldly, "start preparing to bankrupt the Drew Corporation. If that woman doesn't show up… I want them to bleed in the market."  
 > <sub>[S112, S113, S114] · ✔ SUPPORTED</sub>
@@ -165,7 +168,7 @@
 
 **On-screen text:** “Engine 1: The big event” · “"Start preparing to bankrupt the Drew Corporation. If that woman doesn't show up… I want them to bleed in the market."”
 
-**Visual notes:** Ten-row episode table draws on, rows 1 to 6 pointing at a ring icon; Episode 5 zooms. Quote card for Ethan's line, show name in small caps. Three tags appear over Episode 5.
+**Visual notes:** Ten-row episode table draws on, rows 1 to 6 pointing at a ring icon; Episode 5 zooms. Two silhouettes, 'Storm husband' and 'Ethan', slide together into one. Quote card for Ethan's line, show name in small caps. Three tags appear over Episode 5.
 
 **BGM:** Romantic tension, rising; ducked under the quote.
 
@@ -173,7 +176,7 @@
 
 ---
 
-## Scene 6 · Engine 2: the ladder of gains  `2:21.7–2:49.6`
+## Scene 6 · Engine 2: the ladder of gains  `2:21.6–2:54.1`
 
 *Purpose:* example
 
@@ -185,7 +188,10 @@
 > Its first ten episodes: no big appointment, very few cliffhangers.  
 > <sub>[S131] · ✔ SUPPORTED</sub>
 
-> Each answers one small question about Karl's power, and opens another.  
+> Karl, a poor mining-town boy, gains a power nobody can identify.  
+> <sub>[S132] · ✔ SUPPORTED</sub>
+
+> Each episode answers one small question about it, and opens another.  
 > <sub>[S161] · ✔ SUPPORTED</sub>
 
 > His cheating joke shows he'll enjoy being strong, a big reason fantasy listeners come back.  
@@ -204,16 +210,13 @@
 
 ---
 
-## Scene 7 · Which engine is yours?  `2:49.6–3:14.3`
+## Scene 7 · Which engine is yours?  `2:54.1–3:17.3`
 
 *Purpose:* point
 
 **VO**
 
-> Which engine is yours?  
-> <sub>[S169] · ✔ NO_CLAIM</sub>
-
-> You can use both. But one should lead.  
+> You can use both engines. But one should lead.  
 > <sub>[S170, S172] · ✔ SUPPORTED</sub>
 
 > Romance, drama, revenge suit a big event. Place one moment listeners can't wait for in your first ten.  
@@ -225,9 +228,9 @@
 > System fantasy, beast tamers, getting stronger? Use the ladder, each gain opening the next question.  
 > <sub>[S177, S178] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-**On-screen text:** “Romance · Drama · Revenge → Big event” · “System fantasy · Beast tamers → Ladder”
+**On-screen text:** “Which engine is yours?” · “Romance · Drama · Revenge → Big event” · “System fantasy · Beast tamers → Ladder”
 
-**Visual notes:** Split screen: ring icon versus ladder icon, genre tags sorting into each side.
+**Visual notes:** Title card 'Which engine is yours?', then split screen: ring icon versus ladder icon, genre tags sorting into each side.
 
 **BGM:** Steady, confident.
 
@@ -235,14 +238,14 @@
 
 ---
 
-## Scene 8 · Mistakes to avoid  `3:14.3–3:35.4`
+## Scene 8 · Mistakes to avoid  `3:17.3–3:38.8`
 
 *Purpose:* point
 
 **VO**
 
 > Mistakes to avoid. Ten versions of the premise. Each episode needs something new.  
-> <sub>[S179, S180, S182] · ✔ FAITHFUL_PARAPHRASE</sub>
+> <sub>[S179, S180, S182] · ✔ SUPPORTED</sub>
 
 > Episodes you could swap. Find what one causes in the other.  
 > <sub>[S183, S185] · ✔ SUPPORTED</sub>
@@ -250,11 +253,11 @@
 > Saving every answer.  
 > <sub>[S186] · ✔ SUPPORTED</sub>
 
-> Planning only what the lead knows. Note what the listener learns behind her back.  
-> <sub>[S189, S190] · ✔ FAITHFUL_PARAPHRASE</sub>
+> Planning only what the lead knows. Note what the listener learns behind the lead's back.  
+> <sub>[S189, S190] · ✔ SUPPORTED</sub>
 
 > And prose outlines. Four short lines is enough.  
-> <sub>[S192, S193] · ✔ FAITHFUL_PARAPHRASE</sub>
+> <sub>[S192, S193] · ✔ SUPPORTED</sub>
 
 **On-screen text:** “Mistakes to avoid” · “Ten versions of the premise” · “Episodes you could swap” · “Saving every answer” · “Planning only what the lead knows” · “Writing the outline like prose”
 
@@ -266,16 +269,16 @@
 
 ---
 
-## Scene 9 · Recap  `3:35.4–3:45.8`
+## Scene 9 · Recap  `3:38.8–3:47.6`
 
 *Purpose:* recap
 
 **VO**
 
-> So, a chain of ten. One change each, each causing the next.  
-> <sub>[S003, S004, S005] · ✔ FAITHFUL_PARAPHRASE</sub>
+> So, a chain of ten, each causing the next.  
+> <sub>[S003, S004] · ✔ SUPPORTED</sub>
 
-> Track what the listener knows, pick an engine, keep four short lines.  
+> Track what the listener knows. Pick an engine. Keep it short.  
 > <sub>[S007, S008, S011] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 **On-screen text:** “Chain · One change · Listener knows · Engine · Four lines”
@@ -288,14 +291,14 @@
 
 ---
 
-## Scene 10 · Your next step  `3:45.8–3:58.9`
+## Scene 10 · Your next step  `3:47.6–3:59.6`
 
 *Purpose:* cta
 
 **VO**
 
-> Fill in the change column for Episodes 1 to 10. Read it down. Does each line cause the next?  
-> <sub>[S196] · ✔ FAITHFUL_PARAPHRASE</sub>
+> Fill in the change column for Episodes 1 to 10. Does each line cause the next?  
+> <sub>[S196] · ✔ SUPPORTED</sub>
 
 > Open your draft in Sherpa and try it on your next episode.  
 > <sub>[bridge] · ✔ NO_CLAIM</sub>

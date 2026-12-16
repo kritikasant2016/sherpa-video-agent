@@ -1,5 +1,16 @@
 {
  "A": {
+  "non_excerpt_vo_lines": 56,
+  "copied_word_for_word": 4,
+  "copied_pct": 7.1,
+  "examples": [
+   "What a cliffhanger is.",
+   "Why danger is only one option.",
+   "Your last line is the last thing they hear, and the next episode is one tap away.",
+   "Ten endings that keep turning up in our biggest hits."
+  ]
+ },
+ "B": {
   "non_excerpt_vo_lines": 72,
   "copied_word_for_word": 21,
   "copied_pct": 29.2,
@@ -12,18 +23,6 @@
    "Now you want to know why he'd agree.",
    "A new fact turns everything the listener believed upside down.",
    "Someone asks a question that matters, and the episode ends before the answer."
-  ]
- },
- "B": {
-  "non_excerpt_vo_lines": 56,
-  "copied_word_for_word": 5,
-  "copied_pct": 8.9,
-  "examples": [
-   "What a cliffhanger is.",
-   "Why danger is only one option.",
-   "Your last line is the last thing they hear, and the next episode is one tap away.",
-   "In our top shows, most episodes keep 97 to 99 of every 100 listeners for the next one.",
-   "Ten endings that keep turning up in our biggest hits."
   ]
  }
 }

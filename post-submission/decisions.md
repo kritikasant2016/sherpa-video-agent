@@ -200,3 +200,29 @@ Where the article has a call to action of its own, that action comes first, and 
 - **The accuracy gate and the fact-checker** accept the end-card copy of the approved line, as well as the spoken `cta_added` line.
 
 **P7 follow-up (2026-12-16, the user's call):** Cliffhangers S214 and S239 stay Skip. The Eclipse Princess and The Royal Accident are named in the voiceover as "a Pocket FM show", with their genres in the on-screen credits only. The judges' writer-respect point lost for this is accepted.
+
+## P8: Clarity for the ear (2026-12-16)
+
+**Why.** After P7, the judges scored the new scripts lower on clarity than the originals. Four of five got 2, against 3 for most originals. There were three causes: lines packing several steps or numbers together, people named before they're introduced, and a few lines still close to the article's wording.
+
+**Writer rule:**
+- spoken sentences of about 15 words or fewer
+- one number per sentence
+- one step per line
+- every person introduced before they're named
+- the share of lines copied word for word kept to 20% or less
+
+**Validator warnings** (not a gate; the judge still scores clarity):
+- any spoken non-excerpt sentence over 20 words
+- any non-excerpt sentence with two or more numbers
+
+"Named before introduced" isn't checked automatically, because it needs knowing who counts as a character. It's left to the writer and the judge.
+
+**Applied** to the five samples using each judge's notes, then fact-checked, gated and re-judged blind.
+
+**P8 results and notes (2026-12-16):**
+- **Results:** all five scripts pass the gates, and all are under 20% copied. Clarity is still 2 on all five, each time for a different single cause. See `evaluation.md`.
+- **The number check counts quantities, not number words.** "fifty thousand" counts as one; a range like "8 to 12" counts as one. "one" is not counted, because it's usually a pronoun. "Episode N" and list ordinals are not counted either.
+- **Writers may tighten Information-line wording** to stay within the length cap. They cut filler only: every fact, number, hedge and citation stays, and every changed line is fact-checked again.
+- **How listeners' S016 recap line is restored** (the user's call). A P8 trim had removed it, which left "that group" dangling.
+- **No re-judging after the final fixes** (the user's call: no decision depends on it). One-point score changes from a single judge are treated as within variance.

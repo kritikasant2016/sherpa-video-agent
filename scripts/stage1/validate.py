@@ -123,6 +123,37 @@ def cta_text(art):
     return CTA_PLATFORM if PLATFORM_MODULE.search(art.get("module", "") or "") else CTA_CRAFT
 
 
+NUM = re.compile(r"\b\d[\d,.]*\b|\b(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty|thirty|forty|fifty|hundred|thousand|million)\b", re.I)
+
+
+W = r"(?:\d[\d,.]*|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty|thirty|forty|fifty|hundred|thousand|million|billion)"
+
+
+def count_numbers(sent):
+    """P8: count distinct quantities. 'fifty thousand' is one; a range 'X to Y' or 'X-Y' is one; 'one' is not counted
+    (mostly a pronoun); 'Episode N' labels and list ordinals ('One,' / 'Step three') are not quantities."""
+    t = re.sub(r"\b(?:episodes?|ep|steps?|number|chapter)\s+" + W, " ", sent, flags=re.I)
+    t = re.sub(r"^\s*" + W + r"\s*[,:.]", " ", t, flags=re.I)
+    t = re.sub(W + r"(?:\s+" + W + r")+", "N", t, flags=re.I)
+    t = re.sub(r"(?:N|" + W + r")\s*(?:to|-|–)\s*(?:N|" + W + r")", "N", t, flags=re.I)
+    return len(re.findall(r"\bN\b|" + r"\b" + W + r"\b", t, flags=re.I))
+
+
+def check_clarity(sp, art, rep):
+    """P8: warn on long spoken sentences and on sentences with two or more numbers (excerpts exempt)."""
+    excerpt = {x["id"] for x in art["sentences"] if x["kind"] == "excerpt"}
+    for sc in sp["scenes"]:
+        for j, v in enumerate(sc["vo"], 1):
+            if v.get("cta_added") or (v["sources"] and set(v["sources"]) <= excerpt):
+                continue
+            for sent in re.split(r"(?<=[.!?])\s+", v["line"].strip()):
+                n = len(sent.split())
+                if n > 20:
+                    rep.warn(f"P8: s{sc['scene']}.vo{j} has a {n}-word sentence; split it for the ear: {sent[:50]!r}")
+                if count_numbers(sent) >= 2:
+                    rep.warn(f"P8: s{sc['scene']}.vo{j} has two or more numbers in one sentence: {sent[:50]!r}")
+
+
 def check_cta(sp, art, rep):
     """P7: the last 5 VO lines must mention Sherpa, else the last line is the generic CTA (cta_added: true)."""
     vo = [v for sc in sp["scenes"] for v in sc["vo"]]
@@ -336,6 +367,7 @@ def check_screenplay(d):
             rep.warn("last scene is not the call to action")
     check_opening(rep, art, sp)
     check_cta(sp, art, rep)
+    check_clarity(sp, art, rep)
     check_images(rep, d, art, sp)
     if plan:
         check_coverage(rep, sp, tm, plan)

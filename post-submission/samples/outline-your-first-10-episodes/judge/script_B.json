@@ -27,10 +27,10 @@
    "purpose": "hook",
    "vo": [
     {
-     "line": "In Twists of Love & Revenge, a Pocket FM romantasy show, Susan Drew has her worst night.",
+     "line": "In Twists of Love & Revenge, a Pocket FM romantasy show, Susan's sister takes her boyfriend.",
      "sources": [
       "S019",
-      "S012"
+      "S013"
      ],
      "delivery": {
       "label": "Scene-setting",
@@ -38,9 +38,8 @@
      }
     },
     {
-     "line": "Her sister takes her boyfriend. Susan tells a stranger she wants to marry him.",
+     "line": "Susan tells a stranger she wants to marry him.",
      "sources": [
-      "S013",
       "S014"
      ],
      "delivery": {
@@ -195,7 +194,7 @@
      }
     },
     {
-     "line": "And four short lines per episode.",
+     "line": "Four short lines each.",
      "sources": [
       "S011"
      ],
@@ -266,16 +265,6 @@
      }
     },
     {
-     "line": "Why ten?",
-     "sources": [
-      "S031"
-     ],
-     "delivery": {
-      "label": "Question",
-      "tone": "posed, pause"
-     }
-    },
-    {
      "line": "Most of Pocket FM's top shows are free for the first few hours. New listeners spend them deciding.",
      "sources": [
       "S032"
@@ -303,13 +292,19 @@
      "sources": [
       "S030"
      ]
+    },
+    {
+     "text": "Why 10?",
+     "sources": [
+      "S031"
+     ]
     }
    ],
    "images": [],
-   "visual_notes": "UI-style mock-up of a simple outline sheet; a 'free hours' bar sweeping across ten episode tiles.",
+   "visual_notes": "UI-style mock-up of a simple outline sheet; a 'Why 10?' card, then a 'free hours' bar sweeping across ten episode tiles.",
    "bgm": "Steady, mid energy.",
    "sfx": [
-    "Pop on 'Why ten?'"
+    "Pop on the 'Why 10?' card"
    ]
   },
   {
@@ -318,7 +313,7 @@
    "purpose": "point",
    "vo": [
     {
-     "line": "Five steps. One, your promise in one line. Every episode moves it forward.",
+     "line": "Step one, your promise in one line. Every episode moves it forward.",
      "sources": [
       "S036",
       "S037",
@@ -342,15 +337,24 @@
      }
     },
     {
-     "line": "Three, four lines each. Goal, obstacle, change, open question. Writers skip the change line most.",
+     "line": "Three, four lines per episode. Goal, obstacle, change, and open question.",
      "sources": [
       "S045",
-      "S046",
-      "S047"
+      "S046"
      ],
      "delivery": {
       "label": "Information",
       "tone": "clear and steady"
+     }
+    },
+    {
+     "line": "Writers skip the change line most.",
+     "sources": [
+      "S047"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear, beat after"
      }
     },
     {
@@ -423,11 +427,20 @@
    "purpose": "example",
    "vo": [
     {
-     "line": "Two openings. First, the big event. Her parents push a Storm husband on her. We know Ethan's a Storm.",
+     "line": "First, the big event. Ethan is from the Storm family.",
      "sources": [
       "S057",
       "S058",
-      "S108",
+      "S108"
+     ],
+     "delivery": {
+      "label": "Supporting",
+      "tone": "light signpost"
+     }
+    },
+    {
+     "line": "Then Susan's parents push a Storm husband on her, thinking he has no wealth.",
+     "sources": [
       "S109"
      ],
      "delivery": {
@@ -436,13 +449,13 @@
      }
     },
     {
-     "line": "Ethan, end of Episode 4.",
+     "line": "So she's fleeing and chasing the same man.",
      "sources": [
-      "S111"
+      "S110"
      ],
      "delivery": {
-      "label": "Scene-setting",
-      "tone": "storytelling, quick"
+      "label": "Supporting",
+      "tone": "lighter, a small reveal"
      }
     },
     {
@@ -496,7 +509,7 @@
     }
    ],
    "images": [],
-   "visual_notes": "Ten-row episode table draws on, rows 1 to 6 pointing at a ring icon; Episode 5 zooms. Quote card for Ethan's line, show name in small caps. Three tags appear over Episode 5.",
+   "visual_notes": "Ten-row episode table draws on, rows 1 to 6 pointing at a ring icon; Episode 5 zooms. Two silhouettes, 'Storm husband' and 'Ethan', slide together into one. Quote card for Ethan's line, show name in small caps. Three tags appear over Episode 5.",
    "bgm": "Romantic tension, rising; ducked under the quote.",
    "sfx": [
     "Marker click on the Episode 5 zoom",
@@ -530,7 +543,17 @@
      }
     },
     {
-     "line": "Each answers one small question about Karl's power, and opens another.",
+     "line": "Karl, a poor mining-town boy, gains a power nobody can identify.",
+     "sources": [
+      "S132"
+     ],
+     "delivery": {
+      "label": "Scene-setting",
+      "tone": "warm storytelling"
+     }
+    },
+    {
+     "line": "Each episode answers one small question about it, and opens another.",
      "sources": [
       "S161"
      ],
@@ -589,17 +612,7 @@
    "purpose": "point",
    "vo": [
     {
-     "line": "Which engine is yours?",
-     "sources": [
-      "S169"
-     ],
-     "delivery": {
-      "label": "Question",
-      "tone": "posed, pause"
-     }
-    },
-    {
-     "line": "You can use both. But one should lead.",
+     "line": "You can use both engines. But one should lead.",
      "sources": [
       "S170",
       "S172"
@@ -644,6 +657,12 @@
    ],
    "on_screen_text": [
     {
+     "text": "Which engine is yours?",
+     "sources": [
+      "S169"
+     ]
+    },
+    {
      "text": "Romance · Drama · Revenge → Big event",
      "sources": [
       "S173"
@@ -657,7 +676,7 @@
     }
    ],
    "images": [],
-   "visual_notes": "Split screen: ring icon versus ladder icon, genre tags sorting into each side.",
+   "visual_notes": "Title card 'Which engine is yours?', then split screen: ring icon versus ladder icon, genre tags sorting into each side.",
    "bgm": "Steady, confident.",
    "sfx": [
     "Swish as the genre tags sort"
@@ -702,7 +721,7 @@
      }
     },
     {
-     "line": "Planning only what the lead knows. Note what the listener learns behind her back.",
+     "line": "Planning only what the lead knows. Note what the listener learns behind the lead's back.",
      "sources": [
       "S189",
       "S190"
@@ -775,11 +794,10 @@
    "purpose": "recap",
    "vo": [
     {
-     "line": "So, a chain of ten. One change each, each causing the next.",
+     "line": "So, a chain of ten, each causing the next.",
      "sources": [
       "S003",
-      "S004",
-      "S005"
+      "S004"
      ],
      "delivery": {
       "label": "Preview",
@@ -787,7 +805,7 @@
      }
     },
     {
-     "line": "Track what the listener knows, pick an engine, keep four short lines.",
+     "line": "Track what the listener knows. Pick an engine. Keep it short.",
      "sources": [
       "S007",
       "S008",
@@ -824,7 +842,7 @@
    "purpose": "cta",
    "vo": [
     {
-     "line": "Fill in the change column for Episodes 1 to 10. Read it down. Does each line cause the next?",
+     "line": "Fill in the change column for Episodes 1 to 10. Does each line cause the next?",
      "sources": [
       "S196"
      ],

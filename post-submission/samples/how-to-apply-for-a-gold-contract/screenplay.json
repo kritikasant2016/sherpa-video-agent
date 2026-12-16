@@ -2,14 +2,14 @@
   "article_slug": "how-to-apply-for-a-gold-contract",
   "title": "How to Apply for a Gold Contract",
   "article_type": "how-to",
-  "revision": 6,
+  "revision": 9,
   "brief": {
     "viewer": "A new or early Pocket FM writer whose story is nearing or past 50,000 words. They may not know what a Gold contract is, where the application lives in Sherpa, what each form field wants, or what happens after they submit.",
     "learning_goal": "Fill in and submit a strong Gold contract application in Sherpa, and know what to do while it's reviewed and after the decision.",
     "goal_sources": ["S004", "S064", "S105", "S140"],
     "action": "Once your story reaches 50,000 words, open it in Sherpa and select Apply for contract.",
     "action_sources": ["S007", "S096", "S097", "S098"],
-    "notes": "The closing box (S169-S173) is Page leftover, so the CTA restates its action in my own words and cites the matching body sentences. Some Supporting and Scene-setting sentences are left uncited to stay within the time target."
+    "notes": "The closing box (S169-S173) is Page leftover, so the CTA restates its action in my own words and cites the matching body sentences. Some Supporting and Scene-setting sentences are left uncited to stay within the time target. Recap lines cite only S007-S012, whose editor label is Preview, so they stay tagged Preview."
   },
   "scenes": [
     {
@@ -56,16 +56,17 @@
       "name": "Can I apply?",
       "purpose": "point",
       "vo": [
-        {"line": "So, can you apply?", "sources": ["S028"], "delivery": {"label": "Question", "tone": "posed, pause after"}},
+        {"line": "Can you apply?", "sources": ["S028"], "delivery": {"label": "Question", "tone": "posed, pause after"}},
         {"line": "Yes, if your story is approved and still ongoing. Completed stories can't apply.", "sources": ["S029", "S030"], "delivery": {"label": "Information", "tone": "clear, beat after"}},
-        {"line": "It needs fifty thousand words or more, and can't be signed with another platform.", "sources": ["S031", "S032"], "delivery": {"label": "Information", "tone": "clear"}},
-        {"line": "Apply at fifty thousand, eighty thousand, or later. Whenever you're ready.", "sources": ["S033"], "delivery": {"label": "Information", "tone": "reassuring"}},
+        {"line": "It needs fifty thousand words or more, and no contract elsewhere.", "sources": ["S031", "S032"], "delivery": {"label": "Information", "tone": "clear"}},
+        {"line": "Apply then, or later, whenever you're ready.", "sources": ["S033"], "delivery": {"label": "Information", "tone": "reassuring"}},
         {"line": "You get three attempts per story, so make the first count.", "sources": ["S034"], "delivery": {"label": "Information", "tone": "clear, firm"}}
       ],
       "on_screen_text": [
         {"text": "Approved and ongoing", "sources": ["S030"]},
         {"text": "50,000+ words", "sources": ["S031"]},
         {"text": "Not signed elsewhere", "sources": ["S032"]},
+        {"text": "Apply at 50K, 80K or later", "sources": ["S033"]},
         {"text": "3 attempts per story", "sources": ["S034"]}
       ],
       "images": [],
@@ -120,7 +121,7 @@
         {"line": "Step one. Open your story in Sherpa.", "sources": ["S096"], "delivery": {"label": "Information", "tone": "clear"}},
         {"line": "Once it's eligible, the contract card shows Apply for contract. Select it to open the form.", "sources": ["S097", "S098"], "delivery": {"label": "Information", "tone": "clear, beat after"}},
         {"line": "Step two. Check the top of the form.", "sources": ["S100"], "delivery": {"label": "Supporting", "tone": "light"}},
-        {"line": "Its badge, like one of three, tells you which of your three attempts this is.", "sources": ["S102"], "delivery": {"label": "Information", "tone": "clear, beat after"}}
+        {"line": "The badge beside the title tells you which attempt you're on.", "sources": ["S102"], "delivery": {"label": "Information", "tone": "clear, beat after"}}
       ],
       "on_screen_text": [
         {"text": "Apply for contract", "sources": ["S097"]},
@@ -137,15 +138,18 @@
       "purpose": "point",
       "vo": [
         {"line": "Step three: seven required fields.", "sources": ["S105"], "delivery": {"label": "Information", "tone": "clear"}},
-        {"line": "Email: one you check, up to sixty characters.", "sources": ["S110", "S112"], "delivery": {"label": "Information", "tone": "clear"}},
-        {"line": "Outline: your hook and where it goes. Who wants what, what's in the way, what's at stake?", "sources": ["S114", "S115"], "delivery": {"label": "Information", "tone": "clear, question lifts"}},
-        {"line": "Show your genre early. Editors want a strong premise in a genre Pocket FM listeners enjoy.", "sources": ["S116"], "delivery": {"label": "Information", "tone": "clear, beat after"}},
-        {"line": "Main character: who they are, what they want, why listeners follow them.", "sources": ["S119"], "delivery": {"label": "Information", "tone": "clear"}},
-        {"line": "Wow factor: the hook, twist or promise throughout.", "sources": ["S123"], "delivery": {"label": "Information", "tone": "clear"}},
-        {"line": "Outline, main character and wow factor each take 100 to 3,500 characters.", "sources": ["S117", "S120", "S125"], "delivery": {"label": "Information", "tone": "clear"}},
+        {"line": "Email: one you check. Up to sixty characters.", "sources": ["S110", "S112"], "delivery": {"label": "Information", "tone": "clear"}},
+        {"line": "Outline: your hook and where the story goes.", "sources": ["S114"], "delivery": {"label": "Information", "tone": "clear"}},
+        {"line": "Who wants what? What's in the way? What's at stake?", "sources": ["S115"], "delivery": {"label": "Question", "tone": "posed, a pause after"}},
+        {"line": "Make your genre clear early. Editors want a strong premise in a genre Pocket FM listeners enjoy.", "sources": ["S116"], "delivery": {"label": "Information", "tone": "clear, beat after"}},
+        {"line": "Main character: who they are, what they want, and why listeners follow them.", "sources": ["S119"], "delivery": {"label": "Information", "tone": "clear"}},
+        {"line": "Wow factor. What makes someone tap next episode?", "sources": ["S121", "S122"], "delivery": {"label": "Question", "tone": "posed, a pause after"}},
+        {"line": "Name the hook, twist or promise throughout.", "sources": ["S123"], "delivery": {"label": "Information", "tone": "clear"}},
+        {"line": "Outline, main character and wow factor each take 100 to 3,500 characters.", "sources": ["S117", "S120", "S125"], "delivery": {"label": "Information", "tone": "clear, beat after"}},
         {"line": "Release frequency: pick a pace you can keep for months.", "sources": ["S127", "S128"], "delivery": {"label": "Information", "tone": "clear, writer to writer"}},
         {"line": "Estimated length: say, under a hundred chapters.", "sources": ["S130"], "delivery": {"label": "Information", "tone": "clear"}},
-        {"line": "Other platforms: answer honestly. Gold excludes stories contracted elsewhere or copied.", "sources": ["S132", "S133", "S134"], "delivery": {"label": "Information", "tone": "firm"}},
+        {"line": "Other platforms: answer honestly.", "sources": ["S132", "S133"], "delivery": {"label": "Information", "tone": "firm"}},
+        {"line": "Gold excludes stories contracted elsewhere or copied.", "sources": ["S134"], "delivery": {"label": "Information", "tone": "firm, beat after"}},
         {"line": "Be short and specific.", "sources": ["S135"], "delivery": {"label": "Information", "tone": "warm, beat after"}}
       ],
       "on_screen_text": [
@@ -166,7 +170,7 @@
         {"line": "Step four. Reread your answers against your published story.", "sources": ["S138"], "delivery": {"label": "Information", "tone": "clear"}},
         {"line": "Empty or too-short fields get flagged in red. When it all looks right, select Submit.", "sources": ["S139", "S140"], "delivery": {"label": "Information", "tone": "clear, beat after"}},
         {"line": "Step five. Confirm it's in. You'll see Application submitted.", "sources": ["S142", "S143"], "delivery": {"label": "Information", "tone": "warm, relieved"}},
-        {"line": "Select Continue writing to get back to your story.", "sources": ["S144"], "delivery": {"label": "Supporting", "tone": "light"}}
+        {"line": "Continue writing takes you back.", "sources": ["S144"], "delivery": {"label": "Supporting", "tone": "light"}}
       ],
       "on_screen_text": [
         {"text": "Submit", "sources": ["S140"]},
@@ -183,7 +187,7 @@
       "purpose": "point",
       "vo": [
         {"line": "Your story shows Gold contract review in progress, for up to fifteen days.", "sources": ["S146", "S147"], "delivery": {"label": "Information", "tone": "clear"}},
-        {"line": "Keep publishing. Writers who post steadily, before and after applying, get more weight.", "sources": ["S149", "S150"], "delivery": {"label": "Information", "tone": "clear, beat after"}},
+        {"line": "Keep publishing. Steady posting, before and after applying, gets more weight.", "sources": ["S149", "S150"], "delivery": {"label": "Information", "tone": "clear, beat after"}},
         {"line": "One application at a time. No resending for that story until you hear back.", "sources": ["S151", "S152"], "delivery": {"label": "Information", "tone": "clear"}},
         {"line": "And every decision comes with a note.", "sources": ["S153"], "delivery": {"label": "Information", "tone": "warm, beat after"}}
       ],
@@ -200,7 +204,7 @@
       "vo": [
         {"line": "A yes shows Congratulations, your Gold contract is ready! Select Sign contract to sign.", "sources": ["S156", "S157"], "delivery": {"label": "Information", "tone": "bright"}},
         {"line": "Not yet? The card shows your attempts left.", "sources": ["S159"], "delivery": {"label": "Information", "tone": "gentle, steady"}},
-        {"line": "Read your editor's note under Review feedback, then Reapply.", "sources": ["S160"], "delivery": {"label": "Information", "tone": "clear"}},
+        {"line": "Read your editor's note under Review feedback, then Reapply once you've made changes.", "sources": ["S160"], "delivery": {"label": "Information", "tone": "clear"}},
         {"line": "Three attempts per story; reapply right away if any remain.", "sources": ["S163", "S164"], "delivery": {"label": "Information", "tone": "clear, beat after"}},
         {"line": "Fifty thousand words lets you apply. It doesn't guarantee a contract.", "sources": ["S166", "S167"], "delivery": {"label": "Information", "tone": "honest, steady"}}
       ],

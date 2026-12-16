@@ -2,7 +2,7 @@
 
 **Source article:** [My Vampire System: a power that always sends the bill](https://sherpa.pocketfm.com/academy/learn-from-the-hits/my-vampire-system)  
 **Module:** learn-from-the-hits · **Article type:** case-study  
-**Spoken words:** 610 · **Estimated runtime:** 4:18.8 at 150 wpm · **Scenes:** 14
+**Spoken words:** 613 · **Estimated runtime:** 4:19.9 at 150 wpm · **Scenes:** 14
 
 **Fact-check:** 65 lines checked, 0 flagged for human review (see [factcheck.md](factcheck.md)).
 
@@ -69,7 +69,7 @@
 
 ---
 
-## Scene 3 · The show in one line  `0:41.6–1:01.6`
+## Scene 3 · The show in one line  `0:41.6–1:01.2`
 
 *Purpose:* context
 
@@ -78,12 +78,12 @@
 > A bullied orphan opens his parents' book. It gives him a game-like system that levels him up, while slowly turning him vampire.  
 > <sub>[S038] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> It's Pocket FM's biggest show. Over a billion plays, about 2,200 episodes, tens of millions earned, and hundreds of thousands still listening at Episode 100.  
-> <sub>[S039, S040, S041] · ✔ SUPPORTED</sub>
+> It's Pocket FM's biggest show. Over a billion plays. About 2,200 episodes. Tens of millions earned. Hundreds of thousands still listening at Episode 100.  
+> <sub>[S039, S040, S041] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 **On-screen text:** “1 billion+ plays · ~2,200 episodes · tens of millions of dollars”
 
-**Visual notes:** An old book opens with a glow; a game HUD unfolds from it. Stat counters tick up in kinetic text.
+**Visual notes:** An old book opens with a glow; a game HUD unfolds from it. Stat counters tick up in kinetic text, one per sentence.
 
 **BGM:** Same beat, a touch brighter.
 
@@ -91,14 +91,14 @@
 
 ---
 
-## Scene 4 · 1. Start at the bottom, then pay something small  `1:01.6–1:20.2`
+## Scene 4 · 1. Start at the bottom, then pay something small  `1:01.2–1:19.8`
 
 *Purpose:* point
 
 **VO**
 
 > One. Start at the bottom.  
-> <sub>[S043] · ✔ FAITHFUL_PARAPHRASE</sub>
+> <sub>[S043] · ✔ SUPPORTED</sub>
 
 > Quinn lives alone, his TV just background noise. It shows his loneliness without naming it.  
 > <sub>[S048, S049, S054] · ✔ FAITHFUL_PARAPHRASE</sub>
@@ -116,7 +116,7 @@
 
 ---
 
-## Scene 5 · 2. Make every reward send a bill  `1:20.2–1:39.2`
+## Scene 5 · 2. Make every reward send a bill  `1:19.8–1:38.8`
 
 *Purpose:* point
 
@@ -126,7 +126,7 @@
 > <sub>[S063] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > The writer slips in a cost early. Tested outdoors in Episode 6, Quinn scores low. Then, in Episode 17, an upgrade arrives with hunger attached.  
-> <sub>[S065, S067, S068, S071] · ✔ SUPPORTED</sub>
+> <sub>[S065, S067, S068, S071] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > Gift and price come together, so every upgrade is good news and bad news.  
 > <sub>[S089] · ✔ FAITHFUL_PARAPHRASE</sub>
@@ -141,7 +141,7 @@
 
 ---
 
-## Scene 6 · 3. Turn the rules into a puzzle  `1:39.2–1:55.8`
+## Scene 6 · 3. Turn the rules into a puzzle  `1:38.8–1:55.4`
 
 *Purpose:* point
 
@@ -166,7 +166,7 @@
 
 ---
 
-## Scene 7 · 4. Keep the label while the strength climbs  `1:55.8–2:12.0`
+## Scene 7 · 4. Keep the label while the strength climbs  `1:55.4–2:11.6`
 
 *Purpose:* point
 
@@ -176,7 +176,7 @@
 > <sub>[S117] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > Quinn's watch shows level 1 to everyone, and the writer never changes it, even as his real strength grows.  
-> <sub>[S119, S120] · ✔ SUPPORTED</sub>
+> <sub>[S119, S120] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > One label, three kinds of scene. The insult, the watcher who suspects, and the alibi.  
 > <sub>[S144] · ✔ SUPPORTED</sub>
@@ -191,7 +191,7 @@
 
 ---
 
-## Scene 8 · 5. Let a side character flip the scene  `2:12.0–2:32.4`
+## Scene 8 · 5. Let a side character flip the scene  `2:11.6–2:32.1`
 
 *Purpose:* point
 
@@ -219,13 +219,13 @@
 
 ---
 
-## Scene 9 · 6. A way around the price, a bill somewhere else  `2:32.4–2:52.2`
+## Scene 9 · 6. A way around the price, a bill somewhere else  `2:32.1–2:50.2`
 
 *Purpose:* point
 
 **VO**
 
-> Six. A way around the price, and a bill elsewhere.  
+> Six. A way around the price.  
 > <sub>[S165] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > Many system stories sag from Episode 30 to 100. Here, a game lets Quinn level up without blood. But grinding draws attention, and the old price returns worse.  
@@ -244,13 +244,13 @@
 
 ---
 
-## Scene 10 · 7. Show the knife early, then let the price spread  `2:52.2–3:12.4`
+## Scene 10 · 7. Show the knife early, then let the price spread  `2:50.2–3:08.8`
 
 *Purpose:* point
 
 **VO**
 
-> Seven. Show the knife early, let the price spread.  
+> Seven. Show the knife early.  
 > <sub>[S222] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > Peter's push shocks Quinn, not you. You saw the setup fourteen episodes earlier. So every friendly scene doubles as a countdown.  
@@ -269,7 +269,7 @@
 
 ---
 
-## Scene 11 · Reading the curve honestly  `3:12.4–3:40.2`
+## Scene 11 · Reading the curve honestly  `3:08.8–3:38.7`
 
 *Purpose:* point
 
@@ -278,7 +278,7 @@
 > It didn't win Episode 2. About half return, below the middle of Pocket FM's biggest shows.  
 > <sub>[S264, S265] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> It keeps who it hooks. From around Episode 15, nearly every episode holds at least 97 in 100. No big cliffs in the first 100, even where it turns paid.  
+> It keeps who it hooks. It holds from around Episode 15. After that, nearly every episode keeps at least 97 in 100. The first 100 episodes have no big cliffs, even where it turns paid.  
 > <sub>[S268, S269, S270] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > Nobody can prove which decision did it. No other show in Pocket FM's data keeps people pressing play at this scale.  
@@ -294,22 +294,22 @@
 
 ---
 
-## Scene 12 · Mistakes to avoid  `3:40.2–4:03.5`
+## Scene 12 · Mistakes to avoid  `3:38.7–4:04.7`
 
 *Purpose:* point
 
 **VO**
 
-> Mistakes to avoid. Copying the vampires. The engine is a gain that costs.  
+> Mistakes to avoid. Don't copy the vampires. The engine is a gain that costs.  
 > <sub>[S274, S275] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> Free power. Each upgrade needs a price, enemy or watcher. Shortcuts with no debt. Make them cost too.  
+> Don't hand out free power. Each upgrade needs a price, an enemy or a watcher. Every shortcut needs its own debt.  
 > <sub>[S277, S279, S280, S282] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> Stat screens as filler. Show messages that change decisions. A lead who waits gets dull.  
+> Don't use stat screens as filler. Show messages that change decisions. A lead who waits gets dull.  
 > <sub>[S283, S284, S286, S288] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-> Rules you break later. Set a rule, keep it.  
+> Don't break rules later. Set a rule, and keep it.  
 > <sub>[S289, S290] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 **On-screen text:** “Avoid: copying the vampires · free power · shortcuts with no debt · stat screens as filler · a lead who waits · rules you break later”
@@ -322,7 +322,7 @@
 
 ---
 
-## Scene 13 · Recap  `4:03.5–4:06.4`
+## Scene 13 · Recap  `4:04.7–4:07.6`
 
 *Purpose:* recap
 
@@ -341,7 +341,7 @@
 
 ---
 
-## Scene 14 · Your turn  `4:06.4–4:18.8`
+## Scene 14 · Your turn  `4:07.6–4:19.9`
 
 *Purpose:* cta
 
