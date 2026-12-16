@@ -88,6 +88,10 @@
                   "type": "boolean",
                   "description": "true = connective line with no factual claim (sources may be empty)"
                 },
+                "cta_added": {
+                  "type": "boolean",
+                  "description": "P7: the generic Sherpa call to action, added as the last VO line; no sources"
+                },
                 "delivery": {
                   "type": "object",
                   "description": "P6: how the line is delivered, from its label (and excerpt kind)",

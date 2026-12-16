@@ -1,20 +1,5 @@
 {
  "A": {
-  "non_excerpt_vo_lines": 58,
-  "copied_word_for_word": 14,
-  "copied_pct": 24.1,
-  "examples": [
-   "Your series doesn't go out to everyone at once.",
-   "It works out what your series is.",
-   "It decides the genre and the listeners.",
-   "It watches what they do.",
-   "Then it starts again with the bigger group.",
-   "Did you catch the trap?",
-   "And the wrong first group can stop a good series before the right listeners ever see it.",
-   "Past Episode 10, most episodes keep at least 97 of 100."
-  ]
- },
- "B": {
   "non_excerpt_vo_lines": 45,
   "copied_word_for_word": 17,
   "copied_pct": 37.8,
@@ -27,6 +12,21 @@
    "Each circle of listeners earns you the next one.",
    "Your description says who it's about, what they want, and what stands in the way.",
    "A fantasy fan who presses play on a contract-marriage romance stops after one episode."
+  ]
+ },
+ "B": {
+  "non_excerpt_vo_lines": 58,
+  "copied_word_for_word": 14,
+  "copied_pct": 24.1,
+  "examples": [
+   "Your series doesn't go out to everyone at once.",
+   "It works out what your series is.",
+   "It decides the genre and the listeners.",
+   "It watches what they do.",
+   "Then it starts again with the bigger group.",
+   "Did you catch the trap?",
+   "And the wrong first group can stop a good series before the right listeners ever see it.",
+   "Past Episode 10, most episodes keep at least 97 of 100."
   ]
  }
 }

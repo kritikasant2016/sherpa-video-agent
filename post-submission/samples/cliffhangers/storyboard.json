@@ -2,7 +2,7 @@
   "article_slug": "cliffhangers",
   "title": "Cliffhangers: 10 endings that make listeners press play",
   "format": {"aspect": "16:9", "resolution": "1920x1080", "fps": 30},
-  "total_s": 375.8,
+  "total_s": 380.85,
   "global": {
     "palette": ["#1E1B24", "#F4EDE1", "#E8492E", "#8A8494", "#3A3542", "#D9A441"],
     "palette_roles": "#1E1B24 dark base (textured, faint paper grain); #F4EDE1 paper/light base for cards; #E8492E Sherpa accent (numbers, highlights, CTA buttons); #8A8494 neutral grey (secondary text, dimmed items); #3A3542 neutral dark (card shadows, silhouettes); #D9A441 gold, used only for the hidden-card crown and the system pop-up glow",
@@ -916,7 +916,7 @@
       "scene": 18,
       "name": "Call to action",
       "start_s": 368.1,
-      "end_s": 375.8,
+      "end_s": 380.85,
       "transition_in": {"type": "push-left", "duration_s": 0.4},
       "shots": [
         {"start_s": 368.1, "end_s": 370.0,
@@ -924,23 +924,30 @@
          "layout": "Icons centred, 300 px apart.",
          "motion": "Icons pop in synced to VO 0.5 s apart.",
          "on_screen_text": []},
-        {"start_s": 370.0, "end_s": 375.8,
-         "visual": "End card: two flat UI-style buttons on the dark base, Sherpa-orange pills; the icons shrink to a small row above.",
-         "layout": "Buttons stacked centre (y 430 and y 560), 760 px wide; icon row y 260.",
-         "motion": "Buttons rise 30 px staggered 0.2 s; button 1 shows a press animation at 374.0 s; fade to black over the last 0.8 s.",
+        {"start_s": 370.0, "end_s": 375.7,
+         "visual": "The three icons hold and gently grow; the scissors icon snips on 'cut just before it'.",
+         "layout": "Dark #1E1B24 textured full frame. Three 180 px icons centred in a row at y 460, at x 660, 960 and 1260 (question mark, script line with an #E8492E answer marker, scissors). No text. Nothing below y 929.",
+         "motion": "Hard hold from the previous shot. Icons scale 1.0 to 1.08 over the shot, ease-in-out. At 374.6 s the scissors blades close once (±15 degrees, 0.25 s) and the answer marker on the script line dims to 40%. From 375.3 s the icons slide up 200 px and shrink to 0.5 scale, ease-in-out 0.4 s, into the end-card icon row.",
+         "on_screen_text": []},
+        {"start_s": 375.7, "end_s": 380.85,
+         "visual": "End card: the added Sherpa call-to-action line as the main line, with the article's two flat UI-style buttons (Sherpa-orange pills) beside it; the three small icons as a row above.",
+         "layout": "Dark #1E1B24 base. Icon row (90 px icons) centred at y 200. Main line left-centre: text block x 160 to x 1080, vertically centred at y 500, up to 2 lines. Two buttons stacked to the right of it: x 1200 to x 1760 (560 px wide, 96 px tall), at y 410 and y 540. Nothing below y 929.",
+         "motion": "Main line fades in and slides up 24 px at 375.8 s, 0.35 s ease-out. Buttons rise 30 px and fade in, staggered 0.2 s, starting at 376.2 s. Button 1 shows a press animation (scale 0.96 and back, 0.2 s) at 379.0 s. Everything holds to the end; the render adds its 2 s end-card hold after 380.85 s.",
          "on_screen_text": [
-           {"text": "Open your draft in Sherpa", "in_s": 370.1, "out_s": 375.8, "style": "BUTTON"},
-           {"text": "Pick an ending type", "in_s": 370.3, "out_s": 375.8, "style": "BUTTON"}]}
+           {"text": "Open your draft in Sherpa and try it on your next episode.", "in_s": 375.8, "out_s": 380.85, "style": "H2 64px, #F4EDE1, left-aligned, max 2 lines; 'Sherpa' in #E8492E"},
+           {"text": "Open your draft in Sherpa", "in_s": 376.2, "out_s": 380.85, "style": "BUTTON"},
+           {"text": "Pick an ending type", "in_s": 376.4, "out_s": 380.85, "style": "BUTTON"}]}
       ],
       "vo": [
-        {"line": "So on your next episode, find the question, spot where its answer lands, and cut just before it.", "start_s": 368.35, "end_s": 375.55, "direction": "encouraging, writer to writer"}
+        {"line": "So on your next episode, find the question, spot where its answer lands, and cut just before it.", "start_s": 368.35, "end_s": 375.55, "direction": "encouraging, writer to writer"},
+        {"line": "Open your draft in Sherpa and try it on your next episode.", "start_s": 375.8, "end_s": 380.6, "cta_added": true, "direction": "warm, inviting, landing"}
       ],
       "bgm": [
         {"at_s": 368.1, "action": "continue", "level_db": -24, "note": "Bright loop under VO."},
-        {"at_s": 375.0, "action": "hit", "level_db": -18, "note": "Resolves on a bright final chord, fading with the picture."}
+        {"at_s": 380.1, "action": "hit", "level_db": -18, "note": "Resolves on a bright final chord, ringing into the render's end-card hold."}
       ],
       "sfx": [
-        {"at_s": 374.0, "sound": "Soft UI button tap, 80 ms", "level_db": -24}
+        {"at_s": 379.0, "sound": "Soft UI button tap, 80 ms", "level_db": -24}
       ]
     }
   ]

@@ -1,0 +1,32 @@
+{
+ "A": {
+  "non_excerpt_vo_lines": 40,
+  "copied_word_for_word": 9,
+  "copied_pct": 22.5,
+  "examples": [
+   "One. Start at the bottom, then pay something small.",
+   "Two. Make every reward send a bill.",
+   "Gift and price come together, so every upgrade is good news and bad news.",
+   "Three. Turn the rules into a puzzle.",
+   "Four. Keep the label while the strength climbs.",
+   "Five. Let a side character flip the scene.",
+   "Six. Give him a way around the price, then send the bill somewhere else.",
+   "Seven. Show the listener the knife early, then let the price spread."
+  ]
+ },
+ "B": {
+  "non_excerpt_vo_lines": 52,
+  "copied_word_for_word": 14,
+  "copied_pct": 26.9,
+  "examples": [
+   "Build a power that creates a new problem every time it solves one.",
+   "Here are the decisions that carry it.",
+   "Decision one: start at the bottom, then pay something small.",
+   "A small, personal reward right away buys the patience the big rewards need.",
+   "The gift and the price come together, so every upgrade is good news and bad news at once.",
+   "The system never hands Quinn a manual.",
+   "A rule that's only partly revealed turns the listener into a player.",
+   "Decision six: give him a way around the price, then send the bill somewhere else."
+  ]
+ }
+}

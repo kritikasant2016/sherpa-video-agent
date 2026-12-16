@@ -106,6 +106,8 @@ def metrics(d, sp_file):
         for v in sc["vo"]:
             if v["sources"] and set(v["sources"]) <= excerpt:
                 continue
+            if v.get("cta_added"):
+                continue
             w = norm_words(v["line"])
             if not w:
                 continue
@@ -154,7 +156,16 @@ def gates(d, sp_file, fc_file):
     acc = []
     if fc_file and Path(fc_file).exists():
         fc = load(fc_file)
+        added = {f"s{sc['scene']}.vo{j}": v["line"].strip() for sc in sp["scenes"]
+                 for j, v in enumerate(sc["vo"], 1) if v.get("cta_added")}
+        last = sp["scenes"][-1]  # P7: the end-card copy of the same line is covered too
+        added.update({f"s{last['scene']}.txt{j}": t["text"].strip() for j, t in enumerate(last["on_screen_text"], 1)})
+        sys.path.insert(0, str(ROOT / "scripts/stage1"))
+        from validate import CTA_CRAFT, CTA_PLATFORM
         for it in fc["items"]:
+            # P7: the generic Sherpa CTA has no article source; accepted only if it matches an approved text exactly
+            if it["ref"] in added and added[it["ref"]] in (CTA_CRAFT, CTA_PLATFORM):
+                continue
             if it["verdict"] == "UNSUPPORTED" or it.get("cited_ids_ok") is False:
                 acc.append(f"{it['ref']}: {it['verdict']}, cited_ids_ok={it.get('cited_ids_ok')}: {it.get('note', '')[:90]}")
     else:

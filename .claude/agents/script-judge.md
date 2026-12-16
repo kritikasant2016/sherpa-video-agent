@@ -23,7 +23,7 @@ You judge explainer-video scripts made from one Sherpa Academy article, for Pock
    - 1: over 40%
 
    Report the percentage with the score.
-2. **Hook strength.** Opens on a scene or a problem, not "In this video". A show is introduced properly (name, "a Pocket FM <genre> show") before its lines are used. Reaches the preview quickly. A spoiler note, if the article has one, is never the hook.
+2. **Hook strength.** In a case study, the spoiler note is on screen first, before the hook (P7); that is correct, not a weak opening. Otherwise, opens on a scene or a problem, not "In this video". A show is introduced properly (name, "a Pocket FM <genre> show") before its lines are used. Reaches the preview quickly. A spoiler note, if the article has one, is never the hook.
 3. **Delivery fidelity.** Every line is delivered per its label and excerpt kind:
    - **Information:** clear, given room.
    - **Scene-setting:** lighter, as story.
@@ -36,7 +36,7 @@ You judge explainer-video scripts made from one Sherpa Academy article, for Pock
 4. **Clarity for the ear.** Short sentences. No lists read out as "first, second, third" unless the article is a list. No brackets or parentheses read aloud. Jargon explained the first time.
 5. **Writer respect.** Speaks writer to writer, and credits each show's writer and the show's genre. Never invents an author. Keeps spoiler notes, uses no pressure or hype language ("you must", "secret hack"), and doesn't talk down.
 6. **Visual fit** (storyboards only; otherwise write "n/a"). Uses the article's own images where they exist. Quotes and system messages are shown on screen.
-7. **One clear action.** Ends on the article's own call to action, and only that one action. No invented features or buttons.
+7. **One clear action.** The article's own action, if it has one, comes first. The video then ends on Sherpa: either a line that names Sherpa, or the approved generic line marked `cta_added` ("Open your draft in Sherpa and try it on your next episode." for craft articles, "Open Sherpa and take your next step." for platform ones). The generic line has no article source by design, so don't mark it down for that. Do mark it down if it's missing, worded differently, or if any line invents a feature or button.
 
 ## How to judge
 - For every score, give one short reason with **specific evidence**: scene and line refs (e.g. s3.vo2) and sentence IDs.

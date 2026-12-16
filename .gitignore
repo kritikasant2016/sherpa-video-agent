@@ -31,3 +31,4 @@ samples/*/video/qc/check.json
 __pycache__/
 .venv/
 post-submission/samples/*/judge/images/
+post-submission/samples/*/judge_p6/images/

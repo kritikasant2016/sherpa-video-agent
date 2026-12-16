@@ -1,7 +1,7 @@
 # Storyboard: Cliffhangers: 10 endings that make listeners press play
 
 **Source article:** [Cliffhangers: 10 types, with real endings from our shows](https://sherpa.pocketfm.com/academy/write-your-episodes/cliffhangers)  
-**Format:** 16:9, 1920x1080, 30 fps · **Runtime:** 6:15.8 · **Scenes:** 18
+**Format:** 16:9, 1920x1080, 30 fps · **Runtime:** 6:20.9 · **Scenes:** 18
 
 ## Global
 
@@ -488,23 +488,25 @@
 
 ---
 
-## Scene 18 · Call to action  `6:08.1–6:15.8` (7.7 s)
+## Scene 18 · Call to action  `6:08.1–6:20.9` (12.8 s)
 
 **Transition in:** push-left (0.4 s)
 
 | Time | Visual | Layout | Motion | On-screen text |
 |---|---|---|---|---|
 | 6:08.1–6:10.0 | Three icons in a row: question mark, a script line with an answer marker, scissors cutting just before it. | Icons centred, 300 px apart. | Icons pop in synced to VO 0.5 s apart. | — |
-| 6:10.0–6:15.8 | End card: two flat UI-style buttons on the dark base, Sherpa-orange pills; the icons shrink to a small row above. | Buttons stacked centre (y 430 and y 560), 760 px wide; icon row y 260. | Buttons rise 30 px staggered 0.2 s; button 1 shows a press animation at 374.0 s; fade to black over the last 0.8 s. | “Open your draft in Sherpa” <sub>6:10.1–6:15.8 · BUTTON</sub><br>“Pick an ending type” <sub>6:10.3–6:15.8 · BUTTON</sub> |
+| 6:10.0–6:15.7 | The three icons hold and gently grow; the scissors icon snips on 'cut just before it'. | Dark #1E1B24 textured full frame. Three 180 px icons centred in a row at y 460, at x 660, 960 and 1260 (question mark, script line with an #E8492E answer marker, scissors). No text. Nothing below y 929. | Hard hold from the previous shot. Icons scale 1.0 to 1.08 over the shot, ease-in-out. At 374.6 s the scissors blades close once (±15 degrees, 0.25 s) and the answer marker on the script line dims to 40%. From 375.3 s the icons slide up 200 px and shrink to 0.5 scale, ease-in-out 0.4 s, into the end-card icon row. | — |
+| 6:15.7–6:20.9 | End card: the added Sherpa call-to-action line as the main line, with the article's two flat UI-style buttons (Sherpa-orange pills) beside it; the three small icons as a row above. | Dark #1E1B24 base. Icon row (90 px icons) centred at y 200. Main line left-centre: text block x 160 to x 1080, vertically centred at y 500, up to 2 lines. Two buttons stacked to the right of it: x 1200 to x 1760 (560 px wide, 96 px tall), at y 410 and y 540. Nothing below y 929. | Main line fades in and slides up 24 px at 375.8 s, 0.35 s ease-out. Buttons rise 30 px and fade in, staggered 0.2 s, starting at 376.2 s. Button 1 shows a press animation (scale 0.96 and back, 0.2 s) at 379.0 s. Everything holds to the end; the render adds its 2 s end-card hold after 380.85 s. | “Open your draft in Sherpa and try it on your next episode.” <sub>6:15.8–6:20.9 · H2 64px, #F4EDE1, left-aligned, max 2 lines; 'Sherpa' in #E8492E</sub><br>“Open your draft in Sherpa” <sub>6:16.2–6:20.9 · BUTTON</sub><br>“Pick an ending type” <sub>6:16.4–6:20.9 · BUTTON</sub> |
 
 **VO**
 
 - `6:08.4` So on your next episode, find the question, spot where its answer lands, and cut just before it.
+- `6:15.8` Open your draft in Sherpa and try it on your next episode.
 
 **Music & sound**
 
 - `6:08.1` **BGM** continue · -24 dB · Bright loop under VO.
-- `6:14.0` **SFX** Soft UI button tap, 80 ms · -24 dB
-- `6:15.0` **BGM** hit · -18 dB · Resolves on a bright final chord, fading with the picture.
+- `6:19.0` **SFX** Soft UI button tap, 80 ms · -24 dB
+- `6:20.1` **BGM** hit · -18 dB · Resolves on a bright final chord, ringing into the render's end-card hold.
 
 ---

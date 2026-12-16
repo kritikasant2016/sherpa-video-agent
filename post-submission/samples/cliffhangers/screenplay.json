@@ -1,356 +1,1414 @@
 {
-  "article_slug": "cliffhangers",
-  "title": "Cliffhangers: 10 endings that make listeners press play",
-  "article_type": "list",
-  "revision": 2,
-  "brief": {
-    "viewer": "A new or early Pocket FM writer. They may not know any Pocket FM show, so every show is introduced by name and genre. They may not know that a cliffhanger means stopping before an answer, or why the stop matters more on audio: the listener gets silence, the next episode is one tap away, and after the free episodes the ending is what they pay to resolve.",
-    "learning_goal": "Build an episode ending that names a question, lets something change, and cuts just before the answer, choosing from ten ending types so the listener presses play on the next episode.",
-    "goal_sources": ["S034", "S035", "S051", "S056", "S061", "S067", "S073", "S327"],
-    "action": "Open your draft in Sherpa, pick an ending type, find the line where the answer lands, and cut just before it.",
-    "action_sources": ["S327", "S328", "S329"],
-    "notes": "S328/S329 (the closing-box buttons) are labelled Page leftover, so the Sherpa wording appears only in on-screen text citing them; the CTA VO says only what S327 supports. The Eclipse Princess and The Royal Accident attribution lines (S214, S239) are labelled Skip, so their genre appears only in on-screen credits citing them, and the VO calls each 'a Pocket FM show'. No images.json was given, so all visuals are invented flat graphics. No spoiler line exists in this article. Revision 1: trimmed scene-setting lines in scenes 1, 10, 11, 14 and 15. Revision 2: fact-check fixes in scenes 2, 3, 11, 12 and 18."
-  },
-  "scenes": [
+ "article_slug": "cliffhangers",
+ "title": "Cliffhangers: 10 endings that make listeners press play",
+ "article_type": "list",
+ "revision": 3,
+ "brief": {
+  "viewer": "A new or early Pocket FM writer. They may not know any Pocket FM show, so every show is introduced by name and genre. They may not know that a cliffhanger means stopping before an answer, or why the stop matters more on audio: the listener gets silence, the next episode is one tap away, and after the free episodes the ending is what they pay to resolve.",
+  "learning_goal": "Build an episode ending that names a question, lets something change, and cuts just before the answer, choosing from ten ending types so the listener presses play on the next episode.",
+  "goal_sources": [
+   "S034",
+   "S035",
+   "S051",
+   "S056",
+   "S061",
+   "S067",
+   "S073",
+   "S327"
+  ],
+  "action": "Open your draft in Sherpa, pick an ending type, find the line where the answer lands, and cut just before it.",
+  "action_sources": [
+   "S327",
+   "S328",
+   "S329"
+  ],
+  "notes": "S328/S329 (the closing-box buttons) are labelled Page leftover, so the Sherpa wording appears only in on-screen text citing them; the CTA VO says only what S327 supports. The Eclipse Princess and The Royal Accident attribution lines (S214, S239) are labelled Skip, so their genre appears only in on-screen credits citing them, and the VO calls each 'a Pocket FM show'. No images.json was given, so all visuals are invented flat graphics. No spoiler line exists in this article. Revision 1: trimmed scene-setting lines in scenes 1, 10, 11, 14 and 15. Revision 2: fact-check fixes in scenes 2, 3, 11, 12 and 18. P7: generic Sherpa CTA added as the last line (cta_added)."
+ },
+ "scenes": [
+  {
+   "scene": 1,
+   "name": "Hook: Hazel's proposal",
+   "purpose": "hook",
+   "vo": [
     {
-      "scene": 1,
-      "name": "Hook: Hazel's proposal",
-      "purpose": "hook",
-      "vo": [
-        {"line": "In Signed & Bound, a Pocket FM romance show, Hazel's wedding is called off while she's still in the dress.", "sources": ["S025", "S010", "S011"], "delivery": {"label": "Scene-setting", "kind": "narration", "tone": "intrigued, storytelling"}},
-        {"line": "Her mother's will needs her to marry a Carter. It never says the groom.", "sources": ["S012", "S014", "S015"], "delivery": {"label": "Scene-setting", "kind": "narration", "tone": "sly, building"}},
-        {"line": "She turns to Landon, the groom's uncle.", "sources": ["S013"], "delivery": {"label": "Scene-setting", "kind": "narration", "tone": "anticipation"}},
-        {"line": "Without wasting another second, she met his gaze head on and asked, \"Sir, would you like to get married?\"", "sources": ["S024"], "delivery": {"label": "Supporting", "kind": "dialogue", "tone": "narrator, then Hazel bold and dazzling"}},
-        {"line": "The episode ends there, and Episode 1 opened on that same line. The writer rewinds, holding back his answer.", "sources": ["S026", "S028", "S029", "S030", "S032"], "delivery": {"label": "Information", "tone": "writer to writer, knowing"}}
-      ],
-      "on_screen_text": [
-        {"text": "Signed & Bound · Pocket FM · Romance", "sources": ["S025"]},
-        {"text": "\"Sir, would you like to get married?\"", "sources": ["S024"]},
-        {"text": "Play the ending first, then rewind", "sources": ["S030"]}
-      ],
-      "visual_notes": "Flat illustration: a bride in a dim wedding hall, guests leaving. Kinetic quote card for Hazel's line, then a hard cut to black. A rewind arrow sweeps the episode timeline back to its first line.",
-      "bgm": "Soft romantic piano, low; stops dead on the question.",
-      "sfx": ["murmuring crowd under the first line", "record-stop silence after the proposal", "tape-rewind whoosh on 'rewinds'"]
+     "line": "In Signed & Bound, a Pocket FM romance show, Hazel's wedding is called off while she's still in the dress.",
+     "sources": [
+      "S025",
+      "S010",
+      "S011"
+     ],
+     "delivery": {
+      "label": "Scene-setting",
+      "kind": "narration",
+      "tone": "intrigued, storytelling"
+     }
     },
     {
-      "scene": 2,
-      "name": "Preview",
-      "purpose": "preview",
-      "vo": [
-        {"line": "What a cliffhanger is.", "sources": ["S003"], "delivery": {"label": "Preview", "tone": "brisk"}},
-        {"line": "Why your endings decide who stays.", "sources": ["S004"], "delivery": {"label": "Preview", "tone": "brisk"}},
-        {"line": "Why danger is only one option.", "sources": ["S005"], "delivery": {"label": "Preview", "tone": "brisk"}},
-        {"line": "Four other endings that can pull just as hard.", "sources": ["S006"], "delivery": {"label": "Preview", "tone": "brisk"}},
-        {"line": "Letting something change, then cutting.", "sources": ["S007"], "delivery": {"label": "Preview", "tone": "brisk"}},
-        {"line": "Where the next episode should begin.", "sources": ["S008"], "delivery": {"label": "Preview", "tone": "brisk"}},
-        {"line": "And why to rotate, never closing the night.", "sources": ["S009"], "delivery": {"label": "Preview", "tone": "brisk, landing"}}
-      ],
-      "on_screen_text": [
-        {"text": "What a cliffhanger is", "sources": ["S003"]},
-        {"text": "Endings decide who stays", "sources": ["S004"]},
-        {"text": "Danger is one option", "sources": ["S005"]},
-        {"text": "A question · half a secret · a refusal · a hidden card", "sources": ["S006"]},
-        {"text": "Change, then cut", "sources": ["S007"]},
-        {"text": "Start on the answer", "sources": ["S008"]},
-        {"text": "Rotate. Never close the night.", "sources": ["S009"]}
-      ],
-      "visual_notes": "Seven kinetic text cards tick onto a vertical list, one per line.",
-      "bgm": "Upbeat light pulse comes in.",
-      "sfx": ["soft tick per card"]
+     "line": "Her mother's will needs her to marry a Carter. It never says the groom.",
+     "sources": [
+      "S012",
+      "S014",
+      "S015"
+     ],
+     "delivery": {
+      "label": "Scene-setting",
+      "kind": "narration",
+      "tone": "sly, building"
+     }
     },
     {
-      "scene": 3,
-      "name": "What a cliffhanger is",
-      "purpose": "context",
-      "vo": [
-        {"line": "A cliffhanger plants a question and stops before the answer. The skill is choosing both.", "sources": ["S034", "S035"], "delivery": {"label": "Information", "tone": "clear, defining"}},
-        {"line": "Your last line is the last thing they hear, and the next episode is one tap away.", "sources": ["S036", "S039"], "delivery": {"label": "Information", "tone": "weighty"}},
-        {"line": "In our top shows, most episodes keep 97 to 99 of every 100 listeners for the next one.", "sources": ["S043"], "delivery": {"label": "Information", "tone": "confident"}}
-      ],
-      "on_screen_text": [
-        {"text": "Question → stop before the answer", "sources": ["S034"]},
-        {"text": "On Pocket FM, the stop matters more than in a book", "sources": ["S036"]},
-        {"text": "Past the free episodes, your ending is what they pay to resolve", "sources": ["S041"]},
-        {"text": "In our top shows, most episodes keep 97–99 of every 100 listeners", "sources": ["S043"]}
-      ],
-      "visual_notes": "Book page with a peeking next page vs. a phone audio player going silent, a glowing next-episode button. Then a 100-dot grid with 97 to 99 dots lit.",
-      "bgm": "Pulse continues, slightly lower.",
-      "sfx": ["silence beat after 'last thing they hear'", "soft tap on the next-episode button"]
+     "line": "She turns to Landon, the groom's uncle.",
+     "sources": [
+      "S013"
+     ],
+     "delivery": {
+      "label": "Scene-setting",
+      "kind": "narration",
+      "tone": "anticipation"
+     }
     },
     {
-      "scene": 4,
-      "name": "Four steps to build an ending",
-      "purpose": "point",
-      "vo": [
-        {"line": "Here's the method, in four steps.", "sources": ["S045"], "delivery": {"label": "Supporting", "tone": "signpost"}},
-        {"line": "One, name the question in one sentence: what does the listener want to know? For Hazel, will Landon say yes?", "sources": ["S050", "S051", "S052", "S053"], "delivery": {"label": "Information", "tone": "instructive"}},
-        {"line": "Two, let something change: a proposal, a reveal, a threat, a choice. No change, no open question.", "sources": ["S055", "S056", "S057"], "delivery": {"label": "Information", "tone": "instructive"}},
-        {"line": "Three, cut before anyone answers: end on the line before the reply lands. Landon never speaks.", "sources": ["S060", "S061", "S064"], "delivery": {"label": "Information", "tone": "instructive, a beat of silence after"}},
-        {"line": "Four, open the next episode on the answer, then a new question: why would Landon agree?", "sources": ["S066", "S067", "S068", "S069"], "delivery": {"label": "Information", "tone": "instructive, curious"}}
-      ],
-      "on_screen_text": [
-        {"text": "1 Name the question", "sources": ["S050"]},
-        {"text": "2 Let something change", "sources": ["S055"]},
-        {"text": "3 Cut before anyone answers", "sources": ["S060"]},
-        {"text": "4 Start the next episode on the answer", "sources": ["S066"]},
-        {"text": "\"Miss Ellington, are you kidding me?\"", "sources": ["S068"]}
-      ],
-      "visual_notes": "Four numbered step cards build on a script page; a scissors icon snips between the question and the reply on step 3; step 4 shows an Episode 2 card opening on Landon's reply.",
-      "bgm": "Steady, focused beat.",
-      "sfx": ["step chime x4", "scissor snip on step 3"]
+     "line": "Without wasting another second, she met his gaze head on and asked, \"Sir, would you like to get married?\"",
+     "sources": [
+      "S024"
+     ],
+     "delivery": {
+      "label": "Supporting",
+      "kind": "dialogue",
+      "tone": "narrator, then Hazel bold and dazzling"
+     }
     },
     {
-      "scene": 5,
-      "name": "Ten endings we like",
-      "purpose": "bridge",
-      "vo": [
-        {"line": "Ten endings that keep turning up in our biggest hits.", "sources": ["S072", "S073"], "delivery": {"label": "Information", "tone": "inviting"}}
-      ],
-      "on_screen_text": [
-        {"text": "10 endings, each from a real Pocket FM show", "sources": ["S073"]}
-      ],
-      "visual_notes": "A row of ten empty numbered slots slides in.",
-      "bgm": "Lift into a brighter loop.",
-      "sfx": ["whoosh"]
-    },
-    {
-      "scene": 6,
-      "name": "1. The sudden twist",
-      "purpose": "example",
-      "vo": [
-        {"line": "One: the sudden twist. A new fact flips everything the listener believed.", "sources": ["S117", "S118"], "delivery": {"label": "Information", "tone": "punchy"}},
-        {"line": "In My Dragon Princess, a Pocket FM fantasy show, Elder Liam tells Jacob:", "sources": ["S130", "S119", "S121"], "delivery": {"label": "Scene-setting", "kind": "narration", "tone": "set-up"}},
-        {"line": "\"From now on, you are not only a student of the university but also the dragon king's son-in-law.\"", "sources": ["S128"], "delivery": {"label": "Supporting", "kind": "dialogue", "tone": "Elder Liam, calm and amused"}},
-        {"line": "The writer lands it right after a joke. A twist hits hardest on a light moment.", "sources": ["S136", "S138"], "delivery": {"label": "Information", "tone": "writer to writer"}}
-      ],
-      "on_screen_text": [
-        {"text": "1 · The sudden twist", "sources": ["S117"]},
-        {"text": "My Dragon Princess · Pocket FM · Fantasy", "sources": ["S130"]},
-        {"text": "\"...you are not only a student of the university but also the dragon king's son-in-law.\"", "sources": ["S128"]},
-        {"text": "Pull the strange world into the hero's everyday one", "sources": ["S138"]}
-      ],
-      "visual_notes": "Flat illustration of a business card flipping to reveal a university title; quote card; floor drops away under a laughing-face icon.",
-      "bgm": "Light, playful, then a low drop on the quote.",
-      "sfx": ["card flip", "bass drop on 'son-in-law'"]
-    },
-    {
-      "scene": 7,
-      "name": "2. The unanswered question",
-      "purpose": "example",
-      "vo": [
-        {"line": "Two: the unanswered question. Someone asks something that matters, and the episode ends before the answer.", "sources": ["S139", "S140"], "delivery": {"label": "Information", "tone": "clear"}},
-        {"line": "You've heard it: Hazel's proposal, asked out loud to the one person who can answer. You wait for one word from Landon.", "sources": ["S141", "S142", "S143"], "delivery": {"label": "Information", "tone": "knowing"}}
-      ],
-      "on_screen_text": [
-        {"text": "2 · The unanswered question", "sources": ["S139"]},
-        {"text": "Asked out loud, to the one person who can answer", "sources": ["S142"]}
-      ],
-      "visual_notes": "Hazel's quote card returns; a blinking cursor waits where Landon's reply would go.",
-      "bgm": "Held suspense pad.",
-      "sfx": ["clock tick under the last line"]
-    },
-    {
-      "scene": 8,
-      "name": "3. Half a secret",
-      "purpose": "example",
-      "vo": [
-        {"line": "Three: half a secret. You hear just enough of an answer to know it's big.", "sources": ["S144", "S145"], "delivery": {"label": "Information", "tone": "teasing"}},
-        {"line": "In My Vampire System, a Pocket FM fantasy show, Quinn hears one message just before passing out.", "sources": ["S154", "S146", "S151"], "delivery": {"label": "Scene-setting", "kind": "narration", "tone": "set-up"}},
-        {"line": "Congratulations you have been granted the Va....", "sources": ["S152"], "delivery": {"label": "Supporting", "kind": "system message", "tone": "flat system voice, cuts off"}},
-        {"line": "Guessing is fine. Now you want to know what it means for Quinn.", "sources": ["S156", "S157"], "delivery": {"label": "Information", "tone": "writer to writer"}}
-      ],
-      "on_screen_text": [
-        {"text": "3 · Half a secret", "sources": ["S144"]},
-        {"text": "My Vampire System · Pocket FM · Fantasy", "sources": ["S154"]},
-        {"text": "<Congratulations you have been granted the Va....>", "sources": ["S152"]}
-      ],
-      "visual_notes": "UI mock-up of a game-style system pop-up typing out and glitching off mid-word; screen blurs to black.",
-      "bgm": "Synth hum that cuts with the message.",
-      "sfx": ["system ping", "glitch cut-off"]
-    },
-    {
-      "scene": 9,
-      "name": "4. Life or death",
-      "purpose": "example",
-      "vo": [
-        {"line": "Four: life or death. Someone is left in real danger, and it can take just one sentence.", "sources": ["S159", "S160", "S161"], "delivery": {"label": "Information", "tone": "tense"}},
-        {"line": "In The Duke's Masked Bride, a Pocket FM romance show, Desmond tells William's servant, Rowan, he can never be harmed.", "sources": ["S178", "S162", "S163", "S173"], "delivery": {"label": "Scene-setting", "kind": "narration", "tone": "set-up"}},
-        {"line": "\"Is that so? I remember these very words when I killed his first wife's father.\"", "sources": ["S175", "S176"], "delivery": {"label": "Supporting", "kind": "dialogue", "tone": "Rowan, quiet and devilish"}},
-        {"line": "That one line makes William scarier than a page of description.", "sources": ["S180", "S181"], "delivery": {"label": "Information", "tone": "writer to writer"}}
-      ],
-      "on_screen_text": [
-        {"text": "4 · Life or death", "sources": ["S159"]},
-        {"text": "The Duke's Masked Bride · Pocket FM · Romance", "sources": ["S178"]},
-        {"text": "\"Is that so? I remember these very words when I killed his first wife's father.\"", "sources": ["S175", "S176"]}
-      ],
-      "visual_notes": "Flat illustration of a carriage interior at night, two silhouettes; quote card in red.",
-      "bgm": "Low strings, menacing.",
-      "sfx": ["carriage wheels", "sting on 'killed'"]
-    },
-    {
-      "scene": 10,
-      "name": "5. The emotional ending",
-      "purpose": "example",
-      "vo": [
-        {"line": "Five: the emotional ending. The episode stops on a feeling at its peak.", "sources": ["S182", "S183"], "delivery": {"label": "Information", "tone": "warm"}},
-        {"line": "In Weakest Beast Tamer, a Pocket FM fantasy show, Ren's beast is the weakest ever recorded.", "sources": ["S201", "S184", "S186"], "delivery": {"label": "Scene-setting", "kind": "narration", "tone": "set-up, sympathetic"}},
-        {"line": "He wouldn't give these brats the pleasure of seeing him cry.", "sources": ["S200"], "delivery": {"label": "Supporting", "kind": "narration", "tone": "quiet, defiant"}},
-        {"line": "The pull is the gap between how he's treated and what you want for him.", "sources": ["S204"], "delivery": {"label": "Information", "tone": "writer to writer"}}
-      ],
-      "on_screen_text": [
-        {"text": "5 · The emotional ending", "sources": ["S182"]},
-        {"text": "Weakest Beast Tamer · Pocket FM · Fantasy", "sources": ["S201"]}
-      ],
-      "visual_notes": "A cracked egg releases a small gray spore cloud over a temple altar while the crowd laughs; a boy walks down the steps, head high.",
-      "bgm": "Gentle, aching piano.",
-      "sfx": ["egg crack", "distant crowd laughter"]
-    },
-    {
-      "scene": 11,
-      "name": "6. The teased reveal",
-      "purpose": "example",
-      "vo": [
-        {"line": "Six: the teased reveal. The episode hints at what's coming, then holds it back.", "sources": ["S206", "S207"], "delivery": {"label": "Information", "tone": "hushed"}},
-        {"line": "In The Eclipse Princess, a Pocket FM show, the narrator says of Neveah:", "sources": ["S208", "S215"], "delivery": {"label": "Scene-setting", "kind": "narration", "tone": "set-up"}},
-        {"line": "Had she known then that she would never see them again, that she would not return alive from this trip, perhaps Neveah never would have left.", "sources": ["S213"], "delivery": {"label": "Supporting", "kind": "narration", "tone": "slow, foreboding"}},
-        {"line": "The hook is dread. You know, and she doesn't.", "sources": ["S216", "S217"], "delivery": {"label": "Information", "tone": "writer to writer"}}
-      ],
-      "on_screen_text": [
-        {"text": "6 · The teased reveal", "sources": ["S206"]},
-        {"text": "The Eclipse Princess · Pocket FM · Romantasy", "sources": ["S214"]}
-      ],
-      "visual_notes": "A grey wolf silhouette leads a girl down a moonlit road toward a distant palace; the road fades to black.",
-      "bgm": "Dark ambient swell.",
-      "sfx": ["wolf howl, far off"]
-    },
-    {
-      "scene": 12,
-      "name": "7. One problem solved, a new one opens",
-      "purpose": "example",
-      "vo": [
-        {"line": "Seven: one problem solved, a new one opens, in the same breath.", "sources": ["S224", "S225"], "delivery": {"label": "Information", "tone": "crisp"}},
-        {"line": "In The Royal Accident, a Pocket FM show, pregnant Amelia is offered eighteen years of support. The catch:", "sources": ["S226", "S228", "S230"], "delivery": {"label": "Scene-setting", "kind": "narration", "tone": "set-up"}},
-        {"line": "\"...you agree to grant him immediate shared custody and you, along with the child, must reside in my client's home.\"", "sources": ["S238"], "delivery": {"label": "Supporting", "kind": "dialogue", "tone": "the lawyer, cool and formal"}},
-        {"line": "One sentence solves a problem and creates the next, so the story moves forward.", "sources": ["S240", "S241"], "delivery": {"label": "Information", "tone": "writer to writer"}}
-      ],
-      "on_screen_text": [
-        {"text": "7 · One problem solved, a new one opens", "sources": ["S224"]},
-        {"text": "The Royal Accident · Pocket FM · Romance", "sources": ["S239"]},
-        {"text": "\"...immediate shared custody... must reside in my client's home.\"", "sources": ["S238"]}
-      ],
-      "visual_notes": "A contract slides across a table; a green tick on 'support' turns into a red flag on 'custody'.",
-      "bgm": "Tense plucked strings.",
-      "sfx": ["paper slide", "stamp thud"]
-    },
-    {
-      "scene": 13,
-      "name": "8. The dilemma",
-      "purpose": "example",
-      "vo": [
-        {"line": "Eight: the dilemma. Two bad options, and the episode ends before the lead chooses.", "sources": ["S243", "S244"], "delivery": {"label": "Information", "tone": "taut"}},
-        {"line": "In Insta Empire, a Pocket FM drama show, Lily's failing company needs a deal that already humiliated her family.", "sources": ["S255", "S245", "S246", "S247", "S257"], "delivery": {"label": "Scene-setting", "kind": "narration", "tone": "set-up"}},
-        {"line": "What choice did Lily have?", "sources": ["S254"], "delivery": {"label": "Question", "kind": "narration", "tone": "rhetorical, heavy"}},
-        {"line": "Either way, it costs her.", "sources": ["S256", "S258"], "delivery": {"label": "Supporting", "tone": "writer to writer"}}
-      ],
-      "on_screen_text": [
-        {"text": "8 · The dilemma", "sources": ["S243"]},
-        {"text": "Insta Empire · Pocket FM · Drama", "sources": ["S255"]},
-        {"text": "No → company falls · Yes → a deal that humiliated her family", "sources": ["S256", "S257"]}
-      ],
-      "visual_notes": "A fork in a road, both paths marked with warning icons; Lily's silhouette at the split.",
-      "bgm": "Pulsing low synth.",
-      "sfx": ["heartbeat thump"]
-    },
-    {
-      "scene": 14,
-      "name": "9. The refusal",
-      "purpose": "example",
-      "vo": [
-        {"line": "Nine: the refusal. The lead turns down exactly what the show promises.", "sources": ["S261", "S262"], "delivery": {"label": "Information", "tone": "bold"}},
-        {"line": "In The Alpha's Bride, a Pocket FM romantasy show, the Elders want Alpha Damon married.", "sources": ["S270", "S263"], "delivery": {"label": "Scene-setting", "kind": "narration", "tone": "set-up"}},
-        {"line": "\"Watch me,\" Damon spat.", "sources": ["S269"], "delivery": {"label": "Supporting", "kind": "dialogue", "tone": "Damon, defiant"}},
-        {"line": "Romantasy and contract-marriage hits use it a lot: the fun is watching the lead fight it.", "sources": ["S277", "S278"], "delivery": {"label": "Information", "tone": "writer to writer"}}
-      ],
-      "on_screen_text": [
-        {"text": "9 · The refusal", "sources": ["S261"]},
-        {"text": "The Alpha's Bride · Pocket FM · Romantasy", "sources": ["S270"]},
-        {"text": "\"You can't avoid Elders, Damon.\" / \"Watch me.\"", "sources": ["S268", "S269"]}
-      ],
-      "visual_notes": "Title card 'The Alpha's Bride' with 'Bride' struck through by a claw mark.",
-      "bgm": "Driving drums.",
-      "sfx": ["growl under 'Watch me'"]
-    },
-    {
-      "scene": 15,
-      "name": "10. The hidden card",
-      "purpose": "example",
-      "vo": [
-        {"line": "Ten: the hidden card. A looked-down-on lead holds secret power, and the episode ends as they choose to use it.", "sources": ["S279", "S280", "S281"], "delivery": {"label": "Information", "tone": "satisfied"}},
-        {"line": "Back in Insta Empire, secretly rich Kevin calls his grandfather:", "sources": ["S282", "S284", "S287", "S289"], "delivery": {"label": "Scene-setting", "kind": "narration", "tone": "set-up"}},
-        {"line": "\"I'm calling to let you know that I can help solve the crisis of Williams Family with my money.\"", "sources": ["S291"], "delivery": {"label": "Supporting", "kind": "dialogue", "tone": "Kevin, cool and in control"}},
-        {"line": "Nobody else knows. You do, and you want to see them find out.", "sources": ["S297", "S298", "S299"], "delivery": {"label": "Information", "tone": "writer to writer, conspiratorial"}}
-      ],
-      "on_screen_text": [
-        {"text": "10 · The hidden card", "sources": ["S279"]},
-        {"text": "Money · a title · a family name", "sources": ["S280"]},
-        {"text": "\"I can help solve the crisis of Williams Family with my money.\"", "sources": ["S291"]},
-        {"text": "Played in Episode 3, still paying off in Episode 8", "sources": ["S306"]}
-      ],
-      "visual_notes": "A face-down playing card flips to a gold crown; phone-call UI mock-up with 'Grandpa'.",
-      "bgm": "Confident groove.",
-      "sfx": ["card flip", "phone dial tone"]
-    },
-    {
-      "scene": 16,
-      "name": "Mistakes to avoid",
-      "purpose": "point",
-      "vo": [
-        {"line": "Don't close the night: if one episode ends at bedtime and the next at waking, move the cut.", "sources": ["S308", "S311"], "delivery": {"label": "Information", "tone": "firm, friendly"}},
-        {"line": "Fake it with a dream too often, and listeners stop trusting your endings.", "sources": ["S312", "S313", "S314"], "delivery": {"label": "Information", "tone": "firm"}},
-        {"line": "Let the ending grow out of the scene, not a shock from nowhere.", "sources": ["S315", "S317", "S318"], "delivery": {"label": "Information", "tone": "firm"}},
-        {"line": "Rotate types. A quiet ending is fine, if something's still open.", "sources": ["S319", "S321", "S322"], "delivery": {"label": "Information", "tone": "reassuring"}},
-        {"line": "And don't hold an answer too long.", "sources": ["S323", "S324"], "delivery": {"label": "Information", "tone": "light"}}
-      ],
-      "on_screen_text": [
-        {"text": "Mistakes to avoid", "sources": ["S307"]},
-        {"text": "Closing the night", "sources": ["S308"]},
-        {"text": "The cheat", "sources": ["S312"]},
-        {"text": "The shock from nowhere", "sources": ["S315"]},
-        {"text": "The same ending every week", "sources": ["S319"]},
-        {"text": "Holding the answer too long: answer soon, or give them something else", "sources": ["S323", "S324"]}
-      ],
-      "visual_notes": "Five cards slide in with red X icons: a bed with moon, a dream cloud, a car from nowhere, a repeating stamp, an hourglass.",
-      "bgm": "Light, steady.",
-      "sfx": ["soft buzz per X"]
-    },
-    {
-      "scene": 17,
-      "name": "Recap",
-      "purpose": "recap",
-      "vo": [
-        {"line": "Remember: change something, then cut.", "sources": ["S007"], "delivery": {"label": "Preview", "tone": "warm summary"}}
-      ],
-      "on_screen_text": [
-        {"text": "Change, then cut · Start on the answer · Rotate", "sources": ["S007", "S008", "S009"]}
-      ],
-      "visual_notes": "The preview cards return in a compact stack.",
-      "bgm": "Music lifts.",
-      "sfx": ["chime"]
-    },
-    {
-      "scene": 18,
-      "name": "Call to action",
-      "purpose": "cta",
-      "vo": [
-        {"line": "So on your next episode, find the question, spot where its answer lands, and cut just before it.", "sources": ["S326", "S327"], "delivery": {"label": "Information", "tone": "encouraging, writer to writer"}}
-      ],
-      "on_screen_text": [
-        {"text": "Open your draft in Sherpa", "sources": ["S328"]},
-        {"text": "Pick an ending type", "sources": ["S329"]}
-      ],
-      "visual_notes": "End card with two flat buttons, 'Open your draft in Sherpa' and 'Pick an ending type'; held 2 s after the line.",
-      "bgm": "Resolves on a bright final chord.",
-      "sfx": ["button tap"]
+     "line": "The episode ends there, and Episode 1 opened on that same line. The writer rewinds, holding back his answer.",
+     "sources": [
+      "S026",
+      "S028",
+      "S029",
+      "S030",
+      "S032"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "writer to writer, knowing"
+     }
     }
-  ]
+   ],
+   "on_screen_text": [
+    {
+     "text": "Signed & Bound · Pocket FM · Romance",
+     "sources": [
+      "S025"
+     ]
+    },
+    {
+     "text": "\"Sir, would you like to get married?\"",
+     "sources": [
+      "S024"
+     ]
+    },
+    {
+     "text": "Play the ending first, then rewind",
+     "sources": [
+      "S030"
+     ]
+    }
+   ],
+   "visual_notes": "Flat illustration: a bride in a dim wedding hall, guests leaving. Kinetic quote card for Hazel's line, then a hard cut to black. A rewind arrow sweeps the episode timeline back to its first line.",
+   "bgm": "Soft romantic piano, low; stops dead on the question.",
+   "sfx": [
+    "murmuring crowd under the first line",
+    "record-stop silence after the proposal",
+    "tape-rewind whoosh on 'rewinds'"
+   ]
+  },
+  {
+   "scene": 2,
+   "name": "Preview",
+   "purpose": "preview",
+   "vo": [
+    {
+     "line": "What a cliffhanger is.",
+     "sources": [
+      "S003"
+     ],
+     "delivery": {
+      "label": "Preview",
+      "tone": "brisk"
+     }
+    },
+    {
+     "line": "Why your endings decide who stays.",
+     "sources": [
+      "S004"
+     ],
+     "delivery": {
+      "label": "Preview",
+      "tone": "brisk"
+     }
+    },
+    {
+     "line": "Why danger is only one option.",
+     "sources": [
+      "S005"
+     ],
+     "delivery": {
+      "label": "Preview",
+      "tone": "brisk"
+     }
+    },
+    {
+     "line": "Four other endings that can pull just as hard.",
+     "sources": [
+      "S006"
+     ],
+     "delivery": {
+      "label": "Preview",
+      "tone": "brisk"
+     }
+    },
+    {
+     "line": "Letting something change, then cutting.",
+     "sources": [
+      "S007"
+     ],
+     "delivery": {
+      "label": "Preview",
+      "tone": "brisk"
+     }
+    },
+    {
+     "line": "Where the next episode should begin.",
+     "sources": [
+      "S008"
+     ],
+     "delivery": {
+      "label": "Preview",
+      "tone": "brisk"
+     }
+    },
+    {
+     "line": "And why to rotate, never closing the night.",
+     "sources": [
+      "S009"
+     ],
+     "delivery": {
+      "label": "Preview",
+      "tone": "brisk, landing"
+     }
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "What a cliffhanger is",
+     "sources": [
+      "S003"
+     ]
+    },
+    {
+     "text": "Endings decide who stays",
+     "sources": [
+      "S004"
+     ]
+    },
+    {
+     "text": "Danger is one option",
+     "sources": [
+      "S005"
+     ]
+    },
+    {
+     "text": "A question · half a secret · a refusal · a hidden card",
+     "sources": [
+      "S006"
+     ]
+    },
+    {
+     "text": "Change, then cut",
+     "sources": [
+      "S007"
+     ]
+    },
+    {
+     "text": "Start on the answer",
+     "sources": [
+      "S008"
+     ]
+    },
+    {
+     "text": "Rotate. Never close the night.",
+     "sources": [
+      "S009"
+     ]
+    }
+   ],
+   "visual_notes": "Seven kinetic text cards tick onto a vertical list, one per line.",
+   "bgm": "Upbeat light pulse comes in.",
+   "sfx": [
+    "soft tick per card"
+   ]
+  },
+  {
+   "scene": 3,
+   "name": "What a cliffhanger is",
+   "purpose": "context",
+   "vo": [
+    {
+     "line": "A cliffhanger plants a question and stops before the answer. The skill is choosing both.",
+     "sources": [
+      "S034",
+      "S035"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear, defining"
+     }
+    },
+    {
+     "line": "Your last line is the last thing they hear, and the next episode is one tap away.",
+     "sources": [
+      "S036",
+      "S039"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "weighty"
+     }
+    },
+    {
+     "line": "In our top shows, most episodes keep 97 to 99 of every 100 listeners for the next one.",
+     "sources": [
+      "S043"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "confident"
+     }
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Question → stop before the answer",
+     "sources": [
+      "S034"
+     ]
+    },
+    {
+     "text": "On Pocket FM, the stop matters more than in a book",
+     "sources": [
+      "S036"
+     ]
+    },
+    {
+     "text": "Past the free episodes, your ending is what they pay to resolve",
+     "sources": [
+      "S041"
+     ]
+    },
+    {
+     "text": "In our top shows, most episodes keep 97–99 of every 100 listeners",
+     "sources": [
+      "S043"
+     ]
+    }
+   ],
+   "visual_notes": "Book page with a peeking next page vs. a phone audio player going silent, a glowing next-episode button. Then a 100-dot grid with 97 to 99 dots lit.",
+   "bgm": "Pulse continues, slightly lower.",
+   "sfx": [
+    "silence beat after 'last thing they hear'",
+    "soft tap on the next-episode button"
+   ]
+  },
+  {
+   "scene": 4,
+   "name": "Four steps to build an ending",
+   "purpose": "point",
+   "vo": [
+    {
+     "line": "Here's the method, in four steps.",
+     "sources": [
+      "S045"
+     ],
+     "delivery": {
+      "label": "Supporting",
+      "tone": "signpost"
+     }
+    },
+    {
+     "line": "One, name the question in one sentence: what does the listener want to know? For Hazel, will Landon say yes?",
+     "sources": [
+      "S050",
+      "S051",
+      "S052",
+      "S053"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "instructive"
+     }
+    },
+    {
+     "line": "Two, let something change: a proposal, a reveal, a threat, a choice. No change, no open question.",
+     "sources": [
+      "S055",
+      "S056",
+      "S057"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "instructive"
+     }
+    },
+    {
+     "line": "Three, cut before anyone answers: end on the line before the reply lands. Landon never speaks.",
+     "sources": [
+      "S060",
+      "S061",
+      "S064"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "instructive, a beat of silence after"
+     }
+    },
+    {
+     "line": "Four, open the next episode on the answer, then a new question: why would Landon agree?",
+     "sources": [
+      "S066",
+      "S067",
+      "S068",
+      "S069"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "instructive, curious"
+     }
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "1 Name the question",
+     "sources": [
+      "S050"
+     ]
+    },
+    {
+     "text": "2 Let something change",
+     "sources": [
+      "S055"
+     ]
+    },
+    {
+     "text": "3 Cut before anyone answers",
+     "sources": [
+      "S060"
+     ]
+    },
+    {
+     "text": "4 Start the next episode on the answer",
+     "sources": [
+      "S066"
+     ]
+    },
+    {
+     "text": "\"Miss Ellington, are you kidding me?\"",
+     "sources": [
+      "S068"
+     ]
+    }
+   ],
+   "visual_notes": "Four numbered step cards build on a script page; a scissors icon snips between the question and the reply on step 3; step 4 shows an Episode 2 card opening on Landon's reply.",
+   "bgm": "Steady, focused beat.",
+   "sfx": [
+    "step chime x4",
+    "scissor snip on step 3"
+   ]
+  },
+  {
+   "scene": 5,
+   "name": "Ten endings we like",
+   "purpose": "bridge",
+   "vo": [
+    {
+     "line": "Ten endings that keep turning up in our biggest hits.",
+     "sources": [
+      "S072",
+      "S073"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "inviting"
+     }
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "10 endings, each from a real Pocket FM show",
+     "sources": [
+      "S073"
+     ]
+    }
+   ],
+   "visual_notes": "A row of ten empty numbered slots slides in.",
+   "bgm": "Lift into a brighter loop.",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "scene": 6,
+   "name": "1. The sudden twist",
+   "purpose": "example",
+   "vo": [
+    {
+     "line": "One: the sudden twist. A new fact flips everything the listener believed.",
+     "sources": [
+      "S117",
+      "S118"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "punchy"
+     }
+    },
+    {
+     "line": "In My Dragon Princess, a Pocket FM fantasy show, Elder Liam tells Jacob:",
+     "sources": [
+      "S130",
+      "S119",
+      "S121"
+     ],
+     "delivery": {
+      "label": "Scene-setting",
+      "kind": "narration",
+      "tone": "set-up"
+     }
+    },
+    {
+     "line": "\"From now on, you are not only a student of the university but also the dragon king's son-in-law.\"",
+     "sources": [
+      "S128"
+     ],
+     "delivery": {
+      "label": "Supporting",
+      "kind": "dialogue",
+      "tone": "Elder Liam, calm and amused"
+     }
+    },
+    {
+     "line": "The writer lands it right after a joke. A twist hits hardest on a light moment.",
+     "sources": [
+      "S136",
+      "S138"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "writer to writer"
+     }
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "1 · The sudden twist",
+     "sources": [
+      "S117"
+     ]
+    },
+    {
+     "text": "My Dragon Princess · Pocket FM · Fantasy",
+     "sources": [
+      "S130"
+     ]
+    },
+    {
+     "text": "\"...you are not only a student of the university but also the dragon king's son-in-law.\"",
+     "sources": [
+      "S128"
+     ]
+    },
+    {
+     "text": "Pull the strange world into the hero's everyday one",
+     "sources": [
+      "S138"
+     ]
+    }
+   ],
+   "visual_notes": "Flat illustration of a business card flipping to reveal a university title; quote card; floor drops away under a laughing-face icon.",
+   "bgm": "Light, playful, then a low drop on the quote.",
+   "sfx": [
+    "card flip",
+    "bass drop on 'son-in-law'"
+   ]
+  },
+  {
+   "scene": 7,
+   "name": "2. The unanswered question",
+   "purpose": "example",
+   "vo": [
+    {
+     "line": "Two: the unanswered question. Someone asks something that matters, and the episode ends before the answer.",
+     "sources": [
+      "S139",
+      "S140"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "clear"
+     }
+    },
+    {
+     "line": "You've heard it: Hazel's proposal, asked out loud to the one person who can answer. You wait for one word from Landon.",
+     "sources": [
+      "S141",
+      "S142",
+      "S143"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "knowing"
+     }
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "2 · The unanswered question",
+     "sources": [
+      "S139"
+     ]
+    },
+    {
+     "text": "Asked out loud, to the one person who can answer",
+     "sources": [
+      "S142"
+     ]
+    }
+   ],
+   "visual_notes": "Hazel's quote card returns; a blinking cursor waits where Landon's reply would go.",
+   "bgm": "Held suspense pad.",
+   "sfx": [
+    "clock tick under the last line"
+   ]
+  },
+  {
+   "scene": 8,
+   "name": "3. Half a secret",
+   "purpose": "example",
+   "vo": [
+    {
+     "line": "Three: half a secret. You hear just enough of an answer to know it's big.",
+     "sources": [
+      "S144",
+      "S145"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "teasing"
+     }
+    },
+    {
+     "line": "In My Vampire System, a Pocket FM fantasy show, Quinn hears one message just before passing out.",
+     "sources": [
+      "S154",
+      "S146",
+      "S151"
+     ],
+     "delivery": {
+      "label": "Scene-setting",
+      "kind": "narration",
+      "tone": "set-up"
+     }
+    },
+    {
+     "line": "Congratulations you have been granted the Va....",
+     "sources": [
+      "S152"
+     ],
+     "delivery": {
+      "label": "Supporting",
+      "kind": "system message",
+      "tone": "flat system voice, cuts off"
+     }
+    },
+    {
+     "line": "Guessing is fine. Now you want to know what it means for Quinn.",
+     "sources": [
+      "S156",
+      "S157"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "writer to writer"
+     }
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "3 · Half a secret",
+     "sources": [
+      "S144"
+     ]
+    },
+    {
+     "text": "My Vampire System · Pocket FM · Fantasy",
+     "sources": [
+      "S154"
+     ]
+    },
+    {
+     "text": "<Congratulations you have been granted the Va....>",
+     "sources": [
+      "S152"
+     ]
+    }
+   ],
+   "visual_notes": "UI mock-up of a game-style system pop-up typing out and glitching off mid-word; screen blurs to black.",
+   "bgm": "Synth hum that cuts with the message.",
+   "sfx": [
+    "system ping",
+    "glitch cut-off"
+   ]
+  },
+  {
+   "scene": 9,
+   "name": "4. Life or death",
+   "purpose": "example",
+   "vo": [
+    {
+     "line": "Four: life or death. Someone is left in real danger, and it can take just one sentence.",
+     "sources": [
+      "S159",
+      "S160",
+      "S161"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "tense"
+     }
+    },
+    {
+     "line": "In The Duke's Masked Bride, a Pocket FM romance show, Desmond tells William's servant, Rowan, he can never be harmed.",
+     "sources": [
+      "S178",
+      "S162",
+      "S163",
+      "S173"
+     ],
+     "delivery": {
+      "label": "Scene-setting",
+      "kind": "narration",
+      "tone": "set-up"
+     }
+    },
+    {
+     "line": "\"Is that so? I remember these very words when I killed his first wife's father.\"",
+     "sources": [
+      "S175",
+      "S176"
+     ],
+     "delivery": {
+      "label": "Supporting",
+      "kind": "dialogue",
+      "tone": "Rowan, quiet and devilish"
+     }
+    },
+    {
+     "line": "That one line makes William scarier than a page of description.",
+     "sources": [
+      "S180",
+      "S181"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "writer to writer"
+     }
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "4 · Life or death",
+     "sources": [
+      "S159"
+     ]
+    },
+    {
+     "text": "The Duke's Masked Bride · Pocket FM · Romance",
+     "sources": [
+      "S178"
+     ]
+    },
+    {
+     "text": "\"Is that so? I remember these very words when I killed his first wife's father.\"",
+     "sources": [
+      "S175",
+      "S176"
+     ]
+    }
+   ],
+   "visual_notes": "Flat illustration of a carriage interior at night, two silhouettes; quote card in red.",
+   "bgm": "Low strings, menacing.",
+   "sfx": [
+    "carriage wheels",
+    "sting on 'killed'"
+   ]
+  },
+  {
+   "scene": 10,
+   "name": "5. The emotional ending",
+   "purpose": "example",
+   "vo": [
+    {
+     "line": "Five: the emotional ending. The episode stops on a feeling at its peak.",
+     "sources": [
+      "S182",
+      "S183"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "warm"
+     }
+    },
+    {
+     "line": "In Weakest Beast Tamer, a Pocket FM fantasy show, Ren's beast is the weakest ever recorded.",
+     "sources": [
+      "S201",
+      "S184",
+      "S186"
+     ],
+     "delivery": {
+      "label": "Scene-setting",
+      "kind": "narration",
+      "tone": "set-up, sympathetic"
+     }
+    },
+    {
+     "line": "He wouldn't give these brats the pleasure of seeing him cry.",
+     "sources": [
+      "S200"
+     ],
+     "delivery": {
+      "label": "Supporting",
+      "kind": "narration",
+      "tone": "quiet, defiant"
+     }
+    },
+    {
+     "line": "The pull is the gap between how he's treated and what you want for him.",
+     "sources": [
+      "S204"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "writer to writer"
+     }
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "5 · The emotional ending",
+     "sources": [
+      "S182"
+     ]
+    },
+    {
+     "text": "Weakest Beast Tamer · Pocket FM · Fantasy",
+     "sources": [
+      "S201"
+     ]
+    }
+   ],
+   "visual_notes": "A cracked egg releases a small gray spore cloud over a temple altar while the crowd laughs; a boy walks down the steps, head high.",
+   "bgm": "Gentle, aching piano.",
+   "sfx": [
+    "egg crack",
+    "distant crowd laughter"
+   ]
+  },
+  {
+   "scene": 11,
+   "name": "6. The teased reveal",
+   "purpose": "example",
+   "vo": [
+    {
+     "line": "Six: the teased reveal. The episode hints at what's coming, then holds it back.",
+     "sources": [
+      "S206",
+      "S207"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "hushed"
+     }
+    },
+    {
+     "line": "In The Eclipse Princess, a Pocket FM show, the narrator says of Neveah:",
+     "sources": [
+      "S208",
+      "S215"
+     ],
+     "delivery": {
+      "label": "Scene-setting",
+      "kind": "narration",
+      "tone": "set-up"
+     }
+    },
+    {
+     "line": "Had she known then that she would never see them again, that she would not return alive from this trip, perhaps Neveah never would have left.",
+     "sources": [
+      "S213"
+     ],
+     "delivery": {
+      "label": "Supporting",
+      "kind": "narration",
+      "tone": "slow, foreboding"
+     }
+    },
+    {
+     "line": "The hook is dread. You know, and she doesn't.",
+     "sources": [
+      "S216",
+      "S217"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "writer to writer"
+     }
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "6 · The teased reveal",
+     "sources": [
+      "S206"
+     ]
+    },
+    {
+     "text": "The Eclipse Princess · Pocket FM · Romantasy",
+     "sources": [
+      "S214"
+     ]
+    }
+   ],
+   "visual_notes": "A grey wolf silhouette leads a girl down a moonlit road toward a distant palace; the road fades to black.",
+   "bgm": "Dark ambient swell.",
+   "sfx": [
+    "wolf howl, far off"
+   ]
+  },
+  {
+   "scene": 12,
+   "name": "7. One problem solved, a new one opens",
+   "purpose": "example",
+   "vo": [
+    {
+     "line": "Seven: one problem solved, a new one opens, in the same breath.",
+     "sources": [
+      "S224",
+      "S225"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "crisp"
+     }
+    },
+    {
+     "line": "In The Royal Accident, a Pocket FM show, pregnant Amelia is offered eighteen years of support. The catch:",
+     "sources": [
+      "S226",
+      "S228",
+      "S230"
+     ],
+     "delivery": {
+      "label": "Scene-setting",
+      "kind": "narration",
+      "tone": "set-up"
+     }
+    },
+    {
+     "line": "\"...you agree to grant him immediate shared custody and you, along with the child, must reside in my client's home.\"",
+     "sources": [
+      "S238"
+     ],
+     "delivery": {
+      "label": "Supporting",
+      "kind": "dialogue",
+      "tone": "the lawyer, cool and formal"
+     }
+    },
+    {
+     "line": "One sentence solves a problem and creates the next, so the story moves forward.",
+     "sources": [
+      "S240",
+      "S241"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "writer to writer"
+     }
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "7 · One problem solved, a new one opens",
+     "sources": [
+      "S224"
+     ]
+    },
+    {
+     "text": "The Royal Accident · Pocket FM · Romance",
+     "sources": [
+      "S239"
+     ]
+    },
+    {
+     "text": "\"...immediate shared custody... must reside in my client's home.\"",
+     "sources": [
+      "S238"
+     ]
+    }
+   ],
+   "visual_notes": "A contract slides across a table; a green tick on 'support' turns into a red flag on 'custody'.",
+   "bgm": "Tense plucked strings.",
+   "sfx": [
+    "paper slide",
+    "stamp thud"
+   ]
+  },
+  {
+   "scene": 13,
+   "name": "8. The dilemma",
+   "purpose": "example",
+   "vo": [
+    {
+     "line": "Eight: the dilemma. Two bad options, and the episode ends before the lead chooses.",
+     "sources": [
+      "S243",
+      "S244"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "taut"
+     }
+    },
+    {
+     "line": "In Insta Empire, a Pocket FM drama show, Lily's failing company needs a deal that already humiliated her family.",
+     "sources": [
+      "S255",
+      "S245",
+      "S246",
+      "S247",
+      "S257"
+     ],
+     "delivery": {
+      "label": "Scene-setting",
+      "kind": "narration",
+      "tone": "set-up"
+     }
+    },
+    {
+     "line": "What choice did Lily have?",
+     "sources": [
+      "S254"
+     ],
+     "delivery": {
+      "label": "Question",
+      "kind": "narration",
+      "tone": "rhetorical, heavy"
+     }
+    },
+    {
+     "line": "Either way, it costs her.",
+     "sources": [
+      "S256",
+      "S258"
+     ],
+     "delivery": {
+      "label": "Supporting",
+      "tone": "writer to writer"
+     }
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "8 · The dilemma",
+     "sources": [
+      "S243"
+     ]
+    },
+    {
+     "text": "Insta Empire · Pocket FM · Drama",
+     "sources": [
+      "S255"
+     ]
+    },
+    {
+     "text": "No → company falls · Yes → a deal that humiliated her family",
+     "sources": [
+      "S256",
+      "S257"
+     ]
+    }
+   ],
+   "visual_notes": "A fork in a road, both paths marked with warning icons; Lily's silhouette at the split.",
+   "bgm": "Pulsing low synth.",
+   "sfx": [
+    "heartbeat thump"
+   ]
+  },
+  {
+   "scene": 14,
+   "name": "9. The refusal",
+   "purpose": "example",
+   "vo": [
+    {
+     "line": "Nine: the refusal. The lead turns down exactly what the show promises.",
+     "sources": [
+      "S261",
+      "S262"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "bold"
+     }
+    },
+    {
+     "line": "In The Alpha's Bride, a Pocket FM romantasy show, the Elders want Alpha Damon married.",
+     "sources": [
+      "S270",
+      "S263"
+     ],
+     "delivery": {
+      "label": "Scene-setting",
+      "kind": "narration",
+      "tone": "set-up"
+     }
+    },
+    {
+     "line": "\"Watch me,\" Damon spat.",
+     "sources": [
+      "S269"
+     ],
+     "delivery": {
+      "label": "Supporting",
+      "kind": "dialogue",
+      "tone": "Damon, defiant"
+     }
+    },
+    {
+     "line": "Romantasy and contract-marriage hits use it a lot: the fun is watching the lead fight it.",
+     "sources": [
+      "S277",
+      "S278"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "writer to writer"
+     }
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "9 · The refusal",
+     "sources": [
+      "S261"
+     ]
+    },
+    {
+     "text": "The Alpha's Bride · Pocket FM · Romantasy",
+     "sources": [
+      "S270"
+     ]
+    },
+    {
+     "text": "\"You can't avoid Elders, Damon.\" / \"Watch me.\"",
+     "sources": [
+      "S268",
+      "S269"
+     ]
+    }
+   ],
+   "visual_notes": "Title card 'The Alpha's Bride' with 'Bride' struck through by a claw mark.",
+   "bgm": "Driving drums.",
+   "sfx": [
+    "growl under 'Watch me'"
+   ]
+  },
+  {
+   "scene": 15,
+   "name": "10. The hidden card",
+   "purpose": "example",
+   "vo": [
+    {
+     "line": "Ten: the hidden card. A looked-down-on lead holds secret power, and the episode ends as they choose to use it.",
+     "sources": [
+      "S279",
+      "S280",
+      "S281"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "satisfied"
+     }
+    },
+    {
+     "line": "Back in Insta Empire, secretly rich Kevin calls his grandfather:",
+     "sources": [
+      "S282",
+      "S284",
+      "S287",
+      "S289"
+     ],
+     "delivery": {
+      "label": "Scene-setting",
+      "kind": "narration",
+      "tone": "set-up"
+     }
+    },
+    {
+     "line": "\"I'm calling to let you know that I can help solve the crisis of Williams Family with my money.\"",
+     "sources": [
+      "S291"
+     ],
+     "delivery": {
+      "label": "Supporting",
+      "kind": "dialogue",
+      "tone": "Kevin, cool and in control"
+     }
+    },
+    {
+     "line": "Nobody else knows. You do, and you want to see them find out.",
+     "sources": [
+      "S297",
+      "S298",
+      "S299"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "writer to writer, conspiratorial"
+     }
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "10 · The hidden card",
+     "sources": [
+      "S279"
+     ]
+    },
+    {
+     "text": "Money · a title · a family name",
+     "sources": [
+      "S280"
+     ]
+    },
+    {
+     "text": "\"I can help solve the crisis of Williams Family with my money.\"",
+     "sources": [
+      "S291"
+     ]
+    },
+    {
+     "text": "Played in Episode 3, still paying off in Episode 8",
+     "sources": [
+      "S306"
+     ]
+    }
+   ],
+   "visual_notes": "A face-down playing card flips to a gold crown; phone-call UI mock-up with 'Grandpa'.",
+   "bgm": "Confident groove.",
+   "sfx": [
+    "card flip",
+    "phone dial tone"
+   ]
+  },
+  {
+   "scene": 16,
+   "name": "Mistakes to avoid",
+   "purpose": "point",
+   "vo": [
+    {
+     "line": "Don't close the night: if one episode ends at bedtime and the next at waking, move the cut.",
+     "sources": [
+      "S308",
+      "S311"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "firm, friendly"
+     }
+    },
+    {
+     "line": "Fake it with a dream too often, and listeners stop trusting your endings.",
+     "sources": [
+      "S312",
+      "S313",
+      "S314"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "firm"
+     }
+    },
+    {
+     "line": "Let the ending grow out of the scene, not a shock from nowhere.",
+     "sources": [
+      "S315",
+      "S317",
+      "S318"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "firm"
+     }
+    },
+    {
+     "line": "Rotate types. A quiet ending is fine, if something's still open.",
+     "sources": [
+      "S319",
+      "S321",
+      "S322"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "reassuring"
+     }
+    },
+    {
+     "line": "And don't hold an answer too long.",
+     "sources": [
+      "S323",
+      "S324"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "light"
+     }
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Mistakes to avoid",
+     "sources": [
+      "S307"
+     ]
+    },
+    {
+     "text": "Closing the night",
+     "sources": [
+      "S308"
+     ]
+    },
+    {
+     "text": "The cheat",
+     "sources": [
+      "S312"
+     ]
+    },
+    {
+     "text": "The shock from nowhere",
+     "sources": [
+      "S315"
+     ]
+    },
+    {
+     "text": "The same ending every week",
+     "sources": [
+      "S319"
+     ]
+    },
+    {
+     "text": "Holding the answer too long: answer soon, or give them something else",
+     "sources": [
+      "S323",
+      "S324"
+     ]
+    }
+   ],
+   "visual_notes": "Five cards slide in with red X icons: a bed with moon, a dream cloud, a car from nowhere, a repeating stamp, an hourglass.",
+   "bgm": "Light, steady.",
+   "sfx": [
+    "soft buzz per X"
+   ]
+  },
+  {
+   "scene": 17,
+   "name": "Recap",
+   "purpose": "recap",
+   "vo": [
+    {
+     "line": "Remember: change something, then cut.",
+     "sources": [
+      "S007"
+     ],
+     "delivery": {
+      "label": "Preview",
+      "tone": "warm summary"
+     }
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Change, then cut · Start on the answer · Rotate",
+     "sources": [
+      "S007",
+      "S008",
+      "S009"
+     ]
+    }
+   ],
+   "visual_notes": "The preview cards return in a compact stack.",
+   "bgm": "Music lifts.",
+   "sfx": [
+    "chime"
+   ]
+  },
+  {
+   "scene": 18,
+   "name": "Call to action",
+   "purpose": "cta",
+   "vo": [
+    {
+     "line": "So on your next episode, find the question, spot where its answer lands, and cut just before it.",
+     "sources": [
+      "S326",
+      "S327"
+     ],
+     "delivery": {
+      "label": "Information",
+      "tone": "encouraging, writer to writer"
+     }
+    },
+    {
+     "line": "Open your draft in Sherpa and try it on your next episode.",
+     "sources": [],
+     "cta_added": true,
+     "delivery": {
+      "label": "Supporting",
+      "tone": "warm, direct, an invitation"
+     }
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Open your draft in Sherpa",
+     "sources": [
+      "S328"
+     ]
+    },
+    {
+     "text": "Pick an ending type",
+     "sources": [
+      "S329"
+     ]
+    },
+    {
+     "text": "Open your draft in Sherpa and try it on your next episode.",
+     "sources": []
+    }
+   ],
+   "visual_notes": "End card with two flat buttons, 'Open your draft in Sherpa' and 'Pick an ending type'; held 2 s after the line.",
+   "bgm": "Resolves on a bright final chord.",
+   "sfx": [
+    "button tap"
+   ]
+  }
+ ]
 }

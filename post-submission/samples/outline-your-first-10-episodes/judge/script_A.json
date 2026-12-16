@@ -1,20 +1,20 @@
 {
  "article_slug": "outline-your-first-10-episodes",
- "title": "Outline Your First 10 Episodes",
+ "title": "Outline Your First 10 Episodes: Build a Chain",
  "article_type": "how-to",
  "brief": {
-  "viewer": "A new or early Pocket FM writer who may not know Twists of Love & Revenge or First Legendary Beast Master, may not know what a 10-episode outline is, and doesn't yet know why the opening stretch matters on Pocket FM: most of its top shows are free for the first few hours, so new listeners are still deciding whether to stay.",
-  "learning_goal": "Outline the first 10 episodes as a chain, four short lines per episode, where each episode's change causes the next and one engine pulls the listener forward.",
+  "viewer": "A new or early Pocket FM writer about to plan a new show. They may not know Twists of Love & Revenge or First Legendary Beast Master, so each show is introduced with its genre before any of its story appears. They may not know what a 10-episode outline is, what the article means by an 'engine', a 'change line' or 'testing the chain', or why the first 10 episodes matter on Pocket FM: a new listener spends that stretch deciding whether the show is theirs.",
+  "learning_goal": "Outline your first 10 episodes as a chain, four short lines per episode, so that each episode changes something and causes the next.",
   "goal_sources": [
    "S003",
    "S004",
    "S005",
-   "S008",
-   "S011",
-   "S028",
-   "S046"
+   "S045",
+   "S046",
+   "S053",
+   "S054"
   ],
-  "action": "Before writing your next episode, fill in the change column for Episodes 1 to 10, then read it top to bottom and check that each line causes the next.",
+  "action": "Before you write your next episode, fill in the change column for Episodes 1 to 10, then read it top to bottom and check that each line causes the next.",
   "action_sources": [
    "S195",
    "S196"
@@ -23,368 +23,198 @@
  "scenes": [
   {
    "scene": 1,
-   "name": "Cold open: the appointment",
+   "name": "Hook: episodes you could swap",
    "purpose": "hook",
    "vo": [
     {
-     "line": "In Twists of Love & Revenge, a Pocket FM romantasy show, Susan Drew has her worst night.",
+     "line": "Picture two early episodes changing places.",
      "sources": [
-      "S019",
-      "S012"
-     ],
-     "delivery": {
-      "label": "Scene-setting",
-      "tone": "warm storytelling, quick"
-     }
+      "S006"
+     ]
     },
     {
-     "line": "Her sister takes her boyfriend. Susan tells a stranger she wants to marry him.",
+     "line": "If nothing breaks, one of them isn't doing its job.",
      "sources": [
-      "S013",
-      "S014"
-     ],
-     "delivery": {
-      "label": "Scene-setting",
-      "tone": "storytelling, rising"
-     }
+      "S006"
+     ]
     },
     {
-     "line": "\"If you really want to marry me,\" he said coldly, \"come to the County Clerk's office the moment it opens.\"",
+     "line": "Plan your first ten episodes as a chain. Each one should cause the next.",
      "sources": [
-      "S017"
-     ],
-     "delivery": {
-      "label": "Supporting",
-      "kind": "dialogue",
-      "tone": "cold, clipped"
-     }
-    },
-    {
-     "line": "It's the top-earning show by a writer posting on Pocket FM.",
-     "sources": [
-      "S020"
-     ],
-     "delivery": {
-      "label": "Information",
-      "tone": "clear and steady"
-     }
-    },
-    {
-     "line": "That line sets a time and place, and the writer plans the opening around it.",
-     "sources": [
-      "S021",
-      "S022",
-      "S026"
-     ],
-     "delivery": {
-      "label": "Information",
-      "tone": "clear, beat after"
-     }
+      "S003",
+      "S004"
+     ]
     }
    ],
    "on_screen_text": [
     {
-     "text": "Twists of Love & Revenge · Pocket FM · Romantasy",
+     "text": "Swap two episodes. Nothing breaks?",
+     "sources": [
+      "S006"
+     ]
+    },
+    {
+     "text": "Each episode causes the next",
+     "sources": [
+      "S004"
+     ]
+    }
+   ],
+   "visual_notes": "Fade in on dark textured paper. A row of ten flat paper episode cards, numbered 1 to 10. Two cards lift, slide past each other and swap places, and the row looks no different. On the flip, the cards snap together into a chain, with a small orange-red accent arrow drawn from each link to the next.",
+   "bgm": "Silence for the first two lines, then a light, curious plucked bed enters on the flip at 15 dB under the voice.",
+   "sfx": [
+    "Soft paper slide as the two cards swap",
+    "Single low hit as the cards lock into a chain on 'as a chain'"
+   ]
+  },
+  {
+   "scene": 2,
+   "name": "Context: what a 10-episode outline is, and why 10",
+   "purpose": "context",
+   "vo": [
+    {
+     "line": "Here's how to plan an opening where every episode makes the next one necessary.",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "line": "Start with a ten-episode outline: a few lines per episode on what changes, and what the listener is left wanting.",
+     "sources": [
+      "S027",
+      "S028"
+     ]
+    },
+    {
+     "line": "Why ten? A new listener spends this whole stretch deciding whether the show is theirs.",
+     "sources": [
+      "S031",
+      "S032"
+     ]
+    },
+    {
+     "line": "Each episode has to give them a fresh reason to stay.",
+     "sources": [
+      "S034"
+     ]
+    },
+    {
+     "line": "Your outline checks that, before you write words you'd have to cut.",
+     "sources": [
+      "S035"
+     ]
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Every episode makes the next one necessary",
+     "sources": [
+      "S001"
+     ]
+    },
+    {
+     "text": "What changes · What the listener is left wanting",
+     "sources": [
+      "S028"
+     ]
+    },
+    {
+     "text": "Why 10?",
+     "sources": [
+      "S031"
+     ]
+    },
+    {
+     "text": "A fresh reason to stay",
+     "sources": [
+      "S034"
+     ]
+    }
+   ],
+   "visual_notes": "The promise line appears as a text card. Then a flat illustrated writer at a desk pins a short ten-row sheet to a corkboard, and two column headers draw on: 'What changes' and 'What the listener is left wanting'. On 'Why ten?', cut to a generic illustrated listener in headphones, weighing up the show as the ten cards pass, with a small orange spark over each card. On the last line, a thick stack of draft pages beside the sheet gets a red 'cut' line through it.",
+   "bgm": "Bed steady at 15 dB under, swelling slightly in the pause after 'Why ten?'.",
+   "sfx": [
+    "Soft whoosh on the promise text card"
+   ]
+  },
+  {
+   "scene": 3,
+   "name": "Step 1: Write your promise in one line",
+   "purpose": "point",
+   "vo": [
+    {
+     "line": "Here's how, in five steps.",
+     "sources": [
+      "S036"
+     ]
+    },
+    {
+     "line": "Step one: write your promise in one line. What does your title tell listeners they'll get?",
+     "sources": [
+      "S037",
+      "S038"
+     ]
+    },
+    {
+     "line": "In Twists of Love and Revenge, a Pocket FM romantasy show, it's a betrayed woman who marries her ex's cousin to get back at him.",
+     "sources": [
+      "S019",
+      "S039"
+     ]
+    },
+    {
+     "line": "Every episode should move that promise forward.",
+     "sources": [
+      "S040"
+     ]
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "1. Write your promise in one line",
+     "sources": [
+      "S037"
+     ]
+    },
+    {
+     "text": "TWISTS OF LOVE & REVENGE · ROMANTASY",
      "sources": [
       "S019"
      ]
     },
     {
-     "text": "\"If you really want to marry me, come to the County Clerk's office the moment it opens.\"",
+     "text": "A betrayed woman who marries her ex's cousin to get back at him",
      "sources": [
-      "S017"
-     ]
-    },
-    {
-     "text": "What happens in the morning?",
-     "sources": [
-      "S022"
+      "S039"
      ]
     }
    ],
-   "images": [],
-   "visual_notes": "Flat cut-out party scene, then a quote card for the stranger's line with the show name in small caps. A clock and a door icon; Episode 4, 5, 6 tiles arrow into the door.",
-   "bgm": "Tense romantic strings, low, building to the quote; ducked under the quote.",
+   "visual_notes": "Opens on a full-screen numbered step card, '1. Write your promise in one line'. Cut to a show title card in small caps with its genre, with no cover art. The promise is typed onto a paper strip, which slides above the row of ten episode cards, and a thin orange arrow runs along all ten.",
+   "bgm": "Bed steady, 15 dB under.",
    "sfx": [
-    "Low hit on 'plans the opening around it'"
-   ]
-  },
-  {
-   "scene": 2,
-   "name": "What this video covers",
-   "purpose": "preview",
-   "vo": [
-    {
-     "line": "Plan ten episodes as a chain.",
-     "sources": [
-      "S003"
-     ],
-     "delivery": {
-      "label": "Preview",
-      "tone": "crisp"
-     }
-    },
-    {
-     "line": "Each causes the next.",
-     "sources": [
-      "S004"
-     ],
-     "delivery": {
-      "label": "Preview",
-      "tone": "crisp"
-     }
-    },
-    {
-     "line": "One change per episode.",
-     "sources": [
-      "S005"
-     ],
-     "delivery": {
-      "label": "Preview",
-      "tone": "crisp"
-     }
-    },
-    {
-     "line": "The swap test.",
-     "sources": [
-      "S006"
-     ],
-     "delivery": {
-      "label": "Preview",
-      "tone": "crisp"
-     }
-    },
-    {
-     "line": "Lead knows, listener knows.",
-     "sources": [
-      "S007"
-     ],
-     "delivery": {
-      "label": "Preview",
-      "tone": "crisp"
-     }
-    },
-    {
-     "line": "An engine for your genre.",
-     "sources": [
-      "S008"
-     ],
-     "delivery": {
-      "label": "Preview",
-      "tone": "crisp"
-     }
-    },
-    {
-     "line": "Romance: one big event.",
-     "sources": [
-      "S009"
-     ],
-     "delivery": {
-      "label": "Preview",
-      "tone": "crisp"
-     }
-    },
-    {
-     "line": "Progression fantasy: one gain at a time.",
-     "sources": [
-      "S010"
-     ],
-     "delivery": {
-      "label": "Preview",
-      "tone": "crisp"
-     }
-    },
-    {
-     "line": "And four short lines per episode.",
-     "sources": [
-      "S011"
-     ],
-     "delivery": {
-      "label": "Preview",
-      "tone": "crisp"
-     }
-    }
-   ],
-   "on_screen_text": [
-    {
-     "text": "A chain of 10",
-     "sources": [
-      "S003"
-     ]
-    },
-    {
-     "text": "One change each",
-     "sources": [
-      "S005"
-     ]
-    },
-    {
-     "text": "Pick your engine",
-     "sources": [
-      "S008"
-     ]
-    },
-    {
-     "text": "Four lines per episode",
-     "sources": [
-      "S011"
-     ]
-    }
-   ],
-   "images": [],
-   "visual_notes": "Kinetic text cards snapping onto a chain of ten links, one per preview line.",
-   "bgm": "Lifts to an upbeat, light pulse.",
-   "sfx": [
-    "Soft paper slide on each card entrance"
-   ]
-  },
-  {
-   "scene": 3,
-   "name": "What a 10-episode outline is",
-   "purpose": "context",
-   "vo": [
-    {
-     "line": "An outline is a few lines per episode. What changes, and what the listener is left wanting.",
-     "sources": [
-      "S027",
-      "S028"
-     ],
-     "delivery": {
-      "label": "Information",
-      "tone": "clear and steady"
-     }
-    },
-    {
-     "line": "Not a series summary, not the scenes. An emotional map.",
-     "sources": [
-      "S029",
-      "S030"
-     ],
-     "delivery": {
-      "label": "Information",
-      "tone": "clear, beat after"
-     }
-    },
-    {
-     "line": "Why ten?",
-     "sources": [
-      "S031"
-     ],
-     "delivery": {
-      "label": "Question",
-      "tone": "posed, pause"
-     }
-    },
-    {
-     "line": "Most of Pocket FM's top shows are free for the first few hours. New listeners spend them deciding.",
-     "sources": [
-      "S032"
-     ],
-     "delivery": {
-      "label": "Information",
-      "tone": "clear and steady"
-     }
-    },
-    {
-     "line": "Each episode needs a fresh reason to stay. Check that before writing fifteen thousand words you'd have to cut.",
-     "sources": [
-      "S034",
-      "S035"
-     ],
-     "delivery": {
-      "label": "Information",
-      "tone": "clear, beat after"
-     }
-    }
-   ],
-   "on_screen_text": [
-    {
-     "text": "An emotional map of your first 10",
-     "sources": [
-      "S030"
-     ]
-    }
-   ],
-   "images": [],
-   "visual_notes": "UI-style mock-up of a simple outline sheet; a 'free hours' bar sweeping across ten episode tiles.",
-   "bgm": "Steady, mid energy.",
-   "sfx": [
-    "Pop on 'Why ten?'"
+    "Whoosh on step card 1 entrance"
    ]
   },
   {
    "scene": 4,
-   "name": "Five steps",
+   "name": "Step 2: Pick your engine",
    "purpose": "point",
    "vo": [
     {
-     "line": "Five steps. One, your promise in one line. Every episode moves it forward.",
-     "sources": [
-      "S036",
-      "S037",
-      "S040"
-     ],
-     "delivery": {
-      "label": "Information",
-      "tone": "clear and steady"
-     }
-    },
-    {
-     "line": "Two, pick your engine. Pocket FM's most common are a big event, or a ladder of small gains.",
+     "line": "Step two: pick your engine, what pulls listeners episode to episode.",
      "sources": [
       "S041",
-      "S042",
+      "S042"
+     ]
+    },
+    {
+     "line": "The two most common on Pocket FM: a big event the story heads for, or a ladder of small gains.",
+     "sources": [
       "S043"
-     ],
-     "delivery": {
-      "label": "Information",
-      "tone": "clear, beat after"
-     }
-    },
-    {
-     "line": "Three, four lines each. Goal, obstacle, change, open question. Writers skip the change line most.",
-     "sources": [
-      "S045",
-      "S046",
-      "S047"
-     ],
-     "delivery": {
-      "label": "Information",
-      "tone": "clear and steady"
-     }
-    },
-    {
-     "line": "Four, note when the listener learns something the lead doesn't.",
-     "sources": [
-      "S049",
-      "S050"
-     ],
-     "delivery": {
-      "label": "Information",
-      "tone": "clear, beat after"
-     }
-    },
-    {
-     "line": "Five, read only your change lines, then your questions. If they're all \"who just walked in?\", vary them.",
-     "sources": [
-      "S052",
-      "S053",
-      "S055",
-      "S056"
-     ],
-     "delivery": {
-      "label": "Information",
-      "tone": "clear, beat after"
-     }
+     ]
     }
    ],
    "on_screen_text": [
-    {
-     "text": "1. Promise in one line",
-     "sources": [
-      "S037"
-     ]
-    },
     {
      "text": "2. Pick your engine",
      "sources": [
@@ -392,58 +222,217 @@
      ]
     },
     {
-     "text": "3. Four lines per episode",
+     "text": "Big event · Ladder of small gains",
+     "sources": [
+      "S043"
+     ]
+    }
+   ],
+   "visual_notes": "Opens on step card '2. Pick your engine'. A simple engine icon pulls a listener icon from one episode card to the next. It then splits into two icons side by side: a flag on a hilltop for the big event, and a ladder for small gains. Both hold, ready for the examples later.",
+   "bgm": "Bed steady, 15 dB under.",
+   "sfx": [
+    "Whoosh on step card 2 entrance"
+   ]
+  },
+  {
+   "scene": 5,
+   "name": "Step 3: Give each episode four lines",
+   "purpose": "point",
+   "vo": [
+    {
+     "line": "Step three: give each episode four lines.",
      "sources": [
       "S045"
      ]
     },
     {
-     "text": "4. Lead knows / Listener knows",
+     "line": "The lead's goal. What stands in the way. What changes by the end. The question left open.",
+     "sources": [
+      "S046"
+     ]
+    },
+    {
+     "line": "The change line is the one writers skip most.",
+     "sources": [
+      "S047"
+     ]
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "3. Give each episode four lines",
+     "sources": [
+      "S045"
+     ]
+    },
+    {
+     "text": "Goal",
+     "sources": [
+      "S046"
+     ]
+    },
+    {
+     "text": "What stands in the way",
+     "sources": [
+      "S046"
+     ]
+    },
+    {
+     "text": "What changes by the end",
+     "sources": [
+      "S046"
+     ]
+    },
+    {
+     "text": "Question left open",
+     "sources": [
+      "S046"
+     ]
+    },
+    {
+     "text": "Skipped most",
+     "sources": [
+      "S047"
+     ]
+    }
+   ],
+   "visual_notes": "Opens on step card '3. Give each episode four lines'. An index card fills in four short lines, one per spoken label. The third line, 'What changes by the end', glows orange and a 'Skipped most' tag flaps onto it.",
+   "bgm": "Bed steady, 15 dB under.",
+   "sfx": [
+    "Whoosh on step card 3 entrance"
+   ]
+  },
+  {
+   "scene": 6,
+   "name": "Step 4: Split what the lead knows from what the listener knows",
+   "purpose": "point",
+   "vo": [
+    {
+     "line": "Step four: split what the lead knows from what the listener knows.",
      "sources": [
       "S049"
      ]
     },
     {
+     "line": "Note when the listener learns something the lead doesn't.",
+     "sources": [
+      "S050"
+     ]
+    },
+    {
+     "line": "Those notes make the slower episodes tense.",
+     "sources": [
+      "S051"
+     ]
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "4. Split what the lead knows from what the listener knows",
+     "sources": [
+      "S049"
+     ]
+    },
+    {
+     "text": "Lead knows | Listener knows",
+     "sources": [
+      "S049"
+     ]
+    },
+    {
+     "text": "Slower episodes, tense",
+     "sources": [
+      "S051"
+     ]
+    }
+   ],
+   "visual_notes": "Opens on step card '4. Split what the lead knows from what the listener knows'. Two side-by-side columns are headed 'Lead knows' and 'Listener knows'. Blank sticky notes land only in the listener column, and a small tension meter beside the columns rises with each note.",
+   "bgm": "Bed thins out and darkens slightly for tension, 15 dB under.",
+   "sfx": [
+    "Whoosh on step card 4 entrance",
+    "Soft paper tap as each sticky note lands"
+   ]
+  },
+  {
+   "scene": 7,
+   "name": "Step 5: Test the chain",
+   "purpose": "point",
+   "vo": [
+    {
+     "line": "Step five: test the chain. Read only your change lines. Does each one cause the next?",
+     "sources": [
+      "S052",
+      "S053",
+      "S054"
+     ]
+    },
+    {
+     "line": "Then read only your questions. If they're all \"who just walked in?\", vary them.",
+     "sources": [
+      "S055",
+      "S056"
+     ]
+    }
+   ],
+   "on_screen_text": [
+    {
      "text": "5. Test the chain",
      "sources": [
       "S052"
      ]
+    },
+    {
+     "text": "Does each one cause the next?",
+     "sources": [
+      "S054"
+     ]
+    },
+    {
+     "text": "\"Who just walked in?\"",
+     "sources": [
+      "S056"
+     ]
     }
    ],
-   "images": [],
-   "visual_notes": "Full-screen numbered step cards, one per step; a four-row episode card with 'Change' highlighted; a two-column 'Lead knows / Listener knows' split.",
-   "bgm": "Driving, light percussion.",
+   "visual_notes": "Opens on step card '5. Test the chain'. Ten change lines stack top to bottom, and a marker slides down, drawing a link between each pair. Then a question column shows the same speech bubble repeated, 'Who just walked in?', which shuffles into ten different bubbles.",
+   "bgm": "Bed returns to its main energy, 15 dB under.",
    "sfx": [
-    "Whoosh on each step card entrance"
+    "Whoosh on step card 5 entrance",
+    "Click as the marker reaches the bottom of the chain"
    ]
   },
   {
-   "scene": 5,
-   "name": "Engine 1: the big event",
+   "scene": 8,
+   "name": "Two openings, mapped. 1: the big event in Twists of Love & Revenge",
    "purpose": "example",
    "vo": [
     {
-     "line": "Two openings. First, the big event. Her parents push a Storm husband on her. We know Ethan's a Storm.",
+     "line": "Now, two openings, mapped. First, a big event.",
      "sources": [
       "S057",
-      "S058",
-      "S108",
-      "S109"
-     ],
-     "delivery": {
-      "label": "Information",
-      "tone": "clear, beat after"
-     }
+      "S058"
+     ]
     },
     {
-     "line": "Ethan, end of Episode 4.",
+     "line": "In Twists, Episode three, a cold stranger tells Susan to come to the clerk's office if she really wants to marry him.",
      "sources": [
-      "S111"
-     ],
-     "delivery": {
-      "label": "Scene-setting",
-      "tone": "storytelling, quick"
-     }
+      "S066",
+      "S075"
+     ]
+    },
+    {
+     "line": "In Episode six, they marry.",
+     "sources": [
+      "S088"
+     ]
+    },
+    {
+     "line": "The listener learns what Susan doesn't. Here's the stranger, Ethan, at the end of Episode four.",
+     "sources": [
+      "S080",
+      "S111",
+      "S119"
+     ]
     },
     {
      "line": "\"Felix,\" Ethan said coldly, \"start preparing to bankrupt the Drew Corporation. If that woman doesn't show up… I want them to bleed in the market.\"",
@@ -451,277 +440,235 @@
       "S112",
       "S113",
       "S114"
-     ],
-     "delivery": {
-      "label": "Supporting",
-      "kind": "dialogue",
-      "tone": "cold, menacing"
-     }
+     ]
     },
     {
-     "line": "By Episode 5, we know three things she doesn't, each making her race more exciting.",
+     "line": "After the wedding, Susan's job is handed to her sister.",
      "sources": [
-      "S119"
-     ],
-     "delivery": {
-      "label": "Information",
-      "tone": "clear and steady"
-     }
+      "S064",
+      "S127"
+     ]
     },
     {
-     "line": "When your big event lands, line up the next problem.",
+     "line": "When your big event lands, the next problem should already be on its way.",
      "sources": [
       "S128"
-     ],
-     "delivery": {
-      "label": "Information",
-      "tone": "clear, beat after"
-     }
+     ]
     }
    ],
    "on_screen_text": [
     {
-     "text": "Engine 1: The big event",
+     "text": "1. The big event",
      "sources": [
       "S058"
      ]
     },
     {
-     "text": "\"Start preparing to bankrupt the Drew Corporation. If that woman doesn't show up… I want them to bleed in the market.\"",
+     "text": "Ep 3: Come to the clerk's office",
+     "sources": [
+      "S075"
+     ]
+    },
+    {
+     "text": "Ep 6: They marry",
+     "sources": [
+      "S088"
+     ]
+    },
+    {
+     "text": "\"Felix,\" Ethan said coldly, \"start preparing to bankrupt the Drew Corporation. If that woman doesn't show up… I want them to bleed in the market.\"",
      "sources": [
       "S112",
       "S113",
       "S114"
      ]
+    },
+    {
+     "text": "TWISTS OF LOVE & REVENGE · EPISODE 4 · ROMANTASY",
+     "sources": [
+      "S118"
+     ]
+    },
+    {
+     "text": "Eps 9–10: Her job goes to her sister",
+     "sources": [
+      "S064",
+      "S127"
+     ]
+    },
+    {
+     "text": "Next problem already on its way",
+     "sources": [
+      "S128"
+     ]
     }
    ],
-   "images": [],
-   "visual_notes": "Ten-row episode table draws on, rows 1 to 6 pointing at a ring icon; Episode 5 zooms. Quote card for Ethan's line, show name in small caps. Three tags appear over Episode 5.",
-   "bgm": "Romantic tension, rising; ducked under the quote.",
+   "visual_notes": "Section card 'Two openings, mapped', then the flag icon from scene 4 grows into a timeline of ten episode cards with a door icon set on Episode 6. A marker clicks along: at Episode 3 a label appears, and arrows from Episodes 4 and 5 point at the door. On 'The listener learns what Susan doesn't', the two-column 'Lead knows | Listener knows' board from scene 6 slides in beside the timeline, and a note lands in the listener column only. The Ethan line is set as a script-page quote card with the show name in small caps. Then the marker passes the door, and a new storm cloud is already drawn over Episodes 9 and 10.",
+   "bgm": "Bed steady, 15 dB under; ducks fully under the quoted show line and returns after it.",
    "sfx": [
-    "Marker click on the Episode 5 zoom",
-    "Heartbeat under the race line"
+    "Paper slide on the section card",
+    "Click each time the timeline marker moves"
    ]
   },
   {
-   "scene": 6,
-   "name": "Engine 2: the ladder of gains",
+   "scene": 9,
+   "name": "2: the ladder of small gains in First Legendary Beast Master, and which engine is yours",
    "purpose": "example",
    "vo": [
     {
-     "line": "Second, the ladder, in First Legendary Beast Master, a fantasy tale that's earned over ten million dollars.",
+     "line": "Second, a ladder of small gains: First Legendary Beast Master, a Pocket FM fantasy show.",
      "sources": [
       "S129",
-      "S130"
-     ],
-     "delivery": {
-      "label": "Information",
-      "tone": "clear and steady"
-     }
+      "S158"
+     ]
     },
     {
-     "line": "Its first ten episodes: no big appointment, very few cliffhangers.",
+     "line": "Karl, a poor boy from a mining town, gains a power nobody can identify.",
      "sources": [
-      "S131"
-     ],
-     "delivery": {
-      "label": "Information",
-      "tone": "clear, beat after"
-     }
+      "S132"
+     ]
     },
     {
-     "line": "Each answers one small question about Karl's power, and opens another.",
+     "line": "Each episode answers one small question about his power and opens another.",
      "sources": [
       "S161"
-     ],
-     "delivery": {
-      "label": "Information",
-      "tone": "clear, beat after"
-     }
+     ]
     },
     {
-     "line": "His cheating joke shows he'll enjoy being strong, a big reason fantasy listeners come back.",
+     "line": "Plan one gain per episode, each pointing at the next.",
      "sources": [
-      "S163"
-     ],
-     "delivery": {
-      "label": "Information",
-      "tone": "clear, a little amused"
-     }
-    },
-    {
-     "line": "System or progression fantasy? One gain per episode, each pointing at the next.",
-     "sources": [
-      "S164",
       "S165",
       "S166"
-     ],
-     "delivery": {
-      "label": "Information",
-      "tone": "clear and steady"
-     }
+     ]
+    },
+    {
+     "line": "Which engine is yours? You can use both, but one should lead.",
+     "sources": [
+      "S169",
+      "S170",
+      "S172"
+     ]
+    },
+    {
+     "line": "A big event suits romance, drama and revenge. A ladder suits system fantasy, beast tamers, and stories about getting stronger.",
+     "sources": [
+      "S173",
+      "S177"
+     ]
     }
    ],
    "on_screen_text": [
     {
-     "text": "Engine 2: The ladder of small gains",
+     "text": "2. The ladder of small gains",
      "sources": [
       "S129"
      ]
     },
     {
-     "text": "One gain per episode: a skill, a clue, a level, a win",
+     "text": "FIRST LEGENDARY BEAST MASTER · FANTASY",
+     "sources": [
+      "S158"
+     ]
+    },
+    {
+     "text": "Ep 1: A mark that isn't in the guidebook",
+     "sources": [
+      "S137"
+     ]
+    },
+    {
+     "text": "Ep 4: His first beast, a Windspeed Hawk",
+     "sources": [
+      "S143"
+     ]
+    },
+    {
+     "text": "Ep 10: He's grown taller since the morning",
+     "sources": [
+      "S151"
+     ]
+    },
+    {
+     "text": "One gain per episode",
      "sources": [
       "S165"
      ]
-    }
-   ],
-   "images": [],
-   "visual_notes": "A ladder climbing in ten rungs, each an icon: claw marks, hawk, monster field, balcony.",
-   "bgm": "Adventurous fantasy pulse.",
-   "sfx": [
-    "Level-up chime on each rung"
-   ]
-  },
-  {
-   "scene": 7,
-   "name": "Which engine is yours?",
-   "purpose": "point",
-   "vo": [
+    },
     {
-     "line": "Which engine is yours?",
+     "text": "Which engine is yours?",
      "sources": [
       "S169"
-     ],
-     "delivery": {
-      "label": "Question",
-      "tone": "posed, pause"
-     }
+     ]
     },
     {
-     "line": "You can use both. But one should lead.",
-     "sources": [
-      "S170",
-      "S172"
-     ],
-     "delivery": {
-      "label": "Information",
-      "tone": "clear and steady"
-     }
-    },
-    {
-     "line": "Romance, drama, revenge suit a big event. Place one moment listeners can't wait for in your first ten.",
-     "sources": [
-      "S173",
-      "S174"
-     ],
-     "delivery": {
-      "label": "Information",
-      "tone": "clear, beat after"
-     }
-    },
-    {
-     "line": "Point every earlier episode at it, and plant your secrets on the way.",
-     "sources": [
-      "S176"
-     ],
-     "delivery": {
-      "label": "Information",
-      "tone": "clear and steady"
-     }
-    },
-    {
-     "line": "System fantasy, beast tamers, getting stronger? Use the ladder, each gain opening the next question.",
-     "sources": [
-      "S177",
-      "S178"
-     ],
-     "delivery": {
-      "label": "Information",
-      "tone": "clear, beat after"
-     }
-    }
-   ],
-   "on_screen_text": [
-    {
-     "text": "Romance · Drama · Revenge → Big event",
+     "text": "Big event: romance · drama · revenge",
      "sources": [
       "S173"
      ]
     },
     {
-     "text": "System fantasy · Beast tamers → Ladder",
+     "text": "Ladder: system fantasy · beast tamers · getting stronger",
      "sources": [
       "S177"
      ]
     }
    ],
-   "images": [],
-   "visual_notes": "Split screen: ring icon versus ladder icon, genre tags sorting into each side.",
-   "bgm": "Steady, confident.",
+   "visual_notes": "The ladder icon from scene 4 grows to fill the frame. A show title card in small caps with its genre, with no cover art. A generic flat cut-out boy with three red claw marks on his arm climbs rung by rung. Three rungs get labels, for Episodes 1, 4 and 10, and a small question mark above each rung turns into the next rung. On 'Which engine is yours?', the flag and the ladder sit side by side, with genre tags dropping under each one. The ladder dims slightly behind the flag to show that one engine leads.",
+   "bgm": "Bed lifts slightly in energy, still 15 dB under.",
    "sfx": [
-    "Swish as the genre tags sort"
+    "Light tick on each rung label, kept very soft",
+    "Paper slide on the 'Which engine is yours?' card"
    ]
   },
   {
-   "scene": 8,
-   "name": "Mistakes to avoid",
+   "scene": 10,
+   "name": "Watch out: mistakes to avoid",
    "purpose": "point",
    "vo": [
     {
-     "line": "Mistakes to avoid. Ten versions of the premise. Each episode needs something new.",
+     "line": "Five mistakes to avoid.",
      "sources": [
       "S179",
       "S180",
+      "S183",
+      "S186",
+      "S189",
+      "S192"
+     ]
+    },
+    {
+     "line": "Ten versions of the premise. Each episode needs something new.",
+     "sources": [
+      "S180",
       "S182"
-     ],
-     "delivery": {
-      "label": "Information",
-      "tone": "clear, beat after"
-     }
+     ]
     },
     {
      "line": "Episodes you could swap. Find what one causes in the other.",
      "sources": [
       "S183",
       "S185"
-     ],
-     "delivery": {
-      "label": "Information",
-      "tone": "clear, beat after"
-     }
+     ]
     },
     {
-     "line": "Saving every answer.",
+     "line": "Saving every answer. A listener who learns nothing for ten episodes stops trusting you.",
      "sources": [
-      "S186"
-     ],
-     "delivery": {
-      "label": "Information",
-      "tone": "clear, beat after"
-     }
+      "S186",
+      "S187"
+     ]
     },
     {
-     "line": "Planning only what the lead knows. Note what the listener learns behind her back.",
+     "line": "Planning only what the lead knows.",
      "sources": [
-      "S189",
-      "S190"
-     ],
-     "delivery": {
-      "label": "Information",
-      "tone": "clear, beat after"
-     }
+      "S189"
+     ]
     },
     {
-     "line": "And prose outlines. Four short lines is enough.",
+     "line": "And writing the outline like prose. Four short lines per episode is enough.",
      "sources": [
       "S192",
       "S193"
-     ],
-     "delivery": {
-      "label": "Information",
-      "tone": "clear, beat after"
-     }
+     ]
     }
    ],
    "on_screen_text": [
@@ -762,102 +709,114 @@
      ]
     }
    ],
-   "images": [],
-   "visual_notes": "Five warning cards, each crossed out in the accent colour as the fix appears.",
-   "bgm": "Lower, focused.",
+   "visual_notes": "Warning-style text cards with an orange outline, one per mistake, each with a quick fix image. Ten identical cards each gain a different small icon. Two swapped cards get a causal link drawn between them. A locked box of question marks, with an illustrated listener turning away. The listener column of the scene 6 board stands empty. A dense paragraph shrinks into four short lines.",
+   "bgm": "Bed steady, 15 dB under.",
    "sfx": [
-    "Soft buzz on each mistake card"
+    "Paper slide on each warning card entrance"
    ]
   },
   {
-   "scene": 9,
-   "name": "Recap",
+   "scene": 11,
+   "name": "Recap: all five steps",
    "purpose": "recap",
    "vo": [
     {
-     "line": "So, a chain of ten. One change each, each causing the next.",
+     "line": "Promise. Engine. Four lines. Who knows what. Then test the chain.",
      "sources": [
-      "S003",
-      "S004",
-      "S005"
-     ],
-     "delivery": {
-      "label": "Preview",
-      "tone": "warm, summing up"
-     }
-    },
-    {
-     "line": "Track what the listener knows, pick an engine, keep four short lines.",
-     "sources": [
-      "S007",
-      "S008",
-      "S011"
-     ],
-     "delivery": {
-      "label": "Preview",
-      "tone": "warm, summing up"
-     }
+      "S037",
+      "S041",
+      "S045",
+      "S049",
+      "S052"
+     ]
     }
    ],
    "on_screen_text": [
     {
-     "text": "Chain · One change · Listener knows · Engine · Four lines",
+     "text": "1. Write your promise in one line",
      "sources": [
-      "S003",
-      "S005",
-      "S007",
-      "S008",
-      "S011"
+      "S037"
+     ]
+    },
+    {
+     "text": "2. Pick your engine",
+     "sources": [
+      "S041"
+     ]
+    },
+    {
+     "text": "3. Give each episode four lines",
+     "sources": [
+      "S045"
+     ]
+    },
+    {
+     "text": "4. Split what the lead knows from what the listener knows",
+     "sources": [
+      "S049"
+     ]
+    },
+    {
+     "text": "5. Test the chain",
+     "sources": [
+      "S052"
      ]
     }
    ],
-   "images": [],
-   "visual_notes": "All five step cards on one screen beside the completed ten-link chain.",
-   "bgm": "Resolving, warm.",
+   "visual_notes": "All five numbered step cards on one screen in a grid, each highlighting in orange as it's named. They then link together into the chain from the hook.",
+   "bgm": "Bed swells gently to its fullest point, still under the voice.",
    "sfx": [
-    "Soft chain clink as the chain completes"
+    "Single soft whoosh as the grid assembles"
    ]
   },
   {
-   "scene": 10,
-   "name": "Your next step",
+   "scene": 12,
+   "name": "Call to action: fill in the change column",
    "purpose": "cta",
    "vo": [
     {
      "line": "Try it before you write your next episode.",
      "sources": [
       "S195"
-     ],
-     "delivery": {
-      "label": "Supporting",
-      "tone": "warm, encouraging"
-     }
+     ]
     },
     {
-     "line": "Fill in the change column for Episodes 1 to 10. Read it down. Does each line cause the next?",
+     "line": "Fill in the change column for Episodes one to ten.",
      "sources": [
       "S196"
-     ],
-     "delivery": {
-      "label": "Information",
-      "tone": "clear, beat after"
-     }
-    }
-   ],
-   "on_screen_text": [
+     ]
+    },
     {
-     "text": "Fill in the change column, Episodes 1-10. Does each line cause the next?",
+     "line": "Then read it top to bottom, checking each line causes the next.",
      "sources": [
       "S196"
      ]
     }
    ],
-   "images": [],
-   "visual_notes": "Blank ten-row outline sheet; the change column fills in, then an arrow runs down checking each link. No branding.",
-   "bgm": "Gentle outro, fades after a 2 s hold.",
+   "on_screen_text": [
+    {
+     "text": "Try it before your next episode",
+     "sources": [
+      "S195"
+     ]
+    },
+    {
+     "text": "Fill in the change column: Episodes 1–10",
+     "sources": [
+      "S196"
+     ]
+    },
+    {
+     "text": "Does each line cause the next?",
+     "sources": [
+      "S196"
+     ]
+    }
+   ],
+   "visual_notes": "A blank worksheet with ten rows and one column headed 'What changes'. A pencil fills the rows, then a marker runs down the column linking each line to the next. Hold on the finished, linked column with the text 'Does each line cause the next?', then fade to the dark textured background.",
+   "bgm": "Bed resolves on a final chord and fades out with the picture.",
    "sfx": [
-    "Pen scratch as the column fills",
-    "Final soft chime"
+    "Soft pencil scratch as the rows fill"
    ]
   }
  ]

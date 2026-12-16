@@ -178,3 +178,23 @@ There are three more sections: **Title card** (the subtitle), **Call to action**
 - **The Order gate requires a Call to action scene only when the labels have a "Call to action" section.** This follows the user's rule: a CTA only where the article has a real closing box. How listeners, My Vampire System and Outline end on their closing advice.
 - **The P2 spoiler check now treats a "This covers…" para straight after a spoiler line as part of the spoiler note** (My Vampire System S003).
 - **Fact-check loop:** whatever is still flagged after pass 2 goes to the user, not into more rewrites. My Vampire System s4.vo3 is UNSURE at pass 3 and is listed in `evaluation.md`.
+
+## P7: Two rules for all scripts (2026-12-16)
+
+**Rule 1: case studies open on the spoiler note.** In a case-study article, the spoiler line and its scope line ("This covers Episodes…") appear as an on-screen note as the very first thing, before the hook. Viewers need the warning before any part of the show is revealed. Other article types keep the note right after the hook. This came from the user's review of My Vampire System, where S002 and S003 were moved first.
+
+**Rule 2: every video ends with a Sherpa call to action.** If none of the last 5 VO lines mentions Sherpa, the very last VO line is one of these:
+- **Craft articles** (writing, characters, genre, case studies): "Open your draft in Sherpa and try it on your next episode."
+- **Platform articles** (earning, safety, support, discovery, reviews): "Open Sherpa and take your next step."
+
+Where the article has a call to action of its own, that action comes first, and this line follows it.
+- The line is marked `cta_added: true`. It's the only VO line allowed without an article source.
+- The fact-checker and the accuracy gate accept it only if it matches one of the two texts exactly. It names no feature, button or claim.
+- It's also shown on the end card.
+
+**Which kind of article is which:** decided by the article's module. Modules about earning, audience, discovery, safety, support or reviews (e.g. `earn`, `grow-your-audience`) are platform. Everything else (e.g. `write-your-episodes`, `plan-your-story`, `learn-from-the-hits`) is craft.
+
+**P7 notes (2026-12-16), from applying it:**
+- **Platform modules match whole words** in the module name. "earn" had matched inside "learn-from-the-hits", which made My Vampire System a platform article.
+- **The older D47 check** (no Sherpa mention unless the article names Sherpa) now exempts only the approved generic line and its end-card copy. Any other Sherpa wording still fails.
+- **The accuracy gate and the fact-checker** accept the end-card copy of the approved line, as well as the spoken `cta_added` line.

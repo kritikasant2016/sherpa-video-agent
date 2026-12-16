@@ -2,9 +2,9 @@
 
 **Source article:** [Outline your first 10 episodes](https://sherpa.pocketfm.com/academy/plan-your-story/outline-your-first-10-episodes)  
 **Module:** plan-your-story · **Article type:** how-to  
-**Spoken words:** 557 · **Estimated runtime:** 3:57.3 at 150 wpm · **Scenes:** 10
+**Spoken words:** 561 · **Estimated runtime:** 3:58.9 at 150 wpm · **Scenes:** 10
 
-**Fact-check:** 75 lines checked, 0 flagged for human review (see [factcheck.md](factcheck.md)).
+**Fact-check:** 76 lines checked, 0 flagged for human review (see [factcheck.md](factcheck.md)).
 
 ## Scene 1 · Cold open: the appointment  `0:00.0–0:31.9`
 
@@ -44,13 +44,13 @@
 **VO**
 
 > Plan ten episodes as a chain.  
-> <sub>[S003] · ✔ FAITHFUL_PARAPHRASE</sub>
+> <sub>[S003] · ✔ SUPPORTED</sub>
 
 > Each causes the next.  
-> <sub>[S004] · ✔ FAITHFUL_PARAPHRASE</sub>
+> <sub>[S004] · ✔ SUPPORTED</sub>
 
 > One change per episode.  
-> <sub>[S005] · ✔ FAITHFUL_PARAPHRASE</sub>
+> <sub>[S005] · ✔ SUPPORTED</sub>
 
 > The swap test.  
 > <sub>[S006] · ✔ FAITHFUL_PARAPHRASE</sub>
@@ -68,7 +68,7 @@
 > <sub>[S010] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > And four short lines per episode.  
-> <sub>[S011] · ✔ FAITHFUL_PARAPHRASE</sub>
+> <sub>[S011] · ✔ SUPPORTED</sub>
 
 **On-screen text:** “A chain of 10” · “One change each” · “Pick your engine” · “Four lines per episode”
 
@@ -87,13 +87,13 @@
 **VO**
 
 > An outline is a few lines per episode. What changes, and what the listener is left wanting.  
-> <sub>[S027, S028] · ✔ FAITHFUL_PARAPHRASE</sub>
+> <sub>[S027, S028] · ✔ SUPPORTED</sub>
 
 > Not a series summary, not the scenes. An emotional map.  
 > <sub>[S029, S030] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > Why ten?  
-> <sub>[S031] · ✔ SUPPORTED</sub>
+> <sub>[S031] · ✔ NO_CLAIM</sub>
 
 > Most of Pocket FM's top shows are free for the first few hours. New listeners spend them deciding.  
 > <sub>[S032] · ✔ FAITHFUL_PARAPHRASE</sub>
@@ -121,13 +121,13 @@
 > <sub>[S036, S037, S040] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > Two, pick your engine. Pocket FM's most common are a big event, or a ladder of small gains.  
-> <sub>[S041, S042, S043] · ✔ FAITHFUL_PARAPHRASE</sub>
+> <sub>[S041, S042, S043] · ✔ SUPPORTED</sub>
 
 > Three, four lines each. Goal, obstacle, change, open question. Writers skip the change line most.  
 > <sub>[S045, S046, S047] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > Four, note when the listener learns something the lead doesn't.  
-> <sub>[S049, S050] · ✔ FAITHFUL_PARAPHRASE</sub>
+> <sub>[S049, S050] · ✔ SUPPORTED</sub>
 
 > Five, read only your change lines, then your questions. If they're all "who just walked in?", vary them.  
 > <sub>[S052, S053, S055, S056] · ✔ FAITHFUL_PARAPHRASE</sub>
@@ -152,7 +152,7 @@
 > <sub>[S057, S058, S108, S109] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > Ethan, end of Episode 4.  
-> <sub>[S111] · ✔ FAITHFUL_PARAPHRASE</sub>
+> <sub>[S111] · ✔ SUPPORTED</sub>
 
 > "Felix," Ethan said coldly, "start preparing to bankrupt the Drew Corporation. If that woman doesn't show up… I want them to bleed in the market."  
 > <sub>[S112, S113, S114] · ✔ SUPPORTED</sub>
@@ -180,13 +180,13 @@
 **VO**
 
 > Second, the ladder, in First Legendary Beast Master, a fantasy tale that's earned over ten million dollars.  
-> <sub>[S129, S130] · ✔ FAITHFUL_PARAPHRASE</sub>
+> <sub>[S129, S130] · ✔ SUPPORTED</sub>
 
 > Its first ten episodes: no big appointment, very few cliffhangers.  
 > <sub>[S131] · ✔ SUPPORTED</sub>
 
 > Each answers one small question about Karl's power, and opens another.  
-> <sub>[S161] · ✔ FAITHFUL_PARAPHRASE</sub>
+> <sub>[S161] · ✔ SUPPORTED</sub>
 
 > His cheating joke shows he'll enjoy being strong, a big reason fantasy listeners come back.  
 > <sub>[S163] · ✔ FAITHFUL_PARAPHRASE</sub>
@@ -211,7 +211,7 @@
 **VO**
 
 > Which engine is yours?  
-> <sub>[S169] · ✔ SUPPORTED</sub>
+> <sub>[S169] · ✔ NO_CLAIM</sub>
 
 > You can use both. But one should lead.  
 > <sub>[S170, S172] · ✔ SUPPORTED</sub>
@@ -288,21 +288,21 @@
 
 ---
 
-## Scene 10 · Your next step  `3:45.8–3:57.3`
+## Scene 10 · Your next step  `3:45.8–3:58.9`
 
 *Purpose:* cta
 
 **VO**
 
-> Try it before you write your next episode.  
-> <sub>[S195] · ✔ SUPPORTED</sub>
-
 > Fill in the change column for Episodes 1 to 10. Read it down. Does each line cause the next?  
 > <sub>[S196] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-**On-screen text:** “Fill in the change column, Episodes 1-10. Does each line cause the next?”
+> Open your draft in Sherpa and try it on your next episode.  
+> <sub>[bridge] · ✔ NO_CLAIM</sub>
 
-**Visual notes:** Blank ten-row outline sheet; the change column fills in, then an arrow runs down checking each link. No branding.
+**On-screen text:** “Fill in the change column, Episodes 1-10. Does each line cause the next?” · “Open your draft in Sherpa and try it on your next episode.”
+
+**Visual notes:** Blank ten-row outline sheet; the change column fills in, then an arrow runs down checking each link. End card shows the P7 call-to-action line.
 
 **BGM:** Gentle outro, fades after a 2 s hold.
 

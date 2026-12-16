@@ -2,11 +2,11 @@
 
 **Source article:** [My Vampire System: a power that always sends the bill](https://sherpa.pocketfm.com/academy/learn-from-the-hits/my-vampire-system)  
 **Module:** learn-from-the-hits · **Article type:** case-study  
-**Spoken words:** 609 · **Estimated runtime:** 4:17.9 at 150 wpm · **Scenes:** 14
+**Spoken words:** 610 · **Estimated runtime:** 4:18.8 at 150 wpm · **Scenes:** 14
 
-**Fact-check:** 61 lines checked, 1 flagged for human review (see [factcheck.md](factcheck.md)).
+**Fact-check:** 65 lines checked, 0 flagged for human review (see [factcheck.md](factcheck.md)).
 
-## Scene 1 · Cold open: the grin  `0:00.0–0:23.6`
+## Scene 1 · Cold open: the grin  `0:00.0–0:27.1`
 
 *Purpose:* hook
 
@@ -14,6 +14,9 @@
 
 > In My Vampire System, a Pocket FM show, Quinn is the boy everyone picks on.  
 > <sub>[S011, S039] · ✔ FAITHFUL_PARAPHRASE</sub>
+
+> He saves his roommate Peter from a bully.  
+> <sub>[S014, S015] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > [Reward: 50 Exp]  
 > <sub>[S021] · ✔ SUPPORTED</sub>
@@ -24,7 +27,7 @@
 > The system didn't just make him stronger. It changed what he wants. That's the whole show, in one scene.  
 > <sub>[S028, S029, S032] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-**On-screen text:** “[Reward: 50 Exp]”
+**On-screen text:** “Spoilers ahead: Episodes 1 to 200 of about 2,200” · “[Reward: 50 Exp]”
 
 **Visual notes:** Flat illustration of a school hallway: a slight boy in broken glasses, a bully, a friend against the wall. A glowing blue game-style pop-up box slides in for the system message. Close-up on the boy's grin.
 
@@ -34,7 +37,7 @@
 
 ---
 
-## Scene 2 · What we'll cover  `0:23.6–0:38.2`
+## Scene 2 · What we'll cover  `0:27.1–0:41.6`
 
 *Purpose:* preview
 
@@ -58,9 +61,7 @@
 > The engine to borrow.  
 > <sub>[S010] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-**On-screen text:** “Spoilers ahead: Episodes 1 to 200 of about 2,200”
-
-**Visual notes:** Small spoiler note fades in top corner first. Then six kinetic-text cards stack, each with an icon: receipt, chain link, puzzle piece, wristwatch showing 1, detour arrow, engine gear.
+**Visual notes:** Six kinetic-text cards stack, each with an icon: receipt, chain link, puzzle piece, wristwatch showing 1, detour arrow, engine gear.
 
 **BGM:** Steady mid-tempo beat.
 
@@ -68,7 +69,7 @@
 
 ---
 
-## Scene 3 · The show in one line  `0:38.2–0:58.1`
+## Scene 3 · The show in one line  `0:41.6–1:01.6`
 
 *Purpose:* context
 
@@ -78,7 +79,7 @@
 > <sub>[S038] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > It's Pocket FM's biggest show. Over a billion plays, about 2,200 episodes, tens of millions earned, and hundreds of thousands still listening at Episode 100.  
-> <sub>[S039, S040, S041] · ✔ FAITHFUL_PARAPHRASE</sub>
+> <sub>[S039, S040, S041] · ✔ SUPPORTED</sub>
 
 **On-screen text:** “1 billion+ plays · ~2,200 episodes · tens of millions of dollars”
 
@@ -90,20 +91,20 @@
 
 ---
 
-## Scene 4 · 1. Start at the bottom, then pay something small  `0:58.1–1:18.3`
+## Scene 4 · 1. Start at the bottom, then pay something small  `1:01.6–1:20.2`
 
 *Purpose:* point
 
 **VO**
 
-> One. Start at the bottom, then pay something small.  
-> <sub>[S043] · ✔ SUPPORTED</sub>
+> One. Start at the bottom.  
+> <sub>[S043] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > Quinn lives alone, his TV just background noise. It shows his loneliness without naming it.  
 > <sub>[S048, S049, S054] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > Episode 2 pays out at once, and small. The bad eyesight he was mocked for is gone. That buys the patience big rewards need.  
-> <sub>[S057, S058, S060, S061] · ⚠ **UNSURE**</sub>
+> <sub>[S057, S058, S060, S061] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 **On-screen text:** “1. Start at the bottom, then pay something small”
 
@@ -115,17 +116,17 @@
 
 ---
 
-## Scene 5 · 2. Make every reward send a bill  `1:18.3–1:37.8`
+## Scene 5 · 2. Make every reward send a bill  `1:20.2–1:39.2`
 
 *Purpose:* point
 
 **VO**
 
-> Two. Make every reward send a bill.  
-> <sub>[S063] · ✔ SUPPORTED</sub>
+> Two. Every reward sends a bill.  
+> <sub>[S063] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > The writer slips in a cost early. Tested outdoors in Episode 6, Quinn scores low. Then, in Episode 17, an upgrade arrives with hunger attached.  
-> <sub>[S065, S067, S068, S071] · ✔ FAITHFUL_PARAPHRASE</sub>
+> <sub>[S065, S067, S068, S071] · ✔ SUPPORTED</sub>
 
 > Gift and price come together, so every upgrade is good news and bad news.  
 > <sub>[S089] · ✔ FAITHFUL_PARAPHRASE</sub>
@@ -140,14 +141,14 @@
 
 ---
 
-## Scene 6 · 3. Turn the rules into a puzzle  `1:37.8–1:55.2`
+## Scene 6 · 3. Turn the rules into a puzzle  `1:39.2–1:55.8`
 
 *Purpose:* point
 
 **VO**
 
-> Three. Turn the rules into a puzzle.  
-> <sub>[S093] · ✔ SUPPORTED</sub>
+> Three. Rules as a puzzle.  
+> <sub>[S093] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > Quinn works out how the system pays, and you work it out with him.  
 > <sub>[S095] · ✔ FAITHFUL_PARAPHRASE</sub>
@@ -165,20 +166,20 @@
 
 ---
 
-## Scene 7 · 4. Keep the label while the strength climbs  `1:55.2–2:12.9`
+## Scene 7 · 4. Keep the label while the strength climbs  `1:55.8–2:12.0`
 
 *Purpose:* point
 
 **VO**
 
-> Four. Keep the label while the strength climbs.  
-> <sub>[S117] · ✔ SUPPORTED</sub>
+> Four. Keep the label.  
+> <sub>[S117] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > Quinn's watch shows level 1 to everyone, and the writer never changes it, even as his real strength grows.  
-> <sub>[S119, S120] · ✔ FAITHFUL_PARAPHRASE</sub>
+> <sub>[S119, S120] · ✔ SUPPORTED</sub>
 
 > One label, three kinds of scene. The insult, the watcher who suspects, and the alibi.  
-> <sub>[S144] · ✔ FAITHFUL_PARAPHRASE</sub>
+> <sub>[S144] · ✔ SUPPORTED</sub>
 
 **On-screen text:** “4. Keep the label while the strength climbs” · “Insult → Suspicion → Alibi”
 
@@ -190,14 +191,14 @@
 
 ---
 
-## Scene 8 · 5. Let a side character flip the scene  `2:12.9–2:33.8`
+## Scene 8 · 5. Let a side character flip the scene  `2:12.0–2:32.4`
 
 *Purpose:* point
 
 **VO**
 
-> Five. Let a side character flip the scene.  
-> <sub>[S147] · ✔ SUPPORTED</sub>
+> Five. A side character flips the scene.  
+> <sub>[S147] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > Layla, the classmate Quinn bit, knows. She makes a demand.  
 > <sub>[S148, S149, S151] · ✔ FAITHFUL_PARAPHRASE</sub>
@@ -218,14 +219,14 @@
 
 ---
 
-## Scene 9 · 6. A way around the price, a bill somewhere else  `2:33.8–2:55.2`
+## Scene 9 · 6. A way around the price, a bill somewhere else  `2:32.4–2:52.2`
 
 *Purpose:* point
 
 **VO**
 
-> Six. Give him a way around the price, then send the bill somewhere else.  
-> <sub>[S165] · ✔ SUPPORTED</sub>
+> Six. A way around the price, and a bill elsewhere.  
+> <sub>[S165] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > Many system stories sag from Episode 30 to 100. Here, a game lets Quinn level up without blood. But grinding draws attention, and the old price returns worse.  
 > <sub>[S166, S168, S179, S218, S219] · ✔ FAITHFUL_PARAPHRASE</sub>
@@ -243,14 +244,14 @@
 
 ---
 
-## Scene 10 · 7. Show the knife early, then let the price spread  `2:55.2–3:16.6`
+## Scene 10 · 7. Show the knife early, then let the price spread  `2:52.2–3:12.4`
 
 *Purpose:* point
 
 **VO**
 
-> Seven. Show the listener the knife early, then let the price spread.  
-> <sub>[S222] · ✔ SUPPORTED</sub>
+> Seven. Show the knife early, let the price spread.  
+> <sub>[S222] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > Peter's push shocks Quinn, not you. You saw the setup fourteen episodes earlier. So every friendly scene doubles as a countdown.  
 > <sub>[S223, S224, S225, S231] · ✔ FAITHFUL_PARAPHRASE</sub>
@@ -268,7 +269,7 @@
 
 ---
 
-## Scene 11 · Reading the curve honestly  `3:16.6–3:44.4`
+## Scene 11 · Reading the curve honestly  `3:12.4–3:40.2`
 
 *Purpose:* point
 
@@ -293,7 +294,7 @@
 
 ---
 
-## Scene 12 · Mistakes to avoid  `3:44.4–4:07.7`
+## Scene 12 · Mistakes to avoid  `3:40.2–4:03.5`
 
 *Purpose:* point
 
@@ -321,7 +322,7 @@
 
 ---
 
-## Scene 13 · Recap  `4:07.7–4:10.6`
+## Scene 13 · Recap  `4:03.5–4:06.4`
 
 *Purpose:* recap
 
@@ -340,7 +341,7 @@
 
 ---
 
-## Scene 14 · Your turn  `4:10.6–4:17.9`
+## Scene 14 · Your turn  `4:06.4–4:18.8`
 
 *Purpose:* cta
 
@@ -349,7 +350,10 @@
 > This week, give your lead a power. Write down what it'll cost them, and who else pays.  
 > <sub>[S292] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-**On-screen text:** “Give your lead a power. Write down its cost, and who else pays.”
+> Open your draft in Sherpa and try it on your next episode.  
+> <sub>[bridge] · ✔ NO_CLAIM</sub>
+
+**On-screen text:** “Give your lead a power. Write down its cost, and who else pays.” · “Open your draft in Sherpa and try it on your next episode.”
 
 **Visual notes:** Flat illustration of a notebook; a pen writes Power, Cost, Who pays? as columns. Hold 2 s on the end card.
 

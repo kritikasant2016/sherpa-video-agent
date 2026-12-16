@@ -112,6 +112,36 @@ def check_coverage(rep, sp, tm, plan):
 
 
 SPOILER = re.compile(r"^\s*spoilers?\b", re.I)
+# P7: the generic Sherpa call to action, added when none of the last 5 VO lines mentions Sherpa
+CTA_CRAFT = "Open your draft in Sherpa and try it on your next episode."
+CTA_PLATFORM = "Open Sherpa and take your next step."
+PLATFORM_MODULE = re.compile(r"(^|-)(earn|earning|earnings|grow|audience|discover|discovery|safe|safety|support|review|reviews|contract|contracts|payout|payouts)(-|$)", re.I)
+
+
+def cta_text(art):
+    """P7: which generic CTA this article gets, from its module."""
+    return CTA_PLATFORM if PLATFORM_MODULE.search(art.get("module", "") or "") else CTA_CRAFT
+
+
+def check_cta(sp, art, rep):
+    """P7: the last 5 VO lines must mention Sherpa, else the last line is the generic CTA (cta_added: true)."""
+    vo = [v for sc in sp["scenes"] for v in sc["vo"]]
+    want = cta_text(art)
+    for v in vo:
+        if v.get("cta_added"):
+            if v["line"].strip() != want:
+                rep.err(f"P7: cta_added line must be exactly {want!r}, got {v['line']!r}")
+            if v is not vo[-1]:
+                rep.err("P7: the cta_added line must be the very last VO line")
+            if v.get("sources"):
+                rep.err("P7: the cta_added line takes no sources")
+    if vo and not any("sherpa" in v["line"].lower() for v in vo[-5:]):
+        rep.err(f"P7: none of the last 5 VO lines mentions Sherpa; add {want!r} as the last line with cta_added: true")
+    if vo and vo[-1].get("cta_added"):
+        last = sp["scenes"][-1]
+        if not any(t["text"].strip() == want for t in last["on_screen_text"]):
+            rep.err("P7: show the cta_added line on the end card (on_screen_text of the last scene)")
+
 BODY = ("context", "point", "example")
 
 
@@ -164,7 +194,11 @@ def check_opening(rep, art, sp):
     hook_ids = {x for s in sc if s["purpose"] == "hook" for v in s["vo"] for x in v["sources"]}
     if hook_ids & spoiler:
         rep.err("P2: a spoiler line is read in the hook; show it as an on-screen note after the hook")
-    if spoiler:
+    if spoiler and sp.get("article_type") == "case-study":
+        # P7: case studies show the spoiler note first, in the opening scene, before the hook's story
+        if not any(set(t["sources"]) & spoiler for t in sc[0]["on_screen_text"]):
+            rep.err("P7: case study: the spoiler note must be on screen in scene 1, as the very first thing")
+    elif spoiler:
         after = next((i for i, s in enumerate(sc) if s["purpose"] != "hook"), None)
         shown = after is not None and any(set(t["sources"]) & spoiler for t in sc[after]["on_screen_text"])
         if not shown:
@@ -250,7 +284,7 @@ def check_screenplay(d):
             bad = [x for x in v["sources"] if x not in ids]
             if bad:
                 rep.err(f"s{i}.vo{j}: unknown source ids {bad}")
-            if not v["sources"] and not v.get("bridge"):
+            if not v["sources"] and not v.get("bridge") and not v.get("cta_added"):
                 rep.err(f"s{i}.vo{j}: no sources and not marked bridge: {v['line'][:60]!r}")
         for j, t in enumerate(sc["on_screen_text"], 1):
             bad = [x for x in t["sources"] if x not in ids]
@@ -292,11 +326,16 @@ def check_screenplay(d):
         has_closing = any(k in ("cta", "closing") for k in kinds.values())
         if has_closing and not any(kinds.get(x) in ("cta", "closing") for x in b.get("action_sources", [])):
             rep.warn("brief.action does not cite the article's cta/closing sentences")
-        if "sherpa" in json.dumps(sp["scenes"]).lower() and not any(kinds.get(x) == "cta" for x in b.get("action_sources", []))                 and not any("sherpa" in s["text"].lower() for s in art["sentences"]):
+        # P7: the approved generic CTA (cta_added, and its end-card copy) is allowed; any other Sherpa mention still needs the article
+        approved = (CTA_CRAFT, CTA_PLATFORM)
+        rest = [{**c, "vo": [v for v in c["vo"] if not v.get("cta_added")],
+                 "on_screen_text": [t for t in c["on_screen_text"] if t["text"].strip() not in approved]} for c in sp["scenes"]]
+        if "sherpa" in json.dumps(rest).lower() and not any(kinds.get(x) == "cta" for x in b.get("action_sources", []))                 and not any("sherpa" in s["text"].lower() for s in art["sentences"]):
             rep.err("script mentions Sherpa but the article never does - an invented call to action")
         if sp["scenes"][-1]["purpose"] != "cta":
             rep.warn("last scene is not the call to action")
     check_opening(rep, art, sp)
+    check_cta(sp, art, rep)
     check_images(rep, d, art, sp)
     if plan:
         check_coverage(rep, sp, tm, plan)

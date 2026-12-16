@@ -1,3 +1,41 @@
+# P6/P7 evaluation: before and after
+
+## Latest: after P7 (2026-12-16)
+
+P7 added two rules:
+- **Case studies open on the spoiler note.**
+- **Every video ends on Sherpa.** The approved generic line is added when the last 5 VO lines don't name Sherpa.
+
+All five new scripts and the Cliffhangers storyboard were updated. Each was fact-checked again and re-run through the gates. Each was then re-judged blind with a new random order, under the updated One clear action criterion.
+
+Scores run: Not too literal / Hook / Delivery / Clarity / Writer respect / One clear action, plus Visual fit for the storyboard. Every old script fails Coverage and Order, so its scores are for comparison only.
+
+| Article | P7 change | Gates (new) | Fact-check (new) | Copied, old → new | Old scores | New scores |
+|---|---|---|---|---|---|---|
+| Cliffhangers (screenplay) | Craft CTA line added | Pass | 121 lines, 0 flags | 29.2% → **8.9%** | 2 2 2 2 2 3 | **3 3 3** 2 2 3 |
+| Cliffhangers (storyboard) | CTA on the end card beside the article's buttons; 104 shots, 380.85 s | Validator pass | 72 on-screen lines, 0 flags | 29.2% → **8.9%** | 2 2 2 3 3 2, visual 2 | **3 3 3** 3 2 **3**, visual **3** |
+| Gold contract | None (its last line already names Sherpa) | Pass | unchanged, 0 flags | 13.2% → **3.6%** | 3 2 1 2 3 2 | 3 **3 2** 2 3 **3** |
+| How listeners | Platform CTA line added | Pass | 76 lines, 0 flags | 37.8% → **24.1%** | 2 2 1 3 3 2 | 2 **3 3** 3 3 **3** |
+| My Vampire System | Spoiler note moved to scene 1; craft CTA added; Peter introduced before the hook names him | Pass | 69 lines, 0 flags (the old "eyesight" doubt is gone) | 26.9% → **7.3%** | 2 2 1 3 2 1 | **3** 2 **3** 2 2 **3** |
+| Outline | Craft CTA line added | Pass | 75 lines, 0 flags | 22.7% → **13.3%** | 2 2 2 3 3 2 | **3 3 3** 2 3 **3** |
+
+**What P7 changed in the scores.** Every new script now scores 3 on One clear action. The originals score 1–2, because they never name Sherpa, or (for the old storyboard) read the buttons out.
+
+**Still open, in the judges' words:**
+- **Clarity for the ear is the weak spot.** The new scripts score 2 on four of five, against 3 for most originals. The causes are dense step lines (Cliffhangers s4, Outline s4–s5), number-heavy lines (My Vampire System s3, s11), and Karl named before he's set up (Outline).
+- **Genres missing from the Cliffhangers voiceover.** Two genres are spoken nowhere: The Eclipse Princess and The Royal Accident. They appear on screen only, because S214 and S239 are labelled Skip. This costs a point on writer respect.
+- **My Vampire System:** no genre, because the article states none. Its hook got a 2 because of a stale note in scene 2 saying the spoiler note fades in "first". I removed it after the judging, so the score predates the fix.
+- **Gold:** two delivery notes carry the wrong label (s7.vo3 tags the question S115 as Information; the s11 recap lines are tagged Preview), and the question S122 is missing.
+
+**Fixes made while applying P7** (all logged in `decisions.md`):
+- **Platform modules match whole words.** "earn" had matched inside "learn-from-the-hits".
+- **The older D47 check** against inventing a Sherpa mention now exempts only the approved line.
+- **The accuracy gate** exempts the end-card copy of that line, as well as the spoken line.
+
+The P6 judging is kept in each article's `judge_p6/` folder. The sections below are the P6 record.
+
+---
+
 # P6 evaluation: before and after
 
 ## Summary (all five articles)

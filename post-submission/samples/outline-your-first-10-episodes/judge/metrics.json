@@ -1,19 +1,5 @@
 {
  "A": {
-  "non_excerpt_vo_lines": 46,
-  "copied_word_for_word": 7,
-  "copied_pct": 15.2,
-  "examples": [
-   "And four short lines per episode.",
-   "Four, note when the listener learns something the lead doesn't.",
-   "Ethan, end of Episode 4.",
-   "Each answers one small question about Karl's power, and opens another.",
-   "Which engine is yours?",
-   "Point every earlier episode at it, and plant your secrets on the way.",
-   "Try it before you write your next episode."
-  ]
- },
- "B": {
   "non_excerpt_vo_lines": 44,
   "copied_word_for_word": 10,
   "copied_pct": 22.7,
@@ -26,6 +12,19 @@
    "Note when the listener learns something the lead doesn't.",
    "When your big event lands, the next problem should already be on its way.",
    "Karl, a poor boy from a mining town, gains a power nobody can identify."
+  ]
+ },
+ "B": {
+  "non_excerpt_vo_lines": 45,
+  "copied_word_for_word": 6,
+  "copied_pct": 13.3,
+  "examples": [
+   "And four short lines per episode.",
+   "Four, note when the listener learns something the lead doesn't.",
+   "Ethan, end of Episode 4.",
+   "Each answers one small question about Karl's power, and opens another.",
+   "Which engine is yours?",
+   "Point every earlier episode at it, and plant your secrets on the way."
   ]
  }
 }

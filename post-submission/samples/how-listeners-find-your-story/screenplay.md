@@ -2,9 +2,9 @@
 
 **Source article:** [How does Pocket FM decide who hears my story?](https://sherpa.pocketfm.com/academy/grow-your-audience/how-listeners-find-your-story)  
 **Module:** grow-your-audience · **Article type:** concept  
-**Spoken words:** 548 · **Estimated runtime:** 3:55.9 at 150 wpm · **Scenes:** 9
+**Spoken words:** 555 · **Estimated runtime:** 3:59.0 at 150 wpm · **Scenes:** 9
 
-**Fact-check:** 73 lines checked, 0 flagged for human review (see [factcheck.md](factcheck.md)).
+**Fact-check:** 75 lines checked, 0 flagged for human review (see [factcheck.md](factcheck.md)).
 
 ## Scene 1 · Tonight's Episode 1  `0:00.0–0:14.8`
 
@@ -53,16 +53,16 @@
 > <sub>[S006] · ✔ SUPPORTED</sub>
 
 > First episodes.  
-> <sub>[S007] · ✔ FAITHFUL_PARAPHRASE</sub>
+> <sub>[S007] · ✔ SUPPORTED</sub>
 
 > Publishing regularly.  
-> <sub>[S008] · ✔ FAITHFUL_PARAPHRASE</sub>
+> <sub>[S008] · ✔ SUPPORTED</sub>
 
 > The 50,000-word mark.  
 > <sub>[S009] · ✔ SUPPORTED</sub>
 
 > The Gold contract.  
-> <sub>[S010] · ✔ FAITHFUL_PARAPHRASE</sub>
+> <sub>[S010] · ✔ SUPPORTED</sub>
 
 **On-screen text:** “First group · 30–40 · Widening circle · Title, cover, genre · First episodes · Regular publishing · 50,000 words · Gold contract”
 
@@ -182,7 +182,7 @@
 > <sub>[S063] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > End Episode 1 on something the listener must resolve.  
-> <sub>[S065] · ✔ FAITHFUL_PARAPHRASE</sub>
+> <sub>[S065] · ✔ SUPPORTED</sub>
 
 > Reach your story's promise fast.  
 > <sub>[S068] · ✔ FAITHFUL_PARAPHRASE</sub>
@@ -278,13 +278,13 @@
 > <sub>[S095, S097, S099] · ✔ SUPPORTED</sub>
 
 > The best way to reach more people? Give the ones who found you a reason to keep going.  
-> <sub>[S101] · ✔ SUPPORTED</sub>
+> <sub>[S101] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > Before your next series, read your title, cover and description as a stranger would.  
-> <sub>[S102] · ✔ SUPPORTED</sub>
+> <sub>[S102] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > Do they promise the story your first episode delivers?  
-> <sub>[S102] · ✔ SUPPORTED</sub>
+> <sub>[S102] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 **On-screen text:** “Title changes · Wrong genre · Slow openings · Long gaps · Asking for a feature” · “Do they promise what Episode 1 delivers?”
 
@@ -296,7 +296,7 @@
 
 ---
 
-## Scene 9 · Recap  `3:40.7–3:55.9`
+## Scene 9 · Recap  `3:40.7–3:59.0`
 
 *Purpose:* recap
 
@@ -309,12 +309,15 @@
 > <sub>[S006] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > First episodes decide whether there's a second.  
-> <sub>[S007] · ✔ SUPPORTED</sub>
+> <sub>[S007] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > Keep publishing, and give it 50,000 words.  
 > <sub>[S008, S009] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-**On-screen text:** “Right first group · Strong first episodes · Keep publishing · 50,000 words”
+> Open Sherpa and take your next step.  
+> <sub>[bridge] · ✔ NO_CLAIM</sub>
+
+**On-screen text:** “Right first group · Strong first episodes · Keep publishing · 50,000 words” · “Open Sherpa and take your next step.”
 
 **Visual notes:** The circle diagram returns with labels; plain end card, no product branding.
 

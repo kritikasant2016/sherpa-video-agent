@@ -2,9 +2,9 @@
 
 **Source article:** [Cliffhangers: 10 types, with real endings from our shows](https://sherpa.pocketfm.com/academy/write-your-episodes/cliffhangers)  
 **Module:** write-your-episodes · **Article type:** list  
-**Spoken words:** 887 · **Estimated runtime:** 6:15.8 at 150 wpm · **Scenes:** 18
+**Spoken words:** 899 · **Estimated runtime:** 6:20.9 at 150 wpm · **Scenes:** 18
 
-**Fact-check:** 124 lines checked, 0 flagged for human review (see [factcheck.md](factcheck.md)).
+**Fact-check:** 126 lines checked, 1 flagged for human review (see [factcheck.md](factcheck.md)).
 
 ## Scene 1 · Hook: Hazel's proposal  `0:00.0–0:32.7`
 
@@ -44,13 +44,13 @@
 **VO**
 
 > What a cliffhanger is.  
-> <sub>[S003] · ✔ NO_CLAIM</sub>
+> <sub>[S003] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > Why your endings decide who stays.  
 > <sub>[S004] · ✔ FAITHFUL_PARAPHRASE</sub>
 
 > Why danger is only one option.  
-> <sub>[S005] · ✔ FAITHFUL_PARAPHRASE</sub>
+> <sub>[S005] · ✔ SUPPORTED</sub>
 
 > Four other endings that can pull just as hard.  
 > <sub>[S006] · ✔ FAITHFUL_PARAPHRASE</sub>
@@ -473,7 +473,7 @@
 
 ---
 
-## Scene 18 · Call to action  `6:08.1–6:15.8`
+## Scene 18 · Call to action  `6:08.1–6:20.9`
 
 *Purpose:* cta
 
@@ -482,7 +482,10 @@
 > So on your next episode, find the question, spot where its answer lands, and cut just before it.  
 > <sub>[S326, S327] · ✔ FAITHFUL_PARAPHRASE</sub>
 
-**On-screen text:** “Open your draft in Sherpa” · “Pick an ending type”
+> Open your draft in Sherpa and try it on your next episode.  
+> <sub>[bridge] · ✔ NO_CLAIM</sub>
+
+**On-screen text:** “Open your draft in Sherpa” · “Pick an ending type” · “Open your draft in Sherpa and try it on your next episode.”
 
 **Visual notes:** End card with two flat buttons, 'Open your draft in Sherpa' and 'Pick an ending type'; held 2 s after the line.
 

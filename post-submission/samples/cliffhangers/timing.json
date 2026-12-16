@@ -1,8 +1,8 @@
 {
  "wpm": 150,
  "provisional_params": false,
- "total_words": 887,
- "total_s": 375.8,
+ "total_words": 899,
+ "total_s": 380.85,
  "scenes": [
   {
    "scene": 1,
@@ -533,14 +533,20 @@
   {
    "scene": 18,
    "start_s": 368.1,
-   "end_s": 375.8,
-   "duration_s": 7.7,
+   "end_s": 380.85,
+   "duration_s": 12.75,
    "vo": [
     {
      "line": "So on your next episode, find the question, spot where its answer lands, and cut just before it.",
      "words": 18,
      "start_s": 368.35,
      "end_s": 375.55
+    },
+    {
+     "line": "Open your draft in Sherpa and try it on your next episode.",
+     "words": 12,
+     "start_s": 375.8,
+     "end_s": 380.6
     }
    ]
   }

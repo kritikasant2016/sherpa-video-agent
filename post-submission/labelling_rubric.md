@@ -72,7 +72,7 @@ Always in this order: **Hook, Preview, Body**. Then there are three special plac
 ## Special cases
 1. **Only one summary box.** A second box that previews part of the article is a Page leftover; the main box takes precedence and the body covers those points in full. Examples: Gold's three-step path (S013–S027) and Cliffhangers' ten-type carousel (S075–S116).
 2. **Show attribution lines are Supporting.** These are the lines like "Signed & Bound, Episode 1, Romance". They're the only source of a show's name and genre. Say them at the start of that show's scene set-up, the first time it appears ("In Signed & Bound, a Pocket FM romance show…"), not where they sit in the article.
-3. **Spoiler lines** are never the hook and never dropped. Show them as a short on-screen note right after the hook.
+3. **Spoiler lines** are never the hook and never dropped. Show them as a short on-screen note right after the hook. **Case studies (P7):** the spoiler line and its scope line ("This covers Episodes…") come first, on screen before the hook, so the viewer is warned before any part of the show is revealed.
 4. **Screenshot captions** can be Page leftovers for the voiceover, but their images are still used as visuals for the matching step (P3; Gold S013–S027, S066–S094).
 5. **Content repeated in a page widget** is skipped there and covered where the body teaches it in full. Examples: Gold's carousel captions, and Cliffhangers' step widget (S046–S049).
 6. **Step, section and item headings** are Supporting signposts, named on screen and in the VO. If the method is taught only there, they're kept (Cliffhangers S050).
@@ -106,3 +106,6 @@ No labels changed. One video section and 50 reasons changed:
   - **System message:** stat screens and bracketed pop-ups, e.g. "Host: Ethan Drake", "Rules: Never negotiate…" (S128–S137), "[You have received an Optional quest]" (S103)
   - **Narration:** a standalone tag like "Quinn thought" (S107) is narration, the tag saying who is thinking
   - **Dialogue with a speaker tag:** the "he said" tag is narration.
+
+## Every video ends on Sherpa (P7)
+If none of the last 5 VO lines mentions Sherpa, the writer adds one generic line as the very last VO line and on the end card. Craft articles get "Open your draft in Sherpa and try it on your next episode." Platform articles (earning, safety, support, discovery, reviews) get "Open Sherpa and take your next step." The article's own action, if it has one, still comes first. This line has no source sentence, so it doesn't change any label.

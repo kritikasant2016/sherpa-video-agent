@@ -1,0 +1,22 @@
+{"scripts": {
+ "A": {"scores": {
+  "not_too_literal": {"score": 3, "copied_pct": 13.2, "reason": "5 of 38 non-excerpt VO lines are word for word (metrics), e.g. s1.vo2 (S003), s2.vo2 (S009), s10.vo2 (S154); the rest is paraphrased."},
+  "hook_strength": {"score": 2, "reason": "Strong scene opener s1.vo1-vo3 (S002-S004), and s2 reaches a promise fast. But there is no proper preview: of the six summary-box items (S007-S012) only S009 is spoken (s2.vo2), and s3 jumps to the Gold/Platinum path instead."},
+  "delivery_fidelity": {"score": 1, "reason": "Page leftover is spoken. s3.vo2-vo5 read the S015-S025 path graphic, which is labelled Skip (only its screenshot should be used). s12.vo1 reads the closing box S169/S170, also Skip, and s12 on-screen text shows S171/S172. The preview items aren't delivered one per line. There are no delivery notes. The Question S028 is folded into a statement (s4.vo1)."},
+  "clarity_for_the_ear": {"score": 2, "reason": "Mostly short lines, but s3 reads out 'First... Stage one... Stage two... Stage three' as a list, with dense three-sentence lines (s3.vo4, s3.vo5). s8 crams seven fields into six fast lines. 'Gold contract' is never actually explained."},
+  "writer_respect": {"score": 3, "reason": "Peer tone throughout. No invented authors or shows (none needed), no hype; the 'may change' hedge (S037) is kept on screen in s4 and the no-guarantee caveat (S166-S167) in s10.vo5."},
+  "visual_fit": {"score": null, "reason": "n/a: screenplay (it uses generic mock-ups and doesn't list the article's images)."},
+  "one_clear_action": {"score": 2, "reason": "It ends on the article's single action (open the story in Sherpa, S170). But it reads the closing-box text word for word (s12.vo1), when the labels say to say it in its own words. It also shows the web page's 'Open Sherpa' button (S172) as a video button."}},
+  "top_strength": "A warm, concrete hook (s1, S002-S004) and a clear branching 'what happens next' scene (s10) that keeps the no-guarantee caveat.",
+  "top_fix": "Cut the spoken Page-leftover path (s3, S015-S025) and the read-out closing box (s12, S169-S172). Add a six-line preview built from S007-S012 and phrase the CTA in its own words."},
+ "B": {"scores": {
+  "not_too_literal": {"score": 3, "copied_pct": 3.6, "reason": "Only 2 of 55 non-excerpt lines are copied word for word (s8.vo4 S144, s9.vo4 S153); everything else is tight paraphrase."},
+  "hook_strength": {"score": 3, "reason": "It opens on the milestone, s1.vo1-vo2 (S002, S004), and reaches the preview in s2 within two lines. There is no 'In this video' and no spoiler issue."},
+  "delivery_fidelity": {"score": 3, "reason": "Labels are honoured. s2 has exactly one short line per summary item S007-S012. The Question S028 is posed with a pause (s3.vo1) and S115 lifts (s7.vo3). The hedge S037 is kept (s4.vo1). No Page leftover is spoken, and S099/S165/S169-S173 are skipped. Small nit: the s11 recap lines carry 'Preview' labels."},
+  "clarity_for_the_ear": {"score": 2, "reason": "Short sentences, but s5.vo1-vo2 and s7 (11 lines) are long list runs. s4.vo2 'Listeners who return, enough to pass internal retention benchmarks' is clipped. 'Gold contract' and 'retention benchmarks' aren't explained for a new writer."},
+  "writer_respect": {"score": 3, "reason": "Writer-to-writer ('pick a pace you can keep for months', s7.vo8). The CTA is marked 'no pressure'. The hedges S037 and S166-S167 are kept, and nothing is invented."},
+  "visual_fit": {"score": null, "reason": "n/a: screenplay (it does list the article's screenshots img01-img07 for reference)."},
+  "one_clear_action": {"score": 3, "reason": "s12.vo1 ends on the article's one action, in its own words (open the story in Sherpa, select Apply for contract; S096-S098), with no invented buttons."}},
+  "top_strength": "Faithful structure: a one-line-per-item preview (s2), labels delivered as marked, and a clean single CTA in its own words (s12).",
+  "top_fix": "Explain 'Gold contract' and 'retention' at first mention (s1, s4.vo2), and break the s7 field run into a few grouped beats."}},
+ "comparison": "B is stronger. It follows the labels closely: a proper S007-S012 preview, no Page leftover spoken, and a CTA in its own words. A speaks Skip-labelled text (the S015-S025 path and the S169-S170 closing box) and has no preview. A's hook is a little warmer, but B is the better model for an editor."}

@@ -1373,6 +1373,15 @@
       "label": "Information",
       "tone": "encouraging, writer to writer"
      }
+    },
+    {
+     "line": "Open your draft in Sherpa and try it on your next episode.",
+     "sources": [],
+     "cta_added": true,
+     "delivery": {
+      "label": "Supporting",
+      "tone": "warm, direct, an invitation"
+     }
     }
    ],
    "on_screen_text": [
@@ -1387,6 +1396,10 @@
      "sources": [
       "S329"
      ]
+    },
+    {
+     "text": "Open your draft in Sherpa and try it on your next episode.",
+     "sources": []
     }
    ],
    "visual_notes": "End card with two flat buttons, 'Open your draft in Sherpa' and 'Pick an ending type'; held 2 s after the line.",
